@@ -1,0 +1,918 @@
+[
+ {
+  "kinds": [
+   "cylinder_cover"
+  ],
+  "name": "Cylinder cover",
+  "does": "The lid of the combustion chamber. Injectors, starting valve and exhaust valve sit in it, and water runs through slanted bores close behind the hot face.",
+  "without": "There would be no closed room for the fire. The maker drills the bores to keep down heat and strain in the steel.",
+  "made": "Forged steel disc turned to shape, 48 slanted bores and all pockets drilled on a boring mill, seats ground, pressure tested with water.",
+  "size": {
+   "how": "published",
+   "from": "1650 x 1650 x 570 and 6890 kg: RTA96C Marine Installation Manual p. K-8. Depth of the chamber, bores and their slant are assumed; that the cover is bore cooled is published in the same manual."
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: \"bore-cooled cylinder cover\"; bores hold down heat and strain"
+ },
+ {
+  "kinds": [
+   "injector_bush",
+   "injector_bush_ring"
+  ],
+  "name": "Injector sleeves",
+  "does": "Bronze tubes that line the three injector pockets; the cooling water stands on their other side.",
+  "without": "The injector pockets would have no lining.",
+  "made": "Bronze turned, pressed in with a rubber ring at the top and rolled out at the foot.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore follows our injector; three injectors per cover are published (Technology Review 2007 p. 17)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_joint_ring"
+  ],
+  "name": "Joint ring between cover and liner",
+  "does": "A soft iron ring squeezed between lid and liner.",
+  "without": "There would be nothing between lid and liner.",
+  "made": "Rolled and welded from soft iron strip, turned, annealed; a new one is laid in at each overhaul.",
+  "size": {
+   "how": "assumed",
+   "from": "Two millimetres thick, 1300 across; the liner joint lies at 8562, measured on the maker's section (Fig. B1)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooling_bore_plug",
+   "flank_bore_plug"
+  ],
+  "name": "Bore plugs",
+  "does": "Close the outer ends of the drilled water passages.",
+  "without": "The drilled water passages would be open at their outer ends.",
+  "made": "Turned with a taper thread from brass or steel bar, screwed in with sealing paste.",
+  "size": {
+   "how": "assumed",
+   "from": "One for each drilled passage, thread to suit; count is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_guide_jacket",
+   "guide_jacket_o_ring",
+   "guide_jacket_face_ring",
+   "jacket_bolt_m16"
+  ],
+  "name": "Water jacket ring",
+  "does": "A ring round the foot of the cover that leads water from the liner into the slanted bores.",
+  "without": "The water would have no ring to lead it from the liner into the bores of the cover.",
+  "made": "Cast ring, turned on both faces, grooves cut for two rubber rings, sixteen bolt holes drilled.",
+  "size": {
+   "how": "assumed",
+   "from": "Fills the space between our liner collar and cover; the maker shows such a jacket but gives no size."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_stud"
+  ],
+  "name": "Cover studs",
+  "does": "Eight long bolts from the block press cover, joint ring and liner together.",
+  "without": "At the hardest moment the gas pushes the lid up with 1070 tonnes. Nothing would hold it down.",
+  "made": "Bar of alloy steel, heat treated, shank turned thinner than the threads, threads rolled, tested by ultrasound.",
+  "size": {
+   "how": "published",
+   "from": "Eight elastic studs: Technology Review 2007 p. 17; 166 kg each, without the nut: RTA96C Marine Installation Manual p. H-4. Diameters and length are ours; our stud weighs about 148 kg, so the real one is thicker or longer somewhere, which we do not know."
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: 145 bar on a bore of 960 mm is 1070 tonnes; Technology Review p. 17: \"secured by eight elastic studs\""
+ },
+ {
+  "kinds": [
+   "stud_washer"
+  ],
+  "name": "Washers of the cover studs",
+  "does": "Hard ground discs under the round nuts.",
+  "without": "There would be nothing between nut and cover.",
+  "made": "Turned from bar, hardened and ground parallel on both sides.",
+  "size": {
+   "how": "assumed",
+   "from": "170 across under the 168 nut."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hydraulic_stud_nut",
+   "nut_oil_nipple",
+   "nipple_dust_cap"
+  ],
+  "name": "Hydraulic nuts of the cover",
+  "does": "Hold the stud after a ring of jacks has stretched it at 1500 bar; the nipple is where the oil comes in, under a red cap.",
+  "without": "The stretched stud would have no nut to hold it.",
+  "made": "Forged, bored, threaded, inner space ground for the seal, nipple screwed in.",
+  "size": {
+   "how": "published",
+   "from": "Pressure of the tool 1500 bar: Technology Review 2007 p. 21. Outside 168 and height 123 are assumed."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stud_cap",
+   "stud_deck_seal"
+  ],
+  "name": "Caps and deck seals of the studs",
+  "does": "Caps over the threads at the top, and rings in the holes of the deck round the studs.",
+  "without": "The threads and the holes in the deck round the studs would be open.",
+  "made": "Cap pressed from sheet and painted yellow; seal moulded from rubber.",
+  "size": {
+   "how": "assumed",
+   "from": "Fit over nut and stud of our own solid."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "starting_valve_body",
+   "starting_valve_seal_ring",
+   "starting_valve_top",
+   "starting_valve_guide",
+   "stud_m2?",
+   "washer_m2?",
+   "nut_m24"
+  ],
+  "name": "Starting valve housing",
+  "does": "A long pocket valve in the cover that lets in starting air at 30 bar and shuts out the fire.",
+  "without": "This cylinder would have no valve for its starting air.",
+  "made": "Cast body bored in one setting, seat ground, guide pressed in, held down by studs and nuts.",
+  "size": {
+   "how": "published",
+   "from": "Starting air 25 to 30 bar: Technology Review 2007 p. 9 and RTA96C Marine Installation Manual . Its size is assumed from the air needed."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "starting_valve_spindle",
+   "starting_valve_piston",
+   "starting_valve_piston_ring",
+   "starting_valve_locknut"
+  ],
+  "name": "Moving parts of the starting valve",
+  "does": "Pilot air on the small piston pushes the spindle open against the spring.",
+  "without": "The spindle would have nothing to open it and nothing to shut it.",
+  "made": "Spindle turned and ground, seat face hardened, bronze piston screwed on and locked.",
+  "size": {
+   "how": "assumed",
+   "from": "Head follows the air demand of one cylinder; stroke about a fifth of the head; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "starting_valve_spring",
+   "starting_valve_spring_plate"
+  ],
+  "name": "Spring of the starting valve",
+  "does": "Pushes the starting valve shut.",
+  "without": "The valve would have no spring to push it shut.",
+  "made": "Wire wound hot, hardened, ends ground flat; plate turned.",
+  "size": {
+   "how": "assumed",
+   "from": "Force above the lifting force of 30 bar on the spindle; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "nut_m20",
+   "nut_m16",
+   "nut_m16_h",
+   "nut_m10",
+   "nut_m8",
+   "nut_m6",
+   "bolt_m*",
+   "screw_m8",
+   "hex_m20_*",
+   "hex_m24_*"
+  ],
+  "name": "Bolts and nuts of cover and air main",
+  "does": "Ordinary fasteners for flanges, clamps, covers and small brackets.",
+  "without": "Flanges, clamps and small covers would have nothing to hold them.",
+  "made": "Bought: rolled threads, zinc coated, sorted by length.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary metric sizes, length from the parts they join (dense/kit.py)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "relief_valve_body",
+   "relief_valve_disc",
+   "relief_valve_guard"
+  ],
+  "name": "Cylinder relief valve",
+  "does": "Opens when the pressure in the cylinder climbs above that of a normal firing.",
+  "without": "The cylinder would have no relief valve.",
+  "made": "Bronze body bored, disc ground into its seat, guard rolled from sheet with openings to the side.",
+  "size": {
+   "how": "assumed",
+   "from": "Setting and bore are ours; the published firing pressure it must stay shut against is 145 bar (params/engine.json, p_max)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "it cannot save the engine from a cylinder full of water: validation/whys/notes.json \"water\""
+ },
+ {
+  "kinds": [
+   "relief_valve_spring",
+   "relief_spring_plate",
+   "relief_adjusting_screw",
+   "relief_locknut",
+   "relief_seal_cap"
+  ],
+  "name": "Spring of the relief valve",
+  "does": "Sets the pressure at which the valve lets go; the screw is locked and capped.",
+  "without": "The valve would have nothing to hold it shut.",
+  "made": "Wire wound, hardened and shot peened, set on a test bench, then locked.",
+  "size": {
+   "how": "assumed",
+   "from": "Spring force equals set pressure times seat area in our solid."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "seal_wire",
+   "lead_seal"
+  ],
+  "name": "Lead seal",
+  "does": "A lead seal on a wire at the setting screw of the valve.",
+  "without": "There would be no seal to show whether the setting was touched.",
+  "made": "Soft wire twisted, a drop of lead pressed over the ends with marked pliers.",
+  "size": {
+   "how": "assumed",
+   "from": "As small as fingers can thread; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cock_adapter",
+   "indicator_cock",
+   "cock_spindle",
+   "cock_gland_nut",
+   "cock_handwheel",
+   "cock_wheel_nut",
+   "cock_outlet_cap",
+   "cock_cap_chain",
+   "cock_guard"
+  ],
+  "name": "Indicator cock",
+  "does": "A small tap into the cylinder. It is opened before starting to see that no water comes out, and a gauge can be screwed on.",
+  "without": "This tap into the cylinder would be missing.",
+  "made": "Body forged and bored, spindle ground into its cone, wheel moulded, guard bent from bar.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore and thread as on common indicator cocks; place on the cover ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_funnel",
+   "tundish",
+   "tundish_leg",
+   "tundish_drain_pipe"
+  ],
+  "name": "Funnels",
+  "does": "Catch what the small drains let go and show it on the way down.",
+  "without": "The small drains would have no funnels to run into.",
+  "made": "The small funnel is sheet rolled into a cone, the box under it is folded from sheet; soldered or welded.",
+  "size": {
+   "how": "assumed",
+   "from": "Wide enough for the tubes above them; ours. From the lower end of the tundish pipe on, the drips go through a collecting pipe into the dirty drain main: our design too, the maker's list names no connection for them."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cover_water_elbow",
+   "elbow_gasket",
+   "cover_outlet_pipe",
+   "outlet_pipe_flange",
+   "outlet_flange_weld",
+   "elbow_valve_bolt"
+  ],
+  "name": "Water outlet of the cover",
+  "does": "Leads the cooling water, by now about 90 degrees, from the cover to the outlet main.",
+  "without": "The cooling water would have no way out of the cover.",
+  "made": "Elbow cast, pipe bent and welded to its flanges, tested with water, painted.",
+  "size": {
+   "how": "published",
+   "from": "Outlet at 85 to 95 degrees: RTA96C Marine Installation Manual (engine.json, operating values). Pipe size and route are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outlet_valve_*"
+  ],
+  "name": "Shut-off valve in the water outlet",
+  "does": "Lets one cylinder be emptied while the others stay full and warm.",
+  "without": "The water outlet of this cover could not be shut here.",
+  "made": "Bought butterfly valve: iron body, rubber lining, bronze disc, lever with a notched plate.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary valve for an 80 pipe."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vent_boss",
+   "vent_cock",
+   "vent_cock_lever",
+   "vent_pipe",
+   "vent_saddle"
+  ],
+  "name": "Water vent",
+  "does": "Lets the air out of the highest point of the cover when it is filled.",
+  "without": "The cover would have no vent at its highest point.",
+  "made": "Boss welded on, brass cock screwed in, copper tube bent by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "Small bore tube, route ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_lifting_eye",
+   "lifting_hole_plug"
+  ],
+  "name": "Lifting eyes",
+  "does": "Crane eyes for the bare cover; a plug closes the middle thread.",
+  "without": "The bare cover would lack these two eyes.",
+  "made": "Forged eye with a rolled thread, load tested and stamped.",
+  "size": {
+   "how": "published",
+   "from": "Bare cover 6890 kg, complete 10380 kg: RTA96C Marine Installation Manual p. K-8, H-4. Eye size from load tables, ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_dowel"
+  ],
+  "name": "Locating pin of the cover",
+  "does": "Makes the cover sit the same way round each time.",
+  "without": "The cover would have no pin to say which way round it sits.",
+  "made": "Ground steel pin, driven into a reamed hole.",
+  "size": {
+   "how": "assumed",
+   "from": "24 across; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "number_?",
+   "number_plate",
+   "stamp_?"
+  ],
+  "name": "Numbers on the cover",
+  "does": "Name the cylinder, once on a plate and once struck into the steel.",
+  "without": "The cover would carry no number.",
+  "made": "Plate painted, figures glued; the stamped ones struck with steel punches.",
+  "size": {
+   "how": "published",
+   "from": "Cylinder 1 is at the propeller end: RTA96C Marine Installation Manual p. B-4. Size of the figures ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_insulation_*",
+   "insulation_blanket",
+   "insulation_pin"
+  ],
+  "name": "Lagging of the cover",
+  "does": "Wool and sheet round the hot side of the cover.",
+  "without": "The sides of the cover would lie bare.",
+  "made": "Mineral wool behind bent sheet, pins welded to the shell, washers pressed on.",
+  "size": {
+   "how": "assumed",
+   "from": "Forty millimetres, cut back so that two neighbours leave air between them."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "buckle_*"
+  ],
+  "name": "Buckles of the lagging",
+  "does": "Let the lagging come off in seconds.",
+  "without": "The lagging would have no buckles to close it.",
+  "made": "Stamped and bent from stainless sheet and wire; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "A common toggle latch."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_temperature_sensor"
+  ],
+  "name": "Temperature sensor",
+  "does": "Feels the steel of the cover and warns when it runs hot.",
+  "without": "The cover would have no sensor in its steel.",
+  "made": "Sensor wire in a stainless tube filled with powder, head screwed on.",
+  "size": {
+   "how": "assumed",
+   "from": "Common probe length; place ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "start_air_main_*",
+   "start_air_inlet_elbow",
+   "main_blind_flange"
+  ],
+  "name": "Starting-air main",
+  "does": "Brings air at 30 bar along the whole engine, from the main starting valve to all cylinders.",
+  "without": "The starting air would have no pipe along the engine.",
+  "made": "Drawn steel tube, flanges and short branches welded on, pickled, tested at one and a half times the pressure.",
+  "size": {
+   "how": "published",
+   "from": "Bore, height and inlet from the maker's connection 41, DN 200 at (-1754.5, -1390, 6390), P1 p. 16-138 to 16-141 (dense/connections.json). The line along the engine, outside the tie rods and under the platform, is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_marking_*"
+  ],
+  "name": "Marking of the air pipe",
+  "does": "Shows what runs in the pipe and which way.",
+  "without": "The pipe would not say what runs in it, nor which way.",
+  "made": "Coloured film cut and glued on the painted pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "Width easy to read from the platform."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_drain_*"
+  ],
+  "name": "Drains of the air main",
+  "does": "Let water and oil out of the lowest points of the main.",
+  "without": "The lowest points of the pipe would have no drains.",
+  "made": "Cock and tube bought, boss welded under the main.",
+  "size": {
+   "how": "assumed",
+   "from": "One near each end, tube 18; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "start_air_flexible_joint",
+   "start_air_riser",
+   "start_air_branch_pipe"
+  ],
+  "name": "Branch to the cylinder",
+  "does": "Pipes from the main up and across to the starting valve; a short flexible piece takes up the movement.",
+  "without": "The main would have no pipe to this cylinder.",
+  "made": "Tube bent cold, flanges welded, bellows piece bought with its tie rods.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore 100; the route leaves 165 free round the nearest tie rod for its jack."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "start_air_bend_lagging",
+   "start_air_bend_lagging_b",
+   "lagging_band"
+  ],
+  "name": "Lagging of the bend",
+  "does": "Covers the bend beside the hot cover.",
+  "without": "The bend beside the hot cover would lie bare.",
+  "made": "Wool in glass cloth, tied with bands of stainless strip.",
+  "size": {
+   "how": "assumed",
+   "from": "Forty thick; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flame_arrester_*"
+  ],
+  "name": "Flame arrester",
+  "does": "Ten bronze plates full of small holes that cool a flame running back towards the main.",
+  "without": "A flame that gets into the branch could run on into the main.",
+  "made": "Plates drilled in a stack, spaced by rings, clamped in a cast pot.",
+  "size": {
+   "how": "assumed",
+   "from": "Free area of the holes is larger than the pipe; plate count ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 254: metal passages that \"can cool a deflagration flame\""
+ },
+ {
+  "kinds": [
+   "main_hanger*",
+   "valve_hanger",
+   "air_pipe_post",
+   "pipe_u_bolt_*",
+   "pipe_clip_post",
+   "service_upright",
+   "service_clip_rail*"
+  ],
+  "name": "Clamps and holders",
+  "does": "Hold main, pilot pipe and small tubes to brackets and block.",
+  "without": "Main, pilot pipe and small tubes would lack these holds.",
+  "made": "Cut from plate or flat bar, bent, drilled, zinc coated; round clamps bent on a jig.",
+  "size": {
+   "how": "assumed",
+   "from": "Fit the pipes they hold; spacing about a metre; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sensor_cable_duct*",
+   "duct_socket*",
+   "sensor_duct_end"
+  ],
+  "name": "Cable tube along the main",
+  "does": "Carries the sensor cables of the starting valves in one straight tube.",
+  "without": "The sensor cables of the starting valves would have no tube along the main.",
+  "made": "Zinc coated tube cut to length, joined by sockets.",
+  "size": {
+   "how": "assumed",
+   "from": "Tube 34, for the count of cables; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pilot_air_*",
+   "pilot_tee*",
+   "pilot_inlet_union",
+   "pipe_socket_34*",
+   "pipe_end_plug_34"
+  ],
+  "name": "Pilot air pipe",
+  "does": "Brings control air to the solenoid of each starting valve.",
+  "without": "The starting valves would get no air to open them.",
+  "made": "Copper tube with soldered tees and sockets, tested with air.",
+  "size": {
+   "how": "assumed",
+   "from": "Tube 34, enough for the few litres each valve needs; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_*",
+   "gasket_*"
+  ],
+  "name": "Gauges and flat gaskets of the air main",
+  "does": "The dials show the starting pressure at both ends; the gaskets seal the flanges.",
+  "without": "The air main would have no gauges and its flanges no gaskets.",
+  "made": "Gauge bought and calibrated; gaskets punched from fibre sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "Dial 100, gaskets from the flange circle; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flange_216_*"
+  ],
+  "name": "Flanges of the air main",
+  "does": "Join the lengths of the main so that each can be taken down alone.",
+  "without": "The lengths of the main would have no flanges to join them.",
+  "made": "Forged ring, turned, twelve holes drilled, welded to the tube and faced.",
+  "size": {
+   "how": "assumed",
+   "from": "An ordinary flange for 216 pipe at 30 bar, twelve M20; the one at the inlet is the maker's connection 41: 370 / 320, twelve holes of 27 (dense/connections.json)."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "safety_valve_body",
+   "safety_valve_clamp"
+  ],
+  "name": "Safety valve of the air main",
+  "does": "Lets the main blow off if the bottles are charged too high.",
+  "without": "The main would have no safety valve.",
+  "made": "Bronze body, spring and disc, set on a bench and sealed.",
+  "size": {
+   "how": "assumed",
+   "from": "Sized for the flow of a stuck reducing valve; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_starting_valve_body",
+   "main_starting_valve_disc"
+  ],
+  "name": "Main starting valve",
+  "does": "The one large valve between the ship's air bottles and the engine.",
+  "without": "The engine would have no main valve between the air bottles and her starting-air pipe.",
+  "made": "Cast body tested with water, seat rings pressed in, disc turned and ground; it hangs head down from the corner of the block, so that a man on the lower platform reaches the wheel.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore of the main; a shut-off valve for starting air is named in the installation manual, its size is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "starting_valve_actuator_cylinder",
+   "actuator_piston",
+   "actuator_piston_ring",
+   "actuator_spring",
+   "actuator_top_cover",
+   "actuator_yoke",
+   "actuator_spindle_nut"
+  ],
+  "name": "Drive of the main starting valve",
+  "does": "Control air on a piston opens the large valve, the spring shuts it.",
+  "without": "The main starting valve would have only its emergency handwheel.",
+  "made": "Cylinder cast and honed, piston turned from bronze, spring wound and set.",
+  "size": {
+   "how": "assumed",
+   "from": "Piston area overcomes 30 bar on the disc with 7 bar control air."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "emergency_spindle",
+   "emergency_handwheel"
+  ],
+  "name": "Emergency handwheel",
+  "does": "Opens the main starting valve by hand if the control air fails.",
+  "without": "The main starting valve would have no wheel to open it by hand.",
+  "made": "Spindle turned with a square thread, wheel cast and painted red.",
+  "size": {
+   "how": "assumed",
+   "from": "Wheel of 300 for one hand at the rim force our spring asks for."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "silencer",
+   "silencer_pipe"
+  ],
+  "name": "Silencer",
+  "does": "Sits on the outlet of the drive cylinder; the air goes out through it.",
+  "without": "The outlet of the drive cylinder would have no silencer.",
+  "made": "Perforated tube wrapped in wool inside a rolled shell, screwed on a bent pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "Common size for a one inch vent."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "interlock_valve_body",
+   "interlock_roller_lever"
+  ],
+  "name": "Turning gear interlock",
+  "does": "Blocks the starting air as long as the turning gear is engaged.",
+  "without": "Starting air could turn the engine while the little motor is still in mesh.",
+  "made": "Small bought valve with a roller lever on its plunger.",
+  "size": {
+   "how": "assumed",
+   "from": "An ordinary roller valve; ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. G-5: the turning gear is interlocked with the start"
+ },
+ {
+  "kinds": [
+   "service_pipe_*",
+   "flank_pipe_arm",
+   "flank_nipple",
+   "edge_union_*",
+   "banjo_union"
+  ],
+  "name": "Small pipes of the cover",
+  "does": "Drains, vents and pilot air of one cover, led side by side down to the platform.",
+  "without": "The drains, vents and pilot air of the cover would have no pipes.",
+  "made": "Tube bent cold on one former, ends with bought unions, clipped to a rail.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 20 to 28 after flow; routes ours. What each one taps in the cover is ours too: vent and drain the water ring round the valve seat, the tell-tale the gap round the valve cage, the top drain the upper face."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "ball_cock_[0-9]*",
+   "ball_cock_lever"
+  ],
+  "name": "Cocks at the foot of the pipes",
+  "does": "Open the drains one by one, at a height where a man stands.",
+  "without": "The drains would have no cocks at the foot of their pipes.",
+  "made": "Bought ready made: brass body forged and bored, ball turned and polished between two soft seats, red lever.",
+  "size": {
+   "how": "assumed",
+   "from": "Half to one inch as the pipes; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "junction_box",
+   "junction_box_*",
+   "terminal_strip",
+   "cable_gland_m20"
+  ],
+  "name": "Junction box",
+  "does": "Joins the sensor wires of one cover in one place.",
+  "without": "The sensor wires of the cover would have no common box.",
+  "made": "Cast box with rubber lid seal, strip of screws inside, glands screwed in.",
+  "size": {
+   "how": "assumed",
+   "from": "Room for twelve wires; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pilot_solenoid_*"
+  ],
+  "name": "Pilot solenoid",
+  "does": "Lets pilot air on to the starting valve when the computer says it is this cylinder's turn.",
+  "without": "The computer could not choose which cylinder gets air.",
+  "made": "Bought: coil potted in plastic on a steel valve body.",
+  "size": {
+   "how": "assumed",
+   "from": "A common 24 volt valve; type not published in what we opened."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: the common-rail system also covers \"starting air control\""
+ },
+ {
+  "kinds": [
+   "tension_hose_coil",
+   "hose_coupling",
+   "hose_hook"
+  ],
+  "name": "Hose of the stud jacks",
+  "does": "Feeds the ring of jacks from one pump; two covers have it hanging ready.",
+  "without": "The jacks would have no hose from the pump.",
+  "made": "Rubber over several layers of steel wire, couplings pressed on, tested far above 1500 bar.",
+  "size": {
+   "how": "published",
+   "from": "Working pressure 1500 bar: Technology Review 2007 p. 21. Length and hook are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_*"
+  ],
+  "name": "Thermometer of the cover outlet",
+  "does": "Shows the water temperature of this one cylinder.",
+  "without": "The outlet of this cover would have no thermometer.",
+  "made": "Brass pocket, glass tube in a stamped case; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Length 170, an ordinary size."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_5"
+  ],
+  "name": "Plates on cover and main",
+  "does": "Give number, pressure and warning.",
+  "without": "Cover and main would carry no plate with number, pressure and warning.",
+  "made": "Etched aluminium, fixed with drive rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary plate sizes; the texts are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

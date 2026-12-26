@@ -1,0 +1,1373 @@
+[
+ {
+  "kinds": [
+   "fuel_rail",
+   "fuel_rail_h[0-9]*",
+   "fuel_rail_v[0-9]*",
+   "bay_fuel_rail",
+   "bay_fuel_rail_h[0-9]*",
+   "bay_fuel_rail_v[0-9]*"
+  ],
+  "name": "Fuel rail",
+  "does": "A thick pipe the whole length of the engine in which hot fuel waits at up to 1000 bar for every injection.",
+  "without": "The engine would need the camshaft again that this kind of engine does without.",
+  "made": "Forged bar bored through its whole length, cross holes drilled and their edges rounded by hand, outside turned.",
+  "size": {
+   "how": "published",
+   "from": "Pressure 1000 bar: Technology Review 2007 p. 8, 9 (engine.json, fuel_rail_pressure). Outside 300 and bore are assumed."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: common rail \"instead of the usual camshaft and its gear drive\""
+ },
+ {
+  "kinds": [
+   "servo_rail",
+   "servo_rail_h[0-9]*",
+   "servo_rail_v[0-9]*",
+   "bay_servo_rail",
+   "bay_servo_rail_h[0-9]*",
+   "bay_servo_rail_v[0-9]*"
+  ],
+  "name": "Servo oil rail",
+  "does": "Holds the oil at 200 bar that opens the exhaust valves and works the injection units.",
+  "without": "The control units would have no oil at 200 bar.",
+  "made": "Forged and deep bored like the fuel rail, bosses faced and threaded for the branches.",
+  "size": {
+   "how": "published",
+   "from": "Pressure 200 bar: Technology Review 2007 p. 8, 9. Outside and the boss of 140 for the valve unit are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "rail_blind_flange",
+   "rail_blind_flange_h[0-9]*",
+   "rail_blind_flange_v[0-9]*",
+   "rail_joint_ring",
+   "rail_joint_ring_h[0-9]*",
+   "rail_joint_ring_v[0-9]*",
+   "rail_plug",
+   "rail_plug_h[0-9]*",
+   "rail_plug_v[0-9]*"
+  ],
+  "name": "Ends and plugs of the rails",
+  "does": "Close the rails and seal one length against the next.",
+  "without": "Fuel at up to 1000 bar would come out at the ends. Fuel on a hot pipe can take fire.",
+  "made": "Forged discs turned, ring grooves cut, copper rings annealed.",
+  "size": {
+   "how": "assumed",
+   "from": "Bolts sized for the pressure on the ring; the outline follows the rail."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "NTSB, Alliance St. Louis: fuel sprayed on a hot exhaust pipe took fire"
+ },
+ {
+  "kinds": [
+   "rail_stand",
+   "rail_stand_h[0-9]*",
+   "rail_stand_v[0-9]*",
+   "rail_saddle*",
+   "rail_cap*",
+   "rail_stud",
+   "rail_stud_h[0-9]*",
+   "rail_stud_v[0-9]*",
+   "rail_stud_tapped",
+   "rail_stud_tapped_h[0-9]*",
+   "rail_stud_tapped_v[0-9]*"
+  ],
+  "name": "Stands of the rails",
+  "does": "One stand for each cylinder carries both rails side by side and holds the common return pipe between them.",
+  "without": "The rails would have no stands under them.",
+  "made": "Plate burnt out, welded, stress relieved, top faces milled; saddle and cap bored together, painted.",
+  "size": {
+   "how": "measured",
+   "from": "That the two rails lie side by side in one box is seen on the photographs in the Technology Review 2007 p. 9; box and height come from the maker's sheets (dense/maker.json). The stand itself is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "common_return_*",
+   "return_tee",
+   "return_tee_h[0-9]*",
+   "return_tee_v[0-9]*",
+   "return_down_pipe",
+   "return_down_pipe_h[0-9]*",
+   "return_down_pipe_v[0-9]*",
+   "return_blank",
+   "return_blank_h[0-9]*",
+   "return_blank_v[0-9]*",
+   "return_branch_weld",
+   "return_branch_weld_h[0-9]*",
+   "return_branch_weld_v[0-9]*"
+  ],
+  "name": "Common return",
+  "does": "One pipe low in the box takes back all the oil that has worked in the control units, and drops it through the gear casing into the crankcase.",
+  "without": "The oil that has worked in the control units would have no pipe back.",
+  "made": "Drawn pipe, branches welded on, flanges faced, inside pickled; steel plates close the outer ends.",
+  "size": {
+   "how": "computed",
+   "from": "Bore 152 carries 31 litres a second from each half at 1.7 m/s. One return for the rail unit after the maker's oil plan; the way through the gear casing is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "31 litres a second from each half: dense/know, size of this pipe"
+ },
+ {
+  "kinds": [
+   "shutdown_pilot_valve",
+   "shutdown_pilot_valve_h[0-9]*",
+   "shutdown_pilot_valve_v[0-9]*"
+  ],
+  "name": "Emergency-stop valve of the fuel rail",
+  "does": "A solenoid valve beside the relief valve; when it opens, the fuel in the rail can run out.",
+  "without": "This valve could not let the pressure out of the rail.",
+  "made": "Small steel block milled and drilled, coil screwed on, two screws to the body of the relief valve.",
+  "size": {
+   "how": "assumed",
+   "from": "We know that such systems have one; no drawing of it was opened. Place and form are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_relief_pipe*",
+   "servo_relief_pipe*",
+   "relief_union_nut",
+   "relief_union_nut_h[0-9]*",
+   "relief_union_nut_v[0-9]*"
+  ],
+  "name": "Relief pipes",
+  "does": "Carry away what the safety valves let go: fuel to the leakage pipe, servo oil into the common return.",
+  "without": "The safety valves would have no pipes behind them.",
+  "made": "Steel pipe bent cold, unions tightened on cones.",
+  "size": {
+   "how": "assumed",
+   "from": "Way and size are ours: 38 outside."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pump_number_*"
+  ],
+  "name": "Numbers of the fuel pumps",
+  "does": "Say which of the eight pumps is meant, counted from the driving end.",
+  "without": "The pumps would carry no number.",
+  "made": "Painted by hand through a stencil once the housing has its last coat.",
+  "size": {
+   "how": "assumed",
+   "from": "Ours; the maker counts cylinders from the driving end."
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "rail_end_block_*",
+   "safety_valve*",
+   "valve_seal_wire",
+   "valve_seal_wire_h[0-9]*",
+   "valve_seal_wire_v[0-9]*"
+  ],
+  "name": "End blocks and safety valves of the rails",
+  "does": "At the gear bay each half of a rail ends in a block: the supply comes in from below, a safety valve sits on top.",
+  "without": "The rails would have no end blocks and no safety valves on them.",
+  "made": "Block forged and bored; needle ground into its seat, spring set on a bench, screw sealed with wire.",
+  "size": {
+   "how": "assumed",
+   "from": "Supply at the gear bay follows from the supply unit over cylinder 8 (dense/maker.json); block, number and place of the valves are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "injection_control_body",
+   "injection_control_body_h[0-9]*",
+   "injection_control_body_v[0-9]*",
+   "icu_strap",
+   "icu_strap_h[0-9]*",
+   "icu_strap_v[0-9]*",
+   "icu_strap_stud",
+   "icu_strap_stud_h[0-9]*",
+   "icu_strap_stud_v[0-9]*"
+  ],
+  "name": "Injection control unit",
+  "does": "The steel block between the rail and the three injectors of a cylinder; it measures the fuel and lets it go.",
+  "without": "Nothing would stand between the full rail and the injectors to measure the fuel.",
+  "made": "Forged block drilled from all sides, bores honed, cross holes plugged, strapped to the rail with two clamps.",
+  "size": {
+   "how": "assumed",
+   "from": "That one such unit serves a cylinder is described in the Technology Review 2007 ; its outline is ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: the control units \"control the volume of fuel injected\""
+ },
+ {
+  "kinds": [
+   "quantity_piston",
+   "quantity_piston_h[0-9]*",
+   "quantity_piston_v[0-9]*",
+   "quantity_sleeve",
+   "quantity_sleeve_h[0-9]*",
+   "quantity_sleeve_v[0-9]*",
+   "quantity_cap",
+   "quantity_cap_h[0-9]*",
+   "quantity_cap_v[0-9]*"
+  ],
+  "name": "Measuring pistons",
+  "does": "A piston for each injector moves by as much as the fuel it gives, 36 mm at full load.",
+  "without": "Nobody would know how much fuel went in.",
+  "made": "Ground and lapped to a few thousandths into its own sleeve; the two stay a pair.",
+  "size": {
+   "how": "computed",
+   "from": "Diameter 46 and three pistons give 0.163 kg a turn at 36 mm (dense/motion.py)."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"precise volumetric control of fuel injection\""
+ },
+ {
+  "kinds": [
+   "quantity_sensor",
+   "quantity_sensor_h[0-9]*",
+   "quantity_sensor_v[0-9]*",
+   "quantity_sensor_cable*"
+  ],
+  "name": "Piston position sensor",
+  "does": "Reads the travel of a measuring piston and sends it to the computer.",
+  "without": "The computer would have no reading of how far the measuring piston has moved.",
+  "made": "Coil potted in a stainless tube; cable moulded in, plug pressed on.",
+  "size": {
+   "how": "assumed",
+   "from": "Length covers the 36 mm of stroke; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "control_valve_cap",
+   "control_valve_cap_h[0-9]*",
+   "control_valve_cap_v[0-9]*",
+   "control_valve_needle",
+   "control_valve_needle_h[0-9]*",
+   "control_valve_needle_v[0-9]*"
+  ],
+  "name": "Injection control valve",
+  "does": "Opens the way from the measuring piston to one injector.",
+  "without": "The three injectors could not be worked one at a time.",
+  "made": "Needle ground into a hardened seat, cap turned and screwed down.",
+  "size": {
+   "how": "assumed",
+   "from": "Seat area passes the flow of one injector; ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"independent control and shutting off of individual fuel injection valves\""
+ },
+ {
+  "kinds": [
+   "rail_valve_block",
+   "rail_valve_block_h[0-9]*",
+   "rail_valve_block_v[0-9]*",
+   "rail_valve_spool",
+   "rail_valve_spool_h[0-9]*",
+   "rail_valve_spool_v[0-9]*",
+   "rail_valve_coil",
+   "rail_valve_coil_h[0-9]*",
+   "rail_valve_coil_v[0-9]*",
+   "rail_valve_plug",
+   "rail_valve_plug_h[0-9]*",
+   "rail_valve_plug_v[0-9]*",
+   "rail_valve_cable*"
+  ],
+  "name": "Fast solenoid valves",
+  "does": "Two coils throw a small spool to and fro in about a thousandth of a second and so give the order to inject or to open.",
+  "without": "The computer's orders would move no oil.",
+  "made": "Bought: spool lapped into its block, coils wound and potted, plug moulded.",
+  "size": {
+   "how": "assumed",
+   "from": "A two coil valve with a spool of 15; type of the real one not in what we opened."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "return_header",
+   "return_header_h[0-9]*",
+   "return_header_v[0-9]*",
+   "return_tube",
+   "return_tube_h[0-9]*",
+   "return_tube_v[0-9]*",
+   "tube_nut",
+   "tube_nut_h[0-9]*",
+   "tube_nut_v[0-9]*",
+   "drain_hose",
+   "drain_hose_h[0-9]*",
+   "drain_hose_v[0-9]*"
+  ],
+  "name": "Return pipes of the control unit",
+  "does": "Carry away oil that has done its work in the solenoid valves.",
+  "without": "The oil that has worked in the small valves would have no way out.",
+  "made": "Drawn tube bent, ends flared, nuts bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore 7 to 20 after flow; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "port_plug_*"
+  ],
+  "name": "Plugs of drilled holes",
+  "does": "Shut the outer ends of holes that had to be drilled from outside.",
+  "without": "The outer ends of the drilled holes would stand open.",
+  "made": "Bought screws with a copper ring below the head.",
+  "size": {
+   "how": "assumed",
+   "from": "Next metric thread above each hole."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lifting_eye",
+   "lifting_eye_h[0-9]*",
+   "lifting_eye_v[0-9]*"
+  ],
+  "name": "Lifting eyes",
+  "does": "Give the crane a hold on the control units.",
+  "without": "The control units would have no eyes for a hook.",
+  "made": "Forged in one piece with its shank, thread rolled.",
+  "size": {
+   "how": "assumed",
+   "from": "M20 and more, by load table."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_control_body",
+   "valve_control_body_h[0-9]*",
+   "valve_control_body_v[0-9]*",
+   "valve_control_end_cap",
+   "valve_control_end_cap_h[0-9]*",
+   "valve_control_end_cap_v[0-9]*"
+  ],
+  "name": "Exhaust valve control unit",
+  "does": "Takes servo oil at 200 bar below its piston and pushes the oil of the arch above it.",
+  "without": "Nothing would push the oil in the arch.",
+  "made": "Forged steel, cylinder bored and honed 160, slide bore ground, holes drilled and plugged.",
+  "size": {
+   "how": "computed",
+   "from": "A piston of 160, as wide as the one on the valve, gives 140 of lift for 147 of its own stroke (dense/know/valve_oil.py). That the unit sits on the servo rail: Technology Review 2007 p. 9."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_control_slide",
+   "valve_control_slide_h[0-9]*",
+   "valve_control_slide_v[0-9]*"
+  ],
+  "name": "Control slide",
+  "does": "Lets servo oil under the piston to open the valve, or lets it out to close.",
+  "without": "Nothing would let the servo oil in under the piston and out again.",
+  "made": "Turned, hardened, ground and lapped into its bore.",
+  "size": {
+   "how": "computed",
+   "from": "44 across: 8 square centimetres open going in and 5 coming out give 40 ms to open and 57 to close (dense/know/valve_oil.py)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_control_power_piston",
+   "valve_control_power_piston_h[0-9]*",
+   "valve_control_power_piston_v[0-9]*",
+   "valve_control_piston_ring",
+   "valve_control_piston_ring_h[0-9]*",
+   "valve_control_piston_ring_v[0-9]*"
+  ],
+  "name": "Piston of the control unit",
+  "does": "Stands between the servo oil and the oil of the arch and hands on the push.",
+  "without": "There would be nothing between the servo oil and the oil of the arch.",
+  "made": "Turned from alloy steel, ground, two ring grooves cut, bronze rings lapped.",
+  "size": {
+   "how": "computed",
+   "from": "160 across, up to 150 of stroke; dense/know/valve_oil.py."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vcu_saddle",
+   "vcu_saddle_h[0-9]*",
+   "vcu_saddle_v[0-9]*",
+   "vcu_feed_ring",
+   "vcu_feed_ring_h[0-9]*",
+   "vcu_feed_ring_v[0-9]*"
+  ],
+  "name": "Saddle of the control unit",
+  "does": "Clamps the unit on the servo rail and lets the oil pass straight up into it.",
+  "without": "The unit would have nothing to clamp it on the servo rail.",
+  "made": "Cast, bored to the rail, faced, copper ring at the passage.",
+  "size": {
+   "how": "assumed",
+   "from": "The push of 400 kN stays inside the unit, so only weight and shake come down here; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_feed_flange",
+   "servo_feed_flange_h[0-9]*",
+   "servo_feed_flange_v[0-9]*",
+   "valve_control_return_pipe",
+   "valve_control_return_pipe_h[0-9]*",
+   "valve_control_return_pipe_v[0-9]*",
+   "injection_servo_*"
+  ],
+  "name": "Oil pipes of the control units",
+  "does": "Bring oil from the servo rail to the injection unit, and take it back from both units after each stroke.",
+  "without": "The control units would get no oil and could not give it back.",
+  "made": "Thick drawn tube bent hot, block flanges welded on and faced, pickled and flushed.",
+  "size": {
+   "how": "computed",
+   "from": "Bore 44: 2.8 litres in 40 ms for the valve; the routes are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hydraulic_arch_*"
+  ],
+  "name": "Oil arch",
+  "does": "Carries the push from the control unit over to the exhaust valve.",
+  "without": "The control unit and the exhaust valve would have no pipe between them.",
+  "made": "Thick seamless tube bent hot over a former, flanges welded, inside pickled.",
+  "size": {
+   "how": "measured",
+   "from": "Outside 72 scaled from photographs (dense/LOOK.md, 3); bore 52 computed with dense/know/valve_oil.py."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "arch_lagging_*",
+   "arch_riser_lagging",
+   "arch_riser_lagging_h[0-9]*",
+   "arch_riser_lagging_v[0-9]*"
+  ],
+  "name": "Lagging of the oil arch",
+  "does": "Silver sheet over mineral wool round the pipe.",
+  "without": "The oil arch would lie bare.",
+  "made": "Wool wrapped on, sheet rolled, beaded and held with steel bands.",
+  "size": {
+   "how": "measured",
+   "from": "Silver arches are seen on the photograph in the Technology Review 2007 p. 9; 140 outside is scaled from it, the bands are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that cold oil would make the first strokes late: not tested"
+ },
+ {
+  "kinds": [
+   "arch_coupling",
+   "arch_coupling_h[0-9]*",
+   "arch_coupling_v[0-9]*",
+   "arch_port_coupling",
+   "arch_port_coupling_h[0-9]*",
+   "arch_port_coupling_v[0-9]*",
+   "arch_joint_flange",
+   "arch_joint_flange_h[0-9]*",
+   "arch_joint_flange_v[0-9]*",
+   "arch_crown_coupling_*",
+   "arch_seal",
+   "arch_seal_h[0-9]*",
+   "arch_seal_v[0-9]*",
+   "arch_seat_ring",
+   "arch_seat_ring_h[0-9]*",
+   "arch_seat_ring_v[0-9]*"
+  ],
+  "name": "Joints of the arch",
+  "does": "Join the parts of the arch so that it can be taken off; the lowest one is also the cover of the control cylinder.",
+  "without": "The arch would have no joints in it.",
+  "made": "Forged, bored and faced. A copper ring in the lowest joint, an O-ring at the valve; in the other two no ring is drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "Bolts from 325 bar on the seal circle, eight M24 at the foot; joint at 8745 is ours."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "arch_clamp_band",
+   "arch_clamp_band_h[0-9]*",
+   "arch_clamp_band_v[0-9]*",
+   "arch_tie_clamp",
+   "arch_tie_clamp_h[0-9]*",
+   "arch_tie_clamp_v[0-9]*",
+   "arch_tie_rod_*",
+   "arch_tie_turnbuckle",
+   "arch_tie_turnbuckle_h[0-9]*",
+   "arch_tie_turnbuckle_v[0-9]*",
+   "arch_deck_collar",
+   "arch_deck_clip",
+   "arch_deck_collar_h[0-9]*",
+   "arch_deck_collar_v[0-9]*"
+  ],
+  "name": "Ties of the arches",
+  "does": "Hold each arch to its neighbour.",
+  "without": "Each arch would stand alone on its two ends.",
+  "made": "Clamps forged in halves, rods threaded left and right, turnbuckles bought.",
+  "size": {
+   "how": "assumed",
+   "from": "One tie between two arches; ours after photographs."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hp_pipe_*",
+   "hp_end_block",
+   "hp_end_block_h[0-9]*",
+   "hp_end_block_v[0-9]*",
+   "hp_joint_nut",
+   "hp_joint_nut_h[0-9]*",
+   "hp_joint_nut_v[0-9]*",
+   "hp_collar",
+   "hp_collar_h[0-9]*",
+   "hp_collar_v[0-9]*"
+  ],
+  "name": "High pressure pipes",
+  "does": "Three pipes that carry fuel to the injectors, each inside a second pipe that catches a leak.",
+  "without": "There would be nothing round the pipe to catch the fuel when it cracks.",
+  "made": "Thick tube drawn, bent in one plane after another, cones pressed on the ends, outer tube slid over and soldered.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 52 with jacket; three of nearly equal length so that the three sprays start together; route ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "NTSB, Alliance St. Louis; validation/whys/whys.json, sentence 18"
+ },
+ {
+  "kinds": [
+   "hp_yoke_*",
+   "hp_cross_bar",
+   "hp_cross_bar_h[0-9]*",
+   "hp_cross_bar_v[0-9]*",
+   "hp_stay_band*"
+  ],
+  "name": "Supports of the high pressure pipes",
+  "does": "Clamp the pipes near each bend.",
+  "without": "The pipes would be held only at their ends.",
+  "made": "Flat bar cut, welded and drilled, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "One in the rail box, one on the cover; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "injector_holder",
+   "injector_holder_h[0-9]*",
+   "injector_holder_v[0-9]*",
+   "injector_nozzle_nut",
+   "injector_nozzle_nut_h[0-9]*",
+   "injector_nozzle_nut_v[0-9]*",
+   "injector_clamp",
+   "injector_clamp_h[0-9]*",
+   "injector_clamp_v[0-9]*",
+   "injector_stud",
+   "injector_stud_h[0-9]*",
+   "injector_stud_v[0-9]*",
+   "injector_disc_springs",
+   "injector_disc_springs_h[0-9]*",
+   "injector_disc_springs_v[0-9]*",
+   "nut_m24_i",
+   "nut_m24_i_h[0-9]*",
+   "nut_m24_i_v[0-9]*"
+  ],
+  "name": "Injector body and clamp",
+  "does": "Holds the nozzle in the cover and presses its seat tight through a stack of disc springs.",
+  "without": "The nozzle would have nothing to hold it in the cover.",
+  "made": "Forged, deep drilled, seat ground; clamp cut from heat resistant steel; springs bought.",
+  "size": {
+   "how": "published",
+   "from": "Three injectors a cylinder: Technology Review 2007 p. 17. Body of 90 and its length are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "injector_nozzle_tip",
+   "injector_nozzle_tip_h[0-9]*",
+   "injector_nozzle_tip_v[0-9]*",
+   "injector_needle",
+   "injector_needle_h[0-9]*",
+   "injector_needle_v[0-9]*",
+   "injector_spindle",
+   "injector_spindle_h[0-9]*",
+   "injector_spindle_v[0-9]*",
+   "injector_spring",
+   "injector_spring_h[0-9]*",
+   "injector_spring_v[0-9]*",
+   "injector_o_ring",
+   "injector_o_ring_h[0-9]*",
+   "injector_o_ring_v[0-9]*"
+  ],
+  "name": "Injector nozzle",
+  "does": "The needle lifts when the pressure comes, and fuel shoots through a few fine holes across the chamber.",
+  "without": "The fuel would have no holes to spray through.",
+  "made": "Tip forged from an alloy that stands hot corrosion, holes eroded and rounded, needle lapped into its seat.",
+  "size": {
+   "how": "computed",
+   "from": "Hole area from the injection time that fits the published torque harmonics (params/cycle.json, nozzle_area); needle lift 1.2 assumed."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "injector_leak_*",
+   "leak_union",
+   "leak_union_h[0-9]*",
+   "leak_union_v[0-9]*",
+   "leak_tee",
+   "leak_tee_h[0-9]*",
+   "leak_tee_v[0-9]*",
+   "leak_elbow",
+   "leak_elbow_h[0-9]*",
+   "leak_elbow_v[0-9]*",
+   "small_union",
+   "small_union_h[0-9]*",
+   "small_union_v[0-9]*",
+   "tracing_coupling",
+   "tracing_coupling_h[0-9]*",
+   "tracing_coupling_v[0-9]*",
+   "sleeve_leak_pipe*",
+   "tank_drain_pipe*"
+  ],
+  "name": "Leak pipes",
+  "does": "Lead fuel that slips past needles and jackets down to the leak tank.",
+  "without": "The leaked fuel would have no pipes to the leak tank.",
+  "made": "Copper and steel tube bent by hand, bought unions.",
+  "size": {
+   "how": "assumed",
+   "from": "Inside 8 to 20 mm; ring round the cover and route ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "leak_tank",
+   "leak_tank_h[0-9]*",
+   "leak_tank_v[0-9]*",
+   "level_switch_head",
+   "level_switch_head_h[0-9]*",
+   "level_switch_head_v[0-9]*",
+   "level_float",
+   "level_float_h[0-9]*",
+   "level_float_v[0-9]*"
+  ],
+  "name": "Leak tank",
+  "does": "A small tank with a float; when a jacket fills it, the float rises and gives the alarm.",
+  "without": "A leak of the inner pipes would raise no float.",
+  "made": "Tube with welded ends, float bought, screwed in from above.",
+  "size": {
+   "how": "assumed",
+   "from": "About four litres; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "heating_*",
+   "saddle_block_*",
+   "saddle_strap_*"
+  ],
+  "name": "Tracing pipes and pipe saddles",
+  "does": "Warm pipes beside the fuel lines keep heavy fuel thin; the saddles hold them.",
+  "without": "The heavy fuel would grow cold and thick in the pipes.",
+  "made": "Copper tube bent by hand; blocks moulded or cut, straps bent from strip.",
+  "size": {
+   "how": "assumed",
+   "from": "Tube 18; saddle for each pipe size in use."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 10-2: the fuel must be heated to be thin enough"
+ },
+ {
+  "kinds": [
+   "control_oil_rail_*",
+   "control_oil_riser",
+   "control_oil_riser_h[0-9]*",
+   "control_oil_riser_v[0-9]*",
+   "control_oil_riser_branch",
+   "control_oil_riser_branch_h[0-9]*",
+   "control_oil_riser_branch_v[0-9]*",
+   "control_oil_joiner",
+   "control_oil_joiner_h[0-9]*",
+   "control_oil_joiner_v[0-9]*",
+   "control_oil_socket",
+   "control_oil_socket_h[0-9]*",
+   "control_oil_socket_v[0-9]*",
+   "control_oil_suction_main",
+   "control_oil_suction_main_h[0-9]*",
+   "control_oil_suction_main_v[0-9]*",
+   "control_oil_main_cap",
+   "control_oil_main_cap_h[0-9]*",
+   "control_oil_main_cap_v[0-9]*",
+   "control_pump_suction_*",
+   "control_pump_delivery_*"
+  ],
+  "name": "Control oil pipes",
+  "does": "One clean line for the solenoid valves of all cylinders, fed by two electric pumps.",
+  "without": "The solenoid valves would have no oil line.",
+  "made": "Drawn tube, joints brazed or flanged, inside flushed.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 48; way ours. The maker has no rail of its own for pilot oil, so the one we had is gone."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "control_pump_skid",
+   "control_pump_skid_h[0-9]*",
+   "control_pump_skid_v[0-9]*",
+   "control_pump_body",
+   "control_pump_body_h[0-9]*",
+   "control_pump_body_v[0-9]*",
+   "control_pump_bell",
+   "control_pump_bell_h[0-9]*",
+   "control_pump_bell_v[0-9]*",
+   "control_pump_coupling",
+   "control_pump_coupling_h[0-9]*",
+   "control_pump_coupling_v[0-9]*",
+   "control_pump_motor",
+   "control_pump_motor_h[0-9]*",
+   "control_pump_motor_v[0-9]*"
+  ],
+  "name": "Control-oil pumps",
+  "does": "Two electric pumps, one runs and one waits: they give the solenoid valves their pressure before the engine turns.",
+  "without": "The line of the solenoid valves would have no pumps.",
+  "made": "Bought: gear pump, cast bell, coupling with a rubber star, motor.",
+  "size": {
+   "how": "published",
+   "from": "Two electric control-oil pumps behind the automatic filter: Maintenance manual part 2, oil system, and photographs in the Technology Review 2007 p. 9. Size and place are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "rail_box_*",
+   "control_box_door",
+   "control_box_door_h[0-9]*",
+   "control_box_door_v[0-9]*",
+   "casing_handle",
+   "casing_handle_h[0-9]*",
+   "casing_handle_v[0-9]*",
+   "casing_latch",
+   "casing_latch_h[0-9]*",
+   "casing_latch_v[0-9]*",
+   "casing_hinge*",
+   "casing_number*",
+   "cover_handle",
+   "cover_handle_h[0-9]*",
+   "cover_handle_v[0-9]*",
+   "inspection_cover*"
+  ],
+  "name": "Rail box",
+  "does": "Plain doors, slotted panels and end walls round everything that holds fuel at high pressure. The lid is the floor of the platform above.",
+  "without": "Fuel from a leak could spray over people and hot parts.",
+  "made": "Sheet cut and folded, slots punched, hinges welded, painted.",
+  "size": {
+   "how": "measured",
+   "from": "Length, width and height of the box from the maker's sheets (dense/maker.json); square covers 555 by 550 below and two rows of slots about 310 long above from the same side view. Hinges, latches, handles and the division of the doors are ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "NTSB, Alliance St. Louis: spraying fuel and hot metal; the box is on the maker's drawings"
+ },
+ {
+  "kinds": [
+   "control_box",
+   "control_box_h[0-9]*",
+   "control_box_v[0-9]*",
+   "box_circuit_board",
+   "box_circuit_board_h[0-9]*",
+   "box_circuit_board_v[0-9]*",
+   "box_earth_lug",
+   "box_earth_lug_h[0-9]*",
+   "box_earth_lug_v[0-9]*",
+   "control_box_number_*",
+   "cable_gland",
+   "cable_gland_h[0-9]*",
+   "cable_gland_v[0-9]*",
+   "junction_box*"
+  ],
+  "name": "Control box",
+  "does": "The small computer of one cylinder; it orders injection and valve from the crank angle.",
+  "without": "With no camshaft and no computer, nothing would tell this cylinder when to inject.",
+  "made": "Cast or folded box with a seal, board soldered by machine, glands screwed in.",
+  "size": {
+   "how": "published",
+   "from": "One module for each cylinder is described in the Technology Review 2007 ; the box is ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: no camshaft; \"separate\" control units for every cylinder"
+ },
+ {
+  "kinds": [
+   "sensor_cable*",
+   "cable_tie_*",
+   "rail_unit_bus_cable*"
+  ],
+  "name": "Cables of the rail unit",
+  "does": "Carry signals between sensors, valves and the box.",
+  "without": "Sensors, valves and box of the rail unit would have no wires between them.",
+  "made": "Bought cable cut to length, glands and plugs fitted, tied every hand or two.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 7 to 12; runs ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pressure_sensor_*"
+  ],
+  "name": "Pressure sensors",
+  "does": "Tell the computer what pressure rail and control unit have.",
+  "without": "The pressure of rail and control unit would not reach the computer.",
+  "made": "Thin steel membrane with a strain gauge welded into a body; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "A common thread; places ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vent_valve",
+   "vent_valve_h[0-9]*",
+   "vent_valve_v[0-9]*",
+   "drain_funnel",
+   "drain_funnel_h[0-9]*",
+   "drain_funnel_v[0-9]*",
+   "drain_plug",
+   "drain_plug_h[0-9]*",
+   "drain_plug_v[0-9]*"
+  ],
+  "name": "Vents and drains",
+  "does": "Let air out of the rails when they are filled and oil out when they are emptied.",
+  "without": "The rails would have no vents and no drains.",
+  "made": "Bought needle valve; funnel rolled from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "Quarter to half inch; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_pump_plunger",
+   "fuel_pump_plunger_h[0-9]*",
+   "fuel_pump_plunger_v[0-9]*",
+   "fuel_pump_barrel",
+   "fuel_pump_barrel_h[0-9]*",
+   "fuel_pump_barrel_v[0-9]*",
+   "fuel_pump_control_sleeve",
+   "fuel_pump_control_sleeve_h[0-9]*",
+   "fuel_pump_control_sleeve_v[0-9]*"
+  ],
+  "name": "Fuel pump plunger and barrel",
+  "does": "A steel finger in a steel hole; the gap between them is all the seal there is at 1000 bar.",
+  "without": "The pump would have nothing to press the fuel with.",
+  "made": "Hardened, ground and lapped as a pair. We have no source for how small the gap is; our solids leave 0.03 mm all round.",
+  "size": {
+   "how": "assumed",
+   "from": "Eight pumps for fourteen cylinders and the stroke are taken for the flow at full load with reserve; barrel ours."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "fuel_pump_housing",
+   "fuel_pump_housing_h[0-9]*",
+   "fuel_pump_housing_v[0-9]*",
+   "fuel_pump_top",
+   "fuel_pump_top_h[0-9]*",
+   "fuel_pump_top_v[0-9]*",
+   "fuel_pump_lid",
+   "fuel_pump_lid_h[0-9]*",
+   "fuel_pump_lid_v[0-9]*",
+   "fuel_pump_side_cover",
+   "fuel_pump_side_cover_h[0-9]*",
+   "fuel_pump_side_cover_v[0-9]*",
+   "pump_foot",
+   "pump_foot_h[0-9]*",
+   "pump_foot_v[0-9]*",
+   "pump_feed_*",
+   "delivery_union",
+   "delivery_union_h[0-9]*",
+   "delivery_union_v[0-9]*",
+   "pump_stud_m2?",
+   "pump_stud_m2?_h[0-9]*",
+   "pump_stud_m2?_v[0-9]*"
+  ],
+  "name": "Fuel pump housing",
+  "does": "Holds barrel and valves over the camshaft, one of eight.",
+  "without": "Barrel and valves of the pump would have nothing to sit in.",
+  "made": "Forged, bored, ports drilled across; lid held with sixteen screws.",
+  "size": {
+   "how": "published",
+   "from": "Eight pumps: their temperatures have eight alarms, TE3431A to 38A (Maintenance manual part 2 p. 17-13, 17-15). Width 270, flat top 1518 from the shaft, small round flange and lean scaled from the maker's sheets (dense/maker.json); what is inside is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_pump_spring",
+   "fuel_pump_spring_h[0-9]*",
+   "fuel_pump_spring_v[0-9]*",
+   "spring_plate",
+   "spring_plate_h[0-9]*",
+   "spring_plate_v[0-9]*",
+   "plunger_cup",
+   "plunger_cup_h[0-9]*",
+   "plunger_cup_v[0-9]*",
+   "pump_tappet",
+   "pump_tappet_h[0-9]*",
+   "pump_tappet_v[0-9]*",
+   "pump_roller",
+   "pump_roller_h[0-9]*",
+   "pump_roller_v[0-9]*",
+   "pump_roller_pin",
+   "pump_roller_pin_h[0-9]*",
+   "pump_roller_pin_v[0-9]*",
+   "tappet_guide",
+   "tappet_key",
+   "tappet_guide_h[0-9]*",
+   "tappet_guide_v[0-9]*"
+  ],
+  "name": "Tappet of the fuel pump",
+  "does": "The roller runs on the cam, the tappet lifts the plunger, the spring brings both back.",
+  "without": "The plunger would have nothing between it and the cam.",
+  "made": "Roller and pin hardened and ground, tappet turned with a socket for the foot of the plunger, its rim turned down to 146 so that it enters the housing at full lift, spring wound.",
+  "size": {
+   "how": "assumed",
+   "from": "Socket 136 across takes the plunger foot and its cup; stroke from the cam."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_pump_rack",
+   "fuel_pump_rack_h[0-9]*",
+   "fuel_pump_rack_v[0-9]*",
+   "rack_turnbuckle",
+   "rack_turnbuckle_h[0-9]*",
+   "rack_turnbuckle_v[0-9]*",
+   "rack_link",
+   "rack_link_h[0-9]*",
+   "rack_link_v[0-9]*",
+   "quantity_actuator",
+   "quantity_actuator_h[0-9]*",
+   "quantity_actuator_v[0-9]*",
+   "actuator_stand",
+   "actuator_stand_h[0-9]*",
+   "actuator_stand_v[0-9]*"
+  ],
+  "name": "Fuel rack and its actuator",
+  "does": "Turns the control sleeves of two pumps and so sets how much they give.",
+  "without": "The control sleeves of the pumps would have nothing to turn them.",
+  "made": "Rack milled, turnbuckle threaded left and right, actuator bought.",
+  "size": {
+   "how": "published",
+   "from": "Four actuators for eight pumps: faults XS5046A to 49A (Maintenance manual part 2 p. 17-14). Which two pumps share one, and where it stands, is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pump_camshaft",
+   "pump_camshaft_h[0-9]*",
+   "pump_camshaft_v[0-9]*"
+  ],
+  "name": "Camshaft of the pumps",
+  "does": "A short shaft with four cams of three lobes; each cam works two pumps, one in either bank.",
+  "without": "The rollers of the fuel pumps would have no cams to run on.",
+  "made": "Forged, turned, cams hardened and ground.",
+  "size": {
+   "how": "assumed",
+   "from": "2.65 turns for one of the engine from the teeth of the gear train (69 to 183); shape of the cams is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pump_casing*",
+   "casing_front_plate",
+   "casing_front_plate_h[0-9]*",
+   "casing_front_plate_v[0-9]*",
+   "casing_plug",
+   "casing_plug_h[0-9]*",
+   "casing_plug_v[0-9]*",
+   "casing_end_cover*",
+   "camshaft_bearing",
+   "camshaft_bearing_h[0-9]*",
+   "camshaft_bearing_v[0-9]*",
+   "camshaft_mid_bearing",
+   "camshaft_mid_bearing_h[0-9]*",
+   "camshaft_mid_bearing_v[0-9]*",
+   "wheel_shaft_bush",
+   "wheel_shaft_bush_h[0-9]*",
+   "wheel_shaft_bush_v[0-9]*",
+   "supply_*"
+  ],
+  "name": "Casing of the supply unit",
+  "does": "The iron box round the camshaft; the eight fuel pumps stand on it in a Vee, over cylinder 8.",
+  "without": "Camshaft and pumps would have nothing to stand in.",
+  "made": "Cast iron, bored in one set-up, decks milled at 20 and 30 degrees, painted; sole plate ground to height.",
+  "size": {
+   "how": "measured",
+   "from": "Flat plates, two angles, long side plate with small covers, row of plugs, two feet and the arch of the bracket from the maker's side and end views (dense/maker.json) and a photograph; walls, bearings and bolts are ours. The crankcase door of the cylinder beside it opens to about 85 degrees before it meets the bracket; for more room it is lifted off its hinges."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_end_support",
+   "servo_end_support_h[0-9]*",
+   "servo_end_support_v[0-9]*",
+   "servo_end_shim",
+   "servo_end_shim_h[0-9]*",
+   "servo_end_shim_v[0-9]*"
+  ],
+  "name": "Support under the servo end",
+  "does": "Carries the far end of the gear casing, where six pumps hang on one wall.",
+  "without": "The far end of the gear casing would have nothing under it.",
+  "made": "Plate cut, welded, stress relieved; shims ground to height.",
+  "size": {
+   "how": "measured",
+   "from": "Our reading, not named on the sheet: the maker's side view draws only the outline of a box, 350 long and 700 high, on the wall under the servo end. Ribs, shims and bolts are ours, the profile is taken from the first bracket. Load by hand: the supply unit weighs 12.9 t on our solids, 60 kN of it here. At full load the gear drive adds at its peak about 98 kN away from the engine and 42 kN down, two thirds of it here; that is computed from our own pump and valve sizes, not published. The most loaded wall bolt M24 then pulls 93 kN, 263 MPa (37 kN from the dead weight alone), the ribs bend at 39 MPa. The six bolts are class 8.8, our choice, tightened to 159 kN: three quarters of the proof load after ISO 898-1 (600 MPa on 353 mm2), about 760 Nm with a friction factor of 0.2. A torque spanner can miss by a quarter; the 119 kN left are still above the 93. The drive swings the load by about 6 kN each way, which is 16 MPa even if one bolt took it all; it stands 44 MPa for ever (VDI 2230, threads rolled before hardening). Short bolts lose some pull when the paint settles: tighten again after the first day. Shaking of the engine is not counted."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gear_casing*",
+   "servo_gear_casing",
+   "servo_gear_casing_h[0-9]*",
+   "servo_gear_casing_v[0-9]*",
+   "wheel_duct",
+   "wheel_duct_h[0-9]*",
+   "wheel_duct_v[0-9]*",
+   "servo_wheel*"
+  ],
+  "name": "Gear casing and drive of the servo pumps",
+  "does": "Closes the wheel that comes up out of the gear bay; on its far wall sit the six servo-oil pumps round one large wheel.",
+  "without": "The gears would turn in the open, and the servo pumps would have nothing to drive them.",
+  "made": "Flat plates welded to cast walls, bored in one set-up; wheel hobbed, hardened and ground.",
+  "size": {
+   "how": "computed",
+   "from": "98 teeth to 26 turn the pumps 10.0 times as fast as the engine, 1019 a minute at 102. Play of the teeth 0.23, inside the 0.16 to 0.30 printed for new wheels in the WinGD X92DF Maintenance Manual, table 3-11, a younger engine with the same train. The sheets do not show this wheel: it is ours. The outline of flat plates, the covers and the circle of 620 are scaled from them. The duct down to the gear case of the frame, and the ring channel inside the end wall that feeds the pumps through their flanges, are ours. Its skins are 20 thick: at most 59 MPa at 6.0 bar, by a hand formula without the pillars. The maker prints 4.8 to 6.0 bar at the servo oil pump inlet (RT-flex96C-B Marine Installation Manual, p. 2-9). The maker has two outlets for leakage oil, clean and dirty (37a, 37b); a rib 70 high on the floor parts them here. Their places in the end wall, and that the clean side is the narrow one next to the engine, are ours: no sheet says where the dirty oil comes from."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_collector",
+   "fuel_collector_h[0-9]*",
+   "fuel_collector_v[0-9]*",
+   "collector_tower",
+   "collector_tower_h[0-9]*",
+   "collector_tower_v[0-9]*"
+  ],
+  "name": "Fuel collector",
+  "does": "A thick vessel where the pipes of the pumps meet before the rail.",
+  "without": "The delivery pipes of the pumps would have no vessel to meet in.",
+  "made": "Forged bar bored through, ports drilled and faced.",
+  "size": {
+   "how": "measured",
+   "from": "240 across, its place over the pumps and the pyramid of plate 570 wide at the foot scaled from the maker's sheet (dense/maker.json); thickness of the plates is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a vessel evens out strokes as the two big receivers do: validation/whys/notes.json \"receivers\""
+ },
+ {
+  "kinds": [
+   "pump_delivery_pipe*",
+   "fuel_rising_pipe*"
+  ],
+  "name": "Rising fuel pipes",
+  "does": "Bring fuel at 1000 bar from the pumps to the collector, and in two pipes up to the two halves of the rail.",
+  "without": "No pipe would lead the fuel from the pumps to the collector and the rail.",
+  "made": "Thick tube bent hot, ends faced or coned.",
+  "size": {
+   "how": "assumed",
+   "from": "Two risers because the maker names two; route ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_low_header_*",
+   "fuel_in_*",
+   "fuel_out_*",
+   "fuel_pressure_valve",
+   "fuel_pressure_valve_h[0-9]*",
+   "fuel_pressure_valve_v[0-9]*",
+   "low_header_*"
+  ],
+  "name": "Low pressure fuel pipes",
+  "does": "Feed the pumps with warm fuel and take back what they do not use; the valve between them keeps a few bar.",
+  "without": "The pumps would get no fuel.",
+  "made": "Pipe welded, lagged in bright sheet; valve bought.",
+  "size": {
+   "how": "published",
+   "from": "Two connections DN 80, printed in the maker's list of pipe connections (dense/connections.json, 31 and 32). The valve and the branches are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_pump_*",
+   "servo_port_flange",
+   "servo_port_flange_h[0-9]*",
+   "servo_port_flange_v[0-9]*",
+   "servo_port_blank",
+   "servo_port_blank_h[0-9]*",
+   "servo_port_blank_v[0-9]*",
+   "servo_actuator",
+   "servo_actuator_h[0-9]*",
+   "servo_actuator_v[0-9]*",
+   "servo_drive_gear",
+   "servo_drive_gear_h[0-9]*",
+   "servo_drive_gear_v[0-9]*"
+  ],
+  "name": "Servo oil pumps",
+  "does": "Six pumps in a circle, their shafts along the engine, that hold the servo rail at 200 bar.",
+  "without": "The servo rail would have no pumps.",
+  "made": "Bought: axial piston pumps with a tilting plate, body cast, pistons lapped.",
+  "size": {
+   "how": "published",
+   "from": "Six: faults FS2061A to 66A (Maintenance manual part 2 p. 17-13, 17-15). Outline and circle scaled from the maker's sheets (dense/maker.json); the inside is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_delivery_*",
+   "servo_rising_pipe*",
+   "servo_riser_block",
+   "servo_riser_block_h[0-9]*",
+   "servo_riser_block_v[0-9]*",
+   "servo_oil_*"
+  ],
+  "name": "Servo oil pipes",
+  "does": "Lead oil from the filter to the six pumps, and from the block between them in two pipes up to the rail.",
+  "without": "The servo pumps would have no oil to press on, and the rail none to hold.",
+  "made": "Pipes welded and pickled; block forged and drilled.",
+  "size": {
+   "how": "computed",
+   "from": "62 litres a second at most: 1.9 m/s in the inlet of 203, about 7.9 m/s in the riser of 100. The route of the 219 main, behind the pumps and above the crankcase doors, is ours: the sheets do not show it."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "filter_*"
+  ],
+  "name": "Automatic filter",
+  "does": "Filters the oil for the servo and control-oil pumps, and washes its own candles one after another.",
+  "without": "The servo oil would not be filtered here.",
+  "made": "Cast body, candles of wire cloth, lid screwed down, motor bought.",
+  "size": {
+   "how": "published",
+   "from": "One automatic filter on the engine with an outlet for flushing oil: maker's list of pipe connections (dense/connections.json) and the Technology Review 2007 p. 9. Size after the flow and place are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_*"
+  ],
+  "name": "Gauge board",
+  "does": "Dials for the pressures of the supply unit.",
+  "without": "There would be no dials at the supply unit.",
+  "made": "Plate cut and painted, bought gauges, copper tube bent by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "Five dials of 100; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flange_*",
+   "gasket_*"
+  ],
+  "name": "Small pipe flanges",
+  "does": "Join the pipes of the supply unit.",
+  "without": "The small pipes of the supply unit would have no flanges to join them.",
+  "made": "Forged rings, drilled, welded and faced; gaskets punched.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary sizes for 60, 76 and 114 pipe."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_*"
+  ],
+  "name": "Plates of the rail unit",
+  "does": "Plates meant for the name of each unit and its pressure. The lettering we drew cannot be read.",
+  "without": "The units would have no plates.",
+  "made": "Letters etched into sheet, holes punched, fixed with small rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary sizes; no readable text on them."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "cap_m*",
+   "grating_plate",
+   "stud_m*",
+   "nut_m12",
+   "nut_m16*",
+   "nut_m20*",
+   "nut_m24_b",
+   "nut_m24_b_h[0-9]*",
+   "nut_m24_b_v[0-9]*",
+   "nut_m30_b",
+   "nut_m30_b_h[0-9]*",
+   "nut_m30_b_v[0-9]*",
+   "nut_m33",
+   "nut_m33_h[0-9]*",
+   "nut_m33_v[0-9]*",
+   "nut_m8_weld",
+   "nut_m6_weld",
+   "nut_m8_z",
+   "nut_m8_z_h[0-9]*",
+   "nut_m8_z_v[0-9]*",
+   "washer_m*"
+  ],
+  "name": "Bolts, studs and nuts of the fuel side",
+  "does": "Hold flanges, brackets, straps and covers together.",
+  "without": "Flanges, brackets and covers of the fuel side would have nothing to hold them.",
+  "made": "Bought: forged heads, rolled threads, hardened where black, zinc coated where bright.",
+  "size": {
+   "how": "assumed",
+   "from": "Length from the parts they join, count from the force; ordinary metric sizes."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

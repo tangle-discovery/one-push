@@ -1,0 +1,6 @@
+The Engineer, 26 January 1951, p.131, lecture on thirty years of an opposed-piston engine. https://archive.org/details/sim_engineer_1951-01-26_191
+Read on the page image.
+
+The trials were carried out on Anglo-Mexican oil of about 0-91 gravity, containing about 3 per cent sulphur. This gave us our first taste of the trouble that sulphur can bring in its train. The exhaust noise [...] was objected to so strongly that in order to take the noise out of this barking engine we injected a considerable quantity of water into the exhaust pipe in the form of spray. It was noticed during the five weeks’ trial that the exhaust noise was becoming slightly louder, and when the silencer was examined at the end of the thirty-five days only a small fraction of the original baffles remained. About half a ton of ½in thick steel plate had completely disappeared!
+
+[same page] The underlying reason for this was that the firm were marine steam engineers. The engines were, therefore, preheated from the very start. We did not realise at the time the many advantages that preheating would give, such as [...] the avoidance of corrosion in piston-ring grooves by keeping the temperature above the dew point of the sulphurous gases

@@ -1,0 +1,2221 @@
+[
+ {
+  "id": "bore-cooling-1917",
+  "kind": "settled",
+  "claim": "A large two-stroke cylinder at Nuremberg kept cracking around its valve pockets. The cure was a separate thin ring inside it, with water running close behind the ring's face, to keep the fire off the parts that cracked.",
+  "who": "Test engineers of the Nuremberg works of M.A.N., on a secret double-acting naval engine, accepted in 1917",
+  "when": 1917,
+  "how": "All the cylinders of the first design cracked, some after a few hours. The first shield ring cracked too, in four places. A bronze one worked but cost too much. The upper part still cracked after 670 hours. They also changed the valve pockets and drove the cooling water faster. The last cylinder parts were opened after 513 to 1,345 hours and were sound.",
+  "physics": "Heat stress goes with the temperature drop through a wall. A thin wall with water close behind it carries a small drop. The thick wall behind it is spared the fire and carries the pressure.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/wall_stress.mjs",
+   "note": "The 320 F drop they measured gives about 145 MPa in a fully restrained cast-iron wall, against 84 MPa in the four-stroke they compared with. The builder's own article is lower: 825 kg per sq cm for a drop of 150 C, or about 96 MPa for this one. Either way the thinner wall has the smaller stress. We have not worked out how many starts would crack it."
+  },
+  "source": {
+   "title": "Motorship (New York), tests of the 12,000 h.p. double-acting engine",
+   "year": 1923,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1923-09",
+   "page": "630",
+   "words": "annular form, perforated with passages connected into the water circuit"
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), the builder's own account, part II",
+    "year": 1924,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1924-01",
+    "page": "41",
+    "words": "which is the subject of German Patent No. 293,034"
+   },
+   {
+    "title": "Motorship (New York), the builder's own account, part III",
+    "year": 1924,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1924-02",
+    "page": "119",
+    "words": "the material of the upper ring was grey iron, that of the lower one cast steel"
+   }
+  ],
+  "trail": "German patent 293034 was opened by an independent reader, not by us: it describes a loose double-walled ring with water chambers between ribs, and what it claims is the loose fit. Our sources say 'perforated with passages', not drilled. Today's big engines cool the liner through holes drilled close behind its face; the same reader found patents on that from December 1971. That is a cousin of this ring, not the same thing.",
+  "place": "cover",
+  "moment": "Section view of the cover or crown with its drilled water passages, or when the visitor thickens the hot wall and its stress rises.",
+  "page_line": "Cylinder after cylinder cracked, some within hours. The Nuremberg cure, in the 1910s, was a separate thin metal ring inside the cylinder, with water running close behind its face, to take the fire in the cylinder's place."
+ },
+ {
+  "id": "scavenge-explosion-1912",
+  "kind": "disputed",
+  "claim": "Why did a big test engine explode in Nuremberg in January 1912? A German naval inquiry, as an American journal reported it, blamed vapour from a flammable liquid used to cool hot bearings. The builder's chief engineer blamed oil lying in the scavenge pipe.",
+  "who": "A German naval inquiry, as reported in September 1923; the builder's chief engineer, in the same journal in December 1923",
+  "when": 1912,
+  "how": "As reported, the German Navy's own engineers had met hot bearings with a liquid used on their destroyers. Its vapour went in with the scavenge air, a scavenge valve broke, and flame got through. Oil-soaked staging and canvas caught fire, with men trapped among them.",
+  "physics": "Our reading: the scavenge space is a long box of warm air beside the fire. Fuel in it, vapour or old oil, needs only a way for flame to reach it.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The cycle model can put a fire in the scavenge space but holds no evidence on what burned in 1912."
+  },
+  "source": {
+   "title": "Motorship (New York), what the inquiry found",
+   "year": 1923,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1923-09",
+   "page": "631",
+   "words": "The vapor rising from the overheated bearings entered the engine through the scavenge-air system"
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), the builder's account",
+    "year": 1923,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1923-12",
+    "page": "849",
+    "words": "oil which had been accumulating in the scavenge pipe had, by an untoward coincidence, taken fire"
+   },
+   {
+    "title": "Motorship (New York), an outside account",
+    "year": 1920,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1920-07",
+    "page": "618",
+    "words": "On the accidental sticking open of these valves"
+   }
+  ],
+  "sides": [
+   {
+    "side": "The coolant",
+    "case": "The naval inquiry, as reported, named the liquid, the way its vapour got in and the broken valve that lit it. It put the choice of the liquid on the Navy's own engineers."
+   },
+   {
+    "side": "The old oil",
+    "case": "The builder's chief engineer: an investigation showed that oil collecting in the scavenge pipe had caught fire, and that the engine itself was in no way to blame."
+   }
+  ],
+  "separates": "The fuel needed to bring that scavenge volume to the lean limit, as vapour from the bearings against oil mist from a pipe film. The receiver volume of the engine has not been found.",
+  "trail": "All three accounts are second-hand. The third, of July 1920, has the vapour too, but says the valves stuck open and not that one broke. The inquiry report and the builder's 1923 lecture have not been opened.",
+  "place": "scavenge",
+  "moment": "Scavenge fire fault, or when the visitor opens the scavenge box.",
+  "page_line": "January 1912, Nuremberg. A test engine exploded. One account: a flammable liquid used to cool hot bearings was breathed in as vapour, and a broken valve let the flame through. The builder's account: oil lying in the air pipe caught fire. We cannot tell which."
+ },
+ {
+  "id": "crosshead-lift",
+  "kind": "disputed",
+  "claim": "Does a two-stroke's crosshead pin ever lift off its lower shell? Engineers wrote in 1918, 1920 and 1937 that the load on it does not reverse. In 2016 a maker wrote that in some of its large engines the pin does reach the upper shell, once a turn, at higher speed with all turbochargers working.",
+  "who": "Kiel works engineer 1920; engine maker's service department 2016",
+  "when": 1920,
+  "how": "In 1920 it was one of six difficulties listed for fast two-stroke submarine engines, by a writer who also said it was wrong to condemn two-strokes wholesale. In 2016 it came up because some bearings had cracked, mostly in engines that had cut out a turbocharger to save fuel at low speed. The letter says most bearings had no trouble.",
+  "physics": "From our model: near 45 degrees before top centre the piston is already being slowed, and its inertia pulls up on the pin while compression has barely begun to push down. More speed raises the pull. Lift lets fresh oil in under the pin. At lower speed compression wins all the way round. The maker says the same of cutting out a turbocharger: the balance of forces changes and the pin stays down.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/crosshead_reversal.mjs",
+   "note": "The direction holds in every case tried: cutting out one turbocharger raises the speed needed for lift. The speeds themselves are soft. Our nominal case lifts above about 59 rpm with all four and 68 with one cut out. Moving the assumed exhaust closing angle (faults.md, F6) or the moving mass by ten per cent gives 53 to 64 rpm, and 57 rpm to never. Predicted beforehand: 65 and 75. The pull with one cut out is about 30 kN against a peak of 7 MN. No friction, no oil film, no turbocharger map."
+  },
+  "source": {
+   "title": "Motorship (New York), two-cycle against four-cycle",
+   "year": 1920,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1920-09",
+   "page": "805",
+   "words": "there is no reversal of the connecting-rod pressure ... Therefore it is very difficult to lubricate these bearings"
+  },
+  "second_source": [
+   {
+    "title": "Service Letter SL2016-613, Updated Crosshead Bearing Design",
+    "year": 2016,
+    "publisher": "MAN Diesel & Turbo",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf",
+    "page": "2",
+    "words": "the forces of inertia move the pin to the upper shell once per revolution"
+   },
+   {
+    "title": "Motorship (New York), a letter from a power station, praising it",
+    "year": 1918,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1918-01",
+    "page": "14",
+    "words": "the stresses are always in the same direction"
+   },
+   {
+    "title": "The Engineer, 29 October 1937",
+    "year": 1937,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1937-09-24_164_supplement",
+    "page": "479",
+    "words": "single-acting two-stroke, where there is no reversal"
+   }
+  ],
+  "sides": [
+   {
+    "side": "The load does not reverse",
+    "case": "1918, 1920 and 1937: in a two-stroke the pressure on the crosshead bearing is in one direction. In our model this is true of this engine when it runs slowly enough, near 60 rpm."
+   },
+   {
+    "side": "It does, at speed",
+    "case": "The maker, 2016, of its own engines: at higher speed with all turbochargers working, inertia moves the pin to the upper shell once per revolution."
+   }
+  ],
+  "separates": "Gas force less inertia of piston, rod and crosshead on the pin, at every crank angle and speed. Run: analysis/frontier/crosshead_reversal.mjs.",
+  "trail": "The 2016 letter covers one maker's K98, K90 and L90 engines. A 2020 paper in the International Journal of Engine Research still calls the load 'always downward', and the same maker had described the lift in 2003 and 2014: all three opened by an independent reader, not by us. The earliest denial we found is of January 1918.",
+  "place": "crosshead",
+  "moment": "45 degrees before top centre, watching the pin in its bearing; again at the same speed with a turbocharger cut out.",
+  "page_line": "Does the crosshead pin ever lift? In a two-stroke the load does not reverse, engineers wrote in 1920. In 2016 a maker wrote that on some big engines it does, once a turn, at higher speed. Our model of this engine sides with 2016."
+ },
+ {
+  "id": "sulphur-acquitted",
+  "kind": "settled",
+  "claim": "In 1923 and 1924 two writers in one American journal said sulphur cannot corrode a cylinder while the engine runs, because the only water there is dry steam. Tests on a car engine in 1933 showed corrosion while running, with a cold wall and more sulphur in the fuel.",
+  "who": "Two writers in Motorship, New York, 1923 and 1924; Nuremberg test engineers, 1924; car-engine researchers in London, 1933",
+  "when": 1924,
+  "how": "In between, the Nuremberg engineers had found a cylinder corroded behind its shield ring after running on tar oil. They could not say whether the acid had formed while it ran or after it stopped, and printed both.",
+  "physics": "Our sum: sulphur trioxide and steam join into acid vapour, and that turns liquid on a wall 55 to 95 degrees hotter than steam alone would need at the same pressure. So a wall can be too hot for water and still wet with acid.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/water_on_the_wall.mjs",
+   "note": "Sulphuric acid condenses on 12 or more of the 16 bands of our liner at every load, up to 90 K below its dew point. Bare water is another matter: at full load it never comes closer than 15 K to condensing, and at 25 per cent load it is wet by 5 K just under the top. So on water the 1924 writers were nearly right for this engine at full load. On acid the model is against them. Walls are the model's own, not measured, and water shifts by a few degrees with them. The acid correlation is stretched far beyond the pressure it was made for."
+  },
+  "source": {
+   "title": "Motorship (New York), fuel-oil specifications",
+   "year": 1924,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1924-07",
+   "page": "507",
+   "words": "Water, of course, cannot exist as such in an oil-engine cylinder during normal operation"
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), the first of the two acquittals",
+    "year": 1923,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1923-04",
+    "page": "276",
+    "words": "Excessive sulphur does not damage an engine while it is running"
+   },
+   {
+    "title": "Motorship (New York), the dissent",
+    "year": 1924,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1924-02",
+    "page": "119",
+    "words": "condensed on the cold walls of cooling ring and cylinder either during the operation of the engine, or after stopping it"
+   },
+   {
+    "title": "The Engineer, 30 June 1933",
+    "year": 1933,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1933-02-24_155_supplement",
+    "page": "661",
+    "words": "the appearance of the piston rings (see Fig. 19) indicated that corrosion was responsible"
+   }
+  ],
+  "trail": "The 1924 article gives no reason beyond calling the water a dry superheated gas. The 1933 tests were on a car engine with its wall held at 50 C; the paper also plots how the condensing temperature rises with pressure.",
+  "place": "liner",
+  "moment": "Low load, liner cooling water cold, dew point line above the wall temperature.",
+  "page_line": "1924, in print: no acid in a running cylinder, because its water is only dry steam. In 1933 a car engine with cold walls showed corrosion while running. We work out that here acid condenses on walls about eighty degrees too hot for water."
+ },
+ {
+  "id": "alkali-in-the-oil-1933",
+  "kind": "settled",
+  "claim": "Neutralising cylinder acid with an alkali in the lubricating oil was proposed and under test by 1933.",
+  "who": "Research committee of the Institution of Automobile Engineers, London",
+  "when": 1933,
+  "how": "They ran an engine on hydrogen, which makes water but no acid, and wear fell to less than half. If acid was the cause, an alkali might be the cure.",
+  "physics": "Condensed acid attacks iron before the oil film can cover it. A base carried in the oil has to reach the acid first, so delivery to the wall matters as much as strength.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/liner_history.mjs",
+   "note": "In direction. Going from plain to strongly alkaline oil on 3 per cent sulphur cuts modelled wear by 90 per cent. A maker claimed 70 in 1956. Alkalinities are assumed."
+  },
+  "source": {
+   "title": "The Engineer, 30 June 1933",
+   "year": 1933,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1933-02-24_155_supplement",
+   "page": "661",
+   "words": "certain alkaline additions to the fuel or lubricant"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, the same page: honest about it",
+    "year": 1933,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1933-02-24_155_supplement",
+    "page": "661",
+    "words": "no results are yet available"
+   }
+  ],
+  "trail": "Proposed in print in 1933. It reached large marine cylinders burning heavy oil from late 1953: see milk-in-the-cylinder-1956. What happened in the twenty years between has not been traced.",
+  "place": "liner",
+  "moment": "Cylinder oil feed control, when the visitor raises the alkalinity or the sulphur.",
+  "page_line": "In 1933 researchers ran an engine on hydrogen to take the acid away. Wear more than halved. So, they wrote, try an alkali in the oil. No results yet."
+ },
+ {
+  "id": "crankcase-is-air",
+  "kind": "settled",
+  "claim": "In the opinion of an engine builder's chief technical engineer, backed by tests on ships in service, a healthy crankcase holds air and drops of oil, with little or no vapour. A hot spot makes the vapour that can burn.",
+  "who": "Chief technical engineer of a Belfast engine builder, 1949",
+  "when": 1949,
+  "how": "In September 1947 a piston ran hot on the trials of a passenger ship just refitted in Belfast. The crankcase exploded and 28 men died. The inquiry found that five pistons had overheated in her seventeen years, and blamed the tight fit chosen to stop them slapping. The usual belief, he says, was that a crankcase holds oil vapour too rich to burn. He thought that wrong.",
+  "physics": "His account: near a hot spot the drops turn to vapour, until in one place the mixture can burn. A maker's encyclopedia now adds the next step: the vapour condenses into a fine mist, and the mist is what lights.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "We compute no crankcase atmosphere."
+  },
+  "source": {
+   "title": "The Engineer, 1 April 1949",
+   "year": 1949,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+   "page": "368",
+   "words": "The normal content of a crankcase consists simply of air"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, report of the inquiry",
+    "year": 1948,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1948-04-30_185_supplement",
+    "page": "18 June 1948 issue",
+    "words": "revealed an oxygen content of the order of 20 per cent"
+   },
+   {
+    "title": "The Engineer, the first sign",
+    "year": 1949,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+    "page": "369",
+    "words": "an engineer’s sense of smell is his primary guide"
+   },
+   {
+    "title": "Wartsila Encyclopedia of Ship Technology, Crankcase explosion",
+    "year": 2015,
+    "publisher": "Wartsila",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf",
+    "page": "PDF p. 154",
+    "words": "itself created by the presence of a hot spot"
+   },
+   {
+    "title": "The Engineer, report of the inquiry: against him",
+    "year": 1948,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1948-04-30_185_supplement",
+    "page": "18 June 1948 issue",
+    "words": "when operating normally, is able to propagate flame"
+   }
+  ],
+  "trail": "Against him: experiments by the French Navy, put to the 1948 inquiry, were meant to establish that a crankcase running normally can carry a flame. We have not opened them. A 1956 review that supports him, saying the mist in a normal engine is thin and an explosive one very dense, was opened by an independent reader, not by us. In 1950 an American insurer's engineer still printed the usual belief, that the mixture in a crankcase is 'necessarily a rich oil-air mixture' (Diesel Progress, June 1950, p.62).",
+  "place": "column",
+  "moment": "Standing in the crankcase, or a hot bearing or rubbing piston rod fault: smell first, white mist second.",
+  "page_line": "What is in a healthy crankcase? Air and drops of oil, an engine builder's chief engineer held in 1949. A hot spot turns the drops into vapour that can burn. Trust your nose first, he wrote, and leave the doors shut until she has cooled."
+ },
+ {
+  "id": "fires-after-leaving-port",
+  "kind": "craft",
+  "claim": "One ship had scavenge fires only within a day of leaving port, any port, and never at any other time.",
+  "who": "Chief technical engineer of a Belfast engine builder",
+  "when": 1949,
+  "how": "He had watched a fleet: some engineers never saw a fire, others saw them often. He could name the hour but gave no reason for it.",
+  "physics": "He gives none. Our reading, not his: slow running in and out of port leaves oil and soot in the scavenge space, and the first hours at full load bring the heat and the blow-by to light it.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The model has no memory of deposits between voyages."
+  },
+  "source": {
+   "title": "The Engineer, 25 March 1949",
+   "year": 1949,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+   "page": "341",
+   "words": "fires, if they take place at all, do so within twentyfour hours of leaving port"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, the same page: his remedy",
+    "year": 1949,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+    "page": "341",
+    "words": "the proper fitting of piston rings in their grooves is the most important single factor"
+   }
+  ],
+  "trail": "A single observer. No second record of the pattern found yet.",
+  "place": "scavenge",
+  "moment": "Raising load after a long spell at low load.",
+  "page_line": "One ship caught fire in the scavenge space only within a day of leaving port. Any port. Never at any other time. The man who recorded it gave no reason."
+ },
+ {
+  "id": "water-in-the-fire-1913",
+  "kind": "settled",
+  "claim": "On the Nuremberg test engine, water blown into the cylinder through the fuel valves cooled its walls by 50 degrees C. It was given up because the fire became irregular and the cylinder lost five per cent of its power.",
+  "who": "Test engineers of the Nuremberg works of M.A.N.",
+  "when": 1913,
+  "how": "They wanted cooler cylinder walls. Water put into the scavenge air failed. Water through the fuel valves worked, but it spoiled the fire.",
+  "physics": "The source gives the result and not the reason. Ours: evaporating water takes heat out of the flame, so less reaches the wall, and the same cooling slows the fire.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The cycle model has no water injection."
+  },
+  "source": {
+   "title": "Motorship (New York), the builder's own account, part II",
+   "year": 1924,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1924-01",
+   "page": "40",
+   "words": "better results were obtained by blowing water into the cylinder through the fuel valves"
+  },
+  "trail": "The article gives no date for these tests. It tells them after the explosion of January 1912; 1913 is our placing. Water in the cylinder is not forgotten: engine makers have used it since to cut nitrogen oxides.",
+  "place": "injector",
+  "moment": "Injection, when the visitor looks at the flame and the wall temperature together.",
+  "page_line": "Water blown in through the fuel valve cooled the cylinder walls by 50 degrees C. Engineers in Nuremberg tried it more than a century ago. The fire turned irregular, five per cent of the power went, and they gave it up.",
+  "second_source": [
+   {
+    "title": "Wartsila Encyclopedia of Marine and Energy Technology, Direct Water Injection",
+    "year": 2016,
+    "publisher": "Wartsila",
+    "url": "https://www.wartsila.com/encyclopedia/term/direct-water-injection-(dwi)",
+    "page": "web page",
+    "words": "50-60% NOx reduction with some fuel consumption penalty"
+   }
+  ]
+ },
+ {
+  "id": "silencer-1914",
+  "kind": "settled",
+  "claim": "Sulphur attacks where gas meets cold and wet. The first Doxford test engine lost half a ton of steel plate from its silencer in 35 days, while its own hot-water-warmed cylinder stayed safe by luck.",
+  "who": "A Sunderland engine builder, told by one of its engineers in 1951",
+  "when": 1914,
+  "how": "Neighbours complained of the noise, so water was sprayed into the exhaust. The exhaust slowly grew louder again. Then somebody opened the silencer.",
+  "physics": "Hot sulphurous gas is mostly harmless to steel. Give it liquid water and it becomes acid. Warm cooling water keeps metal above the point where the gas turns wet.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/silencer_1914.py",
+   "note": "A mass balance on their own figures: 74 t of oil held 2.2 t of sulphur, and dissolving half a ton of iron takes 13 per cent of it. Sulphur trioxide alone, at an assumed 3 per cent conversion, could take only 0.12 t. So most of the damage must have come from ordinary sulphur dioxide in the spray water."
+  },
+  "source": {
+   "title": "The Engineer, 26 January 1951, lecture on thirty years of an opposed-piston engine",
+   "year": 1951,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1951-01-26_191",
+   "page": "131",
+   "words": "About half a ton of ½in thick steel plate had completely disappeared"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, the same lecture",
+    "year": 1951,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1951-01-26_191",
+    "page": "131",
+    "words": "We did not realise at the time the many advantages that preheating would give"
+   }
+  ],
+  "trail": "Told 37 years later from memory or works records. The five-week trial was supervised by a classification society, whose report we have not found.",
+  "place": "exhaust_valve",
+  "moment": "Exhaust opening, following the gas out to a cold wet pipe; or when jacket water is set cold.",
+  "page_line": "1914: neighbours complained, so they sprayed water into the exhaust. Slowly it grew loud again. In 35 days acid had eaten half a ton of steel. The preheated cylinder escaped by luck."
+ },
+ {
+  "id": "bearing-thermometers-1924",
+  "kind": "craft",
+  "claim": "Thermometers on every main bearing showed one bearing, the one nearest the still point of the twisting shaft, heating at one bad speed whatever the power.",
+  "who": "A submarine-engine builder in Connecticut, published 1924, a few years after the breaks",
+  "when": 1924,
+  "how": "Shafts broke, with cracks starting from the oil hole in one crankpin. The greater number showed flaws in the steel, so the steel came under suspicion. Then it was noted that no shaft failed while its clutch was slipping.",
+  "physics": "The article says the heating was due to excessive stresses in the shaft. How that warms the bearing it does not say. Our guess: the twisting cranks bend and push the journal sideways in its bearing. Nobody in the article tested it. The bad speed belongs to the shaft's own frequency, so more power at the same speed did not change it.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The shaft model computes the stress and the node but no bearing heat from torsion."
+  },
+  "source": {
+   "title": "Motorship (New York), crankshaft failures in submarines",
+   "year": 1924,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1924-12",
+   "page": "899",
+   "words": "a graphic picture of the stresses in the shafting was produced"
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), the same article",
+    "year": 1924,
+    "publisher": "Motorship",
+    "url": "https://archive.org/details/motorship_1924-12",
+    "page": "900",
+    "words": "a malevolent coincidence occurred"
+   }
+  ],
+  "trail": "The article says British yards had met the trouble before 1914 and that builders kept quiet about it. The bad speed was about 380 rpm.",
+  "place": "main_bearing",
+  "moment": "Passing the barred speed range, looking along the row of main bearings.",
+  "page_line": "Submarine engines were breaking their shafts, and the steel was suspected. Then a thermometer was put on every main bearing. One heated at one bad speed, whatever the power. The shaft was twisting to and fro like a tuning fork."
+ },
+ {
+  "id": "soft-steel-1927",
+  "kind": "settled",
+  "claim": "Stronger steel made high-pressure fuel pump bodies fail sooner. The cure was plain mild steel.",
+  "who": "The Sunderland builder of opposed-piston engines",
+  "when": 1927,
+  "how": "They answered each failure with a stronger alloy: nickel, then nickel-chromium, then nickel-chromium-molybdenum. Each was worse. So they went back.",
+  "physics": "The bore takes a pulse from nothing to about 600 bar at every stroke, a hundred thousand and more a day. That is a fatigue problem. Hard steel is less forgiving of a scratch or a sharp drilled corner.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "No fatigue calculation of a pump body exists in the model, and the shape of theirs is not published."
+  },
+  "source": {
+   "title": "The Engineer, 2 February 1951, lecture on thirty years of an opposed-piston engine",
+   "year": 1951,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1951-02-02_191",
+   "page": "163",
+   "words": "The higher the tensile strength the worse was the trouble and we came back to mild steel"
+  },
+  "trail": "The lecture gives no hours or cracks. Notch sensitivity is our reading; the speaker says only superior fatigue value.",
+  "place": "common_rail",
+  "moment": "Injection, when the visitor looks at rail and pump pressure.",
+  "page_line": "The fuel pump bodies did not last, so they used stronger steel. That was worse. They used stronger still, worse again. In the end they went back to mild steel, and stayed there."
+ },
+ {
+  "id": "flywheel-off-1928",
+  "kind": "settled",
+  "claim": "In 1928-29 a builder changed the order of the cranks on four-cylinder engines that had a very heavy flywheel, and ran into severe twisting vibration of the shaft. The cure was a lighter wheel.",
+  "who": "The Sunderland engine builder, told by one of its engineers in 1951",
+  "when": 1928,
+  "how": "The wheel had been made heavy to keep the speed steady. The speaker blames the changed crank order for the trouble. With the lighter wheel the engine ran between two of its bad speeds. Later engines had two flywheels. He does not say that a shaft broke.",
+  "physics": "His reason: the lighter wheel raised the shaft's own frequency. A shaft with weights on it has its own ringing speeds, and a big wheel lowers the one where the engine itself twists. Take weight off and it moves up, out of reach of the firing pulses.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/flywheel.mjs",
+   "note": "On our shaft, eight times the flywheel lowers the two-node frequency from 595 to 495 cycles a minute; none at all raises it to 615. In a four-cylinder stand-in with assumed inertias, their crank change doubles the push of the seventh and ninth orders and cuts the tenth to a fifth."
+  },
+  "source": {
+   "title": "The Engineer, 2 February 1951, lecture on thirty years of an opposed-piston engine",
+   "year": 1951,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1951-02-02_191",
+   "page": "163",
+   "words": "The cure was to take off the flywheel and substitute a lighter wheel"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, 28 October 1955: a different ship, shafts broken, no flywheel mentioned",
+    "year": 1955,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1955-10-28_200_5205",
+    "page": "610",
+    "words": "a great surprise to the designers of this engine"
+   }
+  ],
+  "trail": "A second four-cylinder case, told in 1955 of about 1925, did break the shafts of both engines in one ship, but its speaker does not mention a flywheel. He credits a paper of November 1925 read to the American naval architects; not opened.",
+  "place": "shaft",
+  "moment": "Torsion view, when the visitor makes the flywheel heavier and the forbidden speed walks into the running range.",
+  "page_line": "A heavy flywheel keeps an engine turning steadily. In 1928 a builder changed the order of the cranks on such an engine, and the shaft began to twist to and fro. The cure was a lighter wheel. It raised the note the shaft rings at."
+ },
+ {
+  "id": "frame-never-shakes-1928",
+  "kind": "settled",
+  "claim": "In 1928 Sulzer said sideways rocking had never yet occurred in a ship with its engines, because its single-acting frames were rigid and low enough to keep their own frequency above the running speed. In 2010 another maker of large engines recommended, as standard, bracing the top of the engine to the ship.",
+  "who": "Sulzer's opinion, reported in 1928; a rival maker's project guide, 2010",
+  "when": 1928,
+  "how": "The 1928 report sets out the danger exactly: the push on the crosshead guides reverses in step with the engine's own rocking. It puts it on double-acting engines as then built.",
+  "physics": "The slanting rod pushes the crosshead sideways against its guide every turn. Our reading: a taller, heavier frame rocks more slowly, until its own rocking can meet those pushes. The newer guide says these forces are harmless except in resonance, which is hard to calculate, and so asks for bracing.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "params/dynamics.json",
+   "note": "Our model rocks at an assumed 4.2 Hz without braces, which 2.5 pushes a turn would excite at 102 rpm. The frequency is a guess, so this proves nothing. A tap or shaker test on board would settle it."
+  },
+  "source": {
+   "title": "Motorship (New York), a report on the maker's passenger-ship engines",
+   "year": 1928,
+   "publisher": "Motorship",
+   "url": "https://archive.org/details/motorship_1928-10",
+   "page": "861",
+   "words": "this vibration has never yet occurred on any Sulzer-engined ship"
+  },
+  "second_source": [
+   {
+    "title": "MAN B&W project guide, section 17.05 Guide Force Moments, document 198 42 23-3.3",
+    "year": 2010,
+    "publisher": "MAN Diesel & Turbo",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198422333.pdf",
+    "page": "1 of 3",
+    "words": "strongly recommend, as standard, that top bracing is installed"
+   }
+  ],
+  "trail": "Nothing here shows Sulzer was wrong about its engines of 1928. When large engines began to be braced has not been found. A further section of the newer guide says bracing is not needed in all cases (opened by an independent reader, not by us). The same sentence was read in the K98ME-C7 guide of 2010.",
+  "place": "column",
+  "moment": "Column view with sideways motion exaggerated, braces off and on.",
+  "page_line": "Sideways rocking had never yet occurred in a ship with its engines, Sulzer said in 1928. They were rigid and low. In 2010 a maker of much bigger ones recommended, as standard, bracing the top of the engine to the ship."
+ },
+ {
+  "id": "hot-water-when-slow-1949",
+  "kind": "settled",
+  "claim": "In 1949 a Dutch builder linked the cooling-water valve to the fuel lever, so that the water followed the fuel and the cylinder stayed hot at low speed. The reasons given were good combustion of boiler oil, and less wear of liners and rings.",
+  "who": "A Dutch engine maker, burning boiler oil",
+  "when": 1949,
+  "how": "On boiler oil, the article says, hot jackets are imperative for perfect combustion, above all when running slowly. With the valve tied to the lever the engineer was free of the job, and could attend to manoeuvring, fog or harbour.",
+  "physics": "The source does not mention acid. That part is ours: at low load less heat reaches the liner, full water flow chills it, and sulphuric acid condenses on it.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/liner_history.mjs",
+   "note": "In direction only. At 25 per cent load a liner 30 K hotter cuts the worst wear from 0.33 to 0.27 mm per 1000 h with alkaline oil. With plain oil the model shows no gain, because its corrosion rate has an assumed ceiling."
+  },
+  "source": {
+   "title": "The Engineer, 22 April 1949",
+   "year": 1949,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+   "page": "453",
+   "words": "this not only on full load, but especially when running at lower speeds ... coupled to the fuel-control lever"
+  },
+  "trail": "The article expects less wear and gives no figure. The idea is in use: a maker's letter of 2019 speaks of its load dependent cylinder liner cooling. A Shell test of 2014, opened by an independent reader, not by us, found 0.074 mm per 1000 h with cooling water at 110 C and 0.186 at 80 C.",
+  "place": "liner",
+  "moment": "Load slider pulled down to slow steaming, watching the liner wall against the acid dew point.",
+  "page_line": "1949. A Dutch builder tied the cooling water to the fuel lever. Less fuel, less water, so the cylinder stayed hot when running slow. The reasons printed at the time: boiler oil burned better, and liners and rings wore less.",
+  "second_source": [
+   {
+    "title": "Service Letter SL2019-687, jacket water bypass",
+    "year": 2019,
+    "publisher": "MAN Energy Solutions",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2019-687.pdf?sfvrsn=4fba319_6",
+    "page": "2",
+    "words": "the load dependent cylinder liner (LDCL) cooling water system"
+   }
+  ]
+ },
+ {
+  "id": "one-man-measures-1955",
+  "kind": "craft",
+  "claim": "Before you compare liner wear, let one man do all the measuring: a Liverpool line found that the differences between men outweighed 1000 hours of wear.",
+  "who": "Chief superintendent engineer of a Liverpool line",
+  "when": 1955,
+  "how": "The wear curves gave no answer. One measurer was only the first step. He also had to correct for liners taken out before they were fully worn, and he set aside 15 that had cracked. The other 68, from nine ships, gave one straight line of wear against the share of time on boiler oil. He called part of the result somewhat surprising and wanted a much larger sample.",
+  "physics": "From his equation: 0.1 mm in 1000 hours on diesel oil and 0.36 mm on boiler oil. Our reading: a gauge held a little off square, or a liner still warm, can move a reading by as much.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/liner_history.mjs",
+   "note": "The ships used detergent oil of unstated strength, and the answer hangs on it. On boiler oil the model gives 1.1 to 2.2 mm per 1000 h for a weak detergent oil (base number 10 to 5), three to six times the measured 0.36, but 0.42 to 0.20 for a strong one (20 to 30). It now carries an assumed ceiling on corrosion, chosen to give 0.36 with weak oil, so agreement there proves nothing. Diesel oil comes out between 0.03 and 0.19 against 0.10."
+  },
+  "source": {
+   "title": "The Engineer, 4 February 1955",
+   "year": 1955,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1955-02-04_199",
+   "page": "154",
+   "words": "the errors of measurement as between individuals outweighed the wear due to 1000 hours of operating life"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, the same page",
+    "year": 1955,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1955-02-04_199",
+    "page": "154",
+    "words": "no extraneous factor such as the type of piston ring or grade of cylinder lubricating oil exerts a major influence"
+   }
+  ],
+  "trail": "No sulphur content or oil alkalinity is given. Who first noticed the scatter between measurers elsewhere has not been traced.",
+  "place": "liner",
+  "moment": "Liner wear shown as a number, or the visitor compares two fuels.",
+  "page_line": "1955. A Liverpool line found that the men who measured its worn cylinders differed from each other by more than 1000 hours of wear. So one man was given all the measuring. That was the first step before any pattern could be seen."
+ },
+ {
+  "id": "milk-in-the-cylinder-1956",
+  "kind": "settled",
+  "claim": "By February 1956 about 275 ships burning heavy fuel used a cylinder oil with water in it. The water carried the alkali that neutralises acid. The company claimed about 70 per cent less wear.",
+  "who": "An oil company, trials from late 1953; 275 ships by February 1956",
+  "when": 1956,
+  "how": "Liners that once lasted eight to ten years were lasting two and a half to three on boiler oil. Alkaline oils that worked in small engines could not neutralise enough. So the company made a stable emulsion of water in oil.",
+  "physics": "Acid is stopped by meeting alkali before it meets iron. The limit was how much alkali would stay in oil. Water droplets carried more.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/liner_history.mjs",
+   "note": "In direction. The model cuts wear by 90 per cent going from plain to strongly alkaline oil; the seller claimed about 70 for its emulsion. Alkalinity of both oils is assumed."
+  },
+  "source": {
+   "title": "The Engineer, 10 February 1956",
+   "year": 1956,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1956-02-10_201_5220",
+   "page": "202",
+   "words": "a stable water-in-oil emulsion, the water phase carrying the acid-neutralising additive"
+  },
+  "second_source": [
+   {
+    "title": "Journal of the American Society of Naval Engineers, August 1956: a test of another named oil, not said to be an emulsion",
+    "year": 1956,
+    "publisher": "American Society of Naval Engineers",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1956-08_68_3",
+    "page": "451",
+    "words": "0.12 mm. per 1,000 hours ... 0.60 mm. per 1,000 hours"
+   }
+  ],
+  "trail": "The wear claim comes from the seller. A 1955 ship-engine test in the same excerpt file (0.12 against 0.60 mm per 1000 h) is of an oil called S.4264, and that article does not say it was an emulsion. The method is replaced, not forgotten: a rival's history page describing its 1957 oil as two-phase, and a public patent with priority of November 1953, were opened by an independent reader, not by us.",
+  "place": "rings",
+  "moment": "Cylinder oil injection, when the alkali meets the acid.",
+  "page_line": "By 1956 about 275 ships ran on cylinder oil with water in it, on purpose. The water carried alkali to stop the acid from heavy fuel. The company selling it claimed 70 per cent less wear."
+ },
+ {
+  "id": "cleaning-the-fuel-1961",
+  "kind": "disputed",
+  "claim": "Does cleaning heavy fuel in centrifuges save the liner? In 1961 careful tests on three fuels said it made no difference.",
+  "who": "A British shipbuilding research association against engine makers, then and now",
+  "when": 1961,
+  "how": "Ships carried purifier and clarifier in series because everybody knew that dirt wears liners. The association ran treated and untreated fuel and compared.",
+  "physics": "If wear is acid, a centrifuge cannot help, because sulphur is part of the oil. If wear is grit, it decides everything. Later refineries put hard catalyst dust into the residue.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The wear model has a grit term but its strength is assumed, so running it would only return the assumption."
+  },
+  "source": {
+   "title": "Shipping World and Shipbuilder, 11 October 1961, research association annual report",
+   "year": 1961,
+   "publisher": "Shipping World",
+   "url": "https://archive.org/details/sim_shipping-world-and-shipbuilder_1961-10-11_145_3557",
+   "page": "294",
+   "words": "does not give a reduction in cylinder wear in comparison with untreated fuel"
+  },
+  "second_source": [
+   {
+    "title": "Marine Engineering in 1955, Journal of the American Society of Naval Engineers, August 1956",
+    "year": 1956,
+    "publisher": "American Society of Naval Engineers",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1956-08_68_3",
+    "page": "451",
+    "words": "careful use of centrifugal cleaning plant"
+   },
+   {
+    "title": "Service Letter SL2017-638",
+    "year": 2017,
+    "publisher": "MAN Diesel & Turbo",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2017-638.pdf",
+    "page": "1",
+    "words": "Cat fines can wear the engine down very fast"
+   }
+  ],
+  "sides": [
+   {
+    "side": "It does nothing for the liner",
+    "case": "Measured side by side on fuels from three sources. Sulphur passes straight through a centrifuge."
+   },
+   {
+    "side": "It saves the engine",
+    "case": "Grit stands up in the soft graphite of the liner and cuts both faces. The maker now asks for no more than 15 parts per million of aluminium and silicon at the engine."
+   }
+  ],
+  "separates": "Wear against grit content at constant sulphur and oil: a flat line means acid rules, a rising line means grit. Both sides may be right, each for the fuel of its day; the 1961 fuels were not described.",
+  "trail": "Our own explanation joins the two; no source we opened says it. The full 1961 report has not been found.",
+  "place": "injector",
+  "moment": "Fuel cleaning switched off, or catalyst dust added as a fault.",
+  "page_line": "1961: three heavy fuels, cleaned and uncleaned. The liners wore the same. Today uncleaned fuel can ruin them fast. Perhaps neither was wrong. The dirt may have changed."
+ },
+ {
+  "id": "a-little-acid-2018",
+  "kind": "open",
+  "claim": "A liner needs some corrosion. Take the sulphur away and in time it can polish, lose its oil film and scuff. The maker prints a working window for the used oil. We found no figure for the corrosion rate that keeps the iron open.",
+  "who": "Engine maker's service department, after the low-sulphur rules",
+  "when": 2018,
+  "how": "For decades the trouble was too much acid. Then rules took the sulphur out of the fuel, and the maker began to warn of polished liners and scuffing.",
+  "physics": "Cast iron holds flakes of graphite. Light corrosion keeps their mouths open and they hold oil. Without it the rubbing metal smears over them, the film breaks and iron touches iron.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/no_sulphur.mjs",
+   "note": "At 85 per cent load the model's corrosion falls from 0.013 mm per 1000 h at 2.7 per cent sulphur to practically nothing at 0.5 per cent. It has no surface texture, so it cannot say when polishing begins."
+  },
+  "source": {
+   "title": "Service Letter SL2018-659, Cermet-Coated Piston Rings for Operation on Low-Sulphur Fuels",
+   "year": 2018,
+   "publisher": "MAN Diesel & Turbo",
+   "url": "https://www.man-es.com/docs/default-source/service-letters/sl2018-659.pdf",
+   "page": "2",
+   "words": "which will ensure a controlled amount of corrosion"
+  },
+  "second_source": [
+   {
+    "title": "Service Letter SL2018-659, Cermet-Coated Piston Rings for Operation on Low-Sulphur Fuels",
+    "year": 2018,
+    "publisher": "MAN Diesel & Turbo",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2018-659.pdf",
+    "page": "2",
+    "words": "the open graphite lamellas are closed making it difficult to sustain a proper oil film"
+   },
+   {
+    "title": "Service Letter SL2014-587, Cylinder Lubrication Update",
+    "year": 2014,
+    "publisher": "MAN Diesel & Turbo",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2014-587.pdf",
+    "page": "3, Fig. 2",
+    "words": "the iron (Fe) content below 200 mg/kg in the drain oil"
+   }
+  ],
+  "settles_it": "Same liner iron, rings and oil feed; step the sulphur down; replicate the liner surface at each overhaul and find the corrosion rate below which the open graphite disappears.",
+  "trail": "Searched: the maker's service letters of 2014 and 2018. Its chart of the oil drained from the cylinder has a safe area, and a mark for liner polish where much alkali is left and there is little iron. That tells a crew when to change the oil feed. It is not a corrosion rate. The 2017 industry guideline has a similar chart (opened by an independent reader, not by us). The 2023 guideline on scuffing opened for neither of us.",
+  "place": "liner",
+  "moment": "Fuel sulphur slider pulled to its lowest, looking at the liner surface.",
+  "page_line": "Too much acid eats a cylinder. Take it all away and the liner can polish, lose its oil film and scuff. The maker prints a safe zone for the used oil. How much corrosion the iron itself needs, we did not find."
+ },
+ {
+  "id": "carbon-shield-2025",
+  "kind": "open",
+  "claim": "The hard carbon on top of a piston can polish the liner, but it may also shield the rings below from hot gas. The authors expect a scraper ring to keep much of that shield. They have not tested it.",
+  "who": "A research engine in Tennessee, 2023 and 2025",
+  "when": 2023,
+  "how": "Three tests meant to be the same gave three different pistons. A clogged pressure line had let the gas temperature drift. For the carbon at the very top the gas temperature mattered more than the piston's, though the piston's has a role too.",
+  "physics": "In small tests, exhaust hotter than about 500 C baked the oil into hard carbon at the top and left the rest clean. Cooler gas left sticky gum in the ring grooves. The hard band may fill the gap through which gas reaches the rings.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "The model has no deposits. Its exhaust gas is about 300 to 410 C at every load, below that threshold, but a small engine's figure cannot be carried over to a large one."
+  },
+  "source": {
+   "title": "Influence of combustion gas temperature on piston deposits, paper 189",
+   "year": 2025,
+   "publisher": "CIMAC Congress; Oak Ridge National Laboratory",
+   "url": "https://www.osti.gov/servlets/purl/3002684",
+   "page": "5",
+   "words": "this effect is a threshold rather than a proportional relationship"
+  },
+  "second_source": [
+   {
+    "title": "Lubricant impacts on piston deposit formation, paper 564",
+    "year": 2023,
+    "publisher": "CIMAC Congress; Oak Ridge National Laboratory",
+    "url": "https://www.osti.gov/servlets/purl/1986226",
+    "page": "10",
+    "words": "repeat testing will be necessary when one is introduced to determine whether this protective effect is maintained"
+   },
+   {
+    "title": "Paper 189, what the authors expect",
+    "year": 2025,
+    "publisher": "CIMAC Congress",
+    "url": "https://www.osti.gov/servlets/purl/3002684",
+    "page": "5",
+    "words": "is likely to similarly restrict the flow of hot gases to lower regions of the piston"
+   }
+  ],
+  "settles_it": "The same 18-hour test with and without the scraper ring at the top of the liner, at one gas temperature. The authors named it in 2023; in 2025 the ring was still not fitted.",
+  "trail": "The shield is the authors' own suggestion, from a handful of tests. They also give the reason it may survive: with a scraper ring the carbon that is left would still fill the gap. Searched: the group's papers of 2023 and 2025. An independent reader searched too and found no published test of a scraper ring and ring deposits.",
+  "place": "crown",
+  "moment": "Piston crown view near the top, where the piston-cleaning ring scrapes the carbon.",
+  "page_line": "Engines scrape hard carbon off the piston so that it cannot polish the liner. The same carbon may keep hot gas from the rings. Researchers with one small engine expect enough of it stays to do so. In 2025 they had not tested it."
+ },
+ {
+  "id": "ammonia-in-the-oil-2025",
+  "kind": "open",
+  "claim": "Cylinder oil takes up ammonia in an engine burning it, and lets it go again. What the oil film can carry with ammonia in it, at cylinder pressure and temperature in a crosshead engine, we found no measurement of.",
+  "who": "A national laboratory and an oil company, Tennessee",
+  "when": 2025,
+  "how": "Oil scraped off the liner smelled of ammonia, and the smell faded. Analysis found no significant chemical change in the oil.",
+  "physics": "Dissolved gas can thin an oil or upset its additives and leave no trace once it escapes. After 65 hours of mixed first running one ring was stuck and two nearly so, but cool gas alone could explain that.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "No ammonia combustion or oil chemistry in the model."
+  },
+  "source": {
+   "title": "Influence of combustion gas temperature on piston deposits, paper 189",
+   "year": 2025,
+   "publisher": "CIMAC Congress; Oak Ridge National Laboratory",
+   "url": "https://www.osti.gov/servlets/purl/3002684",
+   "page": "7",
+   "words": "does not show whether the ammonia would impact the lubricating performance of the oil while it remained in solution"
+  },
+  "second_source": [
+   {
+    "title": "The same paper",
+    "year": 2025,
+    "publisher": "CIMAC Congress; Oak Ridge National Laboratory",
+    "url": "https://www.osti.gov/servlets/purl/3002684",
+    "page": "6",
+    "words": "the second ring was fully stuck, and the third and fourth rings were “sticky”"
+   },
+   {
+    "title": "The same paper",
+    "year": 2025,
+    "publisher": "CIMAC Congress; Oak Ridge National Laboratory",
+    "url": "https://www.osti.gov/servlets/purl/3002684",
+    "page": "3",
+    "words": "many details of the fuel-lubricant interactions and resulting lubricant performance remain poorly understood"
+   }
+  ],
+  "settles_it": "Measure viscosity and film strength of the oil under ammonia at cylinder pressure and temperature, before the gas can escape.",
+  "trail": "Searched: this paper and its reference list. A rubbing test in pure ammonia, reported at Rostock in 2024, found 20 per cent more friction than in air, more wear and a thinner protective film: opened by an independent reader, not by us. So the direction is known. A follow-up, CIMAC 2025 paper 504, opened for neither of us, nor did results from the makers' full-size ammonia engines.",
+  "place": "rings",
+  "moment": "Fuel switched to ammonia, looking at the ring pack and its oil.",
+  "page_line": "One small research engine has run on ammonia mixed with its fuel. Oil scraped from its liner smelled of ammonia, then the smell left, and the oil tested clean. What the ammonia did to the oil film inside the cylinder, that test could not show."
+ },
+ {
+  "id": "cylinders-out-acid",
+  "kind": "open",
+  "claim": "Our own calculation, not tested on any engine: with half the cylinders cut out at quarter load, each cylinder still firing collects about twice the acid in the middle of 220 runs, and less in 16 of them. For the engine as a whole we cannot say which way it goes. It assumes that a fire short of air turns as much of its sulphur to acid, and we found no measurement of that.",
+  "who": "This project, December 2026",
+  "when": 2026,
+  "how": "Computed after a committed prediction, and corrected three times on the day, when readers found what we had left out. The direction for the firing cylinders held in most runs; the firing liner's temperature rise and the fuel cost were predicted far too low.",
+  "physics": "Seven cylinders burn the sulphur of 14, so the acid's partial pressure in each more than doubles, if the same share of sulphur turns to acid when the fire has less air. That is assumed. The hotter wall dries only the top seventh of the stroke. Two thirds of it still lies 50 K or more below the dew point.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/edge/together.json",
+   "note": "Computed, with no engine test to compare. 220 draws with every doubt we know of in one run: each firing cylinder +95 % in the middle (nine in ten -14 to +162 %), the whole engine +3 % (-54 to +34 %). If the oil takes up the acid as it lands, the firing cylinder collects more in all 120 draws; if the acid can boil off again, less in 16 of 100. First printed as +70 % and -12 %. Not in these figures: the firing cylinders have almost no spare air (1.02), and the thesis measured the share of sulphur turned to acid only at 1.5 to 2.1. If the shortage cuts it to about half, the extra acid is gone. Absolute acid is about five times below the base used in one ship trial and two to three times above a published model: trust the ratios only."
+  },
+  "source": {
+   "title": "DTU thesis S185: formation and condensation of sulphuric acid in large two-strokes (method and comparison, not the claim)",
+   "year": 2015,
+   "publisher": "Technical University of Denmark",
+   "url": "https://backend.orbit.dtu.dk/ws/files/118855740/S185_Rasmus_Faurskov_Cordtz.pdf",
+   "page": "PDF p. 15",
+   "words": "Condensation takes place if the liner temperature is less than the sulfuric acid dew point"
+  },
+  "second_source": [],
+  "sides": [
+   {
+    "side": "It helps",
+    "case": "a firing cylinder that works twice as hard has a liner top about 80 K hotter, and makers use cut-out at very low load for steady firing."
+   },
+   {
+    "side": "It does not",
+    "case": "it also holds over twice the sulphur, and most of the liner stays below the dew point."
+   }
+  ],
+  "separates": "At about 12 % load, compare drain oil from one firing cylinder with four of 14 cylinders out and with all firing, same oil per cylinder. We predict a quarter more base used up to nearly double. No rise would prove us wrong.",
+  "trail": "Working: analysis/edge/prior.md, prediction.md, result.md. Searched, and we found no earlier evaluation. An independent reader opened three Japanese papers of 2014 (Marine Engineering, vol. 49 no. 1, pp. 43, 88 and 100) and questioned the 2017 CIMAC guideline: they discuss cutting out turbochargers, not cylinders. We have not read them ourselves. Half an engine was run in 1923, and its pistons cracked for want of cooling: half-the-cylinders-1923. A 2014 test with one and two cylinders cut out on a seven-cylinder engine found 3 to 15 per cent more fuel used, and did not look at acid (opened by an independent reader, not by us).",
+  "place": "liner",
+  "moment": "When the visitor cuts out cylinders at low load.",
+  "page_line": "Half the cylinders are out. By our sums each of the other seven now collects about twice the acid. In 16 of 220 runs it was less. For the engine as a whole we cannot say. We found no engine test of it.",
+  "settles_it": "At about 12 % load, compare drain oil from one firing cylinder with four of 14 cylinders out and with all firing, same oil per cylinder. We predict a quarter more base used up to nearly double. No rise would prove us wrong."
+ },
+ {
+  "id": "shaft-twisted-1912",
+  "kind": "settled",
+  "claim": "When one crank jams solid, the rest of the engine is still turning, and its momentum can twist the crankshaft and put the valves out of time.",
+  "who": "Dutch builders of an early sea-going motor tanker, reported by The Engineer",
+  "when": 1912,
+  "how": "A bottom-end bolt, overstrained at refitting, broke a few hours out of Rotterdam. The cap fell in the pit and the crank jammed on it. The engineers got the bent rod down at sea and ran on to Barrow on five cylinders. The rod was straightened. Then the engine \"was not running so sweetly as usual\", and she smoked.",
+  "physics": "Every turning part behind the jam keeps its energy, and the shaft takes it. Ours is built up: the journals are shrunk into the webs. So nothing need bend. The journal can turn inside its web, and every cylinder beyond that joint then fires late or early.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/stopped_solid.mjs",
+   "note": "Our turning line holds 83 MJ at full speed, enough to lift the whole engine 3.7 m. Stop one crank dead and a journal turns 110 to 330 degrees in its web, depending on which crank and on assumed friction (0.15 to 0.25). A dead stop at 8 to 21 rpm is already enough to move it. Five degrees late costs a cylinder 27 bar of peak pressure and adds 17 degrees C to its exhaust. A real jam gives way, so these are upper limits."
+  },
+  "source": {
+   "title": "The Engineer, 15 November 1912, \"The Motor Ship Juno, No. I\"",
+   "year": 1912,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+   "page": "514",
+   "words": "the shaft had been twisted by the momentum of the fly-wheel ... so that the timing of ... the valves was all anyhow"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, the same page: the passage home",
+    "year": 1912,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+    "page": "514",
+    "words": "the engineers got the bent connecting-rod down, and the ship proceeded on her way on five cylinders"
+   }
+  ],
+  "trail": "The builders told it to the paper themselves, to stop rumours. The names of the men who drew the rod at sea are not given. The danger is well known now: makers have a mark cut across journal and web to check for it (sources/knowledge.json, item ma-marks). Our own drawing D05 puts a reference mark across journal and web, so that a turned joint can be read through the crankcase door.",
+  "place": "crankshaft",
+  "moment": "After the visitor has lifted out cylinder 1's piston and rods and the engine is running on the rest.",
+  "page_line": "Told in 1912. A bolt broke and a crank jammed. They got the bent rod down at sea and went on with five cylinders. Afterwards she ran less sweetly, and smoked. The flywheel, still turning when the crank stopped, had twisted the shaft."
+ },
+ {
+  "id": "hand-reach-1917",
+  "kind": "craft",
+  "claim": "After a compressor cylinder below the floor ran hot and wrecked itself, the builders rearranged the compressor so that every cylinder stood level with the oiler's hands.",
+  "who": "The engine builders and the chief engineer of an early ocean-going motor tanker, reported by Motorship",
+  "when": 1917,
+  "how": "The highest-pressure compressor cylinder sat below the engine-room floor, awkward to feel on a round. One day it ran hot, seized, and threw itself across the platform. The oiler on watch ran for the deck. Forty hours of repair followed at sea while the ship went on with her other engine.",
+  "physics": "Our reading: a dry piston can heat its cylinder wall for some time before it seizes, and a palm on the casing reads that rise. The builders changed the machine so that the oiler's hand would pass it on his round.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "Our engine has no air-blast compressor, and the model has no watchkeeper."
+  },
+  "source": {
+   "title": "Motorship, November 1917",
+   "year": 1917,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1917-11",
+   "page": "4",
+   "words": "every cylinder is in a position level with the oiler’s hands, so that he easily can feel them as he passes by"
+  },
+  "second_source": [
+   {
+    "title": "Motorship, the same page: the oiler",
+    "year": 1917,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1917-11",
+    "page": "4",
+    "words": "instead of promptly stopping the engine ... bolted on deck"
+   }
+  ],
+  "trail": "Told by the magazine from the ship's own engineers. The date of the breakdown is not given; the ship was completed in December 1912.",
+  "place": "whole",
+  "moment": "When the visitor opens the engine-room view and asks how anyone knew something was wrong before there were alarms.",
+  "page_line": "The compressor that wrecked itself sat below the floor, where the oiler could not easily feel it. The builders' answer was to put every one of its cylinders level with his hands."
+ },
+ {
+  "id": "cold-pipe-1917",
+  "kind": "craft",
+  "claim": "When the outlet pipe of one piston's cooling water feels cool, something is wrong: either that cylinder is doing no work, or the water has stopped.",
+  "who": "Chief engineer of two ocean-going motor ships, twenty years at sea, half a dozen makes of engine",
+  "when": 1917,
+  "how": "He felt the outlet pipes. One gone cool looked like good news. It meant the cylinder had stopped working, or the water had stopped: steam in the hot piston was holding it back, and might be pushing it out the way it came in, so that the inlet pipe was the hot one.",
+  "physics": "The pipe never told him how hot the piston was. It told him how much heat was being carried away. With the flow stopped, none is, and all of it stays in the metal.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/cold_pipe.mjs",
+   "note": "At full load about 226 kW goes into our piston crown. Stop its cooling and the 1420 kg piston head gains 19 degrees C in the first minute and passes a mean of 300 in seven, while nothing hot leaves by the pipe. One lump of metal, so the gas side gets there sooner."
+  },
+  "source": {
+   "title": "Motorship, March 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+   "year": 1917,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1917-03",
+   "page": "13",
+   "words": "The outlet discharge from piston may feel quite cool, which is a sure sign that something is wrong."
+  },
+  "second_source": [
+   {
+    "title": "Motorship, March 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+    "year": 1917,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1917-03",
+    "page": "13",
+    "words": "Many hot pistons have been put down to inefficient lubrication and the trouble has been actually caused by bad circulation"
+   }
+  ],
+  "trail": "He had met it where all the outlets run into one common pipe, not where each piston had its own free outlet. We have not traced when that became usual.",
+  "place": "crown",
+  "moment": "When the visitor touches or hovers over the piston cooling pipes, or lets one piston lose its oil.",
+  "page_line": "1917, a chief engineer: one of the pipes that carry heat away from the pistons feels cool under your hand. That is not good news. Either the cylinder is doing no work, or its water has stopped and the heat is staying in the piston."
+ },
+ {
+  "id": "warm-sea-knock-1917",
+  "kind": "craft",
+  "claim": "One early motor ship steamed into warm water and her engines began to knock, though nothing in them was broken.",
+  "who": "Chief engineer of two ocean-going motor ships, twenty years at sea, half a dozen makes of engine",
+  "when": 1917,
+  "how": "One engine knocked. Stopped, opened, nothing wrong. Started, it knocked again. They found a guide shoe sticking at the bottom of the stroke and suspected a bent rod; the rod was true. They eased the guide. Then another took it up in the same way, and by the end the guides had been eased on both the ship's engines.",
+  "physics": "His explanation: there was not enough cooling water, the cylinders expanded, the columns opened out at the top, and the guide shoe stuck at the bottom of the stroke. Our sum asks how far a row of cylinders grows.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/warm_sea.mjs",
+   "note": "If our row of cylinders ran 10 degrees C warmer than the bedplate under it, the end cylinder would move 1.25 mm. The whole running play we give a guide shoe is 0.8 mm, an assumed figure. Free growth, nothing holding it. In our engine the jacket water is held at a set temperature, so the sea does not reach it."
+  },
+  "source": {
+   "title": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+   "year": 1917,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1917-05",
+   "page": "22",
+   "words": "we happened to get into pretty warm water, and the jackets were giving off a fairly good heat. Then one of the engines developed a knock."
+  },
+  "second_source": [
+   {
+    "title": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+    "year": 1917,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1917-05",
+    "page": "22",
+    "words": "the columns opening out at the top, by the extra expansion of the cylinders threw the cylinders slightly out of line"
+   }
+  ],
+  "trail": "He says steam engineers \"will perhaps hardly credit this\". No second account found yet.",
+  "place": "crosshead",
+  "moment": "Changing the sea temperature, or the visitor listening at the crosshead guides.",
+  "page_line": "1917, a chief engineer remembers. The ship came into warm water and an engine began to knock. Nothing in it was broken. Then the other joined in. The cylinders had grown hot and spread the columns, he says, and the crosshead guides were pinched."
+ },
+ {
+  "id": "dry-journal-1917",
+  "kind": "craft",
+  "claim": "The shaft of a two-stroke feels almost dry to the hand as it turns away from its bearing, and extra oil does not cure it. A four-stroke's runs cooler and less dry.",
+  "who": "Chief engineer of two ocean-going motor ships, twenty years at sea, half a dozen makes of engine",
+  "when": 1917,
+  "how": "He had run both and felt round both. The two-stroke's journal was uncomfortably warm and almost dry as it turned away from the bearing. He gave it more oil. The shaft stayed dry and the extra ran out at the ends. On one such engine he had seen bearings wear down a quarter of an inch in five days.",
+  "physics": "His reason: the pressure is continual, so the oil is wiped off instead of carried round. Ours, to add to it: a four-stroke has an idle turn, when little presses and oil can creep back under the shaft. A two-stroke fires every turn.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/dry_journal.mjs",
+   "note": "At quarter load and 64 rpm, one throw of ours presses its journals down through every degree of the turn. Give the same cylinder a four-stroke's idle turn and the load points up for 96 degrees in every two turns. At full speed our heavy pistons do lift the shaft, for 36 degrees a turn; with the idle turn, 166 in two."
+  },
+  "source": {
+   "title": "Motorship, June 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+   "year": 1917,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1917-06",
+   "page": "30",
+   "words": "The surface of the journal may feel uncomfortably warm to the hand, and will feel almost dry as it turns away from the bearing. By applying more oil, the shaft will still have the dryness"
+  },
+  "second_source": [
+   {
+    "title": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+    "year": 1917,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1917-05",
+    "page": "22",
+    "words": "Owing to the continual pressure on the bearings it is the difficulty of getting the lubricant at the right spot."
+   }
+  ],
+  "trail": "The same load that never lets go is the trouble of the crosshead bearing (row crosshead-lift).",
+  "place": "main_bearing",
+  "moment": "When the visitor opens a main bearing and sees where the load points through one turn.",
+  "page_line": "1917, a chief engineer: a two-stroke's shaft feels almost dry as it leaves its bearing, however much more oil you give it. A four-stroke's is cooler and not so dry. His reason: on a two-stroke the pressure on the bearing is continual."
+ },
+ {
+  "id": "blown-joint-1917",
+  "kind": "settled",
+  "claim": "A turning shaft pumps the oil under it to a pressure that can blow a joint open. A laboratory met it by accident; a ship's engineer met it in his main bearings.",
+  "who": "Chief engineer of two ocean-going motor ships, twenty years at sea, half a dozen makes of engine",
+  "when": 1917,
+  "how": "The bearing had a small oil bath cut in the bottom, drained by a pipe on a flange held by two half-inch studs. The bearings ran hot. The joint had blown out. They made it again, and it blew again.",
+  "physics": "A turning shaft drags oil into the narrowing gap beneath it and pumps it up to far more than the load would suggest. That pressure carries the shaft. Put a hole or a groove there and you have cut the floor from under it.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/bearings/film.py",
+   "note": "Our busiest main bearing carries 120 bar averaged over its area, and the oil film at its narrowest peaks near 700. Rigid round surfaces, so the peak is a rough figure; a real shell gives and spreads it."
+  },
+  "source": {
+   "title": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\"",
+   "year": 1917,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1917-05",
+   "page": "22",
+   "words": "the joints having blown out again. This was due to the flats on the shaft which was really acting as a pump"
+  },
+  "second_source": [
+   {
+    "title": "Bearings, Machinery's Reference Series No. 11, on the railway-axle experiments",
+    "year": 1912,
+    "publisher": "The Industrial Press, New York",
+    "url": "https://archive.org/details/bearingsdesignfr00cardrich",
+    "page": "25",
+    "words": "The hole was then stopped with a wooden plug, but this was gradually forced out on account of the great pressure to which the oil was subjected"
+   }
+  ],
+  "trail": "The experiments were made for the Institution of Mechanical Engineers in London; the report itself is not opened. A handbook of 1912 retells them: a wooden plug put in an oil hole was slowly forced out. It adds that a groove 'was found to be a most effective method of collecting and removing the film of oil'. The sea engineer does not mention any of it. Our own bearing calculation rests on the same effect, so nothing here is lost.",
+  "place": "main_bearing",
+  "moment": "When the visitor sees the pressure under a main journal.",
+  "page_line": "1917. The drain joint under a main bearing blew out. Made again, it blew again. The turning shaft was acting as a pump, the engineer explained. The oil pressure that blew his joint is what holds a shaft up."
+ },
+ {
+  "id": "five-cylinders-2004",
+  "kind": "settled",
+  "claim": "In December 2004 a six-cylinder ship was stopped off Alaska to cut out one cracked cylinder. The engine could not be restarted on the other five. The next morning cracked piston rings were found in four cylinders.",
+  "who": "The engineers of a bulk carrier drifting off Alaska in a gale",
+  "when": 2004,
+  "how": "A liner cracked. They stopped, and had the cylinder isolated in about nine hours, meaning to run to port on the other five. The engine would not start. Next morning they found cracked piston rings in four cylinders and went for the worst. They got one cover off and lashed it to the deck; then for 18 hours the roll of the ship let no one work.",
+  "physics": "Two things must go right on starting air. Some piston must be standing where the air can push it, and the air a piston squeezes must get hot enough to light the fuel. Fewer cylinders spoil the first. Leaking rings spoil the second, and slow turning makes them leak longer. We do not know which of the two stopped her. The cracked rings point to the second.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/restart.mjs",
+   "note": "We do not have her engine. On any six-cylinder engine with one cylinder out, about 5 percent of stopping positions leave no piston for the starting air to push; on our fourteen, none do. Turned at 15 rpm with sound rings, a cylinder like ours squeezes its air to about 550 degrees C. With a leak ten times our stuck ring pack it loses a third of the air and reaches about 420. Assumed air-valve timing and leak sizes, so this shows the direction and not the cause."
+  },
+  "source": {
+   "title": "MV Selendang Ayu, encyclopedia article",
+   "year": 2026,
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MV_Selendang_Ayu",
+   "page": "Final voyage",
+   "words": "By 21:00, the no. 3 cylinder had been isolated but the engine could not be restarted."
+  },
+  "second_source": [
+   {
+    "title": "The same article",
+    "year": 2026,
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/MV_Selendang_Ayu",
+    "page": "Final voyage",
+    "words": "four of the engine's cylinders also had cracked piston rings"
+   }
+  ],
+  "trail": "The accident report itself (National Transportation Safety Board, 2006) is on a host we cannot reach, and is not opened. A search excerpt says it puts the cause at the failure of cylinder 3 and the failure to restart among the contributing causes. The maker's warning about an engine that stops where no piston can take air is in sources/knowledge.json, item stranded-crank.",
+  "place": "whole",
+  "moment": "After the visitor has taken cylinder 1 out and the engine is running again. Hers did not.",
+  "page_line": "December 2004, a gale off Alaska. A six-cylinder ship stopped to cut out one cracked cylinder, and would not start on the other five. Four cylinders had cracked rings too, they found. She drifted ashore, and six of her crew died in the rescue."
+ },
+ {
+  "id": "oil-dribble-1949",
+  "kind": "settled",
+  "claim": "The cylinder oil pump gives one push a turn, but the oil need not arrive in one shot. On a test made to imitate a four-stroke trunk-piston engine it came, at best, as a continuous dribble. In four-stroke crosshead engines, the same author wrote, a timing effect can be obtained.",
+  "who": "Chief technical engineer of a Belfast engine builder",
+  "when": 1949,
+  "how": "He tried lubricators under conditions like those of a running engine. For a crosshead engine at 100 to 110 rpm the oil came about 20 degrees of crank after the pump had finished. For a trunk engine at 135 rpm it hardly stopped coming. His experience, he wrote, did not agree with views in works of reference.",
+  "physics": "He gives no reason, but wanted a non-return valve as near the cylinder as possible. Ours: oil is springy, and a long pipe full of it soaks up a tiny push and lets it out slowly. Unless something shuts the pipe at the cylinder, oil leaks onto the wall all the way round the turn.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/oil_pipe.mjs",
+   "note": "One oil point on our liner gets about 63 cubic millimetres a turn. Squeezing the oil in a 5 m pipe up to 40 bar takes 353, more than five turns' worth, before a drop comes out. That speaks for a dribble if the pipe is let empty between pushes. If a valve near the cylinder keeps it full and under pressure, timing can work, as he found on crosshead engines. Pipe size and opening pressure are assumed."
+  },
+  "source": {
+   "title": "The Engineer, 25 March 1949, paper on large propelling engines",
+   "year": 1949,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+   "page": "341",
+   "words": "there was at best a continuous dribble, with a minor periodic pulse superimposed upon it"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, 25 March 1949, paper on large propelling engines",
+    "year": 1949,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement",
+    "page": "340",
+    "words": "there is a time-lag between plunger movement and oil injection of approximately 20 deg. of crank angle"
+   }
+  ],
+  "trail": "His engines were four-strokes, and ours is a two-stroke with a crosshead, so neither test is ours. He sets this against views widely expressed in works of reference without naming them; not traced. On how much timing matters: he expected it to show in wear and scavenge fires, and the maker of this engine later went from timed jets to a groove that spreads the oil (sources/knowledge.json, item jet-to-groove).",
+  "place": "liner",
+  "moment": "When the visitor looks at the ring of oil points in the liner wall.",
+  "page_line": "1949. The cylinder oil pump pushes once a turn. On a rig made like a trunk-piston engine, an engine builder found that the oil came, at best, as a continuous dribble. On four-stroke crosshead engines, he wrote, timing can work."
+ },
+ {
+  "id": "second-gap",
+  "kind": "open",
+  "claim": "Our own calculation, not tested on any engine: with one cylinder's moving gear out, a fourteen-cylinder engine's shaft is near its limit at full speed. Take out the cylinder opposite it as well, and the shaft is far inside its limit. The ship may shake as much as before.",
+  "who": "This project, December 2026. The maker does this sum for each ship and asks to be called.",
+  "when": 2026,
+  "how": "Computed after a committed prediction. The shaft came out better than predicted. The ship did not: we had said a calmer bridge in at least 80 % of ships, and got about half.",
+  "physics": "Our sum: two gaps with cranks pointing opposite ways cancel once a turn, from 2.8 MN down to about 0.04. Twice a turn they add, 1.1 MN up to 2.2. So the twist that loads the shaft nearly goes, and a faster shove grows, which more parts of a hull can answer.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/edge2/result.json",
+   "note": "Computed, with no engine or ship test to compare. Shaft at 98 rpm: 0.87 to 1.00 of its limit with one gap, 0.18 with cylinders 7 and 8 both out. Over 40 assumed shaft lines the pair 7-8 never passed 0.27 up to 94 rpm. Bridge calmer in 54 % of 300 imagined ships, 31 % when weighted as people feel it. With only five hull modes in the model it is 80 %. The ship half of the answer is not settled."
+  },
+  "source": {
+   "title": "RT-flex50-D Operation Manual, chapter 0580-1, running with a cylinder cut out (the maker's allowance and its request for a case calculation, not the claim)",
+   "year": 2022,
+   "publisher": "Winterthur Gas & Diesel",
+   "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+   "page": "0580-1 p.2, PDF p. 180, as read by the sources lead (sources/cylinder_out.md)",
+   "words": "always contact WinGD for a case specific calculation of allowable output and possible barred speed range"
+  },
+  "second_source": [],
+  "sides": [
+   {
+    "side": "For",
+    "case": "The once-a-turn force nearly vanishes. With 7 and 8 both out the shaft never passed 0.27 of its limit on 40 assumed shaft lines, up to 94 rpm. The worst opposite pair we tried reached 0.65."
+   },
+   {
+    "side": "Against",
+    "case": "A healthy cylinder is lost, the twice-a-turn force doubles, and the maker wants to be called when two are out. Leaving the crosshead and connecting rod in place does more for the ship: a quarter of the force."
+   }
+  ],
+  "separates": "Shake one hull with an exciter at 1.5 and at 3 pushes a second. If the bridge answers the faster push more than about 1.5 times as strongly as the slower, per unit of force, the second gap is a bad bargain.",
+  "trail": "Working: analysis/edge2/prior.md, prediction.md, result.md. Searched: the web in English, briefly, and about 2,400 volumes and issues of The Engineer, Motorship and other journals of 1902 to 1966 that we hold as text. No earlier evaluation found. Class rules, operating manuals and most papers were on hosts closed to us.",
+  "place": "crankshaft",
+  "moment": "When the visitor has lifted out one cylinder and looks for a second to calm her.",
+  "page_line": "One cylinder is out and the shaft is near its limit. Take out the one opposite too, and by our sums the danger to the shaft almost goes. Whether the ship shakes less we could not settle: in about half of 300 imagined ships.",
+  "settles_it": "Shake one hull with an exciter at 1.5 and at 3 pushes a second. If the bridge answers the faster push more than about 1.5 times as strongly as the slower, per unit of force, the second gap is a bad bargain."
+ },
+ {
+  "id": "gap-not-felt-1930",
+  "kind": "settled",
+  "claim": "A passenger liner ran one voyage with the connecting rod, crosshead and piston of one cylinder out of action. That left a free force of 20 tons, once a turn, and no vibration could be felt in the hull.",
+  "who": "Sulzer, builder of large marine engines, to the Institution of Naval Architects, April 1930",
+  "when": 1930,
+  "how": "He told it as the third of three cases. In the first, a yacht was quiet at full speed on her two main engines; in harbour one small compressor made the glasses in the saloon jingle. What counts, he said, is not how big the push is, but whether it comes in time with the ship.",
+  "physics": "His reason: the normal speed of the engine was far removed from the natural period of vibration of the ship. A hull has a few notes of its own. A push in time with one of them builds up; a push between them does not.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/gap_1930.mjs",
+   "note": "On size. The same gap in our engine leaves 287 tonnes at 98 rpm, fourteen times his, and moves the bridge at 13 to 15 mm/s in the middle of 300 imagined ships (4.5 to 39 over nearly all). Twenty tonnes in the same ships would give about 1 mm/s, which people could well miss. Also on his reason: in one ship, the same gap shakes four to five times more at its worst speed between 78 and 98 rpm than at its quietest. The ships are imagined, and hers was smaller."
+  },
+  "source": {
+   "title": "The Engineer, 25 April 1930, Causes and Prevention of Vibration in Motor Ships",
+   "year": 1930,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1930-04-25_149_3876",
+   "page": "469",
+   "words": "no vibration could be felt in the hull of the ship"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, 25 April 1930, Causes and Prevention of Vibration in Motor Ships",
+    "year": 1930,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1930-04-25_149_3876",
+    "page": "469",
+    "words": "the glasses in the saloon jingled"
+   }
+  ],
+  "trail": "The ship is not named, nor what broke, nor how long the voyage was.",
+  "place": "conrod",
+  "moment": "Just after the visitor has lifted the running gear out of cylinder 1 and the bridge begins to shake.",
+  "page_line": "A liner once ran a voyage with one cylinder's piston, crosshead and rod out of action, Sulzer said in 1930. A push of twenty tons, once a turn, and no vibration could be felt. In our engine the gap leaves about 290, we work out."
+ },
+ {
+  "id": "keep-from-the-doors-1950",
+  "kind": "craft",
+  "claim": "One power-station engine had two crankcase explosions, a year and a half apart. In the first an operator was badly burned. In the second a ball of fire filled the space beside the crankcase and nobody was hurt, because the operators had learned to keep away from the doors.",
+  "who": "The operators of an American power station, reported by an engineer of the insurance company that paid for such explosions",
+  "when": 1950,
+  "how": "Each explosion he describes had a first sign, and few of them came from a gauge. Smoke at the shaft seal beside the flywheel. An unusual noise. A speed that would not hold steady. A puff of half-burned oil vapour from a gear casing. At the first explosion of this engine the bearing and water temperatures had read normal.",
+  "physics": "A piston skirt that scuffs, or a dry bearing, makes a red-hot spot in a space full of oil vapour and droplets. The gauges read the oil and water that leave the engine. They need not feel a spot the size of a hand. The last part is our reading.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "We compute no crankcase atmosphere."
+  },
+  "source": {
+   "title": "Diesel Progress, June 1950, Diesel Crankcase Explosions",
+   "year": 1950,
+   "publisher": "Diesel Progress, New York",
+   "url": "https://archive.org/details/sim_diesel-progress_1950-06_16",
+   "page": "62",
+   "words": "the operators by this time had learned to keep away from the crankcase doors under such conditions"
+  },
+  "second_source": [
+   {
+    "title": "Diesel Progress, June 1950, Diesel Crankcase Explosions",
+    "year": 1950,
+    "publisher": "Diesel Progress, New York",
+    "url": "https://archive.org/details/sim_diesel-progress_1950-06_16",
+    "page": "62",
+    "words": "The first symptom of this trouble was smoke issuing from the shaft seal next to the, flywheel"
+   },
+   {
+    "title": "Diesel Progress, June 1950, Diesel Crankcase Explosions",
+    "year": 1950,
+    "publisher": "Diesel Progress, New York",
+    "url": "https://archive.org/details/sim_diesel-progress_1950-06_16",
+    "page": "62",
+    "words": "the operator heard an unusual noise"
+   }
+  ],
+  "trail": "Engines of 700 to 3,000 hp with trunk pistons, on land, not ship engines with crossheads. The plants are not named. The advice to stand clear is in ship manuals today: sources/knowledge.json, item twenty-minutes.",
+  "place": "bedplate",
+  "moment": "When the visitor makes a bearing run hot and reaches for the crankcase door.",
+  "page_line": "1950, a power station. Smoke came from an engine's shaft seal. They stopped it, and five crankcase doors blew off in a ball of fire. Nobody was hurt. The engine had burned a man before, and they had learned to keep away from the doors."
+ },
+ {
+  "id": "put-the-rod-back-1923",
+  "kind": "craft",
+  "claim": "A crew took the piston, crosshead and connecting rod out of a broken cylinder and found that there was too much vibration. They put the crosshead and rod back, without the piston, and the engine ran on five cylinders. Later a second frame of the same engine broke.",
+  "who": "The engineers of a German twin-screw motor ship on her voyage out, told by the chief engineer of another ship who went aboard",
+  "when": 1923,
+  "how": "The frame under cylinder 6 of her starboard engine cracked and then gave way. They stopped in time, held the frame together with four pieces of angle iron, and tried it both ways. The engineer who wrote first says that from then on they had no further trouble whatever, and that she made 12 knots. The one who saw her after him found the frame under cylinder 1 broken in the same way, with pipes and camshafts carried two feet into the air. The crew cut that cylinder out too, and she still made 12 knots.",
+  "physics": "The letter gives no reason. Ours: in a whole engine the moving iron of each cylinder balances the rest. Lift all of one cylinder's out and that much is missing, once a turn. Put the crosshead and rod back and most of the weight is moving again. Only the piston's share is missing.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/rod_back_1923.mjs",
+   "note": "In our engine at 98 rpm the whole gear of one cylinder leaves 287 tonnes unbalanced, and the piston and its rod alone 73, a quarter. With the crosshead and rod left in, the bridge moves 0.29 times as much in the middle of 300 imagined ships, 0.26 to 0.36 in eight cases of ten, and 0.77 at worst. That it is calmer in every one of them is arithmetic and not evidence: the loose weight itself falls to a quarter. We had computed this before we found the letter (analysis/edge2), but had not written it down as a prediction, and the maker's manual already says to do it. Hers was a four-stroke of 1,750 hp, so only the comparison carries over."
+  },
+  "source": {
+   "title": "Motorship (New York), readers' letters, May 1923",
+   "year": 1923,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1923-05",
+   "page": "356",
+   "words": "found that there was too much vibration. So they put back the connecting-rod and crosshead"
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), readers' letters, December 1923",
+    "year": 1923,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1923-12",
+    "page": "872",
+    "words": "by cutting out Nos. 1 and 6 and making a four-cylinder engine of it"
+   }
+  ],
+  "trail": "Second-hand, but from two engineers who each went aboard. Neither says where the shaking was felt, or why the second frame broke. The first thought the broken frame had been defective. We cannot say whether running with a piston out had a part in it. A maker's manual today gives the same arrangement for a wrecked piston, without this reason: sources/knowledge.json, item rod-keeps-walking. Beside it stands the liner of 1930 that did not shake with everything out (gap-not-felt-1930).",
+  "place": "conrod",
+  "moment": "When the visitor has all the gear of cylinder 1 out, the bridge shakes, and he looks for something to do about it.",
+  "page_line": "1923. A frame broke at sea. With that cylinder's piston, crosshead and connecting rod out, there was too much vibration. They put the crosshead and rod back, and she ran at twelve knots. Later a second frame broke the same way."
+ },
+ {
+  "id": "half-the-cylinders-1923",
+  "kind": "settled",
+  "claim": "To go slowly and smoothly through the Suez Canal, a ship's engineers cut out two of the four cylinders on each of her Sulzer engines. The pistons that went on firing overheated, and four of them cracked when she sped up.",
+  "who": "The engineers of a British motor ship on her first voyage to India, and the experiments made afterwards; reported in New York and London",
+  "when": 1923,
+  "how": "Six hours at about 30 rpm. The engineer on watch noticed exhaust gas coming out with the pistons' cooling water. Each firing piston had a small crack in the middle, right under the fuel valve. Four new pistons took two days. After trials the rule was: run on all four cylinders however slow she must go, and keep up the cooling.",
+  "physics": "Their reason: above 40 rpm the water inside the piston is thrown about and cools the crown. Below that only the jet reaches it. The crowns overheated, and when the engine sped up, the water struck the hot metal. Our sum for the 40 rpm: water leaves the floor of the piston when the piston slows at the top of its stroke harder than gravity pulls.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/splash_1923.mjs",
+   "note": "With her stroke of 1100 mm that happens at 36 to 40 rpm, depending on the rod length, which we assumed. They found 40 by experiment. Our engine's stroke is 2500 mm and its pistons are cooled by oil in the same way, with jets and shaking: by the same sum the shaking stops helping below about 22 rpm. At a quarter of its load our engine still turns at 64 rpm, well above that. We have not modelled how hot the crown gets."
+  },
+  "source": {
+   "title": "Motorship (New York), Interesting Case of Cracked Pistons",
+   "year": 1923,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1923-10",
+   "page": "710",
+   "words": "for smooth running two cylinders in this case on each engine were cut out"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, 4 January 1924, the year in motor ships",
+    "year": 1924,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1924-01-04_137_3549",
+    "page": "4 January 1924 issue",
+    "words": "some of the pistons were cracked because there was not sufficient turbulence of the cooling water in the piston crowns"
+   }
+  ],
+  "trail": "It bears on our own question of whether seven cylinders should do the work of fourteen (cylinders-out-acid): a century ago half an engine was cut out to go slow, and the working half paid. How today's maker keeps the crown cool at very low speed we have not found.",
+  "place": "crown",
+  "moment": "When the visitor slows the engine down, or cuts out half the cylinders.",
+  "page_line": "Suez Canal, 1923. To run slowly and smoothly they cut out half the cylinders. Below forty turns a minute the water inside the working pistons no longer splashed against the crown. When she sped up it did, on hot metal, and four pistons cracked."
+ },
+ {
+  "id": "open-the-doors-hourly-1924",
+  "kind": "settled",
+  "claim": "A course for motor-ship engineers, printed in New York in 1924, had them open the doors in the engine's housing at least once an hour while she ran, to look for smoke and listen for knocks. Today a maker's manual says to stop the engine and keep those doors shut when something in there runs hot.",
+  "who": "A consulting diesel engineer, in a series of articles for engineers at sea",
+  "when": 1924,
+  "how": "The bearings had just moved out of reach. The same page says that most engines now had closed housings, and that little could be done in the way of feeling crank, crosshead and main bearings. So the round went on with the eye and the ear, through an open door.",
+  "physics": "A bearing or piston that runs hot fills the housing with oil smoke. An open door lets in fresh air. The maker's reason today: hot places must cool for at least 20 minutes, to prevent ignition by access to fresh air. In normal running there is little in there to burn (crankcase-is-air), and that may be why the hourly look mostly went well. That last part is our guess.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "We do not model oil mist or fire in the crankcase."
+  },
+  "source": {
+   "title": "Marine Engineering and Shipping Age, Practical Diesel Engineering, part V",
+   "year": 1924,
+   "publisher": "Marine Engineering and Shipping Age, New York",
+   "url": "https://archive.org/details/marine-engineering_1924-11",
+   "page": "670",
+   "words": "Open handhole doors in housing, look for smoke and listen for knocks"
+  },
+  "trail": "We did not find when the hourly opening was given up. By 1950 operators in one power station had learned to keep away from the doors (keep-from-the-doors-1950). Today's rule is in sources/knowledge.json, item twenty-minutes.",
+  "place": "column",
+  "moment": "When the visitor opens a crankcase door while she runs, or after the engine is stopped with a hot bearing.",
+  "page_line": "1924, from the hourly round on a motor ship, as a New York journal taught it: \"Open handhole doors in housing, look for smoke and listen for knocks.\" Today, smoke in there is the reason to stop her and leave the doors shut."
+ },
+ {
+  "id": "rocks-back-1924",
+  "kind": "craft",
+  "claim": "An engine that has just stopped can roll back and rock to and fro several times, because air is still shut in some of its cylinders. A skilful man watched the flywheel and let in the starting air just as the first swing began in the direction he wanted.",
+  "who": "A consulting diesel engineer, in a series of articles for engineers at sea",
+  "when": 1924,
+  "how": "He is describing a quick reversal, with a kind of reversing gear that does not open the cylinders first. The reward was less starting air used. He had just warned that the men below rarely know what the ship is about to need, and should save their air for many starts.",
+  "physics": "A piston that stops on its way up has air squeezed above it. The air is a spring, and pushes the piston down again. The next cylinder in line then squeezes its own air and pushes back.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/rock_back_1924.mjs",
+   "note": "The spring is there in our engine too. With friction and leaks left out, its shut-in air makes a hump of about 109 kJ in each turn, a quarter of what one cylinder alone holds. Below about 4 rpm the engine could no longer climb it and would roll back. With four such cylinders the hump would be twice as big, and she would rock from about 10 rpm. We have no measured friction near standstill, so we cannot say whether the real engine rocks."
+  },
+  "source": {
+   "title": "Marine Engineering and Shipping Age, Practical Diesel Engineering, part V",
+   "year": 1924,
+   "publisher": "Marine Engineering and Shipping Age, New York",
+   "url": "https://archive.org/details/marine-engineering_1924-11",
+   "page": "669",
+   "words": "oscillate back and forth several times before coming to a dead stop"
+  },
+  "trail": "Searched our own two collections of journals from 1902 to 1961 for the same trick told by someone else, and did not find it. On this engine a computer times the starting air.",
+  "place": "crankshaft",
+  "moment": "When the visitor stops the engine and watches the last turn, or sets the telegraph from ahead to astern.",
+  "page_line": "1924. An engine does not simply stop. Air shut in its cylinders can roll it back and rock it to and fro. A skilful man watched the flywheel, and let in the starting air just as she swung the way he wanted."
+ },
+ {
+  "id": "pump-on-the-rod-1928",
+  "kind": "settled",
+  "claim": "In 1928 the builder of a two-stroke tanker engine hung a small pump on each connecting rod, worked by the rod's own swing, to force oil into the crosshead bearing at more than 400 pounds per square inch, because the load on it was so high.",
+  "who": "The Ohio builders of a tanker's engines, 1928; two years earlier, an engineer who had served in a two-stroke ship built at Kiel in 1912",
+  "when": 1928,
+  "how": "A Kiel engineer had written in 1920 that such bearings were very difficult to oil, because in a two-stroke the pressure on them is always one way, and that special high-pressure pumps had to be fitted, after a professor's method. By 1926 a man who had sailed in an old Kiel-built tanker described a pump on each of her crossheads, its lever moved by the swing of the rod. The 1928 engine had the same thing, with a pressure printed beside it.",
+  "physics": "The connecting rod swings from side to side as the crank turns, so there is motion going spare right beside the bearing that needs the oil. The pin only rocks, and is pressed down hard. Oil under pressure gets beneath it in the part of the turn when it is pressed least.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/pin_float.mjs",
+   "note": "This engine's maker feeds the crosshead at 10 to 12 bar and says the pin is lifted in every revolution. By our sums that is enough: at 40 rpm, a slow speed, the lightest load on the pin is 16 tonnes, and the oil can carry that if it reaches a fifth of the pin's area. At the heaviest moment it would take nearly 60 bar on the whole of it, so then the film already there must last. For the engine of 1928 we know no pin size, so we cannot say what its 27 bar did. Our rod would swing 25 degrees each way."
+  },
+  "source": {
+   "title": "Motorship (New York), February 1928",
+   "year": 1928,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1928-02",
+   "page": "121",
+   "words": "delivers the oil directly to the crosshead pin bearings under a pressure in excess of 400 lb."
+  },
+  "second_source": [
+   {
+    "title": "Motorship (New York), April 1926",
+    "year": 1926,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1926-04",
+    "page": "288",
+    "words": "the varying angularity of the connecting rod actuates the lever connected to the plungers"
+   },
+   {
+    "title": "Motorship (New York), September 1920",
+    "year": 1920,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1920-09",
+    "page": "805",
+    "words": "special pumps have to be arranged, supplying lubricating oil under high pressure"
+   },
+   {
+    "title": "Sulzer RT-flex96C and RTA96C Technology Review",
+    "year": "2003-2007",
+    "publisher": "Wartsila",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf",
+    "page": "14",
+    "words": "It provides hydrostatic lubrication which lifts the crosshead pin off the shell during every revolution"
+   }
+  ],
+  "trail": "We do not know who thought of it. The 1926 writer gives no pressure, and does not say whether his ship's pumps dated from 1912. In this engine the oil comes from a separate supply. We did not find out whether later engines used a pump on the rod.",
+  "place": "crosshead",
+  "moment": "When the visitor stops at the crosshead and watches the pin rock.",
+  "page_line": "1928. The load on the crosshead bearings was so high that the builder hung a small pump on each connecting rod, worked by the rod's own swing, to force oil in at over 27 bar. This engine has a separate supply, at 10 to 12."
+ },
+ {
+  "id": "opposite-the-gap-1947",
+  "kind": "settled",
+  "claim": "Rings measured in 1947, after a year in a ship that ran mostly on boiler oil, had each worn most at the point directly opposite the gap, and least beside it. The widest gap had opened from 2 mm to 35.5, and all the rings could still be moved round in their grooves with ease.",
+  "who": "The superintendent engineer who had persuaded an oil company to burn boiler oil in a motor ship, to the marine engineers in London",
+  "when": 1947,
+  "how": "Four of her eight cylinders were opened after 6,136 hours at full speed. Twenty rings were gauged at nine points each. The difference round one ring came to nearly 4 mm. Two of the pistons had leaked water and rubbed the liner lightly, and he said so. He thought the rings had not been made of the best material.",
+  "physics": "His reason: these rings were turned to an even thickness all round, and such a ring does not press evenly when it is sprung into the bore. Because they were free to spring outward and had not stuck, they went on following the wall, and the gap opened as they thinned.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/ring_gap_1947.mjs",
+   "note": "Not our engine model, but a check of his table against itself. A ring that thins and still follows the wall must open its gap by about six times the wear (2 pi). For his twenty rings the gap opened by 0.83 to 0.98 of that, middle value 0.92. So the two columns tell the same story. And beside today: her liners lost 0.104 mm in 1,000 hours, on the diameter, and this maker's guide of 2021 accepts 0.03 to 0.10. Her top rings lost 0.84 mm in 1,000 hours, and the guide accepts about 0.01, for rings coated with chromium and ceramic. So most of the gain since then is in the ring."
+  },
+  "source": {
+   "title": "Journal of the American Society of Naval Engineers, vol. 60 no. 2, Burning Boiler Fuels in Marine Diesel Engines",
+   "year": 1948,
+   "publisher": "American Society of Naval Engineers, Washington",
+   "url": "https://archive.org/details/sim_naval-engineers-journal_1948-05_60_2",
+   "page": "215-218",
+   "words": "the greatest wear was found to have taken place directly opposite the gap"
+  },
+  "second_source": [
+   {
+    "title": "Guide for judging condition of relevant piston-running components",
+    "year": 2021,
+    "publisher": "Winterthur Gas & Diesel",
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/",
+    "page": "3",
+    "words": "Top ring specific wear rates (radial) of ~0.01 mm/ 1000 hours are to be considered as acceptable"
+   }
+  ],
+  "trail": "A four-stroke engine with a 650 mm bore, eight cylinders, slightly supercharged. The same paper found her liners worn at the same rate per turn as those of a sister ship on diesel oil. Eight years later an oil company wrote that on boiler oil liners were going in two and a half to three years (milk-in-the-cylinder-1956). We have read the extracts, not the whole paper: the institute's library is closed to us.",
+  "place": "rings",
+  "moment": "When the visitor has a piston out and turns a ring in its groove, looking for where it has worn.",
+  "page_line": "1947, after a year mostly on boiler oil. Each ring had worn most opposite its gap, and the widest gap had grown from 2 millimetres to 35. The liners had worn about as fast as today's may; the top rings, eighty times as fast."
+ },
+ {
+  "id": "never-oxygen-1922",
+  "kind": "settled",
+  "claim": "Oxygen must never go into the starting air of a diesel engine. In December 1922 a chief engineer in New York was killed when bottles of it were delivered by mistake for compressed air. Nine years before, engineers were still arguing about using it on purpose.",
+  "who": "A New York motorship journal, which gave the facts as then known and said an inquiry would follow",
+  "when": 1922,
+  "how": "All the ship's machinery was open for its yearly survey, and compressed air had been ordered in bottles. The chief coupled the wrong bottles to her air bottles to start an auxiliary engine. By 1913 an engineer at Alexandria had been killed after trying oxygen on purpose. A letter defended him: some makers suggested it when the air was lost, and it had worked. A factory inspector asked the makers to print a warning. By 1919 this journal had printed one.",
+  "physics": "The journal says that oxygen and oil explode with no flame to light them. Our reason: gas let suddenly into a closed pipe squeezes what is already in there, faster than the heat can leave. In air a film of oil may char or burn. In pure oxygen it has nearly five times as much to burn with.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/start_gas_1913.mjs",
+   "note": "No engine model, one sum. Let 30 bar suddenly into a closed pipe, our engine's starting pressure, and the gas trapped at the far end goes from 20 to about 450 degrees C. From a bottle at 120 bar, which we assume, to over 700. Plain air gets just as hot. So the sum explains why no flame was needed, and not how violent it was."
+  },
+  "source": {
+   "title": "Motorship, January 1923, Accident on the M.S. Fritzoe",
+   "year": 1923,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1923-01",
+   "page": "34 and 21",
+   "words": "Not knowing that a mistake had been made, the chief-engineer coupled the tanks containing oxygen in line with the vessel's own air-bottles"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, letter, Accidents to Diesel Engines",
+    "year": 1913,
+    "publisher": "London",
+    "url": "https://archive.org/details/sim_engineer_1913-11-28_116_supplement",
+    "page": "607",
+    "words": "some makers actually suggest its use in case of loss of air pressure, and it has been used with success"
+   },
+   {
+    "title": "International Marine Engineering, Explosions in Diesel Engines",
+    "year": 1914,
+    "publisher": "New York",
+    "url": "https://archive.org/details/marine-engineering_1914-02",
+    "page": "88",
+    "words": "should not be used for the purpose of recharging air vessels and a warning to this effect should be issued by the makers"
+   },
+   {
+    "title": "Motorship, Practical Operation of Marine Diesel Engines",
+    "year": 1919,
+    "publisher": "New York",
+    "url": "https://archive.org/details/motorship_1919-09",
+    "page": "40",
+    "words": "under no circumstances may oxygen, hydrogen or any other gasses be used"
+   }
+  ],
+  "trail": "We looked for the promised inquiry in the issues we hold of the next months and did not find it. We have not seen the maker's side of 1913, only this answer to it. The rule lives on in a corner of this engine's own installation manual: never fill its sideways steadying device with oxygen.",
+  "place": "cover",
+  "moment": "When the visitor opens the starting air for the first time, or finds the air bottles empty.",
+  "page_line": "December 1922, Brooklyn. A motorship's machinery lay open for survey. To start one engine they ordered bottles of compressed air, and were sent oxygen. The chief engineer coupled them up, and the explosion killed him. Oxygen and oil need no flame."
+ },
+ {
+  "id": "fire-bottle-start-1936",
+  "kind": "craft",
+  "claim": "With no starting air left, a diesel engine can be started on carbon dioxide from a bottle. A tuna boat of 1935 kept a fifth fire-extinguisher bottle for it, and one bottle started her engines about ten times.",
+  "who": "The owner of a Californian tuna boat, who disliked having a petrol engine on board; and before him the author of a guide for motorship engineers",
+  "when": 1936,
+  "how": "The bottle was piped to the starting tank. Fifty pounds of gas brought the tank to 175 pounds per square inch, and after about ten starts 125 were left. The magazine wrote that no earlier experience was to be had. But another New York journal had printed the method in 1919, with a trick. As the bottle empties its pressure falls from 750 to 300. Then shut it, lay rags round the top and pour on hot water, until the 750 comes back. And once she runs, fill up with air and drain the rest away.",
+  "physics": "Our reason for the rags: the gas lies in the bottle as a liquid, and it has to boil to come out. Boiling takes heat from the steel. The pressure over a boiling liquid depends only on its temperature, so the gauge is also a thermometer.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/start_gas_1913.mjs",
+   "note": "No engine model, three sums. 750 pounds is carbon dioxide boiling at 16 degrees C, and 300 is the same at 18 below zero: the bottle had grown that cold, and hot water was the cure. Fifty pounds of it in a tank of 28 by 88 inches gives 175 to 190 pounds per square inch, and they read 175. On this engine one turn of the shaft would take some 360 kg, sixteen such bottles, if the cylinders were filled to 10 bar, which is our assumption."
+  },
+  "source": {
+   "title": "Diesel Progress, vol. 2, Starting with Carbon Dioxide",
+   "year": 1936,
+   "publisher": "Diesel Progress, New York",
+   "url": "https://archive.org/details/sim_diesel-progress_1936-03_2",
+   "page": "38-39",
+   "words": "The engines were started approximately ten times and there still remained about 125 pounds, when tests were completed."
+  },
+  "second_source": [
+   {
+    "title": "Motorship, Practical Operation of Marine Diesel Engines",
+    "year": 1919,
+    "publisher": "New York",
+    "url": "https://archive.org/details/motorship_1919-09",
+    "page": "40",
+    "words": "slowly pour hot water on rags laying around the top of the carbonic acid tank"
+   },
+   {
+    "title": "The Engineer, on diesel engines for peak load",
+    "year": 1928,
+    "publisher": "London",
+    "url": "https://archive.org/details/sim_engineer_1928-05-04_145_3773",
+    "page": "497",
+    "words": "For cases of emergency cylinders of carbonic acid (CO2) could be held in readiness."
+   }
+  ],
+  "trail": "Small engines: her largest had 425 horsepower. We have not searched for the practice after 1936. Never do it with oxygen: never-oxygen-1922. The gas can also smother people in a closed engine room, which neither text mentions.",
+  "place": "whole",
+  "moment": "When the visitor finds the air bottles empty and asks how she could ever be started again.",
+  "page_line": "No starting air left? In 1935 a tuna boat's engines were started about ten times on one fire-extinguisher bottle. A guide of 1919 knew the trick: when the bottle's pressure falls, pour hot water on rags round its top until it comes back."
+ },
+ {
+  "id": "oil-on-a-knock-1878",
+  "kind": "settled",
+  "claim": "Pour oil into a knocking bearing and the knock goes soft. A young engineer saw that done at sea in 1878, and in 1890 patented the pumping of oil into every bearing under pressure, first of all to stop the knock.",
+  "who": "The third engineer of a coal ship, told after his death by The Engineer of London",
+  "when": 1878,
+  "how": "She carried coal to the British fleet in the Mediterranean and was in poor shape. A bottom end knocked heavily from the start. The second engineer poured oil down its pipe, the noise lessened at once and then nearly disappeared. Nine hundred and ninety-nine engineers in a thousand would have done the same, the journal says. The thousandth needed twelve years to see how to do it without a man and a can.",
+  "physics": "His patent puts it first: oil under pressure fills any space between the shaft and its bearing, so the engine can run faster without knocking. Less friction comes second. Ours: a shaft can jump across an empty gap in an instant. Out of a full one it must first squeeze the oil, and by the time it has moved a little the pull is over.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/knock_1878.mjs",
+   "note": "At 102 rpm our crosshead pin is pulled to the other side of its bearing for 38 thousandths of a second in every turn, with 225 kN. If the 0.45 mm of room were empty, it would cross in 7 thousandths and strike at 125 mm a second. Full of oil, it moves about 0.025 mm and then the pull ends. The clearance and the oil are assumed, the bearing is taken as plain, and the pull as steady at its greatest."
+  },
+  "source": {
+   "title": "The Engineer, vol. 147, Obituary",
+   "year": 1929,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1929-03-15_147_3818",
+   "page": "298-299",
+   "words": "The noise lessened at once and then nearly disappeared."
+  },
+  "second_source": [
+   {
+    "title": "Motorship, vol. 4 no. 9",
+    "year": 1919,
+    "publisher": "Motorship, New York",
+    "url": "https://archive.org/details/motorship_1919-09",
+    "page": "41",
+    "words": "The knock may cease if the bearing is flooded with heavy oil."
+   }
+  ],
+  "trail": "One source, an obituary, fifty years after the voyage. It says that nobody had thought of forced lubrication before him; we have not checked that and do not repeat it as a fact. The patent is quoted there, and we have not opened it. In 1917, 1919 and 1931 the trick with the oil was still how you found a loose bearing (sudden-quiet-1931). On oil pumped to the crosshead see pump-on-the-rod-1928.",
+  "place": "crosshead",
+  "moment": "When the visitor asks why oil is pumped into the bearings, or follows an oil pipe down to one.",
+  "page_line": "1878, a coal ship. A bearing knocked. The second engineer poured oil in, and the noise nearly disappeared. The third engineer was watching. In 1890 he patented forced lubrication: oil pumped in to fill the gap. This engine's bearings are fed that way."
+ },
+ {
+  "id": "sudden-quiet-1931",
+  "kind": "craft",
+  "claim": "When a large bearing begins to run hot, its noise may suddenly stop. An oil company's journal called that one of the most alarming signs there is. The smell of hot oil follows soon after.",
+  "who": "Lubrication, the journal an American oil company printed for the people who ran machinery",
+  "when": 1931,
+  "how": "It taught the ear what to expect. Slack in a bottom end or a main bearing is a dull, heavy thump just after the crank passes the centre. A crosshead is sharper, and does not carry far. If you cannot find the knock, flood the bearings with oil one after another. The knock that goes soft is the one.",
+  "physics": "The journal's reason: the metal of a hot bearing may expand until it grips the shaft, and that makes still more friction and heat. Ours: a bearing knocks because the shaft has room to move in it, and the shaft swells into that room too. Then nothing is left to knock with. It has not got better. It may be about to seize.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/quiet_1931.mjs",
+   "note": "No engine model, one sum. This engine's maker prints 0.7 mm of room in the main bearing, round a shaft of 990 mm (Marine Installation Manual, Table 4.1). The room is gone when the shaft is 59 degrees C hotter than the shell round it. At the usual clearances it is 40 to 70 degrees, for a bearing of any size. The shell is taken as stiff and cool. In our model the crosshead pin does change sides once a turn from about 60 rpm up, so this engine too has something to knock with."
+  },
+  "source": {
+   "title": "Lubrication, vol. 17 no. 7, Causes and Treatment of Hot Bearings",
+   "year": 1931,
+   "publisher": "The Texas Company, New York",
+   "url": "https://archive.org/details/sim_lubrication_september-october-1931_17_7",
+   "page": "82-83",
+   "words": "One of the most alarming indications is the sudden cessation of noise which almost invariably accompanies the heating of a large bearing"
+  },
+  "second_source": [
+   {
+    "title": "International Marine Engineering, letters from marine engineers, Care of Bearings",
+    "year": 1917,
+    "publisher": "New York",
+    "url": "https://archive.org/details/marine-engineering_1917-07",
+    "page": "318",
+    "words": "The easiest means of detecting the location of a knock is by flooding the suspected bearing with heavy oil"
+   }
+  ],
+  "trail": "Written for large engines of every kind, steam among them, not for ours. We looked for the sudden quiet in the other journals we hold and found it only here. The oil trick is in both. On the hand they differ: in 1917 very few slack bearings could be found by feel, in 1931 a main bearing easily.",
+  "place": "main_bearing",
+  "moment": "When the visitor listens to the running engine and a knock stops by itself.",
+  "page_line": "1931, an oil company's journal. When a big bearing grows hot, its noise may suddenly stop, one of the most alarming signs there is. Its metal may swell until it grips the shaft. By our sum a shaft 59 degrees hotter would grip it too."
+ },
+ {
+  "id": "wet-side-1950",
+  "kind": "craft",
+  "claim": "The liners of fourteen ships' engines, all four-strokes, had worn on average more across the ship than along it. The usual answers were the rolling of the ship and the push of the crosshead. The man who measured them found another: water leaking from the pipes that cooled the pistons.",
+  "who": "The superintendent engineer of an oil company's tankers, to the marine engineers in London",
+  "when": 1950,
+  "how": "He had 112 liners gauged. On average they had worn 30 per cent more across than along. If rolling did it, the pistons should be rubbed on the same sides, and they were not. So he sorted the ships by how they were built. Those worst worn sent cooling water to the pistons through sliding pipes. Those cooled with oil had no such oval. Then he put one used liner on a boring machine and measured 72 points. The wear was on the side next to the pipes.",
+  "physics": "His reason: the pipe rises with the piston and carries a little water past its gland. The air rushing in under the piston blows it off on to the nearest part of the liner, and there it spoils the film of oil. He called it a probable explanation, no longer a hopeful guess.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/wet_side_1950.mjs",
+   "note": "No engine model, two checks. In his table all seven engines with sliding water pipes stand above all five others. Pure luck would sort them so cleanly once in 792 times. And his sum against the rolling holds on our piston: at a steady list of 20 degrees its weight presses its skirt on the liner with 0.6 bar, where the gas presses the top ring with up to 140."
+  },
+  "source": {
+   "title": "Journal of the American Society of Naval Engineers, vol. 63 no. 1, Further Developments in the Burning of Boiler Fuels in Marine Diesel Engines",
+   "year": 1951,
+   "publisher": "American Society of Naval Engineers, Washington",
+   "url": "https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1",
+   "page": "221-226",
+   "words": "the athwartships wear was predominantly on the starboard side, or the side nearest to the piston cooling water telescopic pipes"
+  },
+  "second_source": [],
+  "trail": "The 112 liners came from fourteen four-stroke engines, 650 by 1400 mm. Of the twelve engines in his table of cooling, one is a two-stroke. The split holds inside one maker's engines too: five with water pipes, three with oil through the rod. In some ships the sliding pipes carried oil, and that leaked without harm. Water sent up inside the piston rod made no such oval either. One liner only was measured all round. This engine cools its pistons with oil sent up through the rod (Wartsila Technology Review 2007), so it cannot wet its liners this way.",
+  "place": "liner",
+  "moment": "When the visitor measures a liner across and along, and finds two numbers.",
+  "page_line": "1950. In fourteen ships' engines, all four-strokes, 112 liners had worn on average 30 per cent more across the ship than along it. The rolling, some said. One engineer blamed water, dripping from the pipes that cooled the pistons. Oil-cooled pistons left no such oval."
+ },
+ {
+  "id": "two-to-one-1950",
+  "kind": "open",
+  "claim": "In one and the same engine, with the same iron, the same oil and the same power, one liner may wear twice as fast as another. In 1950 a man who had gauged fourteen engines wrote that in over nine cases out of ten the reason was obscure. We found no full answer since.",
+  "who": "The superintendent engineer of an oil company's tankers, to the marine engineers in London",
+  "when": 1950,
+  "how": "All the liners of a ship had run the same hours, so he could compare them. One and a half to one was quite common, two to one not unusual. An American engineer wrote in 1952 of fitting whole new sets of liners and rings, keeping every record, and finding the liners apart both times he looked. In 1950 a San Francisco journal told of two sister ships with the same engines, rings and oil. The liners of one hardly wore. The other's lost 3/4 mm in every 1,000 hours.",
+  "physics": "He argued that the least worn cylinder is the normal one, and that something hidden is at work in all the others. Ours is another thought: perhaps nothing is. Things that scatter a little will, in any row of eight, give you a best and a worst.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/two_to_one_1950.mjs",
+   "note": "Two sums, neither of them proof. In our wear model at 75 per cent load, a wall only 10 degrees C colder wears 1.9 times as fast, and a fifth less oil 1.6 times. And in 1955 a shipowner's engineer printed how long 68 liners of two-strokes had lasted. They scatter by 20 per cent. Draw eight of them blindly, and the best lasts 1.8 times as long as the worst in the middle case. That is about what the man of 1950 found in one engine."
+  },
+  "source": {
+   "title": "Journal of the American Society of Naval Engineers, vol. 63 no. 1, Further Developments in the Burning of Boiler Fuels in Marine Diesel Engines",
+   "year": 1951,
+   "publisher": "American Society of Naval Engineers, Washington",
+   "url": "https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1",
+   "page": "222",
+   "words": "in over 90 percent of cases the reason is obscure"
+  },
+  "second_source": [
+   {
+    "title": "Diesel Progress, Supervising and Operating Engineers Section",
+    "year": 1952,
+    "publisher": "New York",
+    "url": "https://archive.org/details/sim_diesel-progress_1952-06_18",
+    "page": "58",
+    "words": "a variation between that wear in respect of one liner to another"
+   },
+   {
+    "title": "Engineering, report of a lecture on ship machinery",
+    "year": 1955,
+    "publisher": "London",
+    "url": "https://archive.org/details/sim_engineering_1955-02-04_179_4645",
+    "page": "150",
+    "words": "no extraneous factor, such as the type of piston ring or grade of cylinder lubricating oil, has a major influence on wear"
+   },
+   {
+    "title": "Pacific Marine Review, August 1950, Liner Work at West Winds",
+    "year": 1950,
+    "publisher": "San Francisco",
+    "url": "https://archive.org/details/pacificmarinerev4750paci",
+    "page": "50",
+    "words": "There is no certainty as to what causes cylinder liner wear, although there are plenty of theories."
+   }
+  ],
+  "trail": "His fourteen engines were large four-strokes. Searched: about 3,800 volumes and issues of engineering journals of 1902 to 1980 that we hold as text, and the web once. The library of the institute where he spoke, and an oil company's bulletin on uneven wear, are closed to us. He found one cause for the shape of the wear, water on one side (wet-side-1950), and named another he doubted, starting air (oil-before-air-1950). The 68 liners came from several ships, not one engine, and their owner's engineer had corrected their lives for the fuel they burned.",
+  "separates": "Swap two liners, the best and the worst, and leave everything else in place. If the wear follows the liner, it is the iron. If it stays with the cylinder, it is the place. If it does neither, it was chance.",
+  "settles_it": "Swap two liners, the best and the worst, and leave everything else in place. If the wear follows the liner, it is the iron. If it stays with the cylinder, it is the place. If it does neither, it was chance.",
+  "sides": [
+   {
+    "side": "It is in the place",
+    "case": "A mine in New York State ground garnet beside its engines. The cylinders next to the air intake needed new liners twice a year. The farthest one's lasted five years. There the dust explains it. Hidden forces of that kind, he held in 1950, are at work in every badly worn cylinder."
+   },
+   {
+    "side": "It is in the iron, or in nothing",
+    "case": "Tests in America with every factor under control still scattered, he wrote himself. In 1955 the lives of 68 liners lay in one hump, and the man who drew it saw no single cause behind them."
+   }
+  ],
+  "place": "liner",
+  "moment": "When the visitor compares the liners of two cylinders.",
+  "page_line": "1950. Same engine, same iron, oil and power, yet one liner wears twice as fast as another. A man who had gauged fourteen engines, all four-strokes, wrote that in over nine cases of ten the reason was obscure. We found no full answer since."
+ },
+ {
+  "id": "oil-before-air-1950",
+  "kind": "craft",
+  "claim": "Before the first start, and again when the engine is finished with, put each crank at the bottom in turn and pump oil into that cylinder by hand. Starting air carries water, and the engine's own oil pumps cannot keep up while she is starting and stopping.",
+  "who": "The superintendent engineer of an oil company's tankers, to the marine engineers in London",
+  "when": 1950,
+  "how": "He thought that this was not fully appreciated. The oil pumps are driven by the engine, so in harbour they give oil unevenly just when the film needs it. He wanted them turned up to full while manoeuvring, and down again only when the engine had her normal speed and warmth. He also had an odd suspicion. An engine that always stops in the same place gives one cylinder the first charge of air every time. He called it possible, not very probable, as a reason why one cylinder wears more.",
+  "physics": "His reasons: wet air does not help the film of oil to stay between ring and wall. With the crank at the bottom the piston is down, and the wall lies open to the oil. That last part is ours.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/wet_side_1950.mjs",
+   "note": "We compute no oil film at starting, only how much water comes in. If the air bottles are at 30 bar and 30 degrees C and as damp as air can be, one filling of one of our cylinders brings about 15 grams of water. At our assumed feed the cylinder gets about 0.7 grams of oil a turn."
+  },
+  "source": {
+   "title": "Journal of the American Society of Naval Engineers, vol. 63 no. 1, Further Developments in the Burning of Boiler Fuels in Marine Diesel Engines",
+   "year": 1951,
+   "publisher": "American Society of Naval Engineers, Washington",
+   "url": "https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1",
+   "page": "221 and 226",
+   "words": "each crank in turn should be placed on bottom center and the respective cylinder lubricator operated by hand"
+  },
+  "second_source": [
+   {
+    "title": "RT-flex50-D Operation Manual, chapter 7218-1, cylinder lubrication",
+    "year": 2021,
+    "publisher": "Winterthur Gas & Diesel",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "page": "PDF p. 488",
+    "words": "Pre-lubrication is part of the PLS control system and is executed automatically."
+   }
+  ],
+  "trail": "Large four-strokes with crossheads. The manual of a smaller sister engine now has the control system oil the cylinders by itself before a start. It still tells the crew to open the drains of the air bottles until the water is out (PDF p. 70).",
+  "place": "liner",
+  "moment": "When the visitor is about to start the engine for the first time, or has just stopped it for good.",
+  "page_line": "1950, for big four-strokes. Before starting, put each crank at the bottom in turn and pump oil into that cylinder by hand. Starting air is damp, and the engine's own pumps cannot keep up. Today a two-stroke sister of this engine does it by itself."
+ },
+ {
+  "id": "felt-sure-1912",
+  "kind": "craft",
+  "claim": "The air pressure of a motor ship kept sinking and no leak could be found. The engineer in charge said the trouble was in number one cylinder, because he felt sure that it had not fired when the engine was started. It was there.",
+  "who": "The engineer in charge of the Eavestone, watched by a writer of The Engineer of London",
+  "when": 1912,
+  "how": "They had left port and stopped again to look for the leak, in various places, and found nothing. He stayed so positive that he was given his way. At once they saw it. The gap between a roller and its cam was missing, so the fuel valve of that cylinder could not shut, and the air that should have blown the fuel in was streaming through it all the time. How he had noticed one silent cylinder of four while the engine was getting away, the journal does not say.",
+  "physics": "Two signs that seem to have nothing in common, a falling gauge and a missing beat, had one cause. Air that leaks into a cylinder through its fuel valve is lost from the bottle, and the fuel does not arrive as it should. The second half is ours.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/frontier/oil_in_the_cylinder_1919.mjs",
+   "note": "We have no model of his engine or of fuel blown in by air. One thing fits our sum. When the valve was freed, the relief valve on that cylinder lifted. It was set at 43 bar. Oil left lying in such a cylinder could push the pressure far above that, to 138 bar at the very most."
+  },
+  "source": {
+   "title": "The Engineer, vol. 114, The Motor Ship Eavestone",
+   "year": 1912,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+   "page": "437",
+   "words": "he felt sure that it had not fired when starting up"
+  },
+  "second_source": [],
+  "trail": "A two-stroke of four cylinders, 20 by 36 inches, 800 horse-power at 95 turns a minute, on a short run off Hartlepool. A friendly report written as a guest of the builders and the owners. This engine blows no fuel in with air, so it cannot lose air this way.",
+  "place": "injector",
+  "moment": "When the visitor starts the engine and one cylinder stays silent.",
+  "page_line": "1912, a run off Hartlepool. The air pressure kept sinking, and they found no leak. The engineer insisted on number one cylinder: he felt sure it had not fired at the start. He was right. Its fuel valve could not close."
+ },
+ {
+  "id": "wrong-oil-1912",
+  "kind": "craft",
+  "claim": "A piston ran hot on a new ship's trial trip. The engine stood open, so they saw at once which one. The engineer also saw at once why: a greaser had filled that cylinder's oil pump with the wrong oil.",
+  "who": "The engineer of the motor ship Rolandseck, watched by a writer of The Engineer of London",
+  "when": 1912,
+  "how": "He swabbed the piston, had the right oil put in, and all was well. The writer called it almost uncanny. He did not say how the man knew. In a closed engine, he wrote, smoke would have come out of the crankcase, and they would probably have had to stop to learn whether it was a piston, a slide or a pin.",
+  "physics": "Ours: the wall of a cylinder is much hotter than a bearing. Oil that is right for a bearing can be too thin there, or burn away, and the piston is left to rub on iron.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "We have not computed it. We do not know either oil."
+  },
+  "source": {
+   "title": "The Engineer, vol. 114, The Motor Ship Rolandseck",
+   "year": 1912,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+   "page": "551",
+   "words": "with almost uncanny perspicacity, immediately spotted the use of the wrong class of lubricant"
+  },
+  "second_source": [],
+  "trail": "A two-stroke of six cylinders with open columns. The writer liked open engines and used the story as evidence for them. This engine is closed.",
+  "place": "liner",
+  "moment": "When the visitor asks what goes into the cylinder oil tank, or why the engine has doors.",
+  "page_line": "1912, a trial trip. A piston ran hot. The engine was open, so they saw at once which one. The engineer saw at once why, too: somebody had put the wrong oil in its oil pump. The man from the newspaper called it almost uncanny."
+ },
+ {
+  "id": "finger-on-the-roller-1919",
+  "kind": "craft",
+  "claim": "Is a valve closing? In 1919 you could ask with a finger while the engine ran. Press it on the roller that rides on the cam. If the gap is right, you can hold the roller still until the cam comes round again.",
+  "who": "An engineer writing in Motorship for the men who ran such engines, and a writer of The Engineer",
+  "when": 1919,
+  "how": "Between two pushes of the cam a small gap should open between cam and roller, half a millimetre to two in the engines of 1912. Then nothing turns the roller but its own swing, and a finger stops it. On a ship in 1912 a journalist found a roller that touched its cam all the way round. He took it between finger and thumb, and it stopped. So the touch was too light to hold the valve open, he judged, but it was cutting things a bit fine.",
+  "physics": "A gap that has closed holds the valve off its seat. That same autumn it had happened on another ship, and there it cost a cylinder its fire (felt-sure-1912). In some engines the roller is meant to roll all the time, the editor added, and there the finger tells you nothing. That last half sentence is ours.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "Nothing to compute. The exhaust valves of our engine are pushed by oil, with no cam and no roller, so this question can no longer be asked with a finger."
+  },
+  "source": {
+   "title": "Motorship, vol. 4 no. 9",
+   "year": 1919,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1919-09",
+   "page": "41",
+   "words": "Press fingers on all valve rollers and if the clearances are correct, they can be prevented from revolving"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, vol. 114, The Motor Ship Juno",
+    "year": 1912,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+    "page": "516",
+    "words": "it was possible to stop the roller from revolving by holding it between the finger and thumb"
+   }
+  ],
+  "trail": "Both speak of four-stroke or two-stroke engines with open valve gear on top. We have not looked for the trick in a modern book. Not to be tried on a machine with guards.",
+  "place": "exhaust_valve",
+  "moment": "When the visitor asks how anyone can know that a valve is shut.",
+  "page_line": "1919. Press a finger on each valve roller of the running engine. If its gap is right, you can hold it still until the cam comes round again. A roller without a gap can keep its valve open. This engine's exhaust valves have no rollers."
+ },
+ {
+  "id": "glass-of-oil-1919",
+  "kind": "craft",
+  "claim": "Fuel may have dripped into a cylinder while the engine stood. On the first turn it burns all at once. But it cannot burn more than the air in the cylinder allows, so there is a limit to the bang. Take the oil out first all the same.",
+  "who": "An engineer writing in Motorship for the men who ran such engines",
+  "when": 1919,
+  "how": "He put the limit at 1,500 pounds per square inch, 103 bar, usually safe. Worse is oil that catches fire early, while the piston is still coming up, because the burnt gas is then squeezed further. That blows the joint of the cover, or goes down past the rings, and it is likely only at starting. In 1912 a guest on a motor ship had seen a small sign of it. Each time she reversed, the relief valves on top of the cylinders lifted for one turn.",
+  "physics": "An engine at full load gets its great pressure from air that a turbocharger has packed in. At the first turn there is no such air, only what a small blower gives. So however much oil lies there, little of it can burn.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/oil_in_the_cylinder_1919.mjs",
+   "note": "In our cylinder, almost a metre wide, 0.13 litres of oil use up all the air of the first turn. That is half a cupful, and less than one shot at full load. If it all burns at once with no heat lost, the pressure reaches 138 bar, and 148 if it catches early. Full load makes 145 every turn. His 103 bar is lower than our limit, as a real, slower fire would be. Water is another matter: 110 litres would stop our piston dead."
+  },
+  "source": {
+   "title": "Motorship, vol. 4 no. 9",
+   "year": 1919,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1919-09",
+   "page": "41",
+   "words": "There can of course be no more oil burned than that which will use up the air in the cylinder"
+  },
+  "second_source": [
+   {
+    "title": "The Engineer, vol. 114, The Motor Ship Eavestone",
+    "year": 1912,
+    "publisher": "The Engineer, London",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement",
+    "page": "437",
+    "words": "whenever the engine took up the running after a reverse the relief valves on the top of the cylinders lifted for a revolution"
+   },
+   {
+    "title": "RT-flex50-D Operation Manual",
+    "year": 2021,
+    "publisher": "Winterthur Gas & Diesel",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "page": "PDF p. 70",
+    "words": "Neither water, oil nor fuel may spray out of the indicator valves."
+   }
+  ],
+  "trail": "Our sum takes the air of the auxiliary blowers at 310 K, squeezed without loss, and burning early at 700 K, all assumed. It does not cover an engine that is already turning with its turbochargers up, where there is more air. The manual of a smaller sister engine still has the crew turn her once by motor with a small valve open on each cylinder, to see that nothing sprays out.",
+  "place": "cover",
+  "moment": "When the visitor is about to turn the engine for the first time after it has stood.",
+  "page_line": "1919. Fuel may drip into a cylinder while she stands. No more can burn than the air allows, an engineer wrote. On this engine's first turn, by our sum, that is half a cupful. The bang could be as hard as at full load."
+ },
+ {
+  "id": "same-every-watch-1926",
+  "kind": "craft",
+  "claim": "A log book that shows exactly the same fuel, watch after watch, is not a sign of a good engine. It is a sign that nobody measured. In the 1920s an engineer said so on a motor ship, and set a trap to prove it.",
+  "who": "The builder's guarantee engineer on a ship of the Australian Commonwealth Government Line",
+  "when": 1926,
+  "how": "The chief engineer would not believe him. So he went into the engine room, switched the engines from the daily tank to another one, and after an hour switched back. The report for that watch showed no change. Asked whether any other fuel had been used, the engineer of the watch declared most emphatically that none had. The journal does not blame the men. The level in a tank cannot be read well while a ship rolls, the bridge wanted a figure every day, and it had to be in ink. Their best guide, it says, was a sixth sense, a feel of the job.",
+  "physics": "Ours: the power a propeller takes goes with about the cube of its speed. Small changes of speed that no one would remark on move the fuel by several times as much, so it cannot stand still for days.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/smooth_log_1926.mjs",
+   "note": "On our engine at 75 per cent load, half a turn a minute more, 93.2 instead of 92.7, burns 1.6 per cent more fuel. That is 0.6 tonnes in a watch of four hours, for the same propeller in the same sea. The sea changes it further. And the hour he took away would be 9.2 tonnes on our engine, a quarter of the watch."
+  },
+  "source": {
+   "title": "Motorship, Metering Fuel Oil Aboard Motorships",
+   "year": 1926,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1926-04",
+   "page": "284",
+   "words": "The report coming from the engine room for that watch showed no change in the rate of fuel consumption"
+  },
+  "second_source": [],
+  "trail": "The article wants to sell its readers on fuel meters, and it names neither the ship nor the year. We know the story only from there. That a figure which never moves was never measured is our way of putting it.",
+  "place": "common_rail",
+  "moment": "When the visitor reads the fuel the engine burns, or trusts a number because it is steady.",
+  "page_line": "1926. A ship's log showed exactly the same fuel, watch after watch. Faked, one engineer said. For an hour he ran the engines from another tank. That watch's report showed no change. On this engine half a turn a minute moves it 1.6 per cent."
+ },
+ {
+  "id": "emery-cloth-1950",
+  "kind": "craft",
+  "claim": "The pin of the crosshead carries the whole push of the piston on a film of oil. How do you give it the finest skin? A builder tried several ways, it was told in 1950, and the best was a strip of emery cloth.",
+  "who": "A speaker for the British research association that had paid for the work, at a meeting of ship designers in Newcastle",
+  "when": 1950,
+  "how": "Engine shops had sent in samples of their surfaces, and the instruments showed how much they varied. Either money was being wasted on too fine a finish, he said, or the best one was not being reached. The builder with the emery cloth dropped lapping, a slower way of polishing, and saved time and money.",
+  "physics": "An engineer in the hall asked whether they were measuring the right thing. In a bearing that only swings, he said, the soft white metal gets used to unevenness you meet when you go along the pin. It does not get used to unevenness you meet when you go round it. Ours: grooves that run round the pin slide along their own tracks. A ridge that runs lengthwise is scraped over the metal at every swing.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/bearings/film.py",
+   "note": "By our sum the film under this engine's crosshead pin is between 0.005 and 0.009 mm thick at full speed, much thinner than a hair, and the pin slides 0.4 metres to and fro on it. So the skin of the pin matters. The sum takes the parts as stiff and the oil as equally thick everywhere, and it cannot say which way of polishing is best."
+  },
+  "source": {
+   "title": "The Engineer, vol. 190, Institution of Naval Architects, Joint Summer Meeting in Newcastle",
+   "year": 1950,
+   "publisher": "The Engineer, London",
+   "url": "https://archive.org/details/sim_engineer_1950-07-14_190_4929",
+   "page": "31",
+   "words": "best results were obtained by using emery cloth"
+  },
+  "second_source": [
+   {
+    "title": "RT-flex96C-B Marine Installation Manual, version a2, part 2",
+    "year": 2012,
+    "publisher": "Wartsila",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf",
+    "page": "PDF p. 216",
+    "words": "they can be removed with emery cloth No. 220 (or finer) and petroleum"
+   }
+  ],
+  "trail": "A short report of a discussion. The builder is not named, and how the best result was judged is not told. The maker's page is about the crankshaft of this very engine type, not about the crosshead pin.",
+  "place": "crosshead",
+  "moment": "When the visitor comes close enough to the crosshead pin to see its shine.",
+  "page_line": "1950. A builder tried several ways to polish crosshead pins. Emery cloth was best. This engine's maker still allows it for slight rust on the crankshaft, which bare hands may not touch once washed. The pin's oil film is 0.005 mm, by our sum."
+ },
+ {
+  "id": "wind-in-the-oil-1918",
+  "kind": "craft",
+  "claim": "On an early motor ship the wind could stop the oil. The engineer had set the drip to the bearings two hours before, and it was right. Then the wind changed, and the oil no longer ran.",
+  "who": "A writer in Motorship",
+  "when": 1918,
+  "how": "Steam men did not expect it. A steamship's engine room is always hot from her boilers. A motor ship has no such fire, so her engine room is as cold or as warm as the weather outside. The oil ran down to the bearings by its own weight, through small valves set by hand. It could also go the other way, and good oil ran out over the floor. So they had to watch it and set it again and again, and did not bless the man who designed it.",
+  "physics": "Oil grows much thicker as it cools, far more than water does, and thick oil hardly runs through a small opening when only its own weight pushes it. The journal gives the cold room; the thickness is ours.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/wind_in_the_oil_1918.mjs",
+   "note": "With a common engine oil of today, a room that cools from 25 to 15 degrees C halves the flow through a small opening. From 25 to 5 degrees leaves a fifth. That is not a full stop, but a bearing on half its oil is in trouble. Their oil was another, and we do not know it."
+  },
+  "source": {
+   "title": "Motorship, Lubrication of Marine Heavy-Oil Engines",
+   "year": 1918,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1918-08",
+   "page": "9",
+   "words": "a change in wind often will stop the flow of oil that only a couple of hours before was set to run at the desired amount"
+  },
+  "second_source": [],
+  "trail": "The writer argued for pumps instead of gravity. On oil pumped into bearings see oil-on-a-knock-1878. In this engine pumps press the oil in, and it passes a cooler, so the wind has no say.",
+  "place": "main_bearing",
+  "moment": "When the visitor finds the oil cooler, or asks why the oil has to be kept at one temperature.",
+  "page_line": "1918. On a motor ship a change of wind could stop the oil. No boiler warmed her engine room, and cold oil hardly ran down to the bearings. By our sum ten degrees less halve the flow. In this engine pumps press the oil in."
+ },
+ {
+  "id": "rotten-food-1918",
+  "kind": "craft",
+  "claim": "When an engine gives a lot of trouble, look at the men's dinner too. On one ship some of the engineers had left after a single voyage. A man who stayed said why: the food was rotten. And while they were on board, they took no interest in the engine.",
+  "who": "An engineer who had stayed on the ship, to a journalist of Motorship",
+  "when": 1918,
+  "how": "The owners blamed the men, and thought that the men were running away from the motor. The captain was taking money that should have fed them, the engineer said, and the owners knew nothing of it. Why had no one told them? Because other captains would hear of it. So they kept quiet, and left as soon as they found something better.",
+  "physics": "None. The journal's own advice: good food, comfortable quarters and fair wages, and the men will see to it that the oil is looked after.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "Our machine has no crew. We put in clean oil, tight bolts and valves that shut, and never ask who did it."
+  },
+  "source": {
+   "title": "Motorship, Lubrication of Marine Heavy-Oil Engines",
+   "year": 1918,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1918-08",
+   "page": "9",
+   "words": "its the rotten food we are getting"
+  },
+  "second_source": [],
+  "trail": "One man's word, passed on by a journal, about a captain who was not asked. Ship and owners are not named. The scan reads 'cause we engineers'. We let it stand.",
+  "place": "whole",
+  "moment": "When the visitor has broken everything that can be broken and asks what else goes wrong.",
+  "page_line": "1918. A ship's engine gave a lot of trouble, and engineers left after one voyage. The owners blamed them. One who had stayed blamed the captain: 'its the rotten food we are getting.' While they were on board, they took no interest in the engine."
+ },
+ {
+  "id": "eighteen-gallons-1926",
+  "kind": "craft",
+  "claim": "How much oil does a cylinder wall want? In 1925 the engineers of a ship with two-stroke Sulzer engines began with 12 gallons a day and went up to 18. For the same work, that is what this engine's maker asks for eighty years later.",
+  "who": "The chief engineers of two Japanese sister ships, to a journalist of Motorship",
+  "when": 1926,
+  "how": "A shipping company wanted to know which was better, two strokes or four, and put both to sea in ships that were otherwise alike. For a year they ran between Japan and the west coast of North America. In speed and fuel there was little to choose. In cylinder oil there was. The ship with the two-strokes had found it an advantage to use more, her chief engineer said. The other used 3 gallons a day.",
+  "physics": "The journal gives no reason. Ours: in a two-stroke the rings run over open ports, and every stroke down is a stroke of fire. Oil is carried off, and the wall has no idle turn in which to be wetted.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/cylinder_oil_1926.mjs",
+   "note": "No engine model, only sums. From the speed of her propeller she gave about 2,150 kW. Then 12 gallons a day are 0.8 grams for each kilowatt-hour, 18 are 1.2, or 1.4 if they were British gallons. The other ship's 3 gallons are 0.16. The maker of this engine gives 0.9 to 1.3 as guidance. Meanwhile one cylinder has grown from 500 horse-power to almost 7,000."
+  },
+  "source": {
+   "title": "Motorship, Two- and Four-Cycle Engines Compared",
+   "year": 1926,
+   "publisher": "Motorship, New York",
+   "url": "https://archive.org/details/motorship_1926-08",
+   "page": "592",
+   "words": "It had been found advantageous to increase the amount of cylinder oil used on the first trips"
+  },
+  "second_source": [
+   {
+    "title": "Sulzer RTA96C Marine Installation Manual, issue V.04",
+    "year": 2004,
+    "publisher": "Wartsila Switzerland",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+    "page": "PDF p. 25",
+    "words": "0.9 - 1.3 g/kWh"
+   }
+  ],
+  "trail": "The journal took the figures from the ships' engineers. Both oils and both fuels have changed since: her oil had no alkali against acid. Two pistons of the four-stroke ship cracked, at different times, when she was started from cold (p.593).",
+  "place": "liner",
+  "moment": "When the visitor turns the cylinder oil up or down.",
+  "page_line": "1926. A ship with Sulzer two-strokes began with 12 gallons of cylinder oil a day and found 18 better. By our sum that is 1.2 grams per kilowatt-hour. For this engine the maker says 0.9 to 1.3. A cylinder now gives fourteen times the power."
+ },
+ {
+  "id": "iron-on-iron-1915",
+  "kind": "craft",
+  "claim": "An old engineer taught the young ones a rhyme he had from a shipmate: iron on iron works very fine, but steel on steel works not so well. He had just seen what it costs to forget it.",
+  "who": "An engineer who signed himself Old Scotch, in the monthly talks he wrote for marine engineers",
+  "when": 1915,
+  "how": "On the trial trip of a new ship they wanted to slow down, and could not turn the wheel of the main steam valve, not with two strong men and a big wrench. They came into the dock with a man working another valve by hand. In the shop the stem would still not move, and had to be cut off and drilled out. It was steel, in a steel guide, with a few hard chips between them. A small ring of brass cured it, and then a child could turn the wheel. The man who designed it knew the rule, he said, and had overlooked it.",
+  "physics": "He gives none, only the rhyme. Ours: two pieces of the same clean steel, pressed together and rubbed, can weld at small spots and tear. Cast iron carries flakes of graphite inside, which smear and keep the surfaces apart. Brass and bronze do not weld to steel so easily.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "",
+   "note": "Our model has no metals that weld. But this engine is built by the rhyme. The head of its piston is steel and must not touch the wall. Below it the piston rides on two bands of bronze."
+  },
+  "source": {
+   "title": "International Marine Engineering, Economy Talks by Old Scotch, Watch Your Pistons!",
+   "year": 1915,
+   "publisher": "New York",
+   "url": "https://archive.org/details/marine-engineering_1915-09",
+   "page": "407 (no number printed)",
+   "words": "Iron on iron works vera fine, But steel on steel works nae so weel"
+  },
+  "second_source": [
+   {
+    "title": "Sulzer RT-flex96C and RTA96C Technology Review",
+    "year": 2007,
+    "publisher": "Wartsila",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf",
+    "page": "PDF p. 18",
+    "words": "two bronze rubbing bands in the short skirt"
+   }
+  ],
+  "trail": "A steam ship and a steam valve. Old Scotch was a pen name, so we do not know who had the rhyme from whom. He used it to come to pistons: steel does not work very well on cast iron, he said, and so cast iron rings are needed.",
+  "place": "rings",
+  "moment": "When the visitor pulls a piston and sees two bands of another colour below the rings.",
+  "page_line": "1915. Steel had seized on steel in a ship's valve, and a ring of brass cured it. An old engineer passed on a shipmate's rhyme: 'Iron on iron works vera fine, But steel on steel works nae so weel.' This engine's pistons ride on bronze."
+ },
+ {
+  "id": "all-but-the-crosshead-1915",
+  "kind": "craft",
+  "claim": "An old steam engineer told the young ones which oil drips he left running. He usually shut off all the automatic ones but the two to the crosshead pins, and had the rest of the bearings oiled by hand.",
+  "who": "An engineer who signed himself Old Scotch, in the monthly talks he wrote for marine engineers",
+  "when": 1915,
+  "how": "He had learnt it by a fright. A thousand miles out he found oil for two days where he had thought he had a week's. The glass on the tank had been showing full because the cocks above and below it were shut. They oiled everything by hand after that, aimed well, and strained the old oil through a woollen undershirt. They came in with ten gallons to spare. Later he went back to letting the crosshead pins have their steady drip. Why those, he does not say.",
+  "physics": "Ours: a crank pin turns all the way round and drags oil in with it. A crosshead pin only swings a little way and back, and stops at each end. It lives on oil that must be there all the time.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/bearings/film.py",
+   "note": "Of our three big bearings the crosshead has the thinnest oil at full speed: 0.005 mm at its least, against 0.007 in the main bearing and 0.014 in the crank pin. The sum takes the parts as stiff, so read it as a comparison. His engine ran on steam, with other loads."
+  },
+  "source": {
+   "title": "International Marine Engineering, Economy Talks by Old Scotch, Lubrication",
+   "year": 1915,
+   "publisher": "New York",
+   "url": "https://archive.org/details/marine-engineering_1915-03",
+   "page": "129 (no number printed)",
+   "words": "I usually cut out all the oil drips except the two to the crosshead pins on each cylinder"
+  },
+  "second_source": [],
+  "trail": "A steam engine with open bearings. He wrote it to save oil, not to explain bearings. A gauge glass with both cocks shut shows what was in the tank on the day they were closed. On some engines, he adds, the crank pins too should have a steady flow.",
+  "place": "crosshead",
+  "moment": "When the visitor asks which bearing worries an engineer most.",
+  "page_line": "1915, an old steam engineer to young ones. He usually shut off the automatic oil drips, except those to the crosshead pins, and had the rest oiled by hand. In our sums this engine's crosshead pin has the thinnest film of its three big bearings."
+ },
+ {
+  "id": "before-she-moves-1924",
+  "kind": "craft",
+  "claim": "A big engine has to be tried while the ship is still tied to the quay. In 1924 a New York journal taught how: turn it fast on air so that the fuel catches, then throttle down at once, before the ship has begun to move.",
+  "who": "The writer of a course in Diesel engineering for marine engineers, in a New York shipping journal",
+  "when": 1924,
+  "how": "The two wishes pull against each other. The fuel catches best if the pistons are thrown up fast. But a propeller that turns fast can jerk the ship against her ropes, and he calls that dangerous. His answer was to use the weight of the ship. For the first moments the propeller only churns water. By the time it could move her, the engine is down to its slowest speed, and the ropes come tight gently. With two engines tried at once, one runs ahead and the other astern.",
+  "physics": "His own: the power of the quick start is lost in the slip of the propeller, and the ship's inertia gives the time. Ours: the push goes with the square of the speed, and a ship at rest gains speed very slowly under it.",
+  "model": {
+   "verdict": "agrees",
+   "file": "analysis/frontier/before_she_moves_1924.mjs",
+   "note": "By our sum, 41 turns a minute held for ten seconds, some seven turns, moves a ship of 200 000 tonnes about 30 centimetres. Held for a minute it is ten metres, and she is moving at a third of a metre a second. The ship, the propeller's push and its doubling at rest are our assumptions, and no rope pulls in the sum."
+  },
+  "source": {
+   "title": "Marine Engineering and Shipping Age, Practical Diesel Engineering IV",
+   "year": 1924,
+   "publisher": "New York",
+   "url": "https://archive.org/details/marine-engineering_1924-10",
+   "page": "610",
+   "words": "the engine can be throttled down before the propeller has overcome the inertia of the ship and the slack in the mooring lines can be taken up very gently"
+  },
+  "second_source": [],
+  "trail": "The advice is for marine Diesels in general; on this page he does not say two-stroke or four-stroke. On the same page he leaves the cooling water pump off until the engine runs, because cold water may chill the cylinders and spoil the first firing.",
+  "place": "shaft",
+  "moment": "When the visitor starts the engine and the ship is still at the quay.",
+  "page_line": "1924, how to try an engine with the ship tied up. Turn it fast on air so the fuel catches, then throttle down before she begins to move. By our sum, ten seconds at 41 turns a minute move a big ship some 30 centimetres."
+ },
+ {
+  "id": "uneven-fuel-for-a-gap",
+  "kind": "open",
+  "claim": "Our own calculation, tested on no engine: with one cylinder's moving gear out, the other thirteen can share the same power unevenly so that the shaft twists about a quarter less. Six get 10 % more fuel and six get 10 % less. It does not bring the shaft back to what it was with fourteen.",
+  "who": "This project, December 2026. Trimming the fuel of single cylinders to calm a shaft is older: a Mitsubishi patent of 1990 and a paper of 2008 describe it, in search excerpts we could not open. We did not find it used for a cylinder whose gear is out.",
+  "when": 2026,
+  "how": "Computed after a committed prediction. Nine of fifteen guesses held. The main one did not: we expected the shaft at 0.54 of its limit and got 0.67, because extra fuel burns late and pushes less than we had assumed. The other surprise went the right way: we expected it to harm on a few of 40 shafts, and with the gear out it harmed on none.",
+  "physics": "Our sum: the missing cylinder leaves a hole in the pushes that go round once a turn. More fuel to the cylinders that fire near the missing one, and less to those that fire opposite, fills part of the hole. The gap and the fuel act on the same shaft at the same places, so the trim need not know the shaft.",
+  "model": {
+   "verdict": "cannot say",
+   "file": "analysis/edge3/result.json",
+   "note": "Computed, with no engine test to compare. Cylinder 1 out, 98.3 rpm: shaft 0.93 of an assumed limit with even fuel, 0.67 with 10 % up and down, 0.19 with fourteen cylinders. Extra fuel 0.3 %, peak pressure unchanged, hottest and coldest exhaust 41 K either side of the mean. On 40 assumed shaft lines, three gaps and three speeds the twist fell in all 360 cases, to between 0.68 and 0.88 of what it was. At 98 rpm 20 of 40 shafts were over their limit before, 9 after. With only the fuel off and the piston still moving it fell in 238 of 240, and rose by about 1 % in two. A trim meant for another cylinder makes it worse in 112 of 182 combinations. The bridge does not feel it."
+  },
+  "source": {
+   "title": "RT-flex50-D Operation Manual, chapter 0580-1 Defective Cylinder (what the maker says gets worse with a cylinder out; not the claim)",
+   "year": 2022,
+   "publisher": "Winterthur Gas & Diesel",
+   "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+   "page": "0580-1 p. 1/7, PDF p. 179, read on the page image",
+   "words": "Increase of torsional vibrations"
+  },
+  "second_source": [],
+  "sides": [
+   {
+    "side": "For",
+    "case": "It costs about 0.3 % more fuel and no peak pressure, and with the gear out it lowered the twist on every shaft we tried, by 12 % at least."
+   },
+   {
+    "side": "Against",
+    "case": "Six cylinders run above their rating at 98 rpm and the exhaust comes close to the alarm. Put on the wrong cylinders it does harm. And a shaft that is far over its limit stays over it."
+   }
+  ],
+  "separates": "One ship with a strain gauge on her shaft shuts off the fuel of one cylinder near full speed. Then six cylinders get 5 % more and six 5 % less, by the rule. We predict that the twist falls by 6 to 24 %. If it rises, either the firing order was read wrongly or we are wrong.",
+  "trail": "Working: analysis/edge3/prior.md, prediction.md, result.md; the function is model/trim.js. Searched: thirteen web searches in English, OSTI, the Internet Archive's full text, and thirteen questions to the journals of 1902 to 1989 that we hold as text. The patents and papers named were on hosts closed to us and are known from search excerpts only. No maker's rule found for how far one cylinder's fuel may be moved; 10 % is our assumption.",
+  "place": "crankshaft",
+  "moment": "When the visitor has lifted out one cylinder, sees the shaft near its limit, and looks for something to do about it without stopping.",
+  "page_line": "One cylinder is gone. Give the six that fire nearest to it a tenth more fuel, and the six farthest a tenth less. By our sums the shaft twists about a quarter less. The ship shakes as before.",
+  "settles_it": "One ship with a strain gauge on her shaft shuts off the fuel of one cylinder near full speed. Then six cylinders get 5 % more and six 5 % less, by the rule. We predict that the twist falls by 6 to 24 %. If it rises, either the firing order was read wrongly or we are wrong."
+ }
+]

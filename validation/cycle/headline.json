@@ -1,0 +1,110 @@
+{
+ "100% bsfc": {
+  "value": 171.792,
+  "tol": 0.5
+ },
+ "100% pmax_bar": {
+  "value": 146.154,
+  "tol": 1
+ },
+ "100% pcomp_bar": {
+  "value": 122.112,
+  "tol": 1
+ },
+ "100% pscav_bar": {
+  "value": 3.64966,
+  "tol": 0.03
+ },
+ "100% texh_K": {
+  "value": 699.207,
+  "tol": 4
+ },
+ "100% energy_error": {
+  "value": 0.0000442984,
+  "tol": 0.0003
+ },
+ "75% bsfc": {
+  "value": 167.464,
+  "tol": 0.5
+ },
+ "75% pmax_bar": {
+  "value": 145.019,
+  "tol": 1
+ },
+ "75% pcomp_bar": {
+  "value": 94.9047,
+  "tol": 1
+ },
+ "75% pscav_bar": {
+  "value": 2.73114,
+  "tol": 0.03
+ },
+ "75% texh_K": {
+  "value": 651.503,
+  "tol": 4
+ },
+ "75% energy_error": {
+  "value": 0.0000408676,
+  "tol": 0.0003
+ },
+ "50% bsfc": {
+  "value": 169.992,
+  "tol": 0.5
+ },
+ "50% pmax_bar": {
+  "value": 123.682,
+  "tol": 1
+ },
+ "50% pcomp_bar": {
+  "value": 66.9754,
+  "tol": 1
+ },
+ "50% pscav_bar": {
+  "value": 1.80224,
+  "tol": 0.03
+ },
+ "50% texh_K": {
+  "value": 665.002,
+  "tol": 4
+ },
+ "50% energy_error": {
+  "value": 0.0000442116,
+  "tol": 0.0003
+ },
+ "25% bsfc": {
+  "value": 174.085,
+  "tol": 0.5
+ },
+ "25% pmax_bar": {
+  "value": 101.513,
+  "tol": 1
+ },
+ "25% pcomp_bar": {
+  "value": 48.1317,
+  "tol": 1
+ },
+ "25% pscav_bar": {
+  "value": 1.22839,
+  "tol": 0.03
+ },
+ "25% texh_K": {
+  "value": 643.807,
+  "tol": 4
+ },
+ "25% energy_error": {
+  "value": 0.0000425126,
+  "tol": 0.0003
+ },
+ "burnt valve pcomp_bar": {
+  "value": 101.72,
+  "tol": 1
+ },
+ "half cut lambda": {
+  "value": 0.934066,
+  "tol": 0.05
+ },
+ "50-bore bsfc": {
+  "value": 173.987,
+  "tol": 0.5
+ }
+}

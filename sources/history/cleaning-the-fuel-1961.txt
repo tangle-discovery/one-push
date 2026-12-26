@@ -1,0 +1,17 @@
+Shipping World and Shipbuilder, 11 October 1961, annual report of the British shipbuilding research association p.294. https://archive.org/details/sim_shipping-world-and-shipbuilder_1961-10-11_145_3557
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Careful tests with heavy fuels from three different sources have shown that the conventional fuel-cleaning treatment involving a purifier and a clarifier in series does not give a reduction in cylinder wear in comparison with untreated fuel. Further tests with fuels from other sources are now in progress
+
+---
+
+Journal of the American Society of Naval Engineers, August 1956, p.451. https://archive.org/details/sim_naval-engineers-journal_1956-08_68_3
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The attack on the problem of reducing cylinder wear when using heavy fuel is twofold, one by development of special wear-resisting lubricating oils and the second by careful use of centrifugal cleaning plant
+
+---
+
+Service Letter SL2017-638, February 2017, p.1. https://www.man-es.com/docs/default-source/service-letters/sl2017-638.pdf
+
+Cat fines are small, very hard particles found in marine fuel. Cat fines can wear the engine down very fast, and they must be removed from the fuel by the fuel cleaning system on board the ship.

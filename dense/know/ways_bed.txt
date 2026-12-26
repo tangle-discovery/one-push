@@ -1,0 +1,304 @@
+READ THIS FIRST. Two runs stand here.
+1. The run of 25 December, 00:01, on the solids named in it: only bearing 12. All running gear in place, straight legs, the cap never turned: no way out found for the cap past the connecting rod. That is not a proof that there is none. With the rod out: not tried. The other 16 caps: not tried this way.
+2. Below it the run of 24 December, 21:05, on older solids. It took the webs and rods away and allowed 10 mm of bite, so its FREE for caps and upper shells proves nothing: those lines are marked WITHDRAWN. The rest of it has not been run again on the final solids.
+
+RUN 1
+bearing 12, crank of cylinder 6 at 90, all gear in place: cap up, +840 along, out to the fuel side: NOT FREE
+      running.connecting_rod 284.5 leg 4 [-562, 8399, 1755]
+      running.wear_sensor 0.8 leg 2 [691, 7761, 1015]
+bearing 12, crank of cylinder 5 at 90, all gear in place: cap up, -840 along, out to the fuel side: NOT FREE
+      running.connecting_rod 284.5 leg 4 [-562, 6719, 1755]
+      running.guide_shoe 62.9 leg 1 [-412, 7731, 2275]
+      running.crosshead_pin 62.3 leg 2 [-228, 7681, 1500]
+      running.guide_shoe_bush 41.7 leg 1 [-377, 7741, 2130]
+      running.pin_bore_plug 28.8 leg 1 [-11, 7745, 1422]
+      running.wear_sensor 0.6 leg 2 [-691, 7358, 988]
+bearing 12, crank of cylinder 6 at 270, all gear in place: cap up, +840 along, out to the exhaust side: NOT FREE
+      running.connecting_rod 284.5 leg 4 [562, 8399, 1235]
+      running.guide_shoe 62.9 leg 1 [-412, 7390, 2275]
+      running.crosshead_pin 62.3 leg 2 [-209, 7438, 1512]
+      running.guide_shoe_bush 41.7 leg 1 [-378, 7378, 2130]
+      running.pin_bore_plug 28.8 leg 1 [-11, 7375, 1422]
+      running.wear_sensor 0.8 leg 2 [691, 7761, 1015]
+bearing 12, crank of cylinder 5 at 270, all gear in place: cap up, -840 along, out to the exhaust side: NOT FREE
+      running.connecting_rod 284.5 leg 4 [562, 6719, 1235]
+      running.wear_sensor 0.6 leg 2 [-691, 7358, 988]
+bearing 12, crank of cylinder 6 at 90, beside the rod to the fuel side: no way; stopped by running.connecting_rod (13.6, [-155, 8840, 1892]) running.wear_sensor (0.8, [691, 7760, 1032]) running.wear_sensor_bracket (12.0, [683, 7769, 966]) running.wear_sensor_bracket (12.0, [683, 7769, 966])
+bearing 12, crank of cylinder 6 at 75, beside the rod to the fuel side: no way; stopped by running.wear_sensor (0.8, [691, 7760, 1032]) running.wear_sensor (0.8, [691, 7760, 1032]) shaft.crank_web_6 (32.2, [556, 8210, 956]) shaft.crank_web_6 (32.2, [556, 8210, 956])
+bearing 12, crank of cylinder 6 at 60, beside the rod to the fuel side: no way; stopped by shaft.crank_web_6 (134.5, [606, 8210, 1070]) shaft.crank_web_6 (134.5, [606, 8210, 1070])
+bearing 12, crank of cylinder 6 at 105, beside the rod to the fuel side: no way; stopped by running.guide_shoe (3.0, [-226, 7701, 2921])
+bearing 12, crank of cylinder 5 at 90, beside the rod to the fuel side: no way; stopped by running.guide_shoe (62.9, [-414, 7731, 2275])
+bearing 12, crank of cylinder 5 at 75, beside the rod to the fuel side: no way; stopped by running.guide_shoe (62.9, [-387, 7731, 2342])
+bearing 12, crank of cylinder 5 at 60, beside the rod to the fuel side: no way; stopped by running.guide_shoe (62.9, [-325, 7731, 2462])
+bearing 12, crank of cylinder 5 at 105, beside the rod to the fuel side: no way; stopped by running.guide_shoe (62.9, [-420, 7731, 2259])
+bearing 12, crank of cylinder 6 at 270, beside the rod to the exhaust side: no way; stopped by running.guide_shoe (62.9, [-413, 7390, 2275])
+bearing 12, crank of cylinder 6 at 285, beside the rod to the exhaust side: no way; stopped by running.guide_shoe (62.9, [-387, 7390, 2342])
+bearing 12, crank of cylinder 6 at 300, beside the rod to the exhaust side: no way; stopped by running.guide_shoe (62.9, [-325, 7390, 2462])
+bearing 12, crank of cylinder 6 at 255, beside the rod to the exhaust side: no way; stopped by running.guide_shoe (62.9, [-420, 7390, 2259])
+bearing 12, crank of cylinder 5 at 270, beside the rod to the exhaust side: no way; stopped by running.connecting_rod (13.6, [154, 6280, 1892]) running.wear_sensor (0.6, [-691, 7360, 992]) running.wear_sensor_bracket (12.0, [-685, 7351, 966]) running.wear_sensor_bracket (12.0, [-685, 7351, 966])
+bearing 12, crank of cylinder 5 at 285, beside the rod to the exhaust side: no way; stopped by running.wear_sensor (0.6, [-691, 7360, 992]) running.wear_sensor (0.6, [-691, 7360, 992]) shaft.crank_web_5 (30.5, [-592, 6910, 956]) shaft.crank_web_5 (30.5, [-592, 6910, 956])
+bearing 12, crank of cylinder 5 at 300, beside the rod to the exhaust side: no way; stopped by shaft.crank_web_5 (134.5, [-608, 6910, 1042]) shaft.crank_web_5 (134.5, [-608, 6910, 1042])
+bearing 12, crank of cylinder 5 at 255, beside the rod to the exhaust side: no way; stopped by running.guide_shoe (3.0, [-226, 7419, 2921])
+bearing 12: THE CAP DOES NOT COME OUT by any of the ways tried
+bearing 12, same angle, nuts up: FREE, 1 leg swept
+bearing 12, same angle, upper shell up after the cap: FREE, 1 leg swept
+solid bedplate 60fc742486ae98a2162a75decc81902e
+solid frame 16425fc3579327e53c9f3826db5cf2d8
+solid shaft 12b81ef634980992afc1abe57246be70
+solid running 1e121226f57185e9c60d014ea515f582
+1 not free:
+      bearing 12, cap
+
+RUN 2
+tie rods: off first by the step tie_clear of the order: 3305 pieces
+tie rods, caps 299 up: 32 of 32 free
+tie rods, caps then 700 aside: 32 of 32 free; direction from the exhaust side round to the driving end, degrees: nuts {90: 14, 0: 16, 30: 2}
+tie rods, nuts up: 32 of 32 free
+tie rods, jack 94180 standing on its place: 32 of 32 free
+tie rods, jack 94180 and 470 up, over the end of the rod: 32 of 32 free
+tie rods, jack 94180 then 700 aside: 31 of 32 free; direction from the exhaust side round to the driving end, degrees: nuts {120: 14, 210: 2, 330: 12, 30: 2, 150: 1}
+      gallery.post_90_1397_beam 1 places: (-920, 23590)
+planted: lower shell turned with its keeper left in: NOT FREE
+      bedplate.shell_keeper 14.0 leg 1 [-525, 7710, -8]
+      bedplate.bearing_temp_probe 11.7 leg 1 [-153, 7560, -511]
+planted: cap up with the nuts left on: NOT FREE
+      bedplate.main_stud_nut 28.6 leg 1 [604, 7436, 589]
+planted: lowest aft pad turned 60 degrees with its neighbours left in: NOT FREE
+      bedplate.thrust_pad 114.9 leg 1 [-473, 24022, -665]
+      bedplate.thrust_pad_white_metal 3.2 leg 1 [-731, 23962, -336]
+planted faults: all three found
+bearing 17, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 17, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+bearing 17, cap up, -840 along, out to the fuel side: NOT FREE
+      shaft.free_end_casing_upper 403.8 leg 4 [-1950, -1681, 1385]
+      frame.free_end_wall_plate 53.3 leg 3 [0, -1030, 1886]
+      frame.free_end_opening_gasket 51.9 leg 3 [0, -1032, 1891]
+      shaft.casing_eye_bolt 31.6 leg 4 [-819, -1701, 1815]
+      shaft.hex_m12_32 9.4 leg 4 [199, -1888, 1059]
+WITHDRAWN bearing 17: the cap comes out by 1 of the two ways tried; one is enough
+WITHDRAWN bearing 17, upper shell after the cap: FREE, 1 leg swept
+bearing 16, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 16, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 16, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 16: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 16, upper shell after the cap: FREE, 1 leg swept
+bearing 15, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 15, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 15, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 15: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 15, upper shell after the cap: FREE, 1 leg swept
+bearing 14, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 14, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 14, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 14: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 14, upper shell after the cap: FREE, 1 leg swept
+bearing 13, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 13, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 13, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 13: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 13, upper shell after the cap: FREE, 1 leg swept
+bearing 12, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 12, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 12, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 12: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 12, upper shell after the cap: FREE, 1 leg swept
+bearing 11, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 11, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 11, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 11: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 11, upper shell after the cap: FREE, 1 leg swept
+bearing 10, nuts up: FREE, 1 leg swept
+bearing 10, cap up, +840 along, out to the fuel side: NOT FREE
+      frame.column_edge_flange_fuel_side_h5 306.6 leg 4 [-2032, 11810, 1430]
+      frame.column_manhole_collar_0 296.6 leg 4 [-1669, 11812, 1350]
+      shaft.crank_gear_wheel_half 285.5 leg 3 [-2, 11575, 1659]
+      frame.tie_rod_tube 199.9 leg 4 [-1020, 11831, 1488]
+      frame.column_bearing_arch 196.8 leg 4 [-820, 11829, 1493]
+      shaft.crank_gear_wheel_half_b 192.8 leg 3 [-521, 11575, 1408]
+WITHDRAWN bearing 10, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 10: the cap comes out by 1 of the two ways tried; one is enough
+WITHDRAWN bearing 10, upper shell after the cap: FREE, 1 leg swept
+bearing 9, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 9, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+bearing 9, cap up, -840 along, out to the fuel side: NOT FREE
+      frame.column_edge_flange_fuel_side 306.6 leg 4 [-2032, 10942, 1433]
+      frame.column_manhole_collar_0 296.6 leg 4 [-1669, 10936, 1350]
+      shaft.crank_gear_wheel_half 290.6 leg 3 [3, 11175, 1656]
+      frame.tie_rod_tube 199.9 leg 4 [-1020, 10921, 1488]
+      frame.column_bearing_arch 196.8 leg 4 [-820, 10919, 1493]
+      shaft.crank_gear_wheel_half_b 192.8 leg 3 [-521, 11175, 1404]
+WITHDRAWN bearing 9: the cap comes out by 1 of the two ways tried; one is enough
+WITHDRAWN bearing 9, upper shell after the cap: FREE, 1 leg swept
+bearing 8, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 8, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 8, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 8: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 8, upper shell after the cap: FREE, 1 leg swept
+bearing 7, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 7, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 7, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 7: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 7, upper shell after the cap: FREE, 1 leg swept
+bearing 6, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 6, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 6, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 6: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 6, upper shell after the cap: FREE, 1 leg swept
+bearing 5, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 5, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 5, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 5: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 5, upper shell after the cap: FREE, 1 leg swept
+bearing 4, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 4, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 4, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 4: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 4, upper shell after the cap: FREE, 1 leg swept
+bearing 3, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 3, cap up, +840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 3, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 3: the cap comes out by 2 of the two ways tried; one is enough
+WITHDRAWN bearing 3, upper shell after the cap: FREE, 1 leg swept
+bearing 2, nuts up: FREE, 1 leg swept
+bearing 2, cap up, +840 along, out to the fuel side: NOT FREE
+      frame.driving_end_wall_plate 318.4 leg 3 [-22, 23788, 1737]
+      frame.hex_m12_28 15.8 leg 4 [-1145, 24310, 1075]
+      frame.end_wall_rib_low 4.6 leg 2 [-673, 23817, 1495]
+WITHDRAWN bearing 2, cap up, -840 along, out to the fuel side: FREE, 4 legs swept
+WITHDRAWN bearing 2: the cap comes out by 1 of the two ways tried; one is enough
+WITHDRAWN bearing 2, upper shell after the cap: FREE, 1 leg swept
+bearing 1, nuts up: FREE, 1 leg swept
+WITHDRAWN bearing 1, cap up, out to the fuel side: FREE, 3 legs swept
+bearing 1, cap up, out to the exhaust side: NOT FREE
+      pipes.bearing_1_oil_pipe 113.8 leg 3 [2497, 24501, 1104]
+      pipes.weldneck_flange_114 44.5 leg 3 [2550, 24465, 1024]
+      pipes.nut_m16 16.0 leg 3 [2538, 24528, 1027]
+      pipes.bolt_m16x61 14.8 leg 3 [2538, 24534, 982]
+      pipes.flange_weld_114 9.6 leg 3 [2499, 24449, 1046]
+      pipes.flange_gasket_114 2.6 leg 3 [2514, 24427, 1000]
+WITHDRAWN bearing 1: the cap comes out by 1 of the two ways tried; one is enough
+WITHDRAWN bearing 1, upper shell after the cap: FREE, 1 leg swept
+WITHDRAWN bearing 17, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 17, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 17, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 16, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 16, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 16, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 15, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 15, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 15, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 14, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 14, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 14, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 13, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 13, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 13, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 12, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 12, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 12, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 11, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 11, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 11, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 10, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 10, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 10, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 9, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 9, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 9, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 8, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 8, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 8, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 7, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 7, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 7, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 6, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 6, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 6, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 5, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 5, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 5, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 4, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 4, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 4, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 3, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 3, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 3, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 2, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 2, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 2, lower shell then up: FREE, 1 leg swept
+WITHDRAWN bearing 1, lower shell round the journal, fuel edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 1, lower shell round the journal, exhaust edge down; probe, cable, keeper off: FREE, 1 leg swept
+WITHDRAWN bearing 1, lower shell then up: FREE, 1 leg swept
+thrust pads: off first, the probes in the two uppermost fore pads with their cables: 6 pieces
+aft thrust pad at 168 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at -158 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at -124 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at -90 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at -56 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at -22 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad at 12 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+aft thrust pad out from the top, both caps in place, hood off: FREE, 2 legs swept
+fore thrust pad at 168 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at -158 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at -124 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at -90 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at -56 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at -22 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad at 12 degrees round to the top, stoppers and the other pads of its side off: FREE, 1 leg swept
+fore thrust pad out from the top, both caps in place, hood off, cover over the bearing off: FREE, 3 legs swept
+hood of the thrust bearing, exhaust half up 500, out 980, up to 1100 (fuel 1300) and out; thrust doors and the two oil pipes outside them (upper lengths) off: FREE, 4 legs swept
+hood of the thrust bearing, fuel half up 500, out 980, up to 1100 (fuel 1300) and out; thrust doors and the two oil pipes outside them (upper lengths) off: FREE, 4 legs swept
+turning pinion into mesh with the flywheel, 250 forward: FREE, 1 leg swept
+upper casing at the free end forward, then up: NOT FREE
+      wiring.cable_PT2722A_to_crankcase_box_fuel_1 6.7 leg 1 [-1908, -1144, 484]
+cylinder 1, crank at -90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 1, crank at 90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 1: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1}
+cylinder 1: support in through the fuel side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 0.0 mm
+cylinder 1: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1}
+cylinder 1: support in through the exhaust side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 1.1 mm
+cylinder 7, crank at -90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 7, crank at 90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 7: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1, 'bedplate.bearing_girder_gear_bay_a': 0.1}
+cylinder 7: support in through the fuel side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 0.0 mm
+cylinder 7: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1, 'bedplate.bearing_girder_gear_bay_a': 0.1}
+cylinder 7: support in through the exhaust side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 1.1 mm
+cylinder 8, crank at -90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 8, crank at 90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 8: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder_gear_bay_b': 0.1, 'bedplate.bearing_girder': 0.1}
+cylinder 8: support in through the fuel side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 0.0 mm
+cylinder 8: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder_gear_bay_b': 0.1, 'bedplate.bearing_girder': 0.1}
+cylinder 8: support in through the exhaust side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 1.1 mm
+cylinder 14, crank at -90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 14, crank at 90, shaft up 0.3: support 94141 along the shaft on the feet of the two girders: FREE
+      height left between its pads and the webs for rams and packing: [477, 477]
+cylinder 14: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1, 'bedplate.bearing_girder_thrust': 0.1}
+cylinder 14: support in through the fuel side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 0.0 mm
+cylinder 14: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round: NOT FREE {'bedplate.bearing_girder': 0.1, 'bedplate.bearing_girder_thrust': 0.1}
+cylinder 14: support in through the exhaust side door and down under the shaft (rod and big end as simple shapes, a slab 298 wide looked at): NOT PROVED, 1.1 mm
+18 not free:
+      tie rods, jack 94180 then 700 aside: 1 not free
+      upper casing at the free end forward, then up
+      cylinder 1: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 1, support: way in not proved
+      cylinder 1: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 1, support: way in not proved
+      cylinder 7: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 7, support: way in not proved
+      cylinder 7: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 7, support: way in not proved
+      cylinder 8: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 8, support: way in not proved
+      cylinder 8: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 8, support: way in not proved
+      cylinder 14: support swung from across to along under the shaft, side -1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 14, support: way in not proved
+      cylinder 14: support swung from across to along under the shaft, side +1, 3 above the feet, steps of 0.25 degrees with 2 mm more all round
+      cylinder 14, support: way in not proved

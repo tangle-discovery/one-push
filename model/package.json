@@ -1,0 +1,9 @@
+{
+  "name": "two-stroke-models",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cycle, dynamics and wear models of a large two-stroke engine. No dependencies.",
+  "type": "module",
+  "main": "cycle.js",
+  "engines": { "node": ">=20" }
+}

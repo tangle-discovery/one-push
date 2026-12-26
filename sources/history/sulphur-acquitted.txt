@@ -1,0 +1,25 @@
+Motorship, April 1923, p.276, by a former chief engineer of a motor tanker. https://archive.org/details/motorship_1923-04
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Excessive sulphur does not damage an engine while it is running. It is only after the motor has been shut down and allowed to cool that damage is done. However, the air-compressor may be completely put out of commission, while in operation, as the result of the motor burning sulphurous fuel. The hydrogen in fuel-oil burns to H,O, which under normal running temperatures is expelled with the exhaust-gases in the form of superheated steam. The sulphur in the fuel burns to SO., which under normal running temperatures passes out of the motor in the form of an inert gas. This gas, even when condensed, is inactive as far as iron and steel is concerned, if anhydrous (i.e. destitute of water). Evidence of this is that anhydrous sulphurous acid is shipped in steel containers. When the engine is shut down and allowed to cool, the H,O present in the gases forms small drops of water on the cylinder walls and heads, exhaust valves and inside of the exhaust manifold. Commonly this is called sweating. These drops of water rapidly absorb the SO, gases present, and this forms a dilute sulphurous acid, which is very active on cast iron and steel and causes excessive pitting
+
+---
+
+Motorship, July 1924, p.507. https://archive.org/details/motorship_1924-07
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Water, of course, cannot exist as such in an oil-engine cylinder during normal operation and is present there only as a dry superheated gas, having no opportunity to form an acid with the sulphurous oxide. Striking proof of the non-corrosive properties of the sulphurous anhydride is furnished by its use in domestic refrigerating sets
+
+---
+
+Motorship, February 1924, p.119: the dissent, from the men who had opened the cylinder. https://archive.org/details/motorship_1924-02
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The sulphurous, and eventually sulphuric, acid which are formed during and after the combustion of this element condensed on the cold walls of cooling ring and cylinder either during the operation of the engine, or after stopping it, and corroded their faces. There is also a chance that galvanic actions may have taken place. These corrosions were easily overcome by spraying the walls with tin and lead with the well known Schoop Sprayer
+
+---
+
+The Engineer, 30 June 1933, p.661. https://archive.org/details/sim_engineer_1933-02-24_155_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In the present researches, tests carried out at a cylinder wall temperature of 50 deg. Cent., showed that by increasing the sulphur content of the fuel from 0-03 to 0-2 per cent. cylinder wear was increased from 0-00lin. to 0-0087in., and top ring wear from 0-005in. to 0-029in. per 1000 miles, and the appearance of the piston rings (see Fig. 19) indicated that corrosion was responsible

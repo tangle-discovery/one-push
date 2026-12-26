@@ -1,0 +1,13 @@
+RT-flex50-D Operation Manual, Winterthur Gas & Diesel, chapter 0580-1 Defective Cylinder, p. 1/7, dated 2022 (PDF p. 179). https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)
+Words checked against the page image; copied from it. This is the maker's warning about running with a cylinder cut out. It is not support for our claim, which is computed by us: analysis/edge3/result.md.
+
+Running the engine under a special running condition will impact the following parameters negatively:
+Increase of Thermal load
+Increase of exhaust temperature
+Increase of torsional vibrations
+Increase of stress on the Crankshaft
+Reduction of engine revolutions
+Reduction of load limit
+Occurrence of surging
+
+Running the engine under special running conditions for more than 2-5 days can damage the engine. If the engine is run under special running conditions for more than that, contact the engine builder to obtain advice.

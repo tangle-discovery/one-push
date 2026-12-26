@@ -1,0 +1,14 @@
+Motorship, New York, August 1926, p.592, Two- and Four-Cycle Engines Compared. https://archive.org/details/motorship_1926-08
+Page number and words checked against the page image; copied from it.
+
+Atago Maru was built by Lithgows, Ltd., Port Glasgow, Scotland, and equipped with 2 sets of 4-cylinder Sulzer engines delivering a total of 4000 s.hp. Asuka Maru was built by D. & W. Henderson and engined by Harland & Wolff, Glasgow, and equipped with 2 sets of 8-cylinder Burmeister & Wain engines, also rated to deliver a total of 4000 s.hp. [...]
+
+About 18 gals. a day is the consumption of cylinder oil of the main engines, Gargoyle 600 W. being used. It had been found advantageous to increase the amount of cylinder oil used on the first trips, which was about 12 gals. a day. [...]
+
+Her lubricating oil consumption is recorded as 3 gals. per day of Vacuum D.T.E. Extra Heavy for cylinder lubrication of the main engines
+
+---
+
+Sulzer RTA96C Marine Installation Manual, issue V.04, PDF page 25, Table B1. https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf
+
+Cylinder oil *1) 0.9 - 1.3 g/kWh. Remark: *1) This data is for guidance only, it may have to be increased as the actual cylinder lubricating oil consumption in service is dependent on operational factors.

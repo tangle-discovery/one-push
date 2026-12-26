@@ -1,0 +1,17 @@
+The Engineer, London, 15 March 1929, pp.298-299, an obituary. https://archive.org/details/sim_engineer_1929-03-15_147_3818
+Page numbers and words checked against the page images; copied from them. The name of the man is left out here.
+
+The vessel in which he was serving as third engineer was engaged in carrying coal to the British Fleet, then in the Eastern Mediterranean. She had been lying up for some time in home waters and was in anything but first-class condition. From the outset there was a very heavy knock on the bottom end bearing of the high-pressure connecting-rod. During the voyage the second engineer demonstrated to [...] how to stop, or at any rate to mitigate, that knock for the time being. What he did was simply to pour a liberal supply of oil down the lubricating pipe leading to the bearing, so that the latter was flooded. The noise lessened at once and then nearly disappeared. It was quite an ordinary thing to do, and it would probably have been done by nine hundred and ninety-nine engineers out of every thousand when they heard a noise and traced it to its source. It was not every engineer, however, who could evolve from that experience a system of keeping bearings plentifully supplied with oil under pressure so as to fill up the voids and take up the slack in them.
+
+[...] It was in 1878 that he had seen the "knocking" of a bearing reduced by flooding with oil. But it was not till twelve years later--in 1890--that he took out his famous patent for forced lubrication. The patent is numbered 7397 of that year.
+
+[...] "First, that the lubricant being introduced under pressure will immediately fill any spaces which may exist between the journals and their bearings, and thus conduce to the smooth working of the engine, and the said engine may be run at a higher speed than heretofore found practicable without knocking."
+
+[...] It was, as we have said, quite a simple invention, but it effected a revolution in high-speed steam engine construction, and it is now universally employed.
+
+---
+
+Motorship, New York, September 1919, p.41, an article for the engineers of motor ships. https://archive.org/details/motorship_1919-09
+Page number and words checked against the page image; copied from it.
+
+Motor knocks while running. a. A loose bearing. The knock may cease if the bearing is flooded with heavy oil.

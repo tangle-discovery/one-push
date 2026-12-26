@@ -1,0 +1,4 @@
+The Engineer, 2 February 1951, p.163, lecture on thirty years of an opposed-piston engine. https://archive.org/details/sim_engineer_1951-02-02_191
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In 1927-28 the number of vessels was increasing and we began to get into trouble with the short life obtained from fuel pump bodies. These bodies are subject to considerable pulsation of pressure when you have 6000 Ib in the system and a pump with atmospheric pressure in the pump barrel. The pressure may run to 8000 lb or 9000 Ib per square inch. The bodies of the fuel pump were mace of 3 per cent nickel steel to get a hard seat for the suction valves. We went from 3 per cent nickel to -nickel-chromium steel, oil toughened, and to nickel-chromium molybdenum steel, oil toughened. The higher the tensile strength the worse was the trouble and we came back to mild steel and superior fatigue value. We still use it

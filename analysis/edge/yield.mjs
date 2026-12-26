@@ -1,0 +1,10 @@
+// Added after the study: what the share of sulphur turning to SO3 does to the answer. node analysis/edge/yield.mjs   (writes nothing)
+// Measured points: DTU thesis S185, table 5.3, PDF p. 40, test series 3, 4 and 5 (four-stroke, 1050 to 1500 rpm): peak pressure bar, share %, trapped air excess.
+import { evaluate, base } from './study.mjs';
+const T = [[124, 1.60, 1.6], [119, 1.46, 1.6], [113, 1.44, 1.7], [120, 1.67, 1.7], [93, 1.13, 1.8], [90, 1.09, 1.7], [104, 1.13, 1.7], [100, .99, 1.7], [130, 1.93, 1.6], [70, .48, 1.5], [115, 1.59, 1.7], [105, 1.38, 1.5], [124, 1.84, 2.1]];
+const slope = t => { const x = t.map(a => Math.log(a[0])), y = t.map(a => Math.log(a[1])), m = v => v.reduce((a, b) => a + b) / v.length, mx = m(x), my = m(y); return x.reduce((s, v, i) => s + (v - mx) * (y[i] - my), 0) / x.reduce((s, v) => s + (v - mx) ** 2, 0); };
+const all = slope(T), no70 = slope(T.filter(t => t[0] > 80)); console.log('share grows as peak pressure to the power', all.toFixed(2) + ', without the 70 bar point', no70.toFixed(2) + '; air excess', Math.min(...T.map(t => t[2])), 'to', Math.max(...T.map(t => t[2])));
+const load = .25, a0 = evaluate({ load }), pmaxRef = a0.s.summary.pmax, pc = x => (x >= 0 ? '+' : '') + (100 * x).toFixed(0) + ' %';
+for (const convP of [.5, no70, all]) { const o = { ...base, pmaxRef, convP }, out = c => { const r = evaluate({ load, ...c }, o); return [r.firing / a0.firing - 1, r.acid / r.kW * a0.kW / a0.acid - 1, r.s.summary.lambda]; };
+  for (const [nm, c] of [['4 cylinders out', { nCut: 4 }], ['7 cylinders out', { nCut: 7 }], ['1 turbocharger of 4 out', { area: .75 }], ['2 turbochargers of 4 out', { area: .5 }]]) { const r = out(c); console.log('power', convP.toFixed(2), nm.padEnd(26), 'firing cylinder', pc(r[0]), ' engine', pc(r[1]), ' air excess', r[2].toFixed(2)); } }
+let lo = .1, hi = 1; for (let i = 0; i < 10; i++) { const k = (lo + hi) / 2, r = evaluate({ load, nCut: 7 }, { ...base, pmaxRef, conv: base.conv * k }); r.firing > a0.firing ? hi = k : lo = k; } console.log('7 out: the extra acid is gone if shortage of air cuts the share to', hi.toFixed(2), 'of its value');

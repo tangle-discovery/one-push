@@ -1,0 +1,5 @@
+{"_doc":"Outside liner temperatures. Used: calibration = full load only; check = part load.",
+"4T50ME-X_100":{"T_K":"523 - 180 z + 40 z^2, z in m from cylinder cover, 5 mm below surface","kind":"published","ref":"Appl. Therm. Eng. 195 (2021) 117075, preprint p.7 of article, eq. 1; citing maker's measurements","stroke_m":2.2},
+"RTA96C_100":{"max_C":285,"top_ring_TDC_C":240,"kind":"search excerpt, page not opened","ref":"maker's RTA-C technology review as quoted by a search engine"},
+"50-bore_25_100":{"T25_C":170,"T100_C":210,"kind":"published, described by its authors as rough","ref":"DTU thesis S185 p.49"},
+"countermeasures":{"simple_bypass_K":[15,25],"load_dependent_K":[30,40],"kind":"search excerpt, page not opened","ref":"maker's service experience papers 2013-2016"}}

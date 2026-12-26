@@ -1,0 +1,62 @@
+[
+ {
+  "load": 1,
+  "rpm": 102,
+  "one_throw_two_stroke": {
+   "most_MN": 3.25,
+   "least_MN": 0.33,
+   "least_over_most": 0.101,
+   "degrees_per_turn_pulling_up": 36
+  },
+  "one_throw_with_an_idle_turn": {
+   "most_MN": 3.25,
+   "least_MN": 0.33,
+   "least_over_most": 0.101,
+   "degrees_per_turn_pulling_up": 83
+  },
+  "our_15_journals": {
+   "any_that_pulls_up": 6,
+   "smallest_least_over_most": 0.054
+  }
+ },
+ {
+  "load": 0.5,
+  "rpm": 81,
+  "one_throw_two_stroke": {
+   "most_MN": 3.44,
+   "least_MN": 0.19,
+   "least_over_most": 0.055,
+   "degrees_per_turn_pulling_up": 26
+  },
+  "one_throw_with_an_idle_turn": {
+   "most_MN": 3.44,
+   "least_MN": 0.19,
+   "least_over_most": 0.055,
+   "degrees_per_turn_pulling_up": 71
+  },
+  "our_15_journals": {
+   "any_that_pulls_up": 6,
+   "smallest_least_over_most": 0.039
+  }
+ },
+ {
+  "load": 0.25,
+  "rpm": 64,
+  "one_throw_two_stroke": {
+   "most_MN": 3.08,
+   "least_MN": 0.17,
+   "least_over_most": 0.056,
+   "degrees_per_turn_pulling_up": 0
+  },
+  "one_throw_with_an_idle_turn": {
+   "most_MN": 3.08,
+   "least_MN": 0.12,
+   "least_over_most": 0.04,
+   "degrees_per_turn_pulling_up": 48
+  },
+  "our_15_journals": {
+   "any_that_pulls_up": 0,
+   "smallest_least_over_most": 0.056
+  }
+ }
+]

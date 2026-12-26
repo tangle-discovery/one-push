@@ -1,0 +1,12 @@
+# Source: Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04, Table F1, p. F-3 and F-4 (R1, 102 rpm, ABB TPL85-B, single-stage cooler)
+# https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf
+# Maximum values at tropical design conditions: air 45 C, sea water 32 C, scavenge cooler water 36 C, 1000 mbar, 60% humidity (p. C-4). Not ISO.
+# exhaust_boiler_kW: heat available down to 170 C, 5 C lost before the boiler. lube_kW and oil flow exclude balancer, damper, PTO.
+n_cyl,power_kW,jacket_kW,scav_cooler_kW,scav_air_kg_h,lube_kW,lube_m3_h,exhaust_boiler_kW,exhaust_kg_h,t_after_turbine_C,radiation_kW
+6,34320,5335,11894,253213,3809,553,10532,256653,314,296
+7,40040,6404,13767,295415,4424,628,12288,299428,314,333
+8,45760,7495,15609,337617,5052,703,14043,342203,314,368
+9,51480,8037,17841,379819,5730,787,15798,384979,314,402
+10,57200,9106,19719,422022,6345,862,17554,427754,314,436
+11,62920,10189,21577,464224,6968,937,19309,470530,314,469
+12,68640,11286,23414,506426,7599,1012,21064,513305,314,500

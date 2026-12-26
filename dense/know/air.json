@@ -1,0 +1,731 @@
+[
+ {
+  "kinds": [
+   "receiver_shell_*"
+  ],
+  "name": "air receiver",
+  "does": "A room as long as the engine in which the cooled air calms down before it enters the cylinders.",
+  "without": "Each cylinder that drinks would make the pressure drop for the others.",
+  "made": "Plates cut by plasma, bent and welded in lengths, inside cleaned and painted.",
+  "size": {
+   "how": "assumed",
+   "from": "main sizes from layout.py, read from the end elevation; plate assumed"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"receivers\": with a tenth of the room the pressure swings a hundred times as much, in our model"
+ },
+ {
+  "kinds": [
+   "ring_stiffener*",
+   "longitudinal_stiffener_*",
+   "inner_wall_stiffener"
+  ],
+  "name": "ribs of the receiver",
+  "does": "Frames and long bars on the big flat walls.",
+  "without": "The big flat walls would have no ribs on them.",
+  "made": "Flat bar and cut plate, notched to cross each other, welded both sides.",
+  "size": {
+   "how": "assumed",
+   "from": "pitch and section assumed; a strength calculation would settle them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "receiver_joint_*"
+  ],
+  "name": "joints of the receiver",
+  "does": "Flanges between the lengths, bolted with a gasket.",
+  "without": "The receiver would have no joints between its lengths.",
+  "made": "Frames cut from plate, welded to the shell, faced on a long milling bed, drilled together.",
+  "size": {
+   "how": "assumed",
+   "from": "flange 30 mm thick, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "receiver_end_*",
+   "end_cover_gasket*",
+   "cover_lug"
+  ],
+  "name": "end covers",
+  "does": "Domed and ribbed lids that close the receiver at both ends.",
+  "without": "The receiver would be open at both ends.",
+  "made": "Dished plate and ribs welded to a flange, flange faced, lugs welded for lifting.",
+  "size": {
+   "how": "assumed",
+   "from": "bolted all round at even pitch, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "manhole_*",
+   "door_*",
+   "hinge_pin",
+   "dog_*"
+  ],
+  "name": "manhole doors",
+  "does": "Doors with hinges and wing nuts for a person to go in and sweep out oil sludge.",
+  "without": "This way into the receiver would be missing.",
+  "made": "Plate door with a turned rim, rubber cord in a groove, dogs forged, all hung on a hinge.",
+  "size": {
+   "how": "assumed",
+   "from": "opening 400 by 600 mm, a usual manhole, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that sludge burns: sister engine's manual, pdf p. 97"
+ },
+ {
+  "kinds": [
+   "relief_valve_*",
+   "flame_trap_*"
+  ],
+  "name": "safety valves of the receiver",
+  "does": "Spring-loaded lids that lift when oil burns inside, with plates that cool the flame.",
+  "without": "This way out for a fire's pressure would be missing.",
+  "made": "Seat turned, lid pressed, spring coiled and set on a bench, trap plates cut from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "opening of 376 mm assumed; class rules would settle the area"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "block_neck*"
+  ],
+  "name": "necks to the cylinder block",
+  "does": "Openings through which the air passes from the receiver to the space round each cylinder.",
+  "without": "The space round each cylinder would have no opening to the receiver.",
+  "made": "Rings cut from thick plate, studs screwed in, gasket cut to the pattern.",
+  "size": {
+   "how": "assumed",
+   "from": "bolt pattern agreed with the block in layout.py, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "partition_*",
+   "port_stay_bar"
+  ],
+  "name": "partition wall",
+  "does": "Divides the receiver into an outer room fed by the coolers and an inner one beside the cylinders.",
+  "without": "The rooms before and behind the flaps would be one.",
+  "made": "Panels cut, drilled for the valve grids, ribbed and welded in.",
+  "size": {
+   "how": "assumed",
+   "from": "grid field assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flap_grid*",
+   "flap_reed",
+   "flap_stop_plate"
+  ],
+  "name": "flap valves",
+  "does": "Thin steel tongues that open to the cylinders and close by themselves when the air wants to turn back.",
+  "without": "Nothing would shut the way back from the cylinders to the coolers.",
+  "made": "Tongues stamped from spring steel, edges polished, clamped between grid and stop.",
+  "size": {
+   "how": "assumed",
+   "from": "tongue size assumed; it must be soft enough for a pressure of centimetres of water"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "walkway_*",
+   "grating_clip"
+  ],
+  "name": "walkway inside the receiver",
+  "does": "A floor to stand on while flaps and drains are cleaned.",
+  "without": "There would be no floor inside the receiver.",
+  "made": "Pressed bar grating cut to size, zinc-dipped, clipped to beams.",
+  "size": {
+   "how": "assumed",
+   "from": "bar pitch 38 mm, a trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_*"
+  ],
+  "name": "lamps in the receiver",
+  "does": "Give light to the person working inside.",
+  "without": "The receiver would have no lamps of its own.",
+  "made": "Sealed ship lamps with a wire guard, bought.",
+  "size": {
+   "how": "assumed",
+   "from": "bought part, size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fire_sensor*",
+   "sensor_boss"
+  ],
+  "name": "fire sensors",
+  "does": "Feel the heat of burning oil under each cylinder and call for less speed.",
+  "without": "These sensors would give no word of a fire under a piston.",
+  "made": "Bought sensor screwed into a drilled boss.",
+  "size": {
+   "how": "assumed",
+   "from": "one to each cylinder; size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_port_*",
+   "cooler_outlet_flange"
+  ],
+  "name": "port between cooler and receiver",
+  "does": "Frame and gasket where a cooler is bolted to the receiver.",
+  "without": "There would be no frame and no gasket between cooler and receiver.",
+  "made": "Frame welded from bar, faced on a mill, gasket glued from strips.",
+  "size": {
+   "how": "assumed",
+   "from": "as large as the outlet of the bundle, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_outer_wall*",
+   "cooler_floor*",
+   "cooler_roof*",
+   "cooler_*inner_wall",
+   "cooler_end_wall_*",
+   "cooler_duct_shelf*",
+   "cooler_partition",
+   "casing_column"
+  ],
+  "name": "cooler casing",
+  "does": "A box that leads the air down through the insert, round in a belly below and up again to the receiver.",
+  "without": "The coolers would have no box to lead the air through the insert.",
+  "made": "Plates cut and welded, the running round ones with ribs, both ends open and faced for the insert.",
+  "size": {
+   "how": "measured",
+   "from": "end plates 32 thick, 2552 over their outer faces, from X 2240 to 5350, belly at 2400, scaled +-15 on the maker's outline of this engine, RT-flex96C-B Marine Installation Manual page 18-27; way of the air from the Technology Review 2007, page 19. An earlier state was an upright bundle crossed sideways, in a box without belly; cured. Under the receiver, X 2240 to 2800, only the two end plates stand; the skins between them, the slope above Z 3880 and the hollows for the oil main and the drain main are ours. Walls and ribs assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fin_block*",
+   "cooler_tube",
+   "tube_sheet_*",
+   "floating_sheet_*",
+   "bundle_support_plate",
+   "bundle_side_plate"
+  ],
+  "name": "cooler insert",
+  "does": "Thousands of thin fins on water tubes take the heat out of the air, so that more of it fits into a cylinder.",
+  "without": "Air at some 190 degrees would go into the cylinder, and by our model a third less of it would fit in.",
+  "made": "Copper fins stamped and stacked, tubes pushed through and widened in the end plates.",
+  "size": {
+   "how": "measured",
+   "from": "2809 x 1738 x 885 mm over water boxes and frame, printed for the insert SAC247F, RT-flex96C-B Marine Installation Manual part 1, page 2-3, which gives 4550 kg and 680 litres; ours holds 659 litres. The weight is the printed one, not proved by our solids: the fin packs are drawn as closed blocks and carry what our other parts leave of it. Number of tubes and fins assumed"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.json: 3.45 kg of air stay in the cylinder instead of 5.01, in our model"
+ },
+ {
+  "kinds": [
+   "bundle_rail",
+   "rail_roller",
+   "roof_girder_*"
+  ],
+  "name": "rails for the insert",
+  "does": "Let the insert roll out along the engine like a drawer.",
+  "without": "The insert would have no rails to roll on.",
+  "made": "Rolled bars planed straight, rollers turned, set in the casing.",
+  "size": {
+   "how": "assumed",
+   "from": "roller size assumed; the way out, into the bay between two coolers and then over the side, follows the four runways on the maker's outline, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "insert_lifting_block"
+  ],
+  "name": "lifting points of the insert",
+  "does": "Four tapped blocks for eye bolts M30; here the trolleys of the two runways take the 4550 kg once the insert is out.",
+  "without": "The insert, 4550 kg, would lack these places for a hook.",
+  "made": "Cut from bar, welded under the upper edges, tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "M30 assumed; the manual, 18.1.6, asks only for a lifting facility"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bundle_seal_*"
+  ],
+  "name": "seals beside the bundle",
+  "does": "Strips that close the gap round the bundle.",
+  "without": "The gap round the bundle would be open to the air.",
+  "made": "Strip bent from thin stainless sheet, screwed on.",
+  "size": {
+   "how": "assumed",
+   "from": "width of the gap assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_box_*",
+   "tubesheet_gasket_*",
+   "water_nozzle_flange"
+  ],
+  "name": "water boxes",
+  "does": "Turn the cooling water from one pass of tubes into the next.",
+  "without": "The water would not be led from one pass of tubes into the next.",
+  "made": "Cast or welded, coated inside, faced and drilled.",
+  "size": {
+   "how": "assumed",
+   "from": "depth follows from the printed length of the insert; nozzles 273 mm: 1.4 m/s at the printed 70.6 kg/s; nozzle size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "zinc_plug"
+  ],
+  "name": "sacrificial plugs",
+  "does": "Soft metal, meant to rust in place of the tubes.",
+  "without": "The plugs that are meant to rust first would be missing.",
+  "made": "Soft metal cast round a threaded steel core.",
+  "size": {
+   "how": "assumed",
+   "from": "trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that a softer metal is eaten first is common practice; not tested here"
+ },
+ {
+  "kinds": [
+   "vent_cock*",
+   "drain_cock*"
+  ],
+  "name": "vent and drain cocks",
+  "does": "Let air out of the water boxes and water out before opening.",
+  "without": "The water boxes would have no cocks to let air out and water off.",
+  "made": "Turned from brass, plug lapped in; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "separator_*"
+  ],
+  "name": "water separator",
+  "does": "Rows of bent vanes; droplets cannot follow the bends and run down.",
+  "without": "Water would go with the air into the cylinders. The maker calls it essential to take it out.",
+  "made": "Vanes rolled from thin sheet in one profile, set in combs, framed.",
+  "size": {
+   "how": "assumed",
+   "from": "vane pitch assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: water separators are \"absolutely essential for good piston running\""
+ },
+ {
+  "kinds": [
+   "condensate_*",
+   "sight_glass_*",
+   "level_alarm"
+  ],
+  "name": "condensate box",
+  "does": "Gathers the water that the cooled air gives off, tons of it in a damp day, and warns when it stops draining.",
+  "without": "The water would gather below the cooler until the air carries it on.",
+  "made": "Welded box, float switch and sight glass bought and screwed in.",
+  "size": {
+   "how": "assumed",
+   "from": "box size assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. F-60: up to 0.16 kg of water for each kWh"
+ },
+ {
+  "kinds": [
+   "diffuser_*",
+   "bellows_flange"
+  ],
+  "name": "duct from the turbocharger",
+  "does": "A widening duct with a bellows between charger and cooler.",
+  "without": "The charger and the cooler would have no duct between them.",
+  "made": "Plate folded and welded, bellows pressed, vanes tack-welded inside.",
+  "size": {
+   "how": "assumed",
+   "from": "620 mm round at the charger, about 930 by 630 at the cooler, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "turbocharger_seat"
+  ],
+  "name": "seats of the turbochargers",
+  "does": "Heavy tables on the cooler casings on which the chargers stand.",
+  "without": "The turbochargers would have no tables under them.",
+  "made": "Thick plate on ribs, welded, stress-relieved, milled level.",
+  "size": {
+   "how": "assumed",
+   "from": "bolt places agreed with the turbocharger in layout.py, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "exhaust_leg_seat_*",
+   "water_main_stand_seat_*",
+   "water_inlet_stand_seat_*"
+  ],
+  "name": "seats on the receiver roof",
+  "does": "Pads fitted to the ribs below, milled level for feet and pipe stands.",
+  "without": "Feet and pipe stands would have no pads on the roof of the receiver.",
+  "made": "Plate cut round the ribs, welded, milled in one setting with the roof.",
+  "size": {
+   "how": "assumed",
+   "from": "places given by the feet that stand on them; thickness assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gallery_bracket_pad_*",
+   "cooler_bracket_pad*",
+   "top_bracing_pad_*"
+  ],
+  "name": "pads for platforms and braces",
+  "does": "Thicker spots where platform brackets and the ship's braces are bolted.",
+  "without": "Brackets and braces would have no pads under them.",
+  "made": "Plate with holes drilled from the bracket itself, welded on.",
+  "size": {
+   "how": "assumed",
+   "from": "200 mm wide, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "receiver_bracket*",
+   "receiver_foot"
+  ],
+  "name": "feet of the receiver",
+  "does": "Carry the receiver on the columns of the engine.",
+  "without": "The receiver would lack its feet on the columns.",
+  "made": "Welded from plate, foot milled, holes drilled on site from the column.",
+  "size": {
+   "how": "assumed",
+   "from": "one pair to a column, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_strut*"
+  ],
+  "name": "struts under the coolers",
+  "does": "Box arms that bring the weight of cooler and charger down to the frame.",
+  "without": "The coolers would have no struts under them.",
+  "made": "Plates cut and welded to a box section, both ends milled square.",
+  "size": {
+   "how": "assumed",
+   "from": "one midway between two cylinders, one at the aft end of each cooler; sections assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_boss",
+   "drain_branch*",
+   "receiver_drain_header_*",
+   "flange_60_140",
+   "gasket_60_140",
+   "header_*"
+  ],
+  "name": "drains of the receiver bottom",
+  "does": "Pipes that lead oil and water from the lowest points.",
+  "without": "Oil would lie in the receiver. The maker calls blocked drains a great risk of fire.",
+  "made": "Steel tube flanged, bosses welded on, hung from hangers.",
+  "size": {
+   "how": "assumed",
+   "from": "60 mm pipe, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf pp. 97 and 127: a blocked drain is a \"major fire risk\""
+ },
+ {
+  "kinds": [
+   "float_trap_*",
+   "trap_*"
+  ],
+  "name": "float traps",
+  "does": "A ball that floats opens the way for water but shuts before air follows.",
+  "without": "The condensate would have no trap to run through.",
+  "made": "Cast body, stainless ball and lever; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "blower_*",
+   "shaft_coupling"
+  ],
+  "name": "auxiliary blowers",
+  "does": "Three electric fans that supply air while the turbochargers are too slow.",
+  "without": "At the start and at slow running nothing would help the turbochargers to push air in.",
+  "made": "Volute cast, wheel welded and balanced, legs of tube, stool cast and turned.",
+  "size": {
+   "how": "assumed",
+   "from": "three of 159 kW are listed by the maker for fourteen cylinders, as noted in layout.py; shape and size assumed; wheel and coupling pressed on a shaft of 48 mm with 0.04 mm of grip, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: blowers help \"for starting and during slow-running\""
+ },
+ {
+  "kinds": [
+   "motor_*"
+  ],
+  "name": "motors of the blowers",
+  "does": "Upright motors on top of the blowers, out of the oil.",
+  "without": "The blowers would have nothing to turn them.",
+  "made": "Bought: cast frame with fins, wound stator, balanced rotor, fan under a cowl.",
+  "size": {
+   "how": "assumed",
+   "from": "frame size assumed for 159 kW; a motor catalogue would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "delivery_*",
+   "flap_spindle",
+   "flap_counterweight_lever"
+  ],
+  "name": "delivery of the blowers",
+  "does": "A duct with a flap behind each blower; the flap opens under the stream.",
+  "without": "The blower would have no duct and no flap behind it.",
+  "made": "Sheet duct welded with flanges, flap on a turned spindle, weight cast.",
+  "size": {
+   "how": "assumed",
+   "from": "opening 230 by 220 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_*",
+   "manometer_*",
+   "tapping_boss*"
+  ],
+  "name": "gauge boards of the coolers",
+  "does": "Two dials show the pressure before and behind the cooling tubes, a water column the difference.",
+  "without": "The board with its dials would be missing.",
+  "made": "Plate board, glass tube bent over a flame, copper pipes.",
+  "size": {
+   "how": "assumed",
+   "from": "two dials of 100 mm to a board, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "thermo_*",
+   "thermometer_boss"
+  ],
+  "name": "thermometers of the air",
+  "does": "Tell how warm the air is before and after each cooler and under the cylinders.",
+  "without": "These places would have no thermometer for the air.",
+  "made": "Boss welded on, pocket screwed in, glass thermometer bought.",
+  "size": {
+   "how": "assumed",
+   "from": "160 mm, a trade length, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_junction_box"
+  ],
+  "name": "junction box",
+  "does": "Collects the wires of the sensors on a cooler.",
+  "without": "The sensor wires of a cooler would have no common box.",
+  "made": "Bought box of pressed sheet with a rubber seal, holes punched for glands.",
+  "size": {
+   "how": "assumed",
+   "from": "trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lifting_*",
+   "beam_trolley",
+   "chain_hoist",
+   "hoist_*"
+  ],
+  "name": "lifting beams of the coolers",
+  "does": "A short beam with trolley and hoist to take off water boxes.",
+  "without": "There would be no beam over the coolers for a hoist.",
+  "made": "Rolled beam with end plate, bolted on; hoist bought.",
+  "size": {
+   "how": "assumed",
+   "from": "beam 120 mm high, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "eye_bolt_m20"
+  ],
+  "name": "lifting eyes of the blower motors",
+  "does": "Give the hook of a hoist a hold.",
+  "without": "The blower motors would lack these eyes for a hook.",
+  "made": "Drop-forged in a die, thread rolled, stamped with its load; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "M20, standard size, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "stencil_number_*"
+  ],
+  "name": "painted numbers",
+  "does": "Show the cylinder number, counted from the driving end as the maker does.",
+  "without": "The doors and covers would carry no painted number.",
+  "made": "White paint dabbed through a stencil cut from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "150 mm high, readable across the platform, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_5"
+  ],
+  "name": "name plates",
+  "does": "Plates meant for the name of a part, its limits and its next test. The lettering we drew cannot be read.",
+  "without": "The parts would have no plates.",
+  "made": "Sheet etched and lacquered, riveted at the corners.",
+  "size": {
+   "how": "assumed",
+   "from": "trade sizes, assumed; no maker's data on them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m*",
+   "flap_screw_m8"
+  ],
+  "name": "bolts, screws and nuts",
+  "does": "Hold covers, flanges, grids and feet in drilled holes.",
+  "without": "The joints of the receiver would have nothing to hold them.",
+  "made": "Forged and thread-rolled, bought to standard; grid screws locked with a bent washer or glue.",
+  "size": {
+   "how": "assumed",
+   "from": "metric standard, choice assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

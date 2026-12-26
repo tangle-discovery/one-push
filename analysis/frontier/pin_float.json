@@ -1,0 +1,32 @@
+{
+ "pin_shadow_m2": 0.787,
+ "rod_swing_each_way_deg": 25.5,
+ "four_hundred_lb_in_bar": 27.6,
+ "30 rpm": {
+  "least_load_MN": 0.2,
+  "greatest_load_MN": 5.2,
+  "share_of_pin_the_oil_must_reach": [
+   0.21,
+   0.25
+  ],
+  "bar_to_float_it_at_the_greatest_load_on_the_whole_pin": 66
+ },
+ "40 rpm": {
+  "least_load_MN": 0.164,
+  "greatest_load_MN": 4.6,
+  "share_of_pin_the_oil_must_reach": [
+   0.17,
+   0.21
+  ],
+  "bar_to_float_it_at_the_greatest_load_on_the_whole_pin": 58
+ },
+ "50 rpm": {
+  "least_load_MN": 0.088,
+  "greatest_load_MN": 5.21,
+  "share_of_pin_the_oil_must_reach": [
+   0.09,
+   0.11
+  ],
+  "bar_to_float_it_at_the_greatest_load_on_the_whole_pin": 66
+ }
+}

@@ -1,0 +1,18 @@
+water saturation 100 C (Pa, expect 101418): 101418
+dew points, K->C: pw Pa, pa Pa, Verhoff-Banchero, Okkes
+10000 1 137 133
+10000 0.1 115 115
+100000 1 162 161
+300000 5 187 188
+600000 20 205 210
+load 1: dew above 210 C from 26 to 33 deg (thesis 15-40); peak dew 211 C (thesis: typically >200); captured 0.0 mg/rev (journal abstract: a few mg)
+load 0.25: dew above 170 C from 8 to 96 deg (thesis 5-70); peak dew 200 C (thesis: typically >200); captured 1.8 mg/rev (journal abstract: a few mg)
+expansion-stroke deposit, mg: ours against thesis x 2.18
+  100 %, 210 C, dry (3-6 % residual)     0.01 0.03-0.09
+  25 %, 170 C, dry (3-6 % residual)      1.80 0.52-0.68
+  25 %, 160 C, dry                       2.87 1.27
+  25 %, 170 C, saturated air             2.06 1.09
+wall C at 1 258 240 199 143 88
+wall C at 0.75 244 215 173 128 85
+wall C at 0.5 222 191 153 117 83
+wall C at 0.25 183 156 126 102 81

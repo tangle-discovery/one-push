@@ -1,0 +1,1 @@
+import { solve, own } from './physics.js'; onmessage = e => { try { postMessage({ id: e.data.id, r: e.data.own ? own(e.data.own) : solve(e.data.q) }); } catch (x) { postMessage({ id: e.data.id, err: String(x) }); } };

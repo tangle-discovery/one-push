@@ -1,0 +1,24 @@
+Journal of the American Society of Naval Engineers, February 1951, p.221, reprinting a paper from the Transactions of the Institute of Marine Engineers, London, June 1950. https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1
+Page number and words checked against the page image; copied from it.
+
+The reason why the wear is generally greatest in an athwartship direction, however, is much less obvious. One view is that it is due to the reversal of pressure on the crosshead guides during each revolution [...] Others hold the view that it is due to the lateral movement of the engine when a ship is rolling, but if this were so would not rubbing marks be clearly discernible on the corresponding parts of pistons?
+
+---
+
+The same, pp.224-225, checked against the page images.
+
+the average for the 112 liners gauged being 1.3. That is to say, the wear in an athwartship direction was 30 percent greater than in a fore and aft direction. [...]
+
+This brought out a significant fact, namely, that the engines which showed greatest ovality had their pistons cooled by water conveyed to and from them by telescopic pipes sliding in double glands [...] The engines in which the least ovality occurred have their pistons either cooled by lubricating oil, or the water is conveyed to and from the pistons by a method which precludes any possibility of water splashing on to the liners.
+
+Table 4, wear fore and aft to wear port and starboard. Water by telescopic pipes: 1:1.47, 1:1.59, 1:1.38, 1:1.19, 1:1.28, 1:1.42, 1:1.13. Oil, or water sent up the piston rod: 1:0.94, 1:0.89, 1:1.0, 1:0.79, 1:0.83.
+
+---
+
+The same, p.226, checked against the page image.
+
+This test disclosed two noteworthy features, the first being that the athwartships wear was predominantly on the starboard side, or the side nearest to the piston cooling water telescopic pipes [...] In view of the erratic way in which different liners are affected by apparently similar conditions one must beware of concluding that a theory supported, however strongly, by the gauging of a single liner can be regarded as proved. However, the weight of evidence in this case is great enough to enable the status of the theory to be advanced from that of a hopeful guess to that of a probable explanation.
+
+The same, pp.224-225, checked against the page images.
+
+In some cases the cooling oil is conveyed to and from the pistons by telescopic pipes, but, as would be expected, any leakage past the stuffing boxes was not found to cause ovality. [...] the most reasonable explanation of excessive wear in an athwartships direction seems to be that small quantities of water carried past the glands on the outside of the reciprocating conveying pipe during the up-stroke of the piston were being deposited on the part of the top liner nearest the pipes, thereby decreasing the effectiveness of the lubricating oil film in that area. [...] it is not unlikely that the air which rushes into the under-piston supercharge space during the up-stroke of the piston will tend to carry off any water on the pipes and deposit it on the part of the liner surface nearest to them.

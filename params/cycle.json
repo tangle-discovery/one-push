@@ -1,0 +1,597 @@
+{
+ "_doc": "Extra parameters of model/cycle.js. Same entry shape as params/engine.json: value, unit, kind (published|measured|computed|assumed), ref, note. Merged over engine.json by loadParams(). 'tuned' in ref means the value was fitted, and to what.",
+ "p_amb": {
+  "value": 1.0,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "RT-flex96C-B Marine Installation Manual, version a2, part 1, section 2.1 p.2-1",
+  "note": "ISO 3046 reference ambient"
+ },
+ "T_amb": {
+  "value": 298.15,
+  "unit": "K",
+  "kind": "published",
+  "ref": "RT-flex96C-B Marine Installation Manual, version a2, part 1, section 2.1 p.2-1",
+  "note": "ISO 3046 reference ambient"
+ },
+ "T_cw": {
+  "value": 302.15,
+  "unit": "K",
+  "kind": "published",
+  "ref": "RT-flex96C-B Marine Installation Manual, version a2, part 1, section 2.1 p.2-1: coolant before the scavenge air cooler 29 C at reference conditions",
+  "note": "was 25 C. The older RTA96C manual p.C-4 prints 39 C, which its own tropical figure of 36 C contradicts"
+ },
+ "LHV": {
+  "value": 42.7,
+  "unit": "MJ/kg",
+  "kind": "published",
+  "ref": "RT-flex96C-B Marine Installation Manual, version a2, part 1, section 1.1 p.1-2: 42.7 MJ/kg",
+  "note": "marine distillate reference for guarantees"
+ },
+ "fuel_C": {
+  "value": 0.865,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "carbon mass fraction"
+ },
+ "fuel_H": {
+  "value": 0.133,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "hydrogen mass fraction"
+ },
+ "fuel_rho": {
+  "value": 850,
+  "unit": "kg/m3",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "at injector"
+ },
+ "fuel_S": {
+  "value": 0.027,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "sulphur mass fraction, residual fuel of the engine's era; used only for acid dew point"
+ },
+ "stem_d": {
+  "value": 0.13,
+  "unit": "m",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a spindle drawing",
+  "note": "exhaust valve spindle in the port"
+ },
+ "valve_seat_angle": {
+  "value": 30,
+  "unit": "deg",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "seat angle from the horizontal"
+ },
+ "exh_t_open": {
+  "value": 0.045,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a valve lift record",
+  "note": "time to full lift: hydraulic, so constant in time not angle"
+ },
+ "exh_t_close": {
+  "value": 0.05,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a valve lift record",
+  "note": "time from full lift to seat, air spring"
+ },
+ "exh_cd": {
+  "value": 0.9,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "raised from 0.80 so the scavenging pressure drop at full load of a 7K98MC comes near the measured 8 % of receiver pressure",
+  "note": "exhaust valve discharge coefficient on min(curtain, throat)"
+ },
+ "scav_cd": {
+  "value": 0.85,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "as exh_cd: tuned on the 7K98MC at 100 % load",
+  "note": "port discharge coefficient"
+ },
+ "scav_port_width_frac": {
+  "value": 0.7,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: the liner drawing",
+  "note": "sum of port widths over liner circumference. Used only for an engine without scav_port_area; ours has the drawn ports"
+ },
+ "rail_p": {
+  "value": 1000,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (see engine.json fuel_rail_pressure)",
+  "note": "fuel rail at 100 % load"
+ },
+ "rail_p_low": {
+  "value": 600,
+  "unit": "bar",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: an RT-flex control parameter list",
+  "note": "fuel rail at 25 % load and below"
+ },
+ "nozzle_area": {
+  "value": 1.7e-05,
+  "unit": "m2",
+  "kind": "computed",
+  "ref": "set from the maker's guide-moment harmonics at R1 (validation/torsion/guide_harmonics.mjs): 2.55e-5 injected over 14 deg and gave 2-3 times too much of orders 9 to 12; now 22 deg",
+  "note": "flow area of all holes of one cylinder at rail pressure; nozzle and pipe losses are inside it, so the drilled area is larger"
+ },
+ "nozzle_cd": {
+  "value": 0.72,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": ""
+ },
+ "vit_load": {
+  "value": [
+   0.75,
+   0.875,
+   1.0,
+   1.1
+  ],
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "load axis of vit_soi and evc_adv"
+ },
+ "evc_load": {
+  "value": [
+   0.5,
+   0.75,
+   1.0
+  ],
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "support points",
+  "note": "load axis of evc_adv"
+ },
+ "evc_adv": {
+  "value": [
+   12,
+   6,
+   0
+  ],
+  "unit": "deg",
+  "kind": "assumed",
+  "ref": "direction published: RT-flex96C Technology Review 01.2007 p.10, excess air is kept high 'by earlier valve closing as the load/speed is reduced'; VEC named in the RT-flex96C-B manual p.1-3. Size assumed: 6 deg at 75 % load holds the trapped excess air at its full-load value in this model; at 50 % that would take 30 deg, and 12 is taken. An RT-flex control parameter list would settle it",
+  "note": "exhaust closes this much earlier than at 100 %. A camshaft engine (RTA) has zeros. Worth about 0.5 g/kWh at 75 % load and 0.8 at 50 %; 25 deg would be worth 1.0 and 1.2"
+ },
+ "mix_c": {
+  "value": 5,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "tuned once, at full load of the RTA96C (validation/cycle/holdout.md)",
+  "note": "mixing-rate constant; dmb/dt = mix_c sqrt(k)/V^(1/3) m_avail O2 factor"
+ },
+ "mix_diss": {
+  "value": 0.35,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "dissipation constant dk/dt = -c k^1.5/L"
+ },
+ "mix_ke": {
+  "value": 0.3,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: only its product with mix_c matters",
+  "note": "share of spray kinetic energy into jet turbulence"
+ },
+ "mix_lambda": {
+  "value": 1.4,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "excess air of the jet that carries the turbulence"
+ },
+ "k_swirl": {
+  "value": 30,
+  "unit": "m2/s2",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "floor from swirl at R1; scales with rpm^2"
+ },
+ "premix_tau": {
+  "value": 0.0015,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "burn time of fuel prepared during delay"
+ },
+ "delay_phys": {
+  "value": 0.0005,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "spray break-up and heating"
+ },
+ "wall_h": {
+  "value": 130,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "Hohenberg 1979 with its textbook constant, from memory; not fitted. Checked, not tuned, against two makers' heat balances: validation/cycle/heat_balance.md",
+  "note": "h = 130 V^-0.06 p^0.8 T^-0.4 (cm + 1.4)^0.8, SI with p in bar. Replaces the Woschni form, whose combustion term made wall heat at half load 14 % too large"
+ },
+ "T_cool_crown": {
+  "value": 328,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: oil outlet temperature on the instrument list",
+  "note": "piston cooling oil"
+ },
+ "R_crown": {
+  "value": 0.0009,
+  "unit": "m2K/W",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a measured crown temperature",
+  "note": "crown metal + jet-shaker oil film"
+ },
+ "T_cool_cover": {
+  "value": 358,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "cylinder cooling water outlet"
+ },
+ "R_cover": {
+  "value": 0.0006,
+  "unit": "m2K/W",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a measured cover temperature",
+  "note": "bore-cooled cover metal + water film"
+ },
+ "T_cool_liner": {
+  "value": 351,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "liner cooling water"
+ },
+ "R_liner_top": {
+  "value": 0.0007,
+  "unit": "m2K/W",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: embedded liner thermocouples near TDC",
+  "note": "bore-cooled collar, wall + water"
+ },
+ "R_liner_low": {
+  "value": 0.0016,
+  "unit": "m2K/W",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: embedded liner thermocouples at mid stroke",
+  "note": "lower liner, thicker thermal path"
+ },
+ "liner_cooled_frac": {
+  "value": 0.35,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "share of stroke down to which the cooling is strong"
+ },
+ "R_valve": {
+  "value": 0.0017,
+  "unit": "m2K/W",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a measured valve temperature",
+  "note": "valve head to seat and spindle"
+ },
+ "seat_contact_share": {
+  "value": 0.5,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "hand estimate with the textbook contact law h = 1.25 k m/s (P/H)^0.95 from memory: k 20 W/mK, slope 0.1, roughness 1.5 um, hardness 3.5 GPa, seat area 0.03 m2, mean gas pressure 40 bar, valve shut 62 % of the turn: 0.00085 of the 0.0017 m2K/W. Uncertain by a factor of 3; would be settled by: spindle seat and bottom-piece temperatures at two loads",
+  "note": "share of R_valve at full load that is the contact between valve and seat. The rest is metal and does not change with load"
+ },
+ "seat_contact_p": {
+  "value": 23.414,
+  "unit": "bar",
+  "kind": "computed",
+  "ref": "model/cycle.js at 100 % load: summary.seatPressure",
+  "note": "gas pressure holding the valve shut, averaged over the whole turn as p^0.95 (40 bar while it is shut), at the load where R_valve applies as it stands"
+ },
+ "T_seat": {
+  "value": 400,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "seat metal"
+ },
+ "valve_area_frac": {
+  "value": 0.36,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "share of cover area that is valve face"
+ },
+ "crown_area_factor": {
+  "value": 1.1,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "dished crown over flat area"
+ },
+ "cover_area_factor": {
+  "value": 1.3,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "cover incl. chamber side above TDC ring"
+ },
+ "scav_mix": {
+  "value": 0.07,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "tuned once, at full load of the RTA96C (validation/cycle/holdout.md), to BSFC 171 g/kWh with woschni_h at 90; kept, not re-tuned, when woschni_h went to 130",
+  "note": "share of incoming fresh air mass that entrains residual (0 = perfect displacement)"
+ },
+ "V_exh_rec": {
+  "value": 14,
+  "unit": "m3",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: manifold drawing",
+  "note": "exhaust receiver per engine"
+ },
+ "V_scav_rec": {
+  "value": 45,
+  "unit": "m3",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: receiver drawing",
+  "note": "scavenge receiver per engine"
+ },
+ "T_exh_loss": {
+  "value": 8,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "receiver heat loss"
+ },
+ "p_exh_back": {
+  "value": 0.03,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "RT-flex96C-B Marine Installation Manual, version a2, part 1, section 2.3 p.2-2: 30 mbar",
+  "note": "gauge back pressure after turbine"
+ },
+ "dp_filter": {
+  "value": 0.01,
+  "unit": "bar",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "at 100 % flow"
+ },
+ "dp_cooler": {
+  "value": 0.025,
+  "unit": "bar",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "at 100 % flow"
+ },
+ "cooler_dT": {
+  "value": 10,
+  "unit": "K",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "scavenge air over coolant at 100 % flow"
+ },
+ "eta_c": {
+  "value": 0.87,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "peak; with the off-peak loss it gives 0.843 at full load. From 7K98MC compressor temperatures",
+  "note": "compressor peak efficiency total-total"
+ },
+ "eta_t": {
+  "value": 0.85,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "peak; gives 0.824 at full load. From the 7K98MC turbine temperatures and the shaft power balance",
+  "note": "turbine peak efficiency"
+ },
+ "eta_tc_mech": {
+  "value": 0.98,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": ""
+ },
+ "turbine_area": {
+  "value": null,
+  "unit": "m2",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "effective flow area, all turbines; null = matched so that receiver pressure at 100 % load equals p_scav"
+ },
+ "turbine_split": {
+  "value": 0.75,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "fitted to the 7K98MC's measured scavenge pressure at 50 and 25 % load (validation/cycle/k98mc_shop.json), with that trial's peak pressures as input. Was 0.5, chosen while the injection of that engine was wrongly early at part load",
+  "note": "share of the expansion, in log pressure, that the stator takes; the rest is the rotor. 1 would be a single nozzle"
+ },
+ "tc_wheel_d": {
+  "value": 0.85,
+  "unit": "m",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: maker's compressor data",
+  "note": "compressor wheel"
+ },
+ "tc_psi": {
+  "value": 0.7,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: compressor map",
+  "note": "head coefficient dh/U2^2"
+ },
+ "blower_dp": {
+  "value": 0.035,
+  "unit": "bar",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: blower data sheet",
+  "note": "auxiliary blower head at zero flow"
+ },
+ "blower_on": {
+  "value": 0.35,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "load below which the auxiliary blowers run"
+ },
+ "fmep_a": {
+  "value": 0.28,
+  "unit": "bar",
+  "kind": "computed",
+  "ref": "all three terms times 0.8, so that friction plus the computed heat into the piston oil is the 4.3 % of fuel that goes to the lubricating oil in the RTA96C balance at reference conditions (Alfa Laval Aalborg brochure EMD00344EN, search excerpt, page not opened). Consumption was not used. Shape assumed; an indicated-against-brake shop test would settle it",
+  "note": "load-independent friction and pumps"
+ },
+ "fmep_b": {
+  "value": 0.0028,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "all three terms times 0.8, so that friction plus the computed heat into the piston oil is the 4.3 % of fuel that goes to the lubricating oil in the RTA96C balance at reference conditions (Alfa Laval Aalborg brochure EMD00344EN, search excerpt, page not opened). Consumption was not used. Shape assumed; an indicated-against-brake shop test would settle it",
+  "note": "times peak pressure"
+ },
+ "fmep_c": {
+  "value": 0.024,
+  "unit": "bar s/m",
+  "kind": "computed",
+  "ref": "all three terms times 0.8, so that friction plus the computed heat into the piston oil is the 4.3 % of fuel that goes to the lubricating oil in the RTA96C balance at reference conditions (Alfa Laval Aalborg brochure EMD00344EN, search excerpt, page not opened). Consumption was not used. Shape assumed; an indicated-against-brake shop test would settle it",
+  "note": "times mean piston speed"
+ },
+ "leak_area": {
+  "value": 3e-06,
+  "unit": "m2",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: a blow-by measurement",
+  "note": "normal ring pack effective blow-by area"
+ },
+ "fuel_limit": {
+  "value": 1.25,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "fuel rack limit over 100 % charge"
+ },
+ "pmax_hold_load": {
+  "value": 0.75,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate; would be settled by: an RT-flex part-load test",
+  "note": "variable injection timing holds peak pressure at p_max from 100 % down to this load; timing fixed below"
+ },
+ "vit_soi": {
+  "value": null,
+  "unit": "deg",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "start of injection after TDC at vit_load; null = solved so that peak pressure holds p_max"
+ },
+ "worn_coarse_share": {
+  "value": 0.2,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "a guess, set so that the exhaust of that cylinder clearly rises, as the sister engine's manual lists for worn nozzles (RT-flex50-D Operation Manual 0820-1, PDF p.243). The direction comes from the manual, not from the model; any share above about 0.09 gives it",
+  "note": "share of the fuel that leaves fully worn holes as coarse drops. Holes 10 % wider alone would only shorten the injection and cool the exhaust. Zero in a healthy nozzle. Would be settled by: an indicator diagram and exhaust temperature before and after changing a worn set"
+ },
+ "worn_drop_time": {
+  "value": 0.04,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "drops of 0.2 mm by the d-squared law, life = d^2/K with K about 1 mm2/s, both from memory",
+  "note": "time a coarse drop from a worn hole takes to become vapour"
+ },
+ "ring_leak_heat": {
+  "value": 0.5,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "a guess halfway between the limits: 0 is gas that blows through a channel untouched, 1 is gas cooled to the wall in a thin gap; would be settled by: jacket-water, piston-oil and piston-underside temperatures of one cylinder before and after a ring sticks",
+  "note": "share of the heat of gas leaking past a stuck ring pack, above wall temperature, left in the ring belt and the liner; half each. Only the extra leakage counts: a healthy pack's share is taken to be inside the wall-heat constant"
+ },
+ "ring_stuck_gap": {
+  "value": 2e-05,
+  "unit": "m",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "equivalent open gap round the bore of a fully stuck pack (60 mm2). A guess, and it sets the size of every sign of a stuck ring; three times as much is as defensible"
+ },
+ "valve_burn_width": {
+  "value": 0.05,
+  "unit": "m",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "burnt channel along the seat"
+ },
+ "valve_burn_depth": {
+  "value": 0.006,
+  "unit": "m",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "depth of the channel"
+ },
+ "nox_lambda0": {
+  "value": 1.0,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "excess air at which each parcel burns"
+ },
+ "nox_entrain": {
+  "value": 2,
+  "unit": "1/rad",
+  "kind": "assumed",
+  "ref": "assumed with flame_loss",
+  "note": "rate at which burnt gas mixes with the unburnt charge"
+ },
+ "so3_conv": {
+  "value": 0.03,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "share of SO2 oxidised to SO3"
+ },
+ "humidity": {
+  "value": 0.3,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "engineering estimate",
+  "note": "ambient relative humidity, ISO 3046"
+ },
+ "surge_margin": {
+  "value": 0.15,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "assumed; the surge line is taken as flow ~ (pressure ratio - 1)^0.7. The maker's compressor map would settle it",
+  "note": "flow margin at 100 % load"
+ },
+ "air_ref": {
+  "value": 7.45,
+  "unit": "kg/kWh",
+  "kind": "computed",
+  "ref": "the model's own specific air flow at 100 %",
+  "note": "specific air flow used only to scale pressure drops and the surge line"
+ },
+ "flame_loss": {
+  "value": 0.19,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "tuned so that NOx weighted over the propeller-law test cycle (0.2, 0.5, 0.15, 0.15 at 100, 75, 50, 25 % load; weights from memory) is 15.3 g/kWh, under the 17 g/kWh Tier I limit. Very sensitive: 0.01 moves it by 2.7 g/kWh",
+  "note": "share of the fuel heat radiated away before a parcel is burnt gas: sets flame temperature and so NOx, not the energy balance"
+ },
+ "inj_ramp": {
+  "value": 0.002,
+  "unit": "s",
+  "kind": "assumed",
+  "ref": "needle lift and pressure build-up at the nozzle, order of a few ms on engines of this size; a needle-lift record would settle it",
+  "note": "injection rate grows linearly over this time"
+ }
+}

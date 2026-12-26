@@ -1,0 +1,4 @@
+CAPTION OF EVERY PICTURE HERE: a render, not a photograph, of an earlier state of the shapes: the solids of 24 December, 14:33. The machine has been changed since. Nothing here has been built. Since found wrong, and not to be used from these pictures: bolts of that time (many ended before their nut or had none) and the inside of the fuel injectors (no way for the fuel; see dense/know/WRONG.md). Kept as a record of the rounds; not for the page or the README of the repository.
+Trials of light, floor and surfaces, 24 December, small and grainy, not for the judge. Renders, not photographs; nothing here has been built.
+Newer than ../judge2 in hall, floor, lagging sheets and lamps. Same solids as there (frozen 14:33), older than the present ones; moving parts as they are stored, not at one crank position.
+Cylinder shows cut faces: a museum model, never to stand beside photographs.

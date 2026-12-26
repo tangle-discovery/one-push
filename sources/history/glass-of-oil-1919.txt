@@ -1,0 +1,17 @@
+Motorship, New York, September 1919, p.41, an article for the engineers of motor ships. https://archive.org/details/motorship_1919-09
+Page number and words checked against the page image; copied from it.
+
+If there is oil in the cylinder before starting it should be taken out. There can of course be no more oil burned than that which will use up the air in the cylinder and for that reason the pressure resulting from an overcharge of oil will hardly ever exceed 1500 lbs. per sq. in. This is usually a safe pressure for the working cylinders. However, the ignition and consequent combustion may occur early in the compression stroke and further compression result in excessive pressures. Usually this results in blowing through the cylinder head gasket or down past the rings. This is only likely to occur on starting when the accelerating forces are high due to the starting air pressures and the extra heavy charges of fuel from the primed valves.
+
+---
+
+The Engineer, London, 25 October 1912, p.437, on the motor ship Eavestone. https://archive.org/details/sim_engineer_1912-10-18_114_supplement
+Page number and words checked against the page image; copied from it.
+
+We noticed that whenever the engine took up the running after a reverse the relief valves on the top of the cylinders lifted for a revolution, showing that there must be some slight accumulation of oil in the cylinders, as the valves are set to lift at 620 lb.
+
+---
+
+RT-flex50-D Operation Manual, Winterthur Gas & Diesel, PDF page 70, preparations before starting after a short shut-down. https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)
+
+Open each cylinder cover's indicator valve. With the aid of the turning gear, turn the engine through at least one full revolution to check that all the running gears are in order. Neither water, oil nor fuel may spray out of the indicator valves. If so, depending on the liquid, check cylinder liner, cylinder cover, piston or injection valves.

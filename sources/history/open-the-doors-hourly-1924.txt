@@ -1,0 +1,23 @@
+Marine Engineering and Shipping Age, New York, November 1924, p.670, "Practical Diesel Engineering", part V, "Routine Under Way". https://archive.org/details/marine-engineering_1924-11
+Page number and words checked against the page image; the list is copied from the image, because the machine-read text has single letters wrong.
+
+At Least Once Each Hour:
+[...]
+(d) Feel air starting pipes close to cylinder heads. Abnormal heating indicates leaky starting valves.
+(e) Read all thermometers and gages and record readings.
+(f) Examine cylinder head joints and air line joints for leaks.
+(g) Open handhole doors in housing, look for smoke and listen for knocks.
+
+---
+
+The same page, earlier.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Under normal conditions at sea with the Diesel engine there is very little to be done except keep the eyes and ears open. By observing a regular routine of inspection of the main engines and all auxiliaries minor troubles may be caught in time to prevent them from developing into more serious ones.
+
+---
+
+The same page, on what the hand can no longer reach.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Most engines with forced feed bearing lubrication have enclosed housings, and there is little that can be done in the way of feeling crank, crosshead and main bearings, but the thermometers on the lubricating oil lines should be watched for any sudden rise in temperature that would indicate a hot bearing.

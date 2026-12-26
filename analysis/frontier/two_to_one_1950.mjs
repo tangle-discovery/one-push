@@ -1,0 +1,12 @@
+// 1950: "exactly similar liners working under apparently identical conditions" wore at rates up to two to one in the same engine, and "in over 90 percent of cases the reason is obscure".
+// How small a difference between two cylinders would be enough? Give our model one cylinder, change one thing at a time by an amount few logs would show, and see how far the wear moves.
+// Then the other way round: is a bad cylinder needed at all? In 1955 one man printed how long 68 liners of double-acting two-strokes lasted (read off his bar chart, Engineering, 4 Feb 1955, p.150). Draw eight of them blindly, or fourteen, and compare best with worst.
+// The amounts are ours, not measured. The model is weak on absolute corrosion (validation/dynamics.md), so only the comparison counts. Run: node analysis/frontier/two_to_one_1950.mjs
+import { P, cycle } from '../torsion/load.mjs'; import { wear } from '../../model/wear.js';
+const base = { feed: 0.8, BN: 70, sulphur: 0.027, catFines: 0, stuckRing: 0, dTliner: 0 }, r2 = x => +x.toFixed(2), out = {};
+for (const load of [0.75, 0.5]) { const rpm = P.rpm * load ** (1 / 3), run = o => wear(P, cycle({ load, rpm }), { ...base, ...o }).max, b = run({});
+  out[load * 100 + ' % load'] = { plain_mm_per_1000h: +b.toFixed(3), times_as_fast: { 'wall 10 C colder': r2(run({ dTliner: -10 }) / b), 'wall 10 C hotter': r2(run({ dTliner: 10 }) / b), 'a fifth less oil': r2(run({ feed: .64 }) / b), 'a fifth more oil': r2(run({ feed: .96 }) / b), 'colder and less oil': r2(run({ dTliner: -10, feed: .64 }) / b) } }; }
+const bars = { 5: 3, 7: 2, 9: 15, 11: 34, 13: 11, 15: 2, 17: 1 }, all = Object.entries(bars).flatMap(([h, n]) => Array(n).fill(+h)); let seed = 1955; const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647, q = (a, f) => a[Math.floor(f * a.length)];
+const m = all.reduce((x, y) => x + y) / all.length, sd = Math.sqrt(all.reduce((x, y) => x + (y - m) ** 2, 0) / all.length); out.liners_1955 = { liners: all.length, mean_life_thousand_h: r2(m), scatter_percent: Math.round(100 * sd / m) };
+for (const n of [8, 14]) { const a = Array.from({ length: 20000 }, () => { const d = Array.from({ length: n }, () => all[Math.floor(rnd() * all.length)] - 1 + 2 * rnd()); return Math.max(...d) / Math.min(...d); }).sort((x, y) => x - y); out.liners_1955[n + ' drawn blindly, best over worst'] = { middle: r2(q(a, .5)), 'one in ten above': r2(q(a, .9)), 'one in ten below': r2(q(a, .1)) }; }
+console.log(JSON.stringify(out, null, 1));

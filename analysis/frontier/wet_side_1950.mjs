@@ -1,0 +1,9 @@
+// 1950: liners worn oval across the ship. Not the rolling, said the man who gauged them, but water: it leaked from the telescopic pipes that cooled the pistons, and fell on the side of the liner nearest to them.
+// (1) His table, ship by ship: wear across the ship over wear fore and aft. Do the two ways of cooling separate, and how likely is that by luck? (2) His sum against the rolling: the sideways weight of a piston at 20 degrees of list beside the gas behind a ring. Ask our piston.
+// (3) How much water does starting air carry? Assumed: air bottle saturated at 30 C and 30 bar, one cylinder filled to 10 bar at 105 degrees. Run: node analysis/frontier/wet_side_1950.mjs
+import { P } from '../torsion/load.mjs'; import { geometry } from '../../model/cycle.js'; import { engine } from '../cycle/lib.mjs';
+const wet = [1.47, 1.59, 1.38, 1.19, 1.28, 1.42, 1.13], other = [.94, .89, 1.0, .79, .83], mean = a => +(a.reduce((s, x) => s + x) / a.length).toFixed(2), C = (n, k) => k ? C(n - 1, k - 1) * n / k : 1;
+const m = 5465, side = m * 9.81 * Math.sin(20 * Math.PI / 180), skirt = P.bore * 0.308, bar = side / skirt / 1e5, air = 10e5 * geometry(engine()).V(105) / (287 * 293), w = .622 * 4.24e3 / 30e5;
+const oil = 0.8 * 71750 / 14 / (P.rpm * 60);                                     // grams a turn on one cylinder at 0.8 g/kWh and 71.75 MW (assumed feed)
+console.log(JSON.stringify({ telescopic_water_pipes: { ships: wet.length, mean: mean(wet), least: Math.min(...wet) }, all_others: { engines: other.length, mean: mean(other), most: Math.max(...other) }, chance_of_so_clean_a_split_by_luck: '1 in ' + Math.round(C(12, 5)),
+  our_piston_at_20_deg_list: { sideways_kN: +(side / 1000).toFixed(0), bar_on_its_308_mm_skirt: +bar.toFixed(2), gas_behind_the_top_ring_bar: '50 to 140' }, first_air: { air_kg: +air.toFixed(1), water_g: Math.round(air * w * 1000), cylinder_oil_g_per_turn: +oil.toFixed(2) } }, null, 1));

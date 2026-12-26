@@ -1,0 +1,46 @@
+{
+ "our_engine": {
+  "26 rpm for 10 s": {
+   "moved_cm": 11.1,
+   "cm_per_s": 2.2,
+   "turns": 4.3
+  },
+  "41 rpm for 5 s": {
+   "moved_cm": 7.1,
+   "cm_per_s": 2.8,
+   "turns": 3.4
+  },
+  "41 rpm for 10 s": {
+   "moved_cm": 28.4,
+   "cm_per_s": 5.7,
+   "turns": 6.8
+  },
+  "41 rpm for 60 s": {
+   "moved_cm": 1021.1,
+   "cm_per_s": 34,
+   "turns": 40.8
+  }
+ },
+ "cargo_ship_1924": {
+  "25 rpm for 10 s": {
+   "moved_cm": 11.4,
+   "cm_per_s": 2.3,
+   "turns": 4.2
+  },
+  "40 rpm for 5 s": {
+   "moved_cm": 7.3,
+   "cm_per_s": 2.9,
+   "turns": 3.3
+  },
+  "40 rpm for 10 s": {
+   "moved_cm": 29.1,
+   "cm_per_s": 5.8,
+   "turns": 6.7
+  },
+  "40 rpm for 60 s": {
+   "moved_cm": 1047.3,
+   "cm_per_s": 34.9,
+   "turns": 40
+  }
+ }
+}

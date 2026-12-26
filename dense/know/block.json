@@ -1,0 +1,779 @@
+[
+ {
+  "kinds": [
+   "cylinder_block",
+   "cylinder_block_free_end",
+   "cylinder_block_drive_end"
+  ],
+  "name": "Cylinder block",
+  "does": "One iron box for each cylinder. It holds the liner upright, has the scavenge air round the ports, and its floor lies between the liner and the crankcase.",
+  "without": "The liner would have nothing to stand in, and the scavenge air no box round the ports.",
+  "made": "Cast in grey iron in a sand mould with cores for the air space, stress relieved, faces milled, liner seats and gland bore bored in one setting so that they share an axis, then bolted to its neighbours.",
+  "size": {
+   "how": "measured",
+   "from": "Underside 4770 and top 7020 above the shaft, scaled from Fig. B1, page B-1, of Sulzer RTA96C Marine Installation Manual, issue V.04, give or take 10 mm. Pitch 1680 and separate iron blocks: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, pages 23 and 13 to 18. Walls of 45 mm, ribs and pockets are assumed; a foundry drawing would settle them"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cylinder_liner"
+  ],
+  "name": "Cylinder liner",
+  "does": "The tube in which the piston runs. Air enters through 32 slanted slots near its foot, all leaning the same way, so the charge spins as it rises.",
+  "without": "The piston would run in the block itself. With straight slots the air would come in without turning.",
+  "made": "Cast in alloyed grey iron, standing or spun, rough turned, slots milled at their angle, 48 cooling bores drilled aslant through the collar, bore honed, then tested with water under pressure.",
+  "size": {
+   "how": "measured",
+   "from": "Length 3237, collar 1445 and mass 9000 kg are published: Sulzer RTA96C Marine Installation Manual, issue V.04, pages K-6, K-7. Number of slots (32) and their edges (Z 6068.6 to 6220.6, 152 high, 8 mm either way) are measured on its Fig. B1, page B-1. THE ANGLE OF THE SLOTS IS ASSUMED: 18 degrees from the radius at mid-wall (params/cad.json, port_angle), which makes 20 degrees at the bore and 16 outside; width 58 is assumed too. Which way round they lean, and so the sense of the spin, is ours too: no source we opened gives it. For comparison, the rival test engine of 500 mm bore has 30 ports at 20 degrees (Nemati and others 2020, SAE 2020-01-2012, as read in flow/validation). A drawing of this liner would settle it"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "32 slanted slots after the maker's section; that the turning air helps the fuel to burn: not tested"
+ },
+ {
+  "kinds": [
+   "antipolishing_ring"
+  ],
+  "name": "Antipolishing ring",
+  "does": "A ring let into the top of the liner, 4 mm narrower than the bore. It scrapes hard carbon off the side of the piston crown at every stroke.",
+  "without": "Carbon on the side of the crown could spoil the oil film and polish the liner smooth.",
+  "made": "Turned from heat-resisting steel, bored smaller than the liner, ground, dropped into its recess from above.",
+  "size": {
+   "how": "assumed",
+   "from": "That the maker fits it, with two scraping edges, is published: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 17; it comes out before the piston: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), section 8.7. Bore 952 and height 73 are assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: deposits \"can damage the oil film on the liner and cause bore polishing\""
+ },
+ {
+  "kinds": [
+   "liner_o_ring",
+   "transfer_sleeve_ring",
+   "quill_o_ring",
+   "oil_filter_ring"
+  ],
+  "name": "Rubber rings of the cylinder",
+  "does": "Seal the joints between water, air and oil round the liner, squeezed a few tenths of a millimetre in their grooves.",
+  "without": "The joints round the liner would have no rings in their grooves.",
+  "made": "Moulded in heat-resistant rubber, flash trimmed, stretched into place with a little grease.",
+  "size": {
+   "how": "assumed",
+   "from": "Cord 5 to 10 mm, chosen to fit the grooves of our solids; the spare parts list would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooling_bore_throttle"
+  ],
+  "name": "Throttles of the cooling bores",
+  "does": "A screwed nozzle in each of the 48 bores of the collar narrows the way of the water.",
+  "without": "The bores of the collar would have no nozzles.",
+  "made": "Turned from brass hexagon bar, drilled through, threaded.",
+  "size": {
+   "how": "assumed",
+   "from": "48 bores follow the pitch we gave the collar; hole 9 mm assumed, a flow calculation would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that the collar would crack: not tested"
+ },
+ {
+  "kinds": [
+   "water_transfer_sleeve",
+   "transfer_sleeve_gland"
+  ],
+  "name": "Water transfer sleeves",
+  "does": "Short tubes standing up from the jacket. They lead the water from liner to cover across the joint.",
+  "without": "The water would have no tube from the jacket up to the cover.",
+  "made": "Cut from stainless tube, ends chamfered, held by a small ring and a rubber seal.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore and length follow the sockets in our cover, dense/subs/cover.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "liner_support_ring",
+   "support_ring_window_cover",
+   "window_cover_handle"
+  ],
+  "name": "Liner support ring",
+  "does": "A stout ring between block and liner collar. It carries the liner, and its windows let a hand reach the oil quills.",
+  "without": "The collar of the liner would have no ring to rest on.",
+  "made": "Cast in iron, turned on both faces, windows milled, covers of pressed plate.",
+  "size": {
+   "how": "assumed",
+   "from": "Height fills the gap between block top (7020) and collar (8126), both from the measured section; windows assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_pipe_deck_post_*",
+   "pipe_comb_*"
+  ],
+  "name": "Holders of the oil pipes",
+  "does": "Combs and small posts that hold the eight pipes apart.",
+  "without": "The eight pipes would have no holders between their ends.",
+  "made": "Bars sawn, half holes milled for each pipe where it passes, drilled, painted, screwed to the deck.",
+  "size": {
+   "how": "computed",
+   "from": "The holes are cut along the real run of our pipes, dense/subs/block.py; the bars themselves are assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lubricator_mounting_plate",
+   "lubricator_pump_block",
+   "pump_plunger_plug",
+   "pump_stroke_sensor"
+  ],
+  "name": "Cylinder lubricator",
+  "does": "A block with eight little pistons. One push of servo oil moves them all, and every quill gets the same small dose.",
+  "without": "Nothing would measure out the oil for this cylinder.",
+  "made": "Block milled from steel, sixteen bores honed, each plunger ground to its own bore, tested on a bench for equal delivery.",
+  "size": {
+   "how": "assumed",
+   "from": "The dose of 0.7 to 0.8 g per kWh is published by the maker (Wartsila Technical Journal 02.2010, page 44); the block is our own design round it"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: the system \"delivers the timely quantity of lubricating oil\""
+ },
+ {
+  "kinds": [
+   "lubricator_servo_block",
+   "servo_block_end_plug",
+   "lubricator_solenoid",
+   "solenoid_valve_foot",
+   "solenoid_cable_plug"
+  ],
+  "name": "Servo valve of the lubricator",
+  "does": "An electric valve that lets servo oil push the dosing pistons at the instant the computer names.",
+  "without": "The oil could not be given at a chosen moment of the stroke.",
+  "made": "Bought solenoid valve on a milled and drilled steel block, bores closed by screwed plugs.",
+  "size": {
+   "how": "assumed",
+   "from": "Bought parts of common size, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: \"full flexibility in the setting of the lubricator timing point\""
+ },
+ {
+  "kinds": [
+   "oil_accumulator",
+   "accumulator_charge_cap",
+   "accumulator_strap"
+  ],
+  "name": "Oil accumulator",
+  "does": "A steel bottle with gas behind a membrane, at the lubricator.",
+  "without": "The lubricator would have no gas bottle beside it.",
+  "made": "Forged halves welded, membrane fitted, filled with nitrogen, tested, strapped to a bracket.",
+  "size": {
+   "how": "assumed",
+   "from": "Bought part, about a litre, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_filter_head",
+   "oil_filter_bowl",
+   "oil_filter_element"
+  ],
+  "name": "Cylinder oil filter",
+  "does": "Holds back dirt before it reaches the eight fine bores.",
+  "without": "The cylinder oil would not be filtered here.",
+  "made": "Head cast and machined, bowl drawn from steel, element of folded steel mesh.",
+  "size": {
+   "how": "assumed",
+   "from": "Bought part, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cylinder_oil_main",
+   "cylinder_oil_main_bay_length",
+   "oil_main_union",
+   "oil_main_u_bolt",
+   "oil_main_end_plug",
+   "oil_main_bracket",
+   "oil_supply_branch",
+   "oil_supply_elbow",
+   "pump_feed_pipe"
+  ],
+  "name": "Cylinder oil main",
+  "does": "A pipe along the whole fuel side that brings fresh cylinder oil from the day tank to all fourteen lubricators.",
+  "without": "No cylinder oil would be led along the engine to the lubricators.",
+  "made": "Steel tube, unions welded on, closed at the driving end by a screwed plug, pickled, flushed and clipped to brackets on the block.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore and route are ours; the flow is small, some 80 kg an hour for the whole engine at 1 g per kWh (dose 0.9 to 1.3: Sulzer RTA96C Marine Installation Manual, issue V.04, page B-3)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_oil_feed",
+   "servo_feed_union",
+   "servo_feed_clip"
+  ],
+  "name": "Servo oil pipe of the lubricator",
+  "does": "Brings oil from the servo rail, at up to 200 bar, to the valve of the lubricator.",
+  "without": "No servo oil would come to the valve of the lubricator.",
+  "made": "Thick stainless tube bent cold, cone unions at both ends, clip screwed to the block, tested above working pressure.",
+  "size": {
+   "how": "assumed",
+   "from": "Pressure 200 bar is published (Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, pages 8 and 9); the outside of 14 mm is assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_gasket_lower",
+   "door_gasket_upper",
+   "end_closure_cover_gasket",
+   "core_hole_gasket",
+   "gear_bay_side_gasket",
+   "gear_bay_deck_gasket"
+  ],
+  "name": "Flat gaskets of doors and covers",
+  "does": "Fill the small unevenness between a cover and its machined seat.",
+  "without": "There would be nothing between cover and seat.",
+  "made": "Punched or cut from fibre sheet 2 mm thick, holes punched with the same tool.",
+  "size": {
+   "how": "assumed",
+   "from": "Sheet 2 mm thick, a common size"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_window_glass",
+   "door_window_gasket",
+   "door_window_bezel"
+  ],
+  "name": "Window in the door",
+  "does": "Shows a glow or smoke under the piston while the engine runs.",
+  "without": "One could not look under the piston through this door.",
+  "made": "Toughened glass, cut and ground, set on a gasket under a screwed ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Size assumed; whether the maker has a window here we have not seen in a document"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "core_hole_cover"
+  ],
+  "name": "Covers of the core holes",
+  "does": "Close the holes through which the sand of the mould was held and taken out.",
+  "without": "The core holes in the block would stand open.",
+  "made": "Round plates turned on the rim, drilled, bolted on over a gasket.",
+  "size": {
+   "how": "assumed",
+   "from": "Places and size are ours; any hollow casting of this kind needs such holes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fitted_joint_bolt",
+   "fitted_joint_nut",
+   "joint_bolt_washer"
+  ],
+  "name": "Joint bolts between the blocks",
+  "does": "Tie fourteen separate blocks and the gear box into one stiff beam.",
+  "without": "Fourteen blocks would stand side by side without helping each other.",
+  "made": "Turned from tempered steel, thread rolled, some shanks ground to fit reamed holes.",
+  "size": {
+   "how": "assumed",
+   "from": "That the blocks are bolted together is published (Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, pages 13 to 18); number and thread are assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 13: blocks \"bolted together to form a rigid whole\""
+ },
+ {
+  "kinds": [
+   "block_foot_bolt",
+   "block_foot_nut",
+   "crankcase_top_strip"
+  ],
+  "name": "Foot bolts of the block",
+  "does": "Hold the block to the columns, beside the long tie rods.",
+  "without": "The block would have only the tie rods to hold it on the columns.",
+  "made": "Bolts of tempered steel in drilled holes, strip planed from flat bar as a clean seat.",
+  "size": {
+   "how": "assumed",
+   "from": "Number and size assumed; the tie rods are published, page 18-3 of the RT-flex96C-B Marine Installation Manual"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "deck_lifting_eye",
+   "ring_lifting_eye"
+  ],
+  "name": "Lifting eyes",
+  "does": "Give a hook a hold on the deck of the block and on the support ring.",
+  "without": "The deck of the block and the ring would lack these eyes for a hook.",
+  "made": "Drawn as one forged piece: a ring, a collar and a shank below it.",
+  "size": {
+   "how": "assumed",
+   "from": "Common eye bolts of the size the loads ask for"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "scavenge_opening_bellmouth"
+  ],
+  "name": "Mouth of the air opening",
+  "does": "A rounded edge where the air turns from the receiver into the space round the liner.",
+  "without": "The edge of the opening would not be rounded.",
+  "made": "Ring cast or pressed, ground smooth, fastened inside the opening.",
+  "size": {
+   "how": "assumed",
+   "from": "Radius assumed; the flow calculation in flow/ may say whether it is worth its place"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that a sharp edge costs pressure: not tested"
+ },
+ {
+  "kinds": [
+   "jacket_water_flange",
+   "jacket_water_gasket",
+   "jacket_water_riser",
+   "jacket_water_bend",
+   "flange_weld_114",
+   "jacket_water_joint_bolt",
+   "jacket_water_joint_nut",
+   "jacket_inlet_bolt"
+  ],
+  "name": "Cooling water pipe of the cylinder",
+  "does": "Leads water at about 73 degrees from the main up to the jacket of the liner.",
+  "without": "No cooling water would reach the jacket of this liner.",
+  "made": "Steel tube bent and welded to turned flanges, galvanised inside, tested with water.",
+  "size": {
+   "how": "assumed",
+   "from": "Water 73 in and 90 out is published (Sulzer RTA96C Marine Installation Manual, issue V.04, pages B-3, C-10 and F-3); bore 114 outside is assumed from the flow"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "riser_support_arm",
+   "riser_clamp_half"
+  ],
+  "name": "Support of the water pipe",
+  "does": "An arm on the deck with a clamp that takes the weight of the pipe off its flanges.",
+  "without": "The water pipe would lack this arm under it.",
+  "made": "Square tube and plates welded, galvanised, clamp halves pressed from strip.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own bracket"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vent_cock"
+  ],
+  "name": "Vent cock",
+  "does": "Lets air out at the highest point when the jacket is filled.",
+  "without": "The jacket would have no cock at its highest point.",
+  "made": "Bought brass cock, screwed in with sealing thread.",
+  "size": {
+   "how": "assumed",
+   "from": "Common half inch cock"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "liner_temperature_sensor",
+   "sensor_hole_plug"
+  ],
+  "name": "Liner temperature feelers",
+  "does": "Two probes end just behind the running face and measure how hot it is.",
+  "without": "The liner would have no thermometer behind its running face.",
+  "made": "Thermocouple in a stainless tube with a hexagon, screwed into a blind hole; a second hole is plugged.",
+  "size": {
+   "how": "assumed",
+   "from": "Two each cylinder, one a side: our reading of the usual practice, no drawing opened"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "liner_sensor_cable_*",
+   "sensor_cable_box",
+   "cable_saddle"
+  ],
+  "name": "Cables of the liner feelers",
+  "does": "Carry the tiny voltage from both probes to a box on the fuel side.",
+  "without": "The voltage of the probes would not reach the box.",
+  "made": "Bought screened cable, laid in saddles, ends crimped and screwed in the box.",
+  "size": {
+   "how": "assumed",
+   "from": "Route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cylinder_number_plate_*",
+   "number_*_paint",
+   "number_plate_screw"
+  ],
+  "name": "Cylinder numbers",
+  "does": "A plate on every door. Number 1 is at the propeller end.",
+  "without": "The doors would carry no cylinder number.",
+  "made": "Cast in aluminium with raised figures, face ground bright, four brass screws.",
+  "size": {
+   "how": "published",
+   "from": "Counting from the driving end: Sulzer RTA96C Marine Installation Manual, issue V.04, page B-4. The plate itself, 184 by 132, is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "seal_telltale"
+  ],
+  "name": "Tell-tale of the seals",
+  "does": "A small opening between two rubber rings. Water dripping here comes from between them.",
+  "without": "There would be no opening between the two rings.",
+  "made": "Drilled hole with a short spout of stainless tube.",
+  "size": {
+   "how": "assumed",
+   "from": "Such holes between two rubber rings are told in The Engineer, 11 September 1931; ours is assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "telltale_pipe",
+   "telltale_sight_glass",
+   "telltale_pot_base",
+   "telltale_pot_lid",
+   "telltale_pot_arm"
+  ],
+  "name": "Leak pot",
+  "does": "Catches what drips between the seals, behind a glass.",
+  "without": "The drip between the seals would not be caught.",
+  "made": "Thin tube led down the block, pot of glass between turned plates, bracket bent from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "scavenge_drain_pipe",
+   "scavenge_drain_strainer",
+   "dirty_oil_strainer",
+   "scavenge_drain_weld",
+   "scavenge_drain_cock",
+   "scavenge_drain_tail"
+  ],
+  "name": "Dirty oil drain",
+  "does": "Takes used cylinder oil and carbon from the floor of the scavenge space to a sludge tank. The watch feels the pipe: it must be warm.",
+  "without": "Oil and carbon would gather under the piston. The maker calls that a great risk of fire.",
+  "made": "Steel pipe welded, coarse strainer punched from sheet, cock screwed in.",
+  "size": {
+   "how": "assumed",
+   "from": "The advice to touch each drain pipe is in the RT-flex50-D Operation Manual (sources/knowledge.json, cold-drain); size 60 is assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf pp. 97 and 127: a blocked drain is a \"major fire risk\""
+ },
+ {
+  "kinds": [
+   "block_end_closure",
+   "block_end_closure_drive_end",
+   "end_closure_cover"
+  ],
+  "name": "End plates of the block row",
+  "does": "Shut the air space at both ends of the row and carry a door each.",
+  "without": "The air space would be open at both ends of the row.",
+  "made": "Plate cut, ribbed, stress relieved, faced on the side that meets the block.",
+  "size": {
+   "how": "assumed",
+   "from": "Outline follows our block"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gear_bay_box",
+   "gear_bay_side_cover",
+   "gear_bay_deck_cover"
+  ],
+  "name": "Block over the gear bay",
+  "does": "A hollow piece as tall as the blocks. It fills the 910 mm gap in the middle of the engine over the gears.",
+  "without": "There would be a gap in the row of blocks over the gears.",
+  "made": "Cast like a cylinder block but without bores, faces milled, covers bolted on sides and deck.",
+  "size": {
+   "how": "published",
+   "from": "Extra length 910: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 23, seen in the step from 7 to 8 cylinders. The box itself is assumed"
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "data_plate_180x70",
+   "data_plate_56x30",
+   "rivet_5"
+  ],
+  "name": "Data plates",
+  "does": "Name the part, its number and its test pressure.",
+  "without": "The parts would carry no plate with number and test pressure.",
+  "made": "Etched aluminium, cut, drilled, held by blind rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "Size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_pocket_160",
+   "thermo_case_160",
+   "thermo_glass_160"
+  ],
+  "name": "Thermometer on the water pipe",
+  "does": "Shows how warm the water leaves this cylinder.",
+  "without": "This pipe would have no thermometer.",
+  "made": "Pocket turned from stainless bar, glass tube with coloured spirit in a brass case.",
+  "size": {
+   "how": "assumed",
+   "from": "Bought instrument, 160 mm scale"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "cap_m*"
+  ],
+  "name": "Screws of the cylinder block",
+  "does": "Hold covers, clips, pipes and plates in tapped holes of the block and of each other.",
+  "without": "Covers, clips and plates would have nothing to hold them.",
+  "made": "Cold headed from steel wire, thread rolled, tempered, zinc coated.",
+  "size": {
+   "how": "assumed",
+   "from": "Metric sizes M8 to M30 of the common strength classes, lengths from the parts they hold"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_guide_jacket"
+  ],
+  "name": "Water guide jacket",
+  "does": "One heavy ring round the neck of the liner. Water enters at its side, goes through the bored holes of the liner, and comes back into the ring on its way up to the cover. Further down the liner needs none.",
+  "without": "No water would be led to the holes in the collar.",
+  "made": "Cast in one piece with two channels, bored for its rubber rings, faced at both ends, tested with water.",
+  "size": {
+   "how": "published",
+   "from": "1610 by 250, 1290 inside, 454 kg: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-6; ours comes to about 445. Its channels, and the path of the water through them, are ours"
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"acid\": lower down the wall is already cool enough for acid, in our model"
+ },
+ {
+  "kinds": [
+   "guide_jacket_o_ring"
+  ],
+  "name": "Rubber rings of the water guide jacket",
+  "does": "Three rings between liner and jacket: one at each end, one between the water going in and the water coming out.",
+  "without": "There would be nothing in the gaps between liner and jacket.",
+  "made": "Cut from cord, ends joined and cured, greased before the jacket is lowered over them.",
+  "size": {
+   "how": "assumed",
+   "from": "That the liner has such rings is drawn on page K-6 of Sulzer RTA96C Marine Installation Manual, issue V.04; number and thickness are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "insulating_bandage",
+   "bandage_sheet",
+   "bandage_spring"
+  ],
+  "name": "Insulating bandage",
+  "does": "A blanket round the upper liner under a thin steel sheet, pulled tight by springs.",
+  "without": "Perhaps nothing would be missed. The maker lists it as a spare part, but wrote in 2007 that these liners now do without insulation.",
+  "made": "Fibre mat cut to size, laid in sheet steel, springs hooked across the gap.",
+  "size": {
+   "how": "published",
+   "from": "1183 across, 685 high, 15.4 kg: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-6. That springs hold it: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), section 7.1.2. Thickness, height above the floor and the five springs are assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. K-6 lists it; Technology Review p. 17 says this engine now does \"without any insulation\""
+ },
+ {
+  "kinds": [
+   "lubricating_quill",
+   "quill_flange",
+   "quill_nonreturn_body"
+  ],
+  "name": "Cylinder oil quills",
+  "does": "Eight nozzles in one row through the liner wall. Each sprays several fine jets sideways along the wall.",
+  "without": "No cylinder oil would reach the wall of the liner here.",
+  "made": "Turned from stainless bar, long bore drilled from both ends, spray holes sparked, a ball valve at the end so that gas cannot blow back.",
+  "size": {
+   "how": "published",
+   "from": "A single row round the liner, each with several nozzle holes: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 18. That there are eight, their height and all sizes are assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: oil sprayed \"as multiple jets\" from \"a single row of quills\""
+ },
+ {
+  "kinds": [
+   "quill_union_nut",
+   "quill_oil_pipe_*",
+   "quill_pipe_clip",
+   "oil_outlet_union"
+  ],
+  "name": "Oil pipes to the quills",
+  "does": "Eight small pipes, one from every outlet of the lubricator to its own quill, bent round the support ring.",
+  "without": "The quills would not each have a pipe of their own.",
+  "made": "Steel tube drawn, cut, bent on a jig, a cone pressed on each end under its nut, blown clean and tested at pressure.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 9 mm in the way of such pipes; the routes are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "piston_underside_door_lower",
+   "piston_underside_door_upper",
+   "door_hinge_bracket",
+   "door_hinge_pin"
+  ],
+  "name": "Doors to the space under the piston",
+  "does": "Two doors, one over the other. Opened in port: a man can look at the rings through the slots, sweep out sludge and feel for wear.",
+  "without": "The space under the piston would have no doors on this side.",
+  "made": "Plate cut and pressed to a dish, rim welded on and faced, painted. The lower one hangs on hinges, the upper one lifts off.",
+  "size": {
+   "how": "measured",
+   "from": "Two over each other at every cylinder on the fuel side: outline drawing, RT-flex96C-B Marine Installation Manual part 1, page 16-139, scaled to 670 and 450 high, 25 mm either way. Width 710; scaled 730. Window, ribs and hinges are assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_handle",
+   "door_stud",
+   "door_lever_nut"
+  ],
+  "name": "Nuts and handles of the doors",
+  "does": "Studs through the rim of the door, each with a nut that is turned by its own small lever, without a spanner.",
+  "without": "The studs of the door would have no nuts.",
+  "made": "Studs rolled, lever nuts forged and tapped, handle bent from round bar.",
+  "size": {
+   "how": "assumed",
+   "from": "Sized for our doors"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "extinguishing_nozzle",
+   "extinguishing_elbow",
+   "small_ball_valve",
+   "small_ball_valve_open",
+   "ball_valve_lever"
+  ],
+  "name": "Fire connection of the scavenge space",
+  "does": "Lets carbon dioxide in from a pipe outside when the sludge under a piston burns.",
+  "without": "A fire here could not be put out from outside with the doors shut.",
+  "made": "Pipe fittings turned from bronze and steel, valve bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Steam or 30 kg of carbon dioxide a cylinder: Sulzer RTA96C Marine Installation Manual, issue V.04, page H-98. The fitting itself is ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. H-98: carbon dioxide for a fire under a piston"
+ }
+]

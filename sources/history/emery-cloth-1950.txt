@@ -1,0 +1,12 @@
+The Engineer, London, 14 July 1950, p.31, on the summer meeting of the Institution of Naval Architects in Newcastle, discussion of a paper on the surface finish of marine engine parts. https://archive.org/details/sim_engineer_1950-07-14_190_4929
+Page number and words checked against the page image; copied from it.
+
+The variation between the surfaces supplied by different firms, he said, indicated that either money was being wasted in producing an unnecessarily good finish or the best finish for a particular purpose was not being obtained. [...] One firm, he said, had investigated methods of finishing the surface of crosshead pins for a diesel engine and best results were obtained by using emery cloth. By adopting this the firm had eliminated the lapping process, saving both time and expense. That was an example of research which paid early dividends. [...]
+
+Questioning whether the measurement of axial variations was really what we were after, Mr. Hunter said that in oscillating bearings the white metal would accommodate itself to axially measured imperfections, but not to circumferential imperfections. For oscillating bearings we must have fine finish, but there were different kinds of fine finish and perhaps we were learning now the kind of fine finish required.
+
+---
+
+RT-flex96C-B Marine Installation Manual, part 2, Wartsila, 2012, PDF page 216, 7.0.5.1 Crankshaft cleaning. https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf
+
+Important: From this moment the crankshaft must not be touched with bare hands anymore! [...] If the traces of rust are only slight, they can be removed with emery cloth No. 220 (or finer) and petroleum. Repeat cleaning!

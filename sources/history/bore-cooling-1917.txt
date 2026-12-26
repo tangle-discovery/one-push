@@ -1,0 +1,33 @@
+Motorship, September 1923, p.630. https://archive.org/details/motorship_1923-09
+Read on the page image.
+
+To overcome the tendency that manifested itself for cracks to develop in the region of the valve chambers, the M. A. N. engineers ultimately devised a successful method of keeping the intense heat away from those parts of the casting by means of protecting shields of steel. These were of annular form, perforated with passages connected into the water circuit, and thus maintained at a relatively cool temperature. At their thinnest section these steel rings had only about 11/16ths of an inch of metal. They were difficult pieces to machine, and were not easily fitted, but, in view of the excellent results they gave, their use was decidedly satisfactory.
+
+[same page] For instance, when the engine was operating with a mean pressure of about 95 lbs. per sq. in. in the cylinder, there was a difference of 320 degrees Fahrenheit between the inner and outer walls of the liner, at the hottest part of the cylinder. This can be compared with a temperature difference of 185 degrees Fahrenheit maximum which was found [...] in some tests [...] on a four-cycle submarine type engine.
+
+---
+
+Motorship, January 1924, p.41, the builder's own chief engineer. https://archive.org/details/motorship_1924-01
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+All the cylinders of the design shown in the December issue and all similar ones cracked after a short time, sometimes after a few hours. The cracks developed at the intersection of liner walls and valve chambers, and it was conclusively proven that they were due to impeded heat flow and to the inward expansion of the valve chambers. The cylinder walls were subjected to a severe heat strain which weakened their strength. When the valve chambers heated up, their expansion was restricted by the cylinder jacket; they grew inward and crushed the liner. The remedy for this trouble was found in the protection of these highly stressed parts against the heat by 300° _ Cels. 4 s 5 7 8 ure > 8 Tempera z o ° ° B3° 40 $a goo 2 30 40 Jime 50 4990 Oo 20 ——_—> Fig. 6— Temperature changes during manoeuvring trials on test cylinder No. IV Digitized by UNIVERSITY OF MICHIGAN io 6 40 Soo 2 covering them with a water-cooled shield ring, which is the subject of German Patent No. 293,034. A new upper cylinder part was developed embodying this feature, and at the same time the design of the valve chambers was once more altered. They were cut free from the outer jacket so that they could expand freely
+
+---
+
+Motorship, February 1924, p.119, the same chief engineer. https://archive.org/details/motorship_1924-02
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In both instances the material of the upper ring was grey iron, that of the lower one cast steel.
+
+---
+
+The same page, after the last tests.
+
+An examination of the cylinder parts which now had run between 513 and 1,345 _ hours showed them to be in splendid condition.
+
+---
+
+Motorship, December 1923, the same author on heat stress in cylinder walls. https://archive.org/details/motorship_1923-12
+Machine-read text of the scan. "kg/cm?" is kg/cm2.
+
+The temperature of the heated surface in a concrete case was 300° Cent., that of the cooled surface 150° Cent., so that the hot face was subject to a compression and the cooled face to a tensile stress of about 825 kg/cm?.

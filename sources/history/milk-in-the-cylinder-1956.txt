@@ -1,0 +1,12 @@
+The Engineer, 10 February 1956, p.202. https://archive.org/details/sim_engineer_1956-02-10_201_5220
+Checked on the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Field trials began towards the end of 1953 and the oil is now in use in about 275 ships, and it is claimed that the wear reduction obtained is of the order of 70 per cent. The problem of high cylinder wear, particularly in two-stroke engines, is mainly associated with the use of boiler oil, and cylinder liners which formerly had a life of eight to ten years now only last two and a half to three years. It was considered that the principal cause was the highly acidic ~ combustion products from heavy fuels, which set up corrosive wear. Heavy-duty oils containing alkaline additives, although effective in combating wear in small diesel engines, were found to lack sufficient neutralising ability so that a new lubricant was developed which is a stable water-in-oil emulsion, the water phase carrying the acid-neutralising additive
+
+---
+
+Journal of the American Society of Naval Engineers, August 1956, p.451, reprinting a British review of 1955. https://archive.org/details/sim_naval-engineers-journal_1956-08_68_3
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Comparative tests have been conducted with different types of engines, both afloat and on the test-bed, using a normal oil in some of the cylinders for purposes of immediate comparison. The effect of S.4264 oil in reducing wear rates is marked. The following figures are from a 1,500-hour test on a Burmeister & Wain double-acting, two-stroke cycle engine, 590 mm. bore and 1,700 mm. stroke, and of 7,000 S.H.P.:—Maximum wear rate of cylinders using 8.4264 oil is 0.12 mm. per 1,000 hours, for the cylinders using a straight S.A.E.40 oil, it is 0.60 mm. per 1,000 hours

@@ -1,0 +1,7 @@
+// Guide-force harmonics per cylinder: our computed cycle + slider-crank against the maker's table (via infer_firing.py). Never tuned.
+import {readFileSync} from 'node:fs'; import {P, cycle} from '../../analysis/torsion/load.mjs'; import {forces, harmonics, mag, engine} from '../../model/dynamics.js';
+const I = JSON.parse(readFileSync(new URL('inferred.json', import.meta.url))), c = cycle({load: 1}), f = forces(P, c), g = harmonics(f.guide, 14), h = harmonics(f.guide.map((x, i) => x * f.zCrosshead[i]), 14);
+console.log('pmax', (c.summary.pmax / 1e5).toFixed(1), 'bar; order: maker kN, ours kN, ratio | H-moment kNm maker, ours');
+for (let k = 2; k <= 14; k++) { const m = I.guide_harmonics_kN[k], H = I.H_per_cyl_kNm[k], a = mag(g[k]) / 1e3, b = mag(h[k]) / 1e3; console.log(k, m?.toFixed(1) ?? '-', a.toFixed(1), m ? (a / m).toFixed(2) : '', '|', H?.toFixed(1) ?? '-', b.toFixed(1), H ? (b / H).toFixed(2) : ''); }
+for (const N of [6, 7, 8, 9, 11, 12]) { const o = N === 6 ? [1, 5, 3, 4, 2, 6] : I.orders[N][0][2].split('-').map(Number), gap = {8: 4, 9: 3, 11: 5, 12: 6}[N] ?? 0;
+  const E = engine({...P, n_cyl: N, gap_after_cyl: gap}, c, {firingOrder: o}); console.log(N, 'torque variation (half peak-to-peak) kNm', ((Math.max(...E.torque) - Math.min(...E.torque)) / 2e3).toFixed(0), 'M1V', (E.external.M1v / 1e3).toFixed(0), 'M1H', (E.external.M1h / 1e3).toFixed(0), 'M2V', (E.external.M2v / 1e3).toFixed(0), 'M4V', (E.external.M4v / 1e3).toFixed(0), 'X3', (mag(E.harm.X[3]) / 1e3).toFixed(0), 'X4', (mag(E.harm.X[4]) / 1e3).toFixed(0)); }

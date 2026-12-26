@@ -1,0 +1,202 @@
+{
+ "_doc": "The only places where two kinds may share space, and why. a, b: subsystem.kind, * allowed. why: thread | press | shrink | weld | squeeze. depth: greatest mean thickness of the shared body in mm. Read by dense/meet.py.",
+ "contacts": [
+  {
+   "a": "bedplate.main_stud",
+   "b": "bedplate.thrust_housing_lower",
+   "why": "thread",
+   "depth": 2,
+   "note": "bearing 1 stands in the thrust housing: its four studs are screwed into it as the others into their girders"
+  },
+  {
+   "a": "exhaust.stay_rod",
+   "b": "exhaust.stay_turnbuckle",
+   "why": "thread",
+   "depth": 2,
+   "note": "rod screwed into the turnbuckle"
+  },
+  {
+   "a": "turbo.turbine_disc_bolt",
+   "b": "turbo.rotor_shaft",
+   "why": "thread",
+   "depth": 2,
+   "note": "bolt screwed into the flange of the rotor shaft: hole at the minor diameter"
+  },
+  {
+   "a": "turbo.compressor_wheel_nose_nut",
+   "b": "turbo.rotor_shaft",
+   "why": "thread",
+   "depth": 2,
+   "note": "nut on the threaded end of the rotor shaft: bore at the minor diameter, shaft at the major"
+  },
+  {
+   "a": "frame.tie_rod",
+   "b": "frame.tie_rod_nut",
+   "why": "thread",
+   "depth": 2,
+   "note": "nut bored to the minor diameter 137.5, rod 144 over the crests, pitch 6 assumed: thread engaged"
+  },
+  {
+   "a": "running.bottom_end_shell_*",
+   "b": "running.connecting_rod",
+   "why": "press",
+   "depth": 0.3,
+   "note": "shell held by its nip in rod or cap; never on the pin"
+  },
+  {
+   "a": "running.bottom_end_shell_*",
+   "b": "running.bottom_end_cap",
+   "why": "press",
+   "depth": 0.3,
+   "note": "shell held by its nip in rod or cap; never on the pin"
+  },
+  {
+   "a": "running.crosshead_shell_*",
+   "b": "running.connecting_rod",
+   "why": "press",
+   "depth": 0.3,
+   "note": "shell held by its nip in rod or cap; never on the pin"
+  },
+  {
+   "a": "running.crosshead_shell_*",
+   "b": "running.crosshead_bearing_cap",
+   "why": "press",
+   "depth": 0.3,
+   "note": "shell held by its nip in rod or cap; never on the pin"
+  },
+  {
+   "a": "shaft.main_journal",
+   "b": "shaft.crank_web_*",
+   "why": "shrink",
+   "depth": 1.2,
+   "note": "journal shrunk into the web, 1.15 to 1.94 of grip on the diameter (tolerances/fits.md)"
+  },
+  {
+   "a": "shaft.journal_with_coupling_flange",
+   "b": "shaft.crank_web_*",
+   "why": "shrink",
+   "depth": 1.2,
+   "note": "the same"
+  },
+  {
+   "a": "shaft.thrust_shaft",
+   "b": "shaft.crank_web_*",
+   "why": "shrink",
+   "depth": 1.2,
+   "note": "the same"
+  },
+  {
+   "a": "shaft.free_end_shaft",
+   "b": "shaft.crank_web_*",
+   "why": "shrink",
+   "depth": 1.2,
+   "note": "the same"
+  },
+  {
+   "a": "bedplate.main_shell_*",
+   "b": "bedplate.bearing_girder*",
+   "why": "press",
+   "depth": 0.3,
+   "note": "shell held by its nip, up to 0.25 on the diameter"
+  },
+  {
+   "a": "bedplate.main_shell_*",
+   "b": "bedplate.main_bearing_cap*",
+   "why": "press",
+   "depth": 0.3,
+   "note": "the same"
+  },
+  {
+   "a": "running.guide_shoe_bush",
+   "b": "running.guide_shoe*",
+   "why": "press",
+   "depth": 0.3,
+   "note": "bush pressed into the shoe"
+  },
+  {
+   "a": "bedplate.main_stud",
+   "b": "bedplate.bearing_girder*",
+   "why": "thread",
+   "depth": 2,
+   "note": "stud screwed into the girder: bore at the minor diameter, stud at the major"
+  },
+  {
+   "a": "block.cylinder_block*",
+   "b": "cover.cover_stud",
+   "why": "thread",
+   "depth": 2,
+   "note": "stud screwed into the block over 264 mm: bore 101.5 at the minor diameter, stud 105 at the major, pitch 6"
+  },
+  {
+   "a": "*.*_weld",
+   "b": "*.*",
+   "why": "weld",
+   "depth": 10,
+   "note": "a bead is fused to both plates; drawn as a body of its own so that it can be seen"
+  },
+  {
+   "a": "*.weld_*",
+   "b": "*.*",
+   "why": "weld",
+   "depth": 10,
+   "note": "the same, other name"
+  },
+  {
+   "a": "*.*_weld_*",
+   "b": "*.*",
+   "why": "weld",
+   "depth": 10,
+   "note": "the same, other name"
+  },
+  {
+   "a": "*.*nut*",
+   "b": "*.*stud*",
+   "why": "thread",
+   "depth": 2,
+   "note": "nut on its stud: bore drawn at the minor diameter, stud at the major"
+  },
+  {
+   "a": "*.*nut*",
+   "b": "*.*bolt*",
+   "why": "thread",
+   "depth": 2,
+   "note": "nut on its bolt, as above"
+  },
+  {
+   "a": "*.*nut_*",
+   "b": "*.*hex_m*",
+   "why": "thread",
+   "depth": 2,
+   "note": "nut on its bolt, as above"
+  },
+  {
+   "a": "piston.crown_joint_*oring",
+   "b": "piston.crown_forging",
+   "why": "squeeze",
+   "depth": 0.6,
+   "note": "an O-ring is drawn round and pressed flat in its groove when the joint is closed"
+  },
+  {
+   "a": "piston.skirt_joint_oring",
+   "b": "piston.crown_forging",
+   "why": "squeeze",
+   "depth": 0.6,
+   "note": "an O-ring is drawn round and pressed flat in its groove when the joint is closed"
+  },
+  {
+   "a": "piston.rod_spigot_oring",
+   "b": "running.crosshead_pin",
+   "why": "squeeze",
+   "depth": 0.6,
+   "note": "an O-ring is drawn round and pressed flat in its groove when the joint is closed"
+  },
+  {
+   "a": "*.gauge_stem_*",
+   "b": "*.gauge_case_*",
+   "why": "thread",
+   "depth": 2,
+   "note": "stem of the gauge screwed into its case, drawn without the thread form"
+  },
+  {"a": "turbo.bellows_tie_rod", "b": "turbo.nut_m30", "why": "thread: the nuts of the bellows tie rods sit on the rod's own thread", "depth": 0.6}
+ ]
+}

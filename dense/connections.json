@@ -1,0 +1,1412 @@
+[
+ {
+  "number": "1",
+  "what": "cylinder cooling water in",
+  "dn": 300,
+  "flange": [
+   430,
+   390,
+   12,
+   23
+  ],
+  "at": [
+   6180.0,
+   11360.0,
+   6250.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 655,
+  "ours": {
+   "port": "conn_1",
+   "od": 324,
+   "at": [
+    6180.0,
+    11360.0,
+    6250.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "one main outside the platform, fed in the middle; the branch passes under the upper platform"
+ },
+ {
+  "number": "2",
+  "what": "cylinder cooling water out",
+  "dn": 300,
+  "flange": [
+   430,
+   390,
+   12,
+   23
+  ],
+  "at": [
+   6180.0,
+   10910.0,
+   6250.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 655,
+  "ours": {
+   "port": "conn_2",
+   "od": 324,
+   "at": [
+    6180.0,
+    10910.0,
+    6250.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "5",
+  "what": "cooler water in",
+  "dn": 450,
+  "flange": [
+   605,
+   555,
+   16,
+   25
+  ],
+  "at": [
+   6180.0,
+   11190.0,
+   3132.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 1016,
+  "ours": {
+   "port": "conn_5",
+   "od": 457,
+   "at": [
+    6180.0,
+    11190.0,
+    3132.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "two mains outside the coolers under the lower platform, fed in the middle"
+ },
+ {
+  "number": "7",
+  "what": "cooler water out, with air vent",
+  "dn": 450,
+  "flange": [
+   605,
+   555,
+   16,
+   25
+  ],
+  "at": [
+   6180.0,
+   10640.0,
+   3650.5
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 1016,
+  "ours": {
+   "port": "conn_7",
+   "od": 457,
+   "at": [
+    6180.0,
+    10640.0,
+    3650.5
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "11",
+  "what": "oily water from the air receiver",
+  "dn": 80,
+  "flange": [
+   180,
+   145,
+   4,
+   19
+  ],
+  "at": [
+   2491.0,
+   20613.0,
+   205.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_11",
+   "od": 89,
+   "at": [
+    2491.0,
+    20613.0,
+    205.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "collects the drains of the air receiver; the cocks in the scavenge space drain into the receiver"
+ },
+ {
+  "number": "12",
+  "what": "draining of jackets and coolers",
+  "dn": 65,
+  "flange": [
+   155,
+   130,
+   4,
+   15
+  ],
+  "at": [
+   1550.0,
+   23950.0,
+   4268.0
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_12",
+   "od": 76,
+   "at": [
+    1550.0,
+    23950.0,
+    4268.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "small drain main under both jacket mains"
+ },
+ {
+  "number": "13",
+  "what": "flushing oil of the automatic filter",
+  "dn": 25,
+  "flange": [
+   95,
+   75,
+   4,
+   12
+  ],
+  "at": [
+   -4405.0,
+   7248.0,
+   3395.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_13",
+   "od": 34,
+   "at": [
+    -4405.0,
+    7248.0,
+    3395.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "pipe from the place of the automatic filter to the edge"
+ },
+ {
+  "number": "14",
+  "what": "washing water in, turbochargers and coolers",
+  "dn": 20,
+  "flange": "tube 25 x 2, screwed, with valve",
+  "at": [
+   5520.0,
+   -1900.0,
+   6637.5
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_14",
+   "od": 25,
+   "at": [
+    5520.0,
+    -1900.0,
+    6637.5
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "small main with a branch to each turbocharger and cooler"
+ },
+ {
+  "number": "16",
+  "what": "air vent of the jacket water",
+  "dn": 32,
+  "flange": [
+   115,
+   90,
+   4,
+   15
+  ],
+  "at": [
+   2500.0,
+   6720.0,
+   11554.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_16",
+   "od": 42,
+   "at": [
+    2500.0,
+    6720.0,
+    11554.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "from the high point of the outlet main, over the exhaust receiver"
+ },
+ {
+  "number": "19",
+  "what": "condensate of separators and coolers",
+  "dn": 125,
+  "flange": [
+   235,
+   200,
+   8,
+   19
+  ],
+  "at": [
+   2576.0,
+   23950.0,
+   -500.0
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_19",
+   "od": 140,
+   "at": [
+    2576.0,
+    23950.0,
+    -500.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main falls to the driving end"
+ },
+ {
+  "number": "20",
+  "what": "washing water from the coolers",
+  "dn": 80,
+  "flange": [
+   180,
+   145,
+   4,
+   19
+  ],
+  "at": [
+   2380.0,
+   24050.0,
+   -554.5
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_20",
+   "od": 89,
+   "at": [
+    2380.0,
+    24050.0,
+    -554.5
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main falls to the driving end"
+ },
+ {
+  "number": "21",
+  "what": "washing water from the turbochargers",
+  "dn": 65,
+  "flange": [
+   155,
+   130,
+   4,
+   15
+  ],
+  "at": [
+   5390.0,
+   24650.0,
+   6612.0
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "source": "T",
+  "flow": null,
+  "ours": {
+   "port": "conn_21",
+   "od": 76,
+   "at": [
+    5390.0,
+    24650.0,
+    6612.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main falls to the driving end and takes the casing drains of the turbochargers"
+ },
+ {
+  "number": "23",
+  "what": "common dirty oil, exhaust side",
+  "dn": 25,
+  "flange": [
+   95,
+   75,
+   4,
+   12
+  ],
+  "at": [
+   2300.0,
+   11375.0,
+   -850.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_23",
+   "od": 34,
+   "at": [
+    2300.0,
+    11375.0,
+    -850.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "short pipe to the edge"
+ },
+ {
+  "number": "23b",
+  "what": "common dirty oil, fuel side",
+  "dn": 25,
+  "flange": [
+   95,
+   75,
+   4,
+   12
+  ],
+  "at": [
+   -2300.0,
+   11375.0,
+   -850.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_23b",
+   "od": 34,
+   "at": [
+    -2300.0,
+    11375.0,
+    -850.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "short pipe to the edge"
+ },
+ {
+  "number": "24",
+  "what": "system oil in",
+  "dn": 350,
+  "flange": [
+   490,
+   445,
+   16,
+   25
+  ],
+  "at": [
+   2000.0,
+   -1900.0,
+   3702.4
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 1157,
+  "ours": {
+   "port": "conn_24",
+   "od": 356,
+   "at": [
+    2000.0,
+    -1900.0,
+    3702.4
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "enters at the free end on the exhaust side; the way along the engine is not on the sheets and is ours"
+ },
+ {
+  "number": "25",
+  "what": "dirty oil from the piston underside, driving half",
+  "dn": 65,
+  "flange": [
+   155,
+   130,
+   4,
+   15
+  ],
+  "at": [
+   -4378.0,
+   17020.0,
+   3301.0
+  ],
+  "facing": [
+   -0.985,
+   0.0,
+   -0.174
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_25",
+   "od": 76,
+   "at": [
+    -4378.0,
+    17020.0,
+    3301.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main under the lower platform in two halves"
+ },
+ {
+  "number": "25b",
+  "what": "dirty oil from the piston underside, free half",
+  "dn": 65,
+  "flange": [
+   155,
+   130,
+   4,
+   15
+  ],
+  "at": [
+   -4378.0,
+   4350.0,
+   3301.0
+  ],
+  "facing": [
+   -0.985,
+   0.0,
+   -0.174
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_25b",
+   "od": 76,
+   "at": [
+    -4378.0,
+    4350.0,
+    3301.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "26",
+  "what": "cylinder oil in",
+  "dn": 32,
+  "flange": [
+   115,
+   90,
+   4,
+   15
+  ],
+  "at": [
+   5720.0,
+   10080.0,
+   6520.0
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_26",
+   "od": 42,
+   "at": [
+    5720.0,
+    10080.0,
+    6520.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main under the upper platform"
+ },
+ {
+  "number": "27",
+  "what": "crosshead oil in",
+  "dn": 150,
+  "flange": [
+   305,
+   260,
+   12,
+   25
+  ],
+  "at": [
+   1750.0,
+   -1900.0,
+   4312.5
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 154,
+  "ours": {
+   "port": "conn_27",
+   "od": 168,
+   "at": [
+    1750.0,
+    -1900.0,
+    4312.5
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "a main of its own on the fuel side, crossing at the free end; the way is ours"
+ },
+ {
+  "number": "28",
+  "what": "dirty oil of the rod glands, driving end",
+  "dn": 50,
+  "flange": [
+   130,
+   105,
+   4,
+   15
+  ],
+  "at": [
+   -4378.0,
+   23440.0,
+   3460.0
+  ],
+  "facing": [
+   -0.985,
+   0.0,
+   0.174
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_28",
+   "od": 60,
+   "at": [
+    -4378.0,
+    23440.0,
+    3460.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main under the lower platform, to both ends"
+ },
+ {
+  "number": "28b",
+  "what": "dirty oil of the rod glands, free end",
+  "dn": 50,
+  "flange": [
+   130,
+   105,
+   4,
+   15
+  ],
+  "at": [
+   -4378.0,
+   -690.0,
+   3460.0
+  ],
+  "facing": [
+   -0.985,
+   0.0,
+   0.174
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_28b",
+   "od": 60,
+   "at": [
+    -4378.0,
+    -690.0,
+    3460.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "29",
+  "what": "oil drain of the bedplate at cylinder 1",
+  "dn": 600,
+  "flange": [
+   780,
+   670,
+   24,
+   "M20"
+  ],
+  "at": [
+   300.0,
+   22750.0,
+   -2561.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_29",
+   "od": 610,
+   "at": [
+    300.0,
+    22750.0,
+    -2561.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "flange under the bedplate"
+ },
+ {
+  "number": "29b",
+  "what": "oil drain of the bedplate at cylinder 5",
+  "dn": 600,
+  "flange": [
+   780,
+   670,
+   24,
+   "M20"
+  ],
+  "at": [
+   300.0,
+   16030.0,
+   -2561.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_29b",
+   "od": 610,
+   "at": [
+    300.0,
+    16030.0,
+    -2561.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "29c",
+  "what": "oil drain of the bedplate at cylinder 8",
+  "dn": 600,
+  "flange": [
+   780,
+   670,
+   24,
+   "M20"
+  ],
+  "at": [
+   300.0,
+   10080.0,
+   -2561.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_29c",
+   "od": 610,
+   "at": [
+    300.0,
+    10080.0,
+    -2561.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "29d",
+  "what": "oil drain of the bedplate at cylinder 11",
+  "dn": 600,
+  "flange": [
+   780,
+   670,
+   24,
+   "M20"
+  ],
+  "at": [
+   300.0,
+   5040.0,
+   -2561.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_29d",
+   "od": 610,
+   "at": [
+    300.0,
+    5040.0,
+    -2561.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "the same"
+ },
+ {
+  "number": "30a",
+  "what": "vent of the turbochargers, sealing air and oil mist",
+  "dn": 150,
+  "flange": [
+   265,
+   230,
+   8,
+   19
+  ],
+  "at": [
+   2980.0,
+   -1900.0,
+   6567.4
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_30a",
+   "od": 168,
+   "at": [
+    2980.0,
+    -1900.0,
+    6567.4
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "one main over the turbocharger platform, falling to the free end"
+ },
+ {
+  "number": "30c",
+  "what": "vent of the crankcase",
+  "dn": 100,
+  "flange": [
+   200,
+   165,
+   8,
+   19
+  ],
+  "at": [
+   -920.0,
+   -2400.0,
+   6592.8
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_30c",
+   "od": 114,
+   "at": [
+    -920.0,
+    -2400.0,
+    6592.8
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "from the free end of the frame, held on the block"
+ },
+ {
+  "number": "31",
+  "what": "fuel in",
+  "dn": 80,
+  "flange": [
+   200,
+   160,
+   8,
+   23
+  ],
+  "at": [
+   -4860.0,
+   8900.0,
+   3445.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": 36,
+  "ours": {
+   "port": "conn_31",
+   "od": 89,
+   "at": [
+    -4860.0,
+    8900.0,
+    3445.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "straight to the supply unit"
+ },
+ {
+  "number": "32",
+  "what": "fuel out",
+  "dn": 80,
+  "flange": [
+   200,
+   160,
+   8,
+   23
+  ],
+  "at": [
+   -4710.0,
+   9075.0,
+   3445.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_32",
+   "od": 89,
+   "at": [
+    -4710.0,
+    9075.0,
+    3445.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "straight from the supply unit"
+ },
+ {
+  "number": "33",
+  "what": "fuel leakage of the rail unit, dirty",
+  "dn": 80,
+  "flange": [
+   180,
+   145,
+   4,
+   19
+  ],
+  "at": [
+   -2060.0,
+   -1500.0,
+   2455.0
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_33",
+   "od": 89,
+   "at": [
+    -2060.0,
+    -1500.0,
+    2455.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "a pipe of its own under the upper platform"
+ },
+ {
+  "number": "34",
+  "what": "fuel leakage of rail and supply unit, clean",
+  "dn": 80,
+  "flange": [
+   180,
+   145,
+   4,
+   19
+  ],
+  "at": [
+   -1910.0,
+   -1300.0,
+   2455.0
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_34",
+   "od": 89,
+   "at": [
+    -1910.0,
+    -1300.0,
+    2455.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "a pipe of its own beside it"
+ },
+ {
+  "number": "35",
+  "what": "carbon dioxide in, against fire in the air spaces",
+  "dn": 40,
+  "flange": [
+   140,
+   105,
+   4,
+   19
+  ],
+  "at": [
+   -2580.0,
+   -1962.5,
+   6325.7
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_35",
+   "od": 48,
+   "at": [
+    -2580.0,
+    -1962.5,
+    6325.7
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "main with a branch to each piston underside"
+ },
+ {
+  "number": "37a",
+  "what": "servo oil leakage of the supply unit, clean",
+  "dn": 100,
+  "flange": [
+   200,
+   165,
+   8,
+   19
+  ],
+  "at": [
+   -2186.0,
+   13614.0,
+   1108.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_37a",
+   "od": 114,
+   "at": [
+    -2186.0,
+    13614.0,
+    1108.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "from the floor of the servo gear casing, one of two pipes of their own"
+ },
+ {
+  "number": "37b",
+  "what": "servo oil leakage of the supply unit, dirty",
+  "dn": 50,
+  "flange": [
+   130,
+   105,
+   4,
+   15
+  ],
+  "at": [
+   -2186.0,
+   13407.0,
+   1108.0
+  ],
+  "facing": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_37b",
+   "od": 60,
+   "at": [
+    -2186.0,
+    13407.0,
+    1108.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "from the floor of the servo gear casing, one of two pipes of their own"
+ },
+ {
+  "number": "38",
+  "what": "heating in, for fuel and leakage pipes",
+  "dn": 40,
+  "flange": [
+   140,
+   105,
+   4,
+   19
+  ],
+  "at": [
+   -1140.0,
+   -1900.0,
+   6625.0
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_38",
+   "od": 48,
+   "at": [
+    -1140.0,
+    -1900.0,
+    6625.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "heating line beside the leakage pipes"
+ },
+ {
+  "number": "39a",
+  "what": "heating out, leakage pipes",
+  "dn": 40,
+  "flange": [
+   140,
+   105,
+   4,
+   19
+  ],
+  "at": [
+   -2180.0,
+   -1400.0,
+   2384.0
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_39a",
+   "od": 48,
+   "at": [
+    -2180.0,
+    -1400.0,
+    2384.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "return of the same"
+ },
+ {
+  "number": "39b",
+  "what": "heating out, fuel in and out",
+  "dn": 20,
+  "flange": "tube 25 x 2, screwed",
+  "at": [
+   -4460.0,
+   8987.5,
+   3334.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_39b",
+   "od": 25,
+   "at": [
+    -4460.0,
+    8987.5,
+    3334.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "return of the heating of the fuel pipes"
+ },
+ {
+  "number": "40",
+  "what": "working air in, for washing the coolers",
+  "dn": 20,
+  "flange": "tube 25 x 2, screwed, with valve",
+  "at": [
+   5645.0,
+   -1900.0,
+   6637.5
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_40",
+   "od": 25,
+   "at": [
+    5645.0,
+    -1900.0,
+    6637.5
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "small main beside the washing water"
+ },
+ {
+  "number": "41",
+  "what": "starting air in",
+  "dn": 200,
+  "flange": [
+   370,
+   320,
+   12,
+   27
+  ],
+  "at": [
+   -1754.5,
+   -1390.0,
+   6390.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_41",
+   "od": 219,
+   "at": [
+    -1754.5,
+    -1390.0,
+    6390.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "pipe to the flange of the starting air main"
+ },
+ {
+  "number": "42",
+  "what": "starting air for control and air spring, 30 bar",
+  "dn": 12,
+  "flange": "tube 15 x 1.5, screwed, with valve",
+  "at": [
+   -619.0,
+   -1148.0,
+   5210.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_42",
+   "od": 15,
+   "at": [
+    -619.0,
+    -1148.0,
+    5210.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "reserve for the control air, through one reducing valve"
+ },
+ {
+  "number": "43",
+  "what": "control air, 8 bar",
+  "dn": 12,
+  "flange": "tube 15 x 1.5, screwed, with valve",
+  "at": [
+   -619.0,
+   -1148.0,
+   5275.0
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "source": "M",
+  "flow": null,
+  "ours": {
+   "port": "conn_43",
+   "od": 15,
+   "at": [
+    -619.0,
+    -1148.0,
+    5275.0
+   ]
+  },
+  "off": 0,
+  "meets": true,
+  "do": "through one reducing valve to the control air main"
+ }
+]

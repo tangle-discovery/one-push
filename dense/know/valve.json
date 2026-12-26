@@ -1,0 +1,856 @@
+[
+ {
+  "kinds": [
+   "valve_cage"
+  ],
+  "name": "Valve cage",
+  "does": "Holds the spindle in line over the seat, bends the exhaust gas sideways and carries cooling water in its double wall.",
+  "without": "The spindle would have no guide, and the gas no way round to the side.",
+  "made": "Cast iron poured round sand cores for the gas way and the water space, cores washed out through two side holes, stress relieved, bored for guide and seat in one setting, pressure tested with water.",
+  "size": {
+   "how": "measured",
+   "from": "Outline, gas way, water jacket and core holes read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12, scaled on its printed 634, good to about 3 mm. Height without drive 1250 and whole mass 3050 kg are printed there. Width of the gas way across the paper is ours, and the branch leans 37.4 instead of 40 degrees."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "core_hole_cover",
+   "hex_m14_32"
+  ],
+  "name": "Core hole covers and their screws",
+  "does": "Close the two holes in the side of the cage through which one can look into the water space.",
+  "without": "The two holes in the side of the cage would stand open.",
+  "made": "Small iron casting, one face milled, six holes drilled; the screws are bought ready made.",
+  "size": {
+   "how": "measured",
+   "from": "Two on the back and one under the branch, places and size from the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; six screws are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "core_hole_gasket",
+   "water_outlet_gasket",
+   "flange_gasket_89"
+  ],
+  "name": "Water gaskets",
+  "does": "Soft sheet squeezed between two water flanges; it fills the tool marks.",
+  "without": "There would be nothing between the two water flanges.",
+  "made": "Cut with a punch from aramid sheet two or three millimetres thick, holes punched in the same stroke.",
+  "size": {
+   "how": "assumed",
+   "from": "Thickness of common sheet, outline taken from the flange it lies on (dense/subs/valve.py)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cage_stud"
+  ],
+  "name": "Cage studs",
+  "does": "Four long bolts pull the cage and the seat under it down on the cylinder cover against the pressure of combustion.",
+  "without": "The gas pushes at this valve with about 300 tonnes when it is hardest. Nothing would hold cage and seat down.",
+  "made": "Alloy steel bar, heat treated, shank turned down between the threads so that it stretches evenly, threads rolled, tested for cracks.",
+  "size": {
+   "how": "assumed",
+   "from": "M72 chosen so that four of them hold the gas force on the seat with reserve; number and size are not in the documents we opened."
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: the highest pressure under the valve's opening, 145 bar on 510 mm, is 300 tonnes"
+ },
+ {
+  "kinds": [
+   "cage_stud_washer"
+  ],
+  "name": "Cage stud washers",
+  "does": "A hard flat face for the round nut to stand on.",
+  "without": "The nuts would stand on the bare casting.",
+  "made": "Turned from hardened bar, both faces ground parallel.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside follows the nut, thickness 12 from common practice for studs of this size."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cage_stud_nut"
+  ],
+  "name": "Round nuts of the cage",
+  "does": "Keep the four studs stretched; they are only turned down by hand while a hydraulic jack holds the stud.",
+  "without": "The stretched studs would have no nuts to hold them.",
+  "made": "Forged blank, bored and threaded, holes for the turning bar drilled round the rim, faces turned square to the thread.",
+  "size": {
+   "how": "assumed",
+   "from": "Proportions of hydraulic nuts for M72; working pressure of the tool, 1500 bar, is published (Technology Review 2007 p. 21)."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cage_stud_cap"
+  ],
+  "name": "Caps over the cage studs",
+  "does": "Caps over the threads on which the jack must later be screwed.",
+  "without": "The threads at the top of the studs would stand open.",
+  "made": "Pressed or cast hood with a handle hole, painted, pushed on over an O-ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Fits over the stud end and nut of our own solid (dense/subs/valve.py)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cage_cover_seal",
+   "water_transfer_oring",
+   "air_cylinder_oring",
+   "seat_oring",
+   "port_oring"
+  ],
+  "name": "Rubber rings of the valve",
+  "does": "Lie in turned grooves in the joints between water, air and oil.",
+  "without": "The grooves in the joints of the valve would be empty.",
+  "made": "Heat resistant rubber pressed in a mould, flash trimmed, checked for size on a cone.",
+  "size": {
+   "how": "assumed",
+   "from": "Cord five to seven millimetres, squeezed by about a tenth in our grooves."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_transfer_piece"
+  ],
+  "name": "Water sleeves",
+  "does": "Short tubes that carry cooling water from the cover up into the cage, across the joint between the two.",
+  "without": "The water would have no tubes from the cover up into the cage.",
+  "made": "Turned from stainless bar with a groove for a rubber ring near each end.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore chosen for the flow through one valve; two places round the cage are our choice."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "seat_ring"
+  ],
+  "name": "Valve seat insert",
+  "does": "The ring on which the valve closes. Water runs through its rim, and it can be changed when the face is burnt.",
+  "without": "The valve would close on the cage itself, and could not give its heat to a cooled ring.",
+  "made": "Forged ring of heat resistant steel, rough turned, hard alloy welded on the seat face, cooling holes drilled from the side, face ground to 30 degrees.",
+  "size": {
+   "how": "measured",
+   "from": "Outside 634, height 172 and 118 kg are printed, contour read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12. Water holes at radius 289 slanting inward as drawn, their number is ours."
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"valve_seat\": the valve gives heat away through this ring"
+ },
+ {
+  "kinds": [
+   "seat_gasket"
+  ],
+  "name": "Copper ring under the cage",
+  "does": "Seals the water holes and the gas at the joint between cage and seat insert.",
+  "without": "There would be no ring in the joint between cage and seat insert.",
+  "made": "Cut from soft copper sheet, 24 water holes punched, annealed before use so that it flows under load.",
+  "size": {
+   "how": "assumed",
+   "from": "Three millimetres thick to take up the turned faces; the outline follows the seat insert as drawn."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_spindle"
+  ],
+  "name": "Exhaust valve spindle",
+  "does": "Opens and closes the way out for the burnt gas, once every turn.",
+  "without": "Nothing would open or close the way out for the burnt gas.",
+  "made": "Forged in one piece from a nickel alloy that resists hot corrosion, turned, seat face hardened by rolling and ground, balanced and crack tested.",
+  "size": {
+   "how": "measured",
+   "from": "Disc 510, length 1860 and 236 kg are printed, contour read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12. Lift 140 is ours (params/engine.json)."
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stem_chrome_layer"
+  ],
+  "name": "Hard skin of the stem",
+  "does": "A thin hard layer on the stem where it slides in its bush.",
+  "without": "The stem would slide on its own steel.",
+  "made": "Chromium grown in a bath on the finished stem and ground to size, a few tenths of a millimetre left.",
+  "size": {
+   "how": "assumed",
+   "from": "Length covers the bush plus the stroke; a layer of this kind is common, its true thickness was not found."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vane_wheel"
+  ],
+  "name": "Rotating vanes",
+  "does": "Slanted blades on the stem; the gas that rushes past turns the spindle a little at each opening.",
+  "without": "The valve would not be turned by the gas, and its head would land in the same position every time.",
+  "made": "Blades milled from the same forging as the spindle, or welded on and dressed; edges rounded.",
+  "size": {
+   "how": "measured",
+   "from": "Hub, height and span read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; four blades leaning 12 degrees as the section lets one see."
+  },
+  "ours": true,
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that the gas turns the valve is printed (K98ME-C7 guide, section 1.06); why it is meant to turn, we found nowhere"
+ },
+ {
+  "kinds": [
+   "guide_bush"
+  ],
+  "name": "Guide bush",
+  "does": "The bush in the cage in which the stem slides.",
+  "without": "The stem would have no bush to slide in.",
+  "made": "Bronze cast in a spinning mould, bored, oil grooves cut, pressed cold into the cage and reamed.",
+  "size": {
+   "how": "measured",
+   "from": "Radius 48 to 68 and 334 long, read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; its oil groove is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sealing_air_ring",
+   "stem_seal",
+   "stem_seal_ring"
+  ],
+  "name": "Stem seal with sealing air",
+  "does": "Clean air is let in between two rings round the stem.",
+  "without": "No sealing air would be led to the stem.",
+  "made": "Rings turned from stainless and plain steel, groove cut for the air, the rubber lip ring bought and pressed in.",
+  "size": {
+   "how": "measured",
+   "from": "The gland ring comes from the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; how air and rubber lip are arranged inside it is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "air_spring_cylinder"
+  ],
+  "name": "Air spring cylinder",
+  "does": "Holds the cushion of air that shuts the valve; the piston on the spindle slides in it.",
+  "without": "The air piston would have nothing to slide in, and there is no steel spring.",
+  "made": "Cast sleeve, foot turned to fit the recess in the cage, bore honed to a mirror, tested with air.",
+  "size": {
+   "how": "measured",
+   "from": "Bore 340, wall 14 and height read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12. Spring air stays below the alarm at 7.5 bar (RT-flex96C-B Marine Installation Manual part 2 p. 17-13); that this closes 236 kg in time is computed in dense/know/valve_oil.py."
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "air_spring_piston"
+  ],
+  "name": "Air spring piston",
+  "does": "Sits on the spindle and squeezes the air when the valve goes down; the squeezed air pushes it up again.",
+  "without": "The spindle would have no piston for the air to push up.",
+  "made": "Turned from a steel disc, ring grooves cut, cone in the middle ground to fit the split cone.",
+  "size": {
+   "how": "measured",
+   "from": "Diameter 340 and height read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; with air set below the 7.5 bar alarm the pressure passes 40 bar at full lift (dense/know/valve_oil.py)."
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "air_piston_ring"
+  ],
+  "name": "Rings of the air piston",
+  "does": "Two iron rings hold the air while the piston runs up and down.",
+  "without": "The air piston would have no rings.",
+  "made": "Rings cut from a cast tube, slit, lapped flat.",
+  "size": {
+   "how": "assumed",
+   "from": "Two grooves are drawn on p. K-12 of the Sulzer manual; the section of the rings is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "spindle_cone_half",
+   "spindle_clamp_ring",
+   "spindle_clamp_screw"
+  ],
+  "name": "Split cone",
+  "does": "Two half cones grip a groove in the stem and hold the air piston on it; screws keep them together.",
+  "without": "Nothing would hold the piston on the stem.",
+  "made": "Turned as one cone, heat treated, ground, then sawn in halves that stay a pair for life.",
+  "size": {
+   "how": "measured",
+   "from": "Cone, bead in the groove of the spindle and clamp ring with its screws read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; six screws are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stroke_target_cone"
+  ],
+  "name": "Measuring cone",
+  "does": "A cone that moves with the spindle; the pick-up beside it sees its surface come nearer.",
+  "without": "The pick-up would have no cone to look at.",
+  "made": "Turned from magnetic stainless steel and ground, then fixed on the stem end.",
+  "size": {
+   "how": "assumed",
+   "from": "Not in the section we have, which shows an older engine without a computer. Taper chosen so that 140 mm of stroke gives a few millimetres of gap change."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_cylinder"
+  ],
+  "name": "Housing of the drive",
+  "does": "One casting that stands on the cage, covers the air spring and holds the oil cylinder over the end of the spindle.",
+  "without": "The air spring would have no lid and the oil cylinder nothing to sit in.",
+  "made": "Cast in one piece, foot and bores machined in one setting so that all three stand in line, tested above working pressure.",
+  "size": {
+   "how": "measured",
+   "from": "Outline, window and port at Z 10749 read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; bosses for spring air, oil and lift pick-up are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_liner",
+   "liner_clamp_ring",
+   "hex_m12_190"
+  ],
+  "name": "Liner of the oil cylinder",
+  "does": "A ground sleeve in which the oil piston runs. It is held from below by a ring and long screws and can be changed.",
+  "without": "The oil piston would have no wall to run in; the housing round it is much too wide.",
+  "made": "Turned from hardened steel tube, ground and honed; the ring is turned and drilled in a jig.",
+  "size": {
+   "how": "measured",
+   "from": "Bore 160, length 383 and the ring with its long screws read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; eight screws are ours."
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "window_ring",
+   "window_glass",
+   "cap_m10_34"
+  ],
+  "name": "Window over the air piston",
+  "does": "Lets the watch see the spindle turn and the piston land.",
+  "without": "One could not look at the air piston from outside.",
+  "made": "Pane of hardened glass, laid on a soft edge under a turned ring with six screws.",
+  "size": {
+   "how": "measured",
+   "from": "Place and size from the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; the six screws are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "port_stud",
+   "nut_m20",
+   "hex_m30_110",
+   "hex_m16_82",
+   "hex_m12_84"
+  ],
+  "name": "Bolts of drive, air spring and gland",
+  "does": "Hold the tower together: housing on the cage, air cylinder in its recess, gland under it, oil pipe on its port.",
+  "without": "The parts of the tower would only stand on one another.",
+  "made": "Bought high tensile bolts, threads rolled; tightened to a measured torque.",
+  "size": {
+   "how": "assumed",
+   "from": "Ten M30 against 400 kN of oil; the section shows no bolts of the foot, so size and count are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_piston"
+  ],
+  "name": "Actuator piston",
+  "does": "Turns the pressure of the oil into the push that opens the valve against gas and air.",
+  "without": "The oil over the spindle would have no piston to push.",
+  "made": "Turned from alloy steel, hardened on the surface, ground and lapped; a pocket is bored in its head for the damper.",
+  "size": {
+   "how": "measured",
+   "from": "160 across and 229 long, read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12. At 200 bar it pushes with 400 kN, against up to 430 kN of air spring at full lift (dense/know/valve_oil.py)."
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_piston_ring"
+  ],
+  "name": "Rings of the actuator piston",
+  "does": "Rings round the oil piston, in the gap to its liner.",
+  "without": "The oil piston would have no rings.",
+  "made": "Bronze ring, turned, slit and lapped on the sides.",
+  "size": {
+   "how": "assumed",
+   "from": "Section in proportion to the 160 bore; two grooves are drawn on p. K-12."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_cover"
+  ],
+  "name": "Plug with landing damper",
+  "does": "Closes the oil cylinder. Its nose dives 40 mm into the head of the piston and lets the last oil out slowly.",
+  "without": "The valve would come down on its seat without a brake.",
+  "made": "Turned from one steel bar, thread cut, small holes drilled into the nose at four heights.",
+  "size": {
+   "how": "measured",
+   "from": "Nose and seat of the plug read off the section of the whole valve, Sulzer RTA96C Marine Installation Manual p. K-12; its head is cut down to 10925, the published height (p. H-2 there). Holes are ours, computed in dense/know/valve_oil.py."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "a patent for such valves, WO 2006/081829: the oil is squeezed out through a narrow gap and the valve lands gently"
+ },
+ {
+  "kinds": [
+   "vent_plug"
+  ],
+  "name": "Plug of the lifting thread",
+  "does": "Closes the thread into which the lifting eye is screwed when the valve goes out.",
+  "without": "The lifting thread would stand open.",
+  "made": "Brass bar turned on an automatic lathe, square socket pressed in.",
+  "size": {
+   "how": "assumed",
+   "from": "The eye is drawn on p. K-12 of the Sulzer manual; thread size is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_flange",
+   "bellows_flange_outer"
+  ],
+  "name": "Flanges of the expansion piece",
+  "does": "The two stiff ends of the bellows: a small one on the valve, a larger one on the exhaust receiver.",
+  "without": "The thin skin of the bellows would have no flanges to be bolted by.",
+  "made": "Forged rings, turned, drilled in a jig with the neighbour's flange, the skin welded into the bore.",
+  "size": {
+   "how": "computed",
+   "from": "The small one follows the cage flange, 690; the large one of 820 agrees with the receiver of our exhaust pipe (dense/layout.py)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_ply_?"
+  ],
+  "name": "Skin of the bellows",
+  "does": "Three thin layers that fold, so that valve and exhaust pipe can move apart and together as they warm up.",
+  "without": "Valve and exhaust pipe would be joined stiffly, though they grow warm and move.",
+  "made": "Three tubes of stainless sheet put one in the other, waves pressed outward in a machine, ends welded to the rings.",
+  "size": {
+   "how": "assumed",
+   "from": "Number of waves and three plies are ours; the free length follows from the distance between cage and receiver."
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"skins\": thin skins bend easily and still hold the pressure"
+ },
+ {
+  "kinds": [
+   "bellows_liner_sleeve"
+  ],
+  "name": "Inner sleeve",
+  "does": "A smooth tube inside the bellows, fixed at one end.",
+  "without": "There would be no tube between the gas and the folds.",
+  "made": "Rolled from stainless sheet, welded along one seam, one end flanged.",
+  "size": {
+   "how": "assumed",
+   "from": "Widens the way from 432 at the valve, as its section shows, to 560 at the receiver; that widening is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that the folds would crack: not tested"
+ },
+ {
+  "kinds": [
+   "exhaust_gasket",
+   "cage_flange_gasket"
+  ],
+  "name": "Gas gaskets",
+  "does": "Metal clad rings that seal exhaust gas at 400 degrees at both ends of the bellows.",
+  "without": "There would be nothing between the flanges at the two ends of the bellows.",
+  "made": "Graphite between stainless sheet, wound and pressed to thickness.",
+  "size": {
+   "how": "assumed",
+   "from": "Three millimetres pressed; diameters from the two flanges."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cage_flange_bolt",
+   "exhaust_flange_bolt",
+   "exhaust_flange_nut"
+  ],
+  "name": "Bolts of the expansion piece",
+  "does": "Hold the bellows to valve and receiver; they are the first to come off before a cover is lifted.",
+  "without": "The bellows would be joined to nothing.",
+  "made": "Heat resistant steel, threads rolled and coated with a paste that does not burn, so that they come loose again.",
+  "size": {
+   "how": "assumed",
+   "from": "24 of M20 at the valve and 20 of M24 at the receiver, from the gas force; a flange drawing would settle it."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_tie_bar",
+   "bellows_tie_nut",
+   "bellows_tie_washer"
+  ],
+  "name": "Tie bars",
+  "does": "Hold the bellows at its length while it is carried about; the nuts stand back when the engine runs.",
+  "without": "The bellows would have no bars beside it.",
+  "made": "Round bar threaded at both ends, nuts and dished washers bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Four bars round the skin, clear of cover nuts and jacks; our arrangement."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_mattress_half"
+  ],
+  "name": "Heat blankets",
+  "does": "Keep hands and leaking oil away from metal at 400 degrees.",
+  "without": "Hands and leaking oil could touch metal at 400 degrees.",
+  "made": "Glass cloth sewn into a cushion and filled with mineral wool, cut to the shape and laced on.",
+  "size": {
+   "how": "assumed",
+   "from": "Forty millimetres of wool; two of the fourteen are shown off to let you see the bellows."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "encyclopedia, pdf p. 319: surfaces people may touch not above 71 degrees, or \"insulated or shielded\""
+ },
+ {
+  "kinds": [
+   "mattress_hook",
+   "mattress_wire"
+  ],
+  "name": "Hooks and wire of the blankets",
+  "does": "Lace the cushions together with wire round hooks.",
+  "without": "The blankets would have nothing to tie them.",
+  "made": "Stainless wire bent on a jig, the hook ends sewn through a washer.",
+  "size": {
+   "how": "assumed",
+   "from": "Spacing about a hand; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m8_16"
+  ],
+  "name": "Spray shield",
+  "does": "A bent sheet between the oil joints and the hot branch. It catches a jet and lets it run down where it can be seen.",
+  "without": "A jet of oil at 200 bar could reach the hot branch.",
+  "made": "Cut from galvanised sheet, bent on a press, stood off on small spacers with four screws.",
+  "size": {
+   "how": "assumed",
+   "from": "Covers the line of sight from the oil port to the branch in our own solid."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 7.04: pipes \"are to be enclosed by spray shields\""
+ },
+ {
+  "kinds": [
+   "cap_m12_46"
+  ],
+  "name": "Small screws of the tower",
+  "does": "Hold blocks, plates and instruments on the wall.",
+  "without": "The small blocks and plates would have nothing to hold them to the wall.",
+  "made": "Bought: cold headed from wire, threads rolled, heat treated and zinc plated.",
+  "size": {
+   "how": "assumed",
+   "from": "Sizes after the small blocks they hold; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stroke_sensor_body"
+  ],
+  "name": "Lift pick-up",
+  "does": "Looks at the cone on the spindle and reports the lift to the control system.",
+  "without": "The control system would not know whether this valve has opened.",
+  "made": "Coil potted in a stainless tube, thread and lock nut, cable moulded in.",
+  "size": {
+   "how": "assumed",
+   "from": "An ordinary inductive sensor of 30 mm; type not published in what we opened."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "safety_valve_body"
+  ],
+  "name": "Safety valve of the spring air",
+  "does": "Lets go if the supply of spring air is set too high.",
+  "without": "The spring air would have no safety valve.",
+  "made": "Bought: brass body, spring and disc, set and sealed on a bench.",
+  "size": {
+   "how": "assumed",
+   "from": "Set just above the 7.5 bar alarm for spring air (RT-flex96C-B manual part 2 p. 17-13); body of common size."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_cock",
+   "vent_valve"
+  ],
+  "name": "Drain and vent cocks",
+  "does": "Empty the spring cylinder of oil and the water pipe of air.",
+  "without": "The air space and the water pipe would have no way to be emptied or vented.",
+  "made": "Brass forgings, bored, ball and handle fitted; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Half inch cocks, places ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_nipple_16",
+   "sealing_air_pipe",
+   "guide_oil_pipe",
+   "clamp_half_1?",
+   "clamp_foot_1?_*",
+   "hex_m8_19",
+   "nut_m8"
+  ],
+  "name": "Small pipes on the tower",
+  "does": "Bring sealing air to the stem and a little oil to the guide, each held to the wall by one clip.",
+  "without": "The stem would get no sealing air and the guide no oil.",
+  "made": "Drawn tube bent cold on a hand bender, compression nipples, clip halves pressed from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside 10 and 12 from the small flow; routes ours."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "number_?",
+   "number_plate",
+   "number_plate_post"
+  ],
+  "name": "Cylinder number",
+  "does": "Tells everybody which cylinder this is, counted from the propeller end as the maker does.",
+  "without": "The valve would carry no number.",
+  "made": "Plate cut from sheet and painted, figures cut from black plastic and glued.",
+  "size": {
+   "how": "published",
+   "from": "Counting from the driving end: RTA96C Marine Installation Manual p. B-4. Size of the figures is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_outlet_neck",
+   "water_outlet_pipe",
+   "water_outlet_elbow",
+   "flange_89",
+   "weld_ring_89",
+   "weldolet",
+   "hex_m14_36",
+   "hex_m16_52",
+   "nut_m16"
+  ],
+  "name": "Water outlet of the valve",
+  "does": "Takes the warm cooling water from the top of the cage to the outlet main.",
+  "without": "The cooling water would have no way out of the cage.",
+  "made": "Steel tube bent and welded to loose flanges, pickled inside, tested at one and a half times the pressure, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore 80 gives under two metres a second; route ours, clear of the lever of the valve."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_*"
+  ],
+  "name": "Thermometers",
+  "does": "Show the water temperature behind the valve and the oil side at a glance.",
+  "without": "Nobody could read here how warm the water leaves the valve.",
+  "made": "Pocket turned from brass and screwed in, glass tube in a stamped case; bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Lengths 160 and 170 are ordinary sizes; cooling water leaves at 85 to 95 degrees (Marine Installation Manual)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_pipe_stand",
+   "hex_m12_30",
+   "pipe_u_bolt_89",
+   "nut_m10*"
+  ],
+  "name": "Stand of the water pipe",
+  "does": "Carries the outlet pipe on the cover.",
+  "without": "The pipe would lack this hold.",
+  "made": "Angle and plate welded, two holes, a bent round bar as clamp.",
+  "size": {
+   "how": "assumed",
+   "from": "Two M12 in the cover; place chosen clear of the valve lever, ours."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "spring_air_block",
+   "non_return_valve_cap",
+   "shut_off_spindle",
+   "shut_off_lever"
+  ],
+  "name": "Air block of the spring",
+  "does": "Lets spring air in through a one-way valve and lets a man shut it off.",
+  "without": "The air spring would have no block where its air comes in.",
+  "made": "Milled from a steel block, drilled crosswise, holes plugged, valve seat reamed.",
+  "size": {
+   "how": "assumed",
+   "from": "Spring air alarms above 7.5 bar and stops the engine below 4.5 bar (RT-flex96C-B manual part 2 p. 17-13); the block is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "leak_oil_block",
+   "sight_glass_pane",
+   "sight_glass_ring",
+   "sight_glass_oil",
+   "cap_m5_14"
+  ],
+  "name": "Leak oil block with window",
+  "does": "Collects oil that has passed the actuator piston and shows it behind a round glass.",
+  "without": "The oil that slips past the piston would have no way out to be seen.",
+  "made": "Milled block, bored for a pane of hardened glass, ring screwed on over a soft washer.",
+  "size": {
+   "how": "assumed",
+   "from": "Window of 43 to be read from the platform; ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_5"
+  ],
+  "name": "Type plates",
+  "does": "Plates meant for what the unit is, its pressures and its number. The lettering we drew cannot be read.",
+  "without": "The unit would carry no plate.",
+  "made": "Etched aluminium, drilled, fixed with small drive rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "Ordinary plate sizes; no readable text on them."
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ }
+]

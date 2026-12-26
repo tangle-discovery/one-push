@@ -1,0 +1,9 @@
+{
+ "corrected, x-y": -0.22394,
+ "corrected, x-z": -0.22394,
+ "corrected, y-z": -0.22394,
+ "as shipped, x-y": -0.22394,
+ "as shipped, x-z": -0.23588,
+ "as shipped, y-z": -0.22394,
+ "corrected runs agree": true
+}

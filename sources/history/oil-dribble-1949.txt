@@ -1,0 +1,19 @@
+The Engineer, London, 25 March 1949, p.340. https://archive.org/details/sim_engineer_1949-01-28_187_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Recently, in connection with a certain inquiry, the subject of lubricator timing assumed importance to the author. As his experience does not accord with views widely expressed in works of reference, a few remarks may not be out of place. In four-stroke, single-acting, crosshead type engines a timing effect can be obtained on the cylinder lubricators. In these engines the point .to which the crank is set when the lubricator plunger has just reached the end of its pumping stroke is 30 deg. before bottom dead centre. Experiment shows that, with such an engine running normally at 100-110 r.p.m., there is a time-lag between plunger movement and oil injection of approximately 20 deg. of crank angle ; that is to say, injection has been completed, in reality, by the time the piston is about 10 deg. of crank angle from the bottom dead point.
+
+---
+
+The same article, p.341. Page number and words checked against the page image; the machine-read text breaks this passage across a drawing, so it is copied here from the image.
+
+In experiments carried out by the author on lubricating oil injection settings at 30 deg. after bottom dead centre, under conditions closely simulating those in a four-stroke trunk engine running at 135 r.p.m., there was at best a continuous dribble, with a minor periodic pulse superimposed upon it.
+
+Some engine builders make no attempt to time the cylinder lubricators, but it seems to the author that the difference between genuine timing—if this be possible—and indefinite injection can be reflected in the rate of cylinder liner wear, in the carbonising of ports and in the incidence of scavenge fires.
+
+---
+
+The same page, on the remedy.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+There is always a non-return valve on the lubricator discharge pipe. This should be placed as near the cylinder as may be practicable

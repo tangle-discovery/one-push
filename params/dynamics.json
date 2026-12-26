@@ -1,0 +1,502 @@
+{
+ "_doc": "Dynamics, structure and wear inputs. Same shape as engine.json. Entries here are starting assumptions unless kind says otherwise.",
+ "conrod_rot_fraction": {
+  "value": 0.4,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "remainder after the reciprocating share, rounded",
+  "note": "share of the 7900 kg rod that turns with the crankpin; used for the shaking force of a missing cylinder and the inertia of the shaft only, no longer for any bearing. Our own solid rod has 0.46 | settled by: weighing the rod on two supports"
+ },
+ "conrod_centre_from_crankpin": {
+  "value": 1562,
+  "unit": "mm",
+  "kind": "computed",
+  "ref": "analysis/engine/solids.json, rod_centre_from_pin",
+  "note": "balance point of the connecting rod with its caps and bolts, from our own solids; its shape follows a printed section, its details are ours"
+ },
+ "conrod_radius_of_gyration": {
+  "value": 1318,
+  "unit": "mm",
+  "kind": "computed",
+  "ref": "analysis/engine/solids.json, square root of rod_inertia over rod_kg",
+  "note": "about the balance point, in the plane in which the rod swings"
+ },
+ "m_unbalance_r": {
+  "value": 7000,
+  "unit": "kg",
+  "kind": "assumed",
+  "ref": "26.4 t throw, pin and web excess",
+  "note": "unbalance of one throw at crank radius, before counterweights | settled by: crankshaft drawing"
+ },
+ "web_equiv_factor": {
+  "value": 1.3,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "analysis/structure/crank_ngs.py: 3.48e9 N m/rad per throw free, 3.55e9 with bearings holding the journals",
+  "note": "torsional equivalent length of one throw / cylinder pitch at journal diameter; web outline assumed, tuned to the published 26.4 t throw"
+ },
+ "shaft_G": {
+  "value": 81000000000,
+  "unit": "Pa",
+  "kind": "assumed",
+  "ref": "textbook steel",
+  "note": "steel shear modulus"
+ },
+ "J_front": {
+  "value": 12000,
+  "unit": "kg m2",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "front disc / axial damper / gear at the free end | settled by: maker's data"
+ },
+ "propeller_mass": {
+  "value": 130000,
+  "unit": "kg",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "six-blade fixed pitch for a 14-cylinder ship | settled by: class or maker page"
+ },
+ "propeller_d": {
+  "value": 9600,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": " | settled by: same"
+ },
+ "propeller_gyr_frac": {
+  "value": 0.235,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "radius of gyration / diameter, bronze propeller | settled by: maker's drawing"
+ },
+ "propeller_water_frac": {
+  "value": 0.27,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "added water inertia / dry inertia | settled by: torsional measurement"
+ },
+ "propeller_blades": {
+  "value": 6,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": ""
+ },
+ "propeller_damping_archer": {
+  "value": 28,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "Archer factor a in c=a*Q/omega | settled by: measured resonance amplitude"
+ },
+ "propeller_torque_ripple": {
+  "value": 0.03,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "blade-order torque amplitude / mean torque | settled by: wake survey"
+ },
+ "propeller_thrust": {
+  "value": 3900000,
+  "unit": "N",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "thrust at full power, ~ eta_D*P/V with V 25.5 kn, eta_o 0.62 | settled by: model test"
+ },
+ "propeller_thrust_ripple": {
+  "value": 0.06,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "blade-order thrust amplitude / mean | settled by: wake survey"
+ },
+ "intermediate_shaft_d": {
+  "value": 950,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": " | settled by: shafting drawing"
+ },
+ "shaft_line_length": {
+  "value": 80000,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "engine flange to propeller, engine room about 1/3 L from aft | settled by: shafting drawing"
+ },
+ "shaft_uts": {
+  "value": 600,
+  "unit": "MPa",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": " | settled by: material certificate"
+ },
+ "crank_damping_ratio": {
+  "value": 0.012,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "structural/hysteretic damping of the shaft system as loss per spring (relative) | settled by: measured torsiograph"
+ },
+ "cyl_damping": {
+  "value": 0.0006,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "absolute damping per cylinder as fraction of J*omega_n reference | settled by: measured torsiograph"
+ },
+ "engine_gallery_z": {
+  "value": 9000,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "top gallery grating above crank axis | settled by: maker's outline drawing"
+ },
+ "engine_f_H_free": {
+  "value": 4.2,
+  "unit": "Hz",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "engine rocking athwartships on its seating, without top bracing | settled by: impact or shaker test on board"
+ },
+ "bracing_n": {
+  "value": 4,
+  "unit": "-",
+  "kind": "published",
+  "ref": "RTA96C Marine Installation Manual, H8.2 p.H-93 to H-97",
+  "note": "hydraulic lateral stays, two by two on exhaust and fuel side; count for 14 cylinders not printed there"
+ },
+ "bracing_k": {
+  "value": 250000000,
+  "unit": "N/m",
+  "kind": "assumed",
+  "ref": "RTA96C Marine Installation Manual, H8.2 p.H-93 to H-97",
+  "note": "hull attachment must be at least 0.5e9 N/m per stay (published for the friction stay); the stay itself taken as equally stiff, in series | settled by: impact test on board"
+ },
+ "engine_f_X1_ratio": {
+  "value": 1.45,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "frame twist mode (X) frequency / H mode, elastic frame adds to seating | settled by: modal test"
+ },
+ "engine_f_X2_ratio": {
+  "value": 3.5,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "hand: free beam 26 m long, 88 t/m, two side walls of 0.4 m2 steel 4.4 m apart gives 15.7 Hz in bending; with shear and seating about 15 Hz",
+  "note": "second frame mode (engine bends sideways in plan) over the unbraced H mode. Wall area assumed. The former 2.1 was a bare guess that put it on the 8th order (found by the hostile survey, F2) | settled by: modal test"
+ },
+ "engine_zeta": {
+  "value": 0.04,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "damping ratio of the engine frame on its seating and stays | settled by: modal test"
+ },
+ "hull_length": {
+  "value": 397000,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "PS-class container ship"
+ },
+ "hull_mass": {
+  "value": 230000000,
+  "unit": "kg",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "displacement 170 000 t plus heave added water ~35 % | settled by: loading condition"
+ },
+ "hull_f_v2": {
+  "value": 0.45,
+  "unit": "Hz",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "two-node vertical bending | settled by: full scale measurement"
+ },
+ "hull_f_v_exponent": {
+  "value": 1.05,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "f_n = f_2 (n-1)^e for higher vertical bending modes | settled by: full scale measurement"
+ },
+ "hull_zeta0": {
+  "value": 0.008,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "damping ratio at 1 Hz, rising linearly with frequency | settled by: exciter test"
+ },
+ "hull_f_t1": {
+  "value": 0.42,
+  "unit": "Hz",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "one-node torsion of the open container hull | settled by: full scale measurement"
+ },
+ "hull_J": {
+  "value": 65000000000,
+  "unit": "kg m2",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "roll inertia of hull with water about its length | settled by: loading condition"
+ },
+ "engine_x_frac": {
+  "value": 0.3,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "engine centre from the aft end / length | settled by: general arrangement"
+ },
+ "deckhouse_x_frac": {
+  "value": 0.38,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "deckhouse from the aft end / length | settled by: general arrangement"
+ },
+ "deckhouse_h": {
+  "value": 45000,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "bridge above the hull shear centre | settled by: general arrangement"
+ },
+ "deckhouse_f": {
+  "value": 5.5,
+  "unit": "Hz",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "fore-aft (shear and base rotation) mode of the deckhouse | settled by: exciter test"
+ },
+ "deckhouse_mass": {
+  "value": 1600000,
+  "unit": "kg",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "effective modal mass | settled by: finite element ship model"
+ },
+ "deckhouse_zeta": {
+  "value": 0.03,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": " | settled by: exciter test"
+ },
+ "thrust_block_f": {
+  "value": 6.8,
+  "unit": "Hz",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "longitudinal mode of shaft line + engine on thrust block/double bottom | settled by: measurement"
+ },
+ "m_reciprocating": {
+  "value": 17960,
+  "unit": "kg",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_firing.py from the maker's 6-cylinder second-order moment",
+  "note": "piston and rod 5465, rings 59, crosshead 7460 kg published; the rest, about 5.0 t of the 7.9 t connecting rod plus oil and pipes, follows from the moment"
+ },
+ "first_order_net_rotating": {
+  "value": -0.504,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_firing.py: M1H/M1V of 7, 9, 11 cylinders",
+  "note": "rotating unbalance minus counterweights as a share of the reciprocating mass: the maker over-balances by half, so vertical and horizontal first-order moments are nearly equal"
+ },
+ "J_per_cylinder": {
+  "value": 38150,
+  "unit": "kg m2",
+  "kind": "computed",
+  "ref": "slope of the maker's engine inertia, 6 to 12 cylinders (installation manual p.F-57)",
+  "note": "crank throw, turning share of the rod and half the reciprocating mass"
+ },
+ "J_ends": {
+  "value": 33100,
+  "unit": "kg m2",
+  "kind": "computed",
+  "ref": "intercept of the same line",
+  "note": "smallest flywheel, thrust collar, gear wheel and end journals"
+ },
+ "firing_order_computed": {
+  "value": [
+   1,
+   6,
+   13,
+   10,
+   5,
+   3,
+   8,
+   12,
+   11,
+   2,
+   4,
+   9,
+   14,
+   7
+  ],
+  "unit": "-",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_14.py and holdout_14.py from the maker's Table 5.1",
+  "note": "uneven intervals of 19 to 31 deg. 13 angles fitted to 24 published numbers, chi2 3.4; next best order 794. H moments of orders 3 and 5 held out: 37 and 178 against 36 and 173 kNm (order 4, 943 against 934, shares its phase sum with F4V in the fit). Mirror image and reverse cannot be told apart (4 readings)"
+ },
+ "firing_angles_computed": {
+  "value": [
+   0,
+   229.49,
+   130,
+   255.92,
+   106.41,
+   28.95,
+   332.5,
+   151.9,
+   285.16,
+   75.41,
+   210.51,
+   180.72,
+   51.76,
+   310.94
+  ],
+  "unit": "deg",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_14.py and holdout_14.py from the maker's Table 5.1",
+  "note": "shaft angle at which cylinder 1..14 fires, +/-0.1; uneven intervals of 19 to 31 deg. 13 angles fitted to 24 published numbers, chi2 3.4; next best order 794. H moments of orders 3 and 5 held out: 37 and 178 against 36 and 173 kNm (order 4, 943 against 934, shares its phase sum with F4V in the fit). Mirror image and reverse cannot be told apart (4 readings)"
+ },
+ "wear_feed": {
+  "value": 1,
+  "unit": "g/kWh_oil",
+  "kind": "published",
+  "ref": "engine.json cyl_oil_feed_rate",
+  "note": "0.9 to 1.1 for the accumulator system"
+ },
+ "wear_BN": {
+  "value": 70,
+  "unit": "mg KOH/g",
+  "kind": "assumed",
+  "ref": "usual oil for 2.7 to 3.5 % sulphur fuel",
+  "note": "settled by the ship's oil order"
+ },
+ "wear_sulphur": {
+  "value": 0.027,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "world average of heavy fuel before 2020",
+  "note": "settled by the bunker note"
+ },
+ "wear_so3_conv": {
+  "value": 0.03,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "cycle model uses the same; literature 0.5 to 8 %",
+  "note": "settled by SO3 measurement in the cylinder"
+ },
+ "wear_hardness": {
+  "value": 2000000000,
+  "unit": "Pa_",
+  "kind": "assumed",
+  "ref": "grey cast iron about 200 HB",
+  "note": ""
+ },
+ "wear_ring_height": {
+  "value": 20,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "ring section 20 x 30, engine.json ring_section",
+  "note": ""
+ },
+ "wear_film_speed": {
+  "value": 1.2,
+  "unit": "m/s",
+  "kind": "assumed",
+  "ref": "piston speed at which the ring film carries 63 % of the load",
+  "note": "settled by a friction trace"
+ },
+ "wear_film_floor": {
+  "value": 0.05,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "share of ring load still on metal in mid stroke",
+  "note": "settled by the wear profile of a gauged liner"
+ },
+ "wear_top_oil_share": {
+  "value": 0.6,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "top band gets less fresh oil than the rest",
+  "note": "settled by scrape-down oil analysis"
+ },
+ "wear_archard": {
+  "value": 1.061e-07,
+  "unit": "-",
+  "kind": "calibrated",
+  "ref": "analysis/wear/calibrate.mjs",
+  "note": ""
+ },
+ "wear_neutral_kappa": {
+  "value": 8.601,
+  "unit": "-",
+  "kind": "calibrated",
+  "ref": "analysis/wear/calibrate.mjs",
+  "note": "fixed by an assumed 0.010 mm per 1000 h of corrosion at full load, just below the top ring. Everything at part load hangs on it and on the wall temperature: when the cycle model's wall heat went from 90 to 130 (Woschni constant) and this was re-fitted, wear at 25 % load went from 0.11 to 0.31 | settled by: iron in drain oil against load on one engine"
+ },
+ "wear_limit_frac": {
+  "value": 0.007,
+  "unit": "-",
+  "kind": "published",
+  "ref": "WinGD, Guide for judging condition of relevant piston-running components (2021), p.3 and p.22: re-honing allowed to about 40 % of the maximum wear, 2.70 to 3.00 mm for 840 to 960 mm bores, so the maximum is about 7 mm",
+  "note": "0.7 % of bore"
+ },
+ "wear_ring_rate": {
+  "value": 0.01,
+  "unit": "mm/1000h",
+  "kind": "published",
+  "ref": "WinGD, Guide for judging condition of relevant piston-running components (2021), p.3 and p.22",
+  "note": "radial, top ring, stated as acceptable"
+ },
+ "wear_rub_ref": {
+  "value": 0.03,
+  "unit": "mm/1000h",
+  "kind": "calibrated",
+  "ref": "analysis/wear/calibrate.mjs",
+  "note": "rubbing part at the top at full load"
+ },
+ "wear_ring_coating": {
+  "value": 0.5,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "chromium-ceramic layer when new; 0.05 mm must remain (WinGD, Guide for judging condition of relevant piston-running components (2021), p.3 and p.22)",
+  "note": "settled by a ring drawing"
+ },
+ "bracing_force_max": {
+  "value": 140000,
+  "unit": "N",
+  "kind": "published",
+  "ref": "RTA96C Marine Installation Manual, H8.2 p.H-93 to H-97",
+  "note": "largest force of one friction stay on the hull, +/-"
+ },
+ "wear_corrosion_limit": {
+  "value": 0.34,
+  "unit": "mm/1000h",
+  "kind": "assumed",
+  "ref": "set so that 3 % sulphur with weak oil (BN 2) gives the 0.36 mm per 1000 h measured on boiler oil in 1955 (The Engineer, 4 Feb 1955, p.154, read by the history lead)",
+  "note": "diametral; a ceiling on how fast acid can eat the liner. It rests on the 1955 oil having been weak. The ships used \"detergent cylinder oils\" of unstated BN: without the ceiling the model gives 4.1 mm per 1000 h at BN 2, 2.2 at BN 5, 1.1 at BN 10, 0.42 at BN 20 and 0.20 at BN 30, so with a strong oil no ceiling would be needed | settled by: the alkalinity of that 1955 oil, or liner wear measured on spent oil"
+ },
+ "mode_spread_engine": {
+  "value": 0.2,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "nobody has published the frame frequencies of this engine, so each response is averaged over frequencies within +/-20 % instead of trusting one guess that may sit on or off a resonance | settled by: modal test"
+ },
+ "mode_spread_hull": {
+  "value": 0.1,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead estimate",
+  "note": "same for the hull, whose frequencies move with loading | settled by: full scale measurement"
+ }
+}

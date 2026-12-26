@@ -1,0 +1,31 @@
+Motorship, December 1924, p.899. https://archive.org/details/motorship_1924-12
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+it was observed that these clutches. manifested an undue tendency to slip at full speed ;. viz., 380 r.p.m., irrespective of the power being transmitted
+
+---
+
+The same page, column 3, and the top of p.900.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Some special motormeters were built and installed at every main bearing and the engine was run throughout its speed range, the temperature of each bearing being noted every two or three minutes. The results were plotted and in this manner a. graphic picture of the stresses. in the shafting was produced. These pictures showed that at certain speeds in the running range the stress was dangerous and at others normal
+
+---
+
+The same, p.900.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In the particular case under discussion, a malevolent coincidence occurred in that destructive torsional vibration existed at substantially the same speed of rotation under both conditions, the vibration when charging batteries being of the single node variety and when connected to propellers of the two-node variety. This coincidence was responsible for a good deal of the mystery which surrounded the case in the early days of the investigation and it was responsible for most of the time consumed in solving the problem
+
+---
+
+Motorship, December 1924, p.898-899: the steel, and the first warm bearing.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Specifications were met, yet metallographic examination showed undesirable structure even in these, but the greater number showed flaws, small elongation; very low Charpy test results; and a general lack of uniformity.
+
+---
+
+The same article, p.899, on the bearing readings (caption of Fig. 2 and text).
+
+A~RAPID RISE IN BEARING NEAREST NOOE DUE To RUNNING AT PEAK OF GRITICAL RANGE. [...] showed a tendency to heat up as the engine closely approached full speed and it was concluded that this heating was due to excessive stresses in the crankshaft. [...] They also showed that the amount of power the engine was developing had no effect [...] upon the intensity of stress at the “bad speeds.”

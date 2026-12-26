@@ -1,0 +1,27 @@
+{
+ "_doc": "made by analysis/engine/stiffness.py from dense/out/shaft.npz; N m per rad; grids 56, 42 and 28 mm. The throw with counterweights was not run: its webs differ by two screw holes and are given the plain value",
+ "bar_check": [
+  1.0027,
+  1.0009,
+  0.9999
+ ],
+ "plain": {
+  "k": [
+   3827900000.0,
+   3793800000.0,
+   3740100000.0
+  ],
+  "extrapolated": 3697140000.0
+ },
+ "counterweighted": {
+  "k": [
+   3827900000.0,
+   3793800000.0,
+   3740100000.0
+  ],
+  "extrapolated": 3697140000.0
+ },
+ "gear_bay_compliance": 8.843626966048183e-11,
+ "free_end_compliance": 7.40578132220392e-11,
+ "driving_end_compliance": 1.258958594272304e-10
+}

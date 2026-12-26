@@ -1,0 +1,181 @@
+{
+ "_doc": "Structure inputs, same shape as engine.json.",
+ "guide_clear": {
+  "value": 0.8,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "usual shop range 0.5 to 1.0 mm",
+  "note": "slipper to guide, sum of both sides | settled by: the service manual"
+ },
+ "pin_clear_share": {
+  "value": 0.0006,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "usual slow two-stroke practice, 0.5 to 0.8 per mille",
+  "note": "bottom-end bearing clearance on diameter, new | settled by: the service manual"
+ },
+ "xh_clear_share": {
+  "value": 0.0005,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "usual slow two-stroke practice, 0.5 to 0.8 per mille",
+  "note": "crosshead bearing clearance on diameter, new | settled by: the service manual"
+ },
+ "tie_rod_stress": {
+  "value": 400,
+  "unit": "MPa",
+  "kind": "assumed",
+  "ref": "follows from the published rod mass",
+  "note": "1220 kg over 9.55 m is a 144 mm shank; two rods share 10.5 MN of firing force, so anything under about 304 MPa lets the joints open. 400 leaves a 1.3 margin and is ordinary for quenched and tempered rods | settled by: the tensioning pressure and jack area"
+ },
+ "column_area_per_rod": {
+  "value": 0.3,
+  "unit": "m2",
+  "kind": "assumed",
+  "ref": "steel cross-section of the double-walled A-column that one rod clamps",
+  "note": "settled by the column drawing"
+ },
+ "jacket_area_per_rod": {
+  "value": 0.45,
+  "unit": "m2",
+  "kind": "assumed",
+  "ref": "cast-iron cross-section of the cylinder block that one rod clamps",
+  "note": "settled by the block drawing"
+ },
+ "fretting_loss_per_joint": {
+  "value": 0.05,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "metal lost at each of three joints by fretting before a retightening",
+  "note": "settled by retightening records"
+ },
+ "crank_uts": {
+  "value": 600,
+  "unit": "MPa",
+  "kind": "assumed",
+  "ref": "usual practice for forged crankshafts",
+  "note": "settled by the material certificate"
+ },
+ "crank_yield": {
+  "value": 350,
+  "unit": "MPa",
+  "kind": "assumed",
+  "ref": "usual practice for forged crankshafts",
+  "note": "settled by the material certificate"
+ },
+ "shrink_interference": {
+  "value": 1.77,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "1/560 of the journal; textbook range 1/570 to 1/500 for semi-built shafts, from memory",
+  "note": "on diameter. The only home of this number. The web stays below yield | settled by: the shrink record"
+ },
+ "heat_flux_spray_factor": {
+  "value": 1.5,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "local over mean heat flux where the flame strikes; settled by crown thermocouples"
+ },
+ "crown_cell_radius": {
+  "value": 50,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "half the spacing of the cooling bores; settled by the crown drawing"
+ },
+ "crown_bore_radius": {
+  "value": 20,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "settled by the crown drawing"
+ },
+ "crown_bore_cover": {
+  "value": 30,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "steel between bore end and gas; settled by the crown drawing"
+ },
+ "crown_oil_h": {
+  "value": 2500,
+  "unit": "W/m2K",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "oil thrown up the bore and shaken twice a turn; settled by thermocouples"
+ },
+ "liner_wall_outer_r": {
+  "value": 590,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "liner outer radius under the collar; settled by the liner drawing"
+ },
+ "liner_bore_depth": {
+  "value": 50,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "distance of cooling bores from the running surface; settled by the liner drawing"
+ },
+ "liner_bore_h": {
+  "value": 5000,
+  "unit": "W/m2K",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "water film smeared over the ring of bores"
+ },
+ "liner_jacket_h": {
+  "value": 2500,
+  "unit": "W/m2K",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "water film on the plain liner wall"
+ },
+ "valve_seat_h": {
+  "value": 2500,
+  "unit": "W/m2K",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "contact to the cooled seat, averaged over open and closed"
+ },
+ "valve_exhaust_h": {
+  "value": 350,
+  "unit": "W/m2K",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "exhaust flow past the back, turn average"
+ },
+ "valve_exhaust_T": {
+  "value": 420,
+  "unit": "C",
+  "kind": "assumed",
+  "ref": "dynamics lead, chosen before the comparison",
+  "note": "turn-average gas temperature at the valve"
+ },
+ "tie_rods_per_cylinder": {
+  "value": 2,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "the rods stand at the joints between cylinders, one each side (dense/layout.py, TIE_X and PLANES): four round a cylinder, each shared with the neighbour",
+  "note": "firing force per rod is half the gas force, not a quarter"
+ },
+ "shrink_friction": {
+  "value": 0.2,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "value the class rule for semi-built shafts uses for static friction in a dry shrink fit, from memory; IACS UR M53 not opened (host blocked), and the search excerpts do not show it",
+  "note": "settled by: UR M53 section 8, or a slip test"
+ },
+ "shrink_friction_range": {
+  "value": [
+   0.15,
+   0.25
+  ],
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "0.15 a cautious handbook value for steel on steel, 0.25 a clean degreased shrink fit; both from memory",
+  "note": ""
+ }
+}

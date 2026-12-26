@@ -1,0 +1,731 @@
+{
+ "_doc": "Knowledge met inside the machine. Every item comes from a page that was opened; 'words' are the exact supporting words ('...' marks a cut), checked by sources/check_quotes.py. 'text' is our telling, not the maker's; where a sentence is ours it says so ('our model', 'by our sum'). On 24 December 2026 every text was read again beside its page by its own author, not by an outsider, and narrowed to what the page says. 'local' is the file name used by the check; the documents are not redistributed. In the texts 'a smaller sister engine' is the RT-flex50-D, 50 cm bore, same maker and family; 'a rival' is MAN B&W; only items that speak of this engine itself rest on a 96C document.",
+ "items": [
+  {
+   "id": "cold-drain",
+   "title": "Feel for the cold pipe",
+   "text": "Dirty oil drains from under every piston through its own pipe. The manual of a smaller sister engine says to touch each one. If a pipe is no warmer than the room, carbon has blocked it. The oil it should carry stays under that piston, and the manual calls that a major fire risk.",
+   "part": "scavenge",
+   "moment": "walking the engine in normal running",
+   "first_sign": "one drain pipe at room temperature among warm ones",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0240-1, p.3",
+    "pdf_page": 97,
+    "opened": true,
+    "words": "An obstruction can be detected by touching the individual drain pipes with the hand (temperature difference). If one has only surrounding temperature, the line must have been blocked by carbon deposits"
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex50-D Operation Manual",
+     "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+     "year": "2021 issue",
+     "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+     "local": "OM50.pdf",
+     "page": "0450-1, p.1",
+     "pdf_page": 127,
+     "opened": true,
+     "words": "blocked drain pipes from the piston underside will lead to an accumulation of system and cylinder lubricating oil and therefore to a major fire risk"
+    }
+   ]
+  },
+  {
+   "id": "lower-rings",
+   "title": "Look at the lower rings too",
+   "text": "With the engine stopped, you check the piston rings from the space below. Do not judge by the top one. The maker's guide says the first scuffing marks are often found on the lower rings. So check every ring, all the way round, and use a mirror where space is short.",
+   "part": "rings",
+   "moment": "engine stopped, looking at the rings from the space under the piston",
+   "first_sign": "scoring or first scuffing marks on a lower ring",
+   "sound": "none: the engine is stopped",
+   "our_model": "not tested",
+   "source": {
+    "title": "Guide for judging condition of relevant piston-running components, version 5.0",
+    "org": "Winterthur Gas & Diesel",
+    "year": 2021,
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/",
+    "local": "judge.pdf",
+    "page": "p.4",
+    "pdf_page": 4,
+    "opened": true,
+    "words": "Scorings / initial scuffing marks are often first found on the lower rings. Hence all piston rings are always to be checked ... around their full circumference ... If space is limited use a mirror for visual inspection"
+   }
+  },
+  {
+   "id": "scavenge-fire",
+   "title": "A fire you read from outside",
+   "text": "Sparks slip past worn or broken rings and light the dirty oil below the piston. That cylinder's exhaust runs hot, the space under it heats up, and the turbocharger may start to surge. A sister engine's manual: ease the engine, cut that cylinder's fuel, turn its oil to maximum. The fire should die down in 5 to 15 minutes.",
+   "part": "scavenge",
+   "moment": "fault: worn or broken rings with a dirty under-piston space",
+   "first_sign": "exhaust and under-piston temperatures of one cylinder rise together",
+   "sound": "the turbocharger may surge, which is loud",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0450-1, p.2",
+    "pdf_page": 128,
+    "opened": true,
+    "words": "A considerable rise in the exhaust gas temperatures of the cylinder concerned and a rise in piston underside temperature ... Under certain conditions the turbocharger may start surging ... Reduction of engine power ... Increase feed rate of lubricating oil to maximum ... A fire should have died down after 5 to 15 minutes"
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex50-D Operation Manual",
+     "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+     "year": "2021 issue",
+     "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+     "local": "OM50.pdf",
+     "page": "0450-1, p.1",
+     "pdf_page": 127,
+     "opened": true,
+     "words": "hot combustion gases and sparks which have bypassed the piston rings between piston and cylinder liner running surface, enter the space on the piston underside"
+    }
+   ]
+  },
+  {
+   "id": "twenty-minutes",
+   "title": "Leave the door shut",
+   "text": "The oil-mist alarm sounds and you suspect a hot bearing. You stop the engine and want to look. Do not. An open door lets fresh air in to what is still hot, and the mist can explode. A smaller sister engine's manual says let it cool for at least 20 minutes, and stand clear of the explosion flaps.",
+   "part": "main_bearing",
+   "moment": "fault: hot bearing, oil-mist alarm",
+   "first_sign": "rising oil mist in the crankcase",
+   "sound": "the oil-mist alarm",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0460-1, p.1",
+    "pdf_page": 131,
+    "opened": true,
+    "words": "neither the doors nor the checking covers of the crankcase may be opened immediately. The heated areas must cool during at least 20 minutes, to prevent ignition by access to fresh air"
+   }
+  },
+  {
+   "id": "stranded-crank",
+   "title": "Kick it backwards",
+   "text": "With a cylinder out, the engine may stop where no working piston can take starting air. That is likeliest with few cylinders, and ours has fourteen. The cure in a sister engine's manual: start it for a moment the other way, so the shaft comes to rest elsewhere. Warn the bridge. She will not reverse so well.",
+   "part": "crankshaft",
+   "moment": "control: starting with a cylinder cut out",
+   "first_sign": "starting air goes in and the shaft does not turn",
+   "sound": "not stated in the source",
+   "our_model": "does not happen to ours: with one of fourteen out, no stopping position leaves every piston out of reach of starting air. On a six-cylinder engine with one out, about 5 % do. Assumed air-valve timing (analysis/frontier/restart.mjs)",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0500-1, p.1",
+    "pdf_page": 133,
+    "opened": true,
+    "words": "it is possible (particularly with engines having few cylinders) that the engine comes to rest in a position from which it cannot be restarted, since none of the intact pistons lies within a starting range. In such cases, the engine should be started for a short moment in the opposite direction ... the engine will not reverse so well"
+   }
+  },
+  {
+   "id": "rod-keeps-walking",
+   "title": "The rod keeps walking",
+   "text": "When a piston is wrecked, a sister engine's manual has only the piston and its rod lifted out. The crosshead and connecting rod stay, moving with no work to do. A plate closes the rod's hole, the exhaust valve is kept shut, the starting air is blanked off. If the running gear broke, all of it comes out.",
+   "part": "crosshead",
+   "moment": "fault: a piston or liner wrecked at sea",
+   "first_sign": "not stated in the source",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0540-1, p.1",
+    "pdf_page": 165,
+    "opened": true,
+    "words": "Piston removed ... Serious damage to piston and/or cylinder liner ... The exhaust valve remains closed in the following emergency operation. ... Fit cover plate 9 (tool 94345d) in place of the piston rod gland. ... Mount cover and lifting plate 10 (tool 94324) onto the crosshead."
+   },
+   "more_sources": [
+    {
+     "title": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+     "org": "Wartsila Switzerland",
+     "year": "not stated in the reference",
+     "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+     "local": "MIMrta.pdf",
+     "page": "J-23",
+     "pdf_page": 299,
+     "opened": true,
+     "words": "for covering bore of the gland box in the cylinder jacket (when piston and gland box are removed)"
+    }
+   ]
+  },
+  {
+   "id": "thirteen-left",
+   "title": "Thirteen carry on",
+   "text": "Lose one cylinder of fourteen, and the maker's table still allows 96% of rated speed and 90% of rated power. By our sum the other thirteen then work no harder than before. Lose one of four, and less than half the power is left. If the connecting rod is out, the maker wants to work out that engine first.",
+   "part": "crankshaft",
+   "moment": "fault: running with one cylinder out",
+   "first_sign": "not stated in the source",
+   "sound": "not stated in the source",
+   "our_model": "the percentages were read by eye from an image on p.7 of 0580-1; arithmetic only: thirteen cylinders at full mean pressure on a cube-law propeller give 96.4% speed and 89.5% power",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0580-1, pp.2 and 7",
+    "pdf_page": [
+     180,
+     185
+    ],
+    "opened": true,
+    "words": "Allowed load during cylinder cut out ... always contact WinGD for a case specific calculation of allowable output and possible barred speed range"
+   }
+  },
+  {
+   "id": "open-the-doors-twice",
+   "title": "Open the doors twice",
+   "text": "Before an engine with a cylinder out is trusted, a sister engine's manual has the crankcase opened twice: after fifteen minutes of running, and after an hour. Four things are looked at: the bearings, the parts that were tied up, the oil still running through the bearings, and the holes that were blanked.",
+   "part": "main_bearing",
+   "moment": "restart: the first hour with a cylinder out",
+   "first_sign": "not stated in the source",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0580-1, pp.3-6",
+    "pdf_page": [
+     181,
+     182,
+     183,
+     184
+    ],
+    "opened": true,
+    "words": "After 15 minutes of running, open the crankcase and check ... The temporarily secured parts ... The oil flow through bearings ... After 60 minutes of running, open the crankcase and check"
+   }
+  },
+  {
+   "id": "hot-without-fire",
+   "title": "Hot without a fire",
+   "text": "A cylinder with no fuel still squeezes its air on every turn. Shut its cooling water, a sister engine's manual warns, and that heat alone can overheat the chamber. So while the valve stays shut and the piston moves, water and oil stay on. If a leak forces the water off, the exhaust valve has to be locked open.",
+   "part": "exhaust_valve",
+   "moment": "fault: water leaking into a cylinder",
+   "first_sign": "not stated in the source",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0545-1, p.1",
+    "pdf_page": 169,
+    "opened": true,
+    "words": "If the cooling of the cylinder concerned is shut, there is a risk of overheating the combustion chamber by compression heat. Therefore the exhaust valve must be opened to prevent damage to further components."
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex50-D Operation Manual",
+     "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+     "year": "2021 issue",
+     "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+     "local": "OM50.pdf",
+     "page": "0580-1, p.4",
+     "pdf_page": 182,
+     "opened": true,
+     "words": "The cylinder cooling water and piston cooling oil must not be cut off."
+    }
+   ]
+  },
+  {
+   "id": "ma-marks",
+   "title": "Two marks and a friction joint",
+   "text": "On this engine the shaft's journals are shrunk into the cranks. The manual of a smaller sister engine says: after too much pressure in a cylinder, from water, oil or too much fuel, look at the two marks 'MA' on every cylinder. If a pair is out of line, the crank has turned. Call the maker at once.",
+   "part": "crankshaft",
+   "moment": "fault: liquid in the cylinder or a valve stuck shut",
+   "first_sign": "a pair of MA marks no longer in line",
+   "sound": "not stated in the source; the relief valve may have opened",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0546-1, p.1",
+    "pdf_page": 171,
+    "opened": true,
+    "words": "too much fuel, oil, water or a permanently closed exhaust valve ... can cause the relief (safety) valve to open ... On the crankshaft, the two marks 'MA' on all cylinders are in line. If the marks are not in line, the crank has turned"
+   },
+   "more_sources": [
+    {
+     "title": "Sulzer RT-flex96C and RTA96C Technology Review",
+     "org": "Wartsila",
+     "year": "2003-2007",
+     "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf",
+     "local": "TR.pdf",
+     "page": "p.14",
+     "pdf_page": 14,
+     "opened": true,
+     "words": "The crankshaft is semi-built comprising combined crank pin/web elements forged from a solid ingot and the journal pins then shrunk into the crank web"
+    }
+   ]
+  },
+  {
+   "id": "crosshead-never-lifts",
+   "title": "Saving fuel, cracking bearings",
+   "text": "In a rival's big engines at higher speed, the moving iron lifts the crosshead pin off its lower shell once a turn. With a turbocharger shut off to save fuel at slow speed, the pin rests there all the way round and its oil film is thinner. Some of those bearings cracked. Most, the maker says, had no trouble.",
+   "part": "crosshead",
+   "moment": "control: slow steaming with a turbocharger cut out; about 45 degrees before top dead centre",
+   "first_sign": "fatigue cracks in the lower shell",
+   "sound": "not stated in the source",
+   "our_model": "agrees in direction, for our 960 mm engine: in every case tried, cutting out one of four turbochargers raised the speed at which the pin starts to lift. The speeds are soft: 53 to 64 rpm with all four, 57 rpm to never with one out. The spread comes from the assumed exhaust closing angle (faults.md F6, validation/dynamics.md). Cut-out is modelled as 25 % less turbine area. Nothing yet on film thickness under cut-out, or on cracks. Hand check of lift against scavenge pressure: sources/crosshead_lift.py. Same letter and same story as crosshead-lift in frontier.jsonl",
+   "source": {
+    "title": "Service Letter 2016-613, Updated Crosshead Bearing Design",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2016,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf",
+    "local": "sl/sl2016-613.pdf",
+    "page": "p.2",
+    "pdf_page": 2,
+    "opened": true,
+    "words": "Most of these defects appear in engines equipped with a turbocharger cut out (TCCO) system for fuel saving during slow steaming operation ... The majority of bearings in engines operating with a TCCO system will not have problems with fatigue cracks ... to always rest in the bottom of the lower shell ... the forces of inertia move the pin to the upper shell once per revolution"
+   },
+   "more_sources": [
+    {
+     "title": "Sulzer RT-flex96C and RTA96C Technology Review",
+     "org": "Wartsila",
+     "year": "2003-2007",
+     "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf",
+     "local": "TR.pdf",
+     "page": "p.14",
+     "pdf_page": 14,
+     "opened": true,
+     "words": "It provides hydrostatic lubrication which lifts the crosshead pin off the shell during every revolution"
+    }
+   ]
+  },
+  {
+   "id": "too-much-oil",
+   "title": "Too much oil can scuff too",
+   "text": "Too little cylinder oil can ruin a liner. So can too much, says this engine's maker. Rings locked in oil may stop turning in their grooves, and over time the liner can go smooth as a mirror and no longer hold oil. Both may end in scuffing, the harm the oil was there to prevent.",
+   "part": "liner",
+   "moment": "control: cylinder oil feed raised and left there",
+   "first_sign": "a liner surface closed and smooth like a mirror",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "Cylinder lubrication article, Wartsila Technical Journal 02.2010",
+    "org": "Wartsila",
+    "year": 2010,
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/wartsila-sp-a-id-2s-engines-d.pdf",
+    "local": "wtj.pdf",
+    "page": "p.44",
+    "pdf_page": 6,
+    "opened": true,
+    "words": "the piston rings might be prevented from moving (rotating) in their grooves ... become closed and smooth like a mirror, and will no longer be able to retain the lubricating oil ... All of these phenomena might eventually result in scuffing"
+   }
+  },
+  {
+   "id": "jet-to-groove",
+   "title": "What the 96 taught its maker",
+   "text": "A new oiling system first shot the oil at rings and wall in timed jets. Pistons ran badly and some scuffed, on this 96 cm engine above all. Plain outlets in the wall came next, and did not spread the oil. A zig-zag groove did: as the piston passes, the pressure difference carries the oil along it.",
+   "part": "liner",
+   "moment": "upstroke, as the ring pack passes the oil quills",
+   "first_sign": "not stated in the source",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "Cylinder lubrication article, Wartsila Technical Journal 02.2010",
+    "org": "Wartsila",
+    "year": 2010,
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/wartsila-sp-a-id-2s-engines-d.pdf",
+    "local": "wtj.pdf",
+    "page": "pp.44-45",
+    "pdf_page": [
+     6,
+     7
+    ],
+    "opened": true,
+    "words": "Service experience, however, revealed a number of piston running problems and scuffing incidents, particularly on the 96C engines ... the pressure difference transports the oil concentrated at the quill outlet towards the groove"
+   }
+  },
+  {
+   "id": "ninety-minutes",
+   "title": "Quick down, slow up",
+   "text": "A rival maker asks for 90 minutes over the last fifth of the speed range, for bores of 80 cm and up. Heat changes the shape of piston, liner and ring, and the ring needs time. Hurry, and the liner can wear fast or scuff. For a smaller engine, ours asks at least 30 minutes up from harbour speed.",
+   "part": "rings",
+   "moment": "control: speed raised from 80 to 100 percent",
+   "first_sign": "fast liner wear during or after the climb",
+   "sound": "not stated in the source",
+   "our_model": "not tested. The two makers differ on the way down: the rival allows it at once, though it advises care; this engine's maker asks at least 15 minutes on its 50 cm engine",
+   "source": {
+    "title": "Service Letter 2009-503, Load-up Program",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2009,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2009-503.pdf",
+    "local": "sl/sl2009-503.pdf",
+    "page": "pp.2-3",
+    "pdf_page": [
+     2,
+     3
+    ],
+    "opened": true,
+    "words": "rapid cylinder liner wear, also known as scuffing, during and following engine load-up ... If the load changes too fast, however, the piston ring may lack sufficient time to adapt ... can be run down instantly to any load level without any restrictions ... We do, however, recommend always to conduct a controlled and cautious run-down"
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex50-D Operation Manual",
+     "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+     "year": "2021 issue",
+     "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+     "local": "OM50.pdf",
+     "page": "0260-1, p.3",
+     "pdf_page": 107,
+     "opened": true,
+     "words": "usually 40-50 minutes, between full manoeuvring and service power. However, this time span may not be less than 30 minutes when increasing the load and 15 minutes when decreasing it"
+    }
+   ]
+  },
+  {
+   "id": "full-power-rule",
+   "title": "Every rule has one exception",
+   "text": "A sister engine's manual asks for patience: coming up to service power should take at least half an hour, because quick changes can wear rings and liners. Then one paragraph lifts every limit. In an emergency the full power can be called on, for \"the safety of the vessel has first priority\".",
+   "part": "whole",
+   "moment": "control: emergency full ahead or astern",
+   "first_sign": "not applicable",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0260-1, p.3",
+    "pdf_page": 107,
+    "opened": true,
+    "words": "this time span may not be less than 30 minutes when increasing the load ... all the restrictions specified under sections 2 and 3 are lifted, i.e. the full power of the engine can be called on when necessary, because the safety of the vessel has first priority"
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex50-D Operation Manual",
+     "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+     "year": "2021 issue",
+     "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+     "local": "OM50.pdf",
+     "page": "0260-1, p.1",
+     "pdf_page": 105,
+     "opened": true,
+     "words": "changing the load too quickly in the upper power ranges can result in increased wear and fouling, especially of the piston rings and cylinder liners"
+    }
+   ]
+  },
+  {
+   "id": "hammering-flaps",
+   "title": "The speed that hammers",
+   "text": "A rival maker warns of a load to keep away from, near the point where the auxiliary blowers switch on and off. There, pressure pulses open and shut the one-way flaps in the air receiver again and again, with a distinct hammering. After a short time they can break, and the pieces can do damage further on. Pass quickly.",
+   "part": "scavenge",
+   "moment": "control: load held at the auxiliary blower switch point",
+   "first_sign": "hammering from the scavenge receiver",
+   "sound": "a distinct hammering",
+   "our_model": "not tested",
+   "source": {
+    "title": "Service Letter 2011-544, Low Load Operation, 2011 Update",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2011,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-544.pdf",
+    "local": "sl/sl2011-544.pdf",
+    "page": "pp.2-3",
+    "pdf_page": [
+     2,
+     3
+    ],
+    "opened": true,
+    "words": "This load area can be recognised by a distinct hammering noise ... from the flap valves. The hammering of the valves will damage and/or break the valves after a short period"
+   }
+  },
+  {
+   "id": "plugged-hole",
+   "title": "The hole that must stay open",
+   "text": "On a rival's engines the auxiliary blower has a small vent hole by its shaft seal, meant to stay open. Some had been plugged. If the seal then leaks, the scavenge air pushes sludge and dirt through the bearing and drives the lubricant out. The maker found this had helped to break some blowers.",
+   "part": "scavenge",
+   "moment": "walking the engine at slow steaming",
+   "first_sign": "a plug in the vent hole",
+   "sound": "not stated in the source",
+   "our_model": "not applicable",
+   "source": {
+    "title": "Service Letter 2011-544, Low Load Operation, 2011 Update",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2011,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-544.pdf",
+    "local": "sl/sl2011-544.pdf",
+    "page": "p.2",
+    "pdf_page": 2,
+    "opened": true,
+    "words": "On some occasions, a contributing factor has been that ... been plugged ... the scavenge air pressure will push air ... from the scavenge air through the bearing and, thereby, remove the lubricant from the bearing ... Permanently open"
+   }
+  },
+  {
+   "id": "manifold-fire",
+   "title": "What slow running leaves behind",
+   "text": "Slow running leaves unburnt fuel and oil in the exhaust manifold. When the load goes up again it can catch fire, and the turbocharger may overspeed and be badly damaged. So the maker of this engine advises: twice a week, at least an hour at 70 percent load or more, to blow the deposits out.",
+   "part": "turbocharger",
+   "moment": "control: load raised after days of slow steaming",
+   "first_sign": "not stated in the source",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "Slow steaming - a viable long-term option, Wartsila Technical Journal 02.2010",
+    "org": "Wartsila",
+    "year": 2010,
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf",
+    "local": "slow.pdf",
+    "page": "p.53",
+    "pdf_page": 5,
+    "opened": true,
+    "words": "such deposits can ignite after the engine load is increased again. This may result in severe damage to the turbocharger due to sudden over-speeding ... twice a week ... for a minimum of one hour in order to blow through any accumulated carbon deposits"
+   }
+  },
+  {
+   "id": "valve-hot-when-slow",
+   "title": "A valve can burn at low load",
+   "text": "An exhaust valve can run hotter at slow speed than at full. A rival's curves show it on one engine; on another, full power is hottest. This engine's maker warns of burnt valve seats near the load where the auxiliary blowers start. Our model's reason, tested on no engine: gas presses the valve less firmly on its cooler seat.",
+   "part": "exhaust_valve",
+   "moment": "control: load held just above the blower cut-in point",
+   "first_sign": "metal missing from the underside of the disc",
+   "sound": "not stated in the source",
+   "our_model": "agrees in direction since the seat contact was added: 449 C at full load, 532 at 35 %, 517 at 25 % (model/cycle.js, faults.md F5). How much heat goes through the seat is our estimate; any share above about 0.15 gives the rise. At high load it disagrees with the letter's second engine, which cools from 100 to 50 %. The maker's curves are for an 8K90MC-C without cut-out; the same letter shows another engine cooling below 25 % load with the blowers on. The mean gas pressure on the shut valve falls from 23.5 bar at full load to 10.2 at 25 %",
+   "source": {
+    "title": "Service Letter 2013-573, Exhaust Valve Condition in Relation to Low Load Operation",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2013,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2013-573.pdf",
+    "local": "sl/sl2013-573.pdf",
+    "page": "p.2",
+    "pdf_page": 2,
+    "opened": true,
+    "words": "A higher thermal load on the exhaust valve components must be expected when operating the engine in the load area just above the cut-in point of the auxiliary blowers"
+   },
+   "more_sources": [
+    {
+     "title": "Service Letter 2013-573, Exhaust Valve Condition in Relation to Low Load Operation",
+     "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+     "year": 2013,
+     "url": "https://www.man-es.com/docs/default-source/service-letters/sl2013-573.pdf",
+     "local": "sl/sl2013-573.pdf",
+     "page": "p.2",
+     "pdf_page": 2,
+     "opened": true,
+     "words": "the temperature increases when the load decreases"
+    },
+    {
+     "title": "Slow steaming - a viable long-term option, Wartsila Technical Journal 02.2010",
+     "org": "Wartsila",
+     "year": 2010,
+     "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf",
+     "local": "slow.pdf",
+     "page": "p.53",
+     "pdf_page": 5,
+     "opened": true,
+     "words": "should be avoided during the period following the auxiliary blower cut out or before cut in. This may cause hot corrosion and burning of the exhaust valve seats"
+    }
+   ]
+  },
+  {
+   "id": "storm-in-the-tank",
+   "title": "The storm stirs up old fuel",
+   "text": "Fuel can carry catalyst grains hard enough to wear rings and liners. Some settle in the tank and stay there from one fuelling to the next. In bad weather the ship's movement stirs them up, so the engine may get grains that the test of today's fuel does not show. That is why the separators never rest.",
+   "part": "injector",
+   "moment": "weather: heavy seas",
+   "first_sign": "not stated in the source",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0710-1, p.8",
+    "pdf_page": 204,
+    "opened": true,
+    "words": "which cause high abrasive wear to pistons, piston rings and cylinder liners ... Cat fines can collect in the sediment of the fuel tank from other bunkers. During bad weather conditions, the movement of the ship mixes the sediment into the fuel ... fuel analysis can show a different result. This makes continuous and satisfactory separation very important"
+   }
+  },
+  {
+   "id": "loose-catcher",
+   "title": "A bolt that scuffs a cylinder",
+   "text": "The cooled air carries water, and a mist catcher takes it out. On a rival's engines its bolts sometimes broke. The air then pushed the catcher off its frame and went round it. Water in the cylinder can break down the oil film, and liners scuffed. The cause was a loose bolt in the air cooler casing.",
+   "part": "scavenge",
+   "moment": "humid weather at high load",
+   "first_sign": "a gap between the catcher and its frame, seen through the receiver flaps",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "Service Letter 2011-542, Water Mist Catcher, new improved design",
+    "org": "MAN Diesel / MAN Energy Solutions (the rival maker; two-stroke engines of the same kind)",
+    "year": 2011,
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-542.pdf",
+    "local": "sl/sl2011-542.pdf",
+    "page": "pp.1-2",
+    "pdf_page": [
+     1,
+     2
+    ],
+    "opened": true,
+    "words": "A number of incidents have occurred where loose or broken bolts on the WMC have led to cylinder liner scuffing ... the WMC is pushed away from the frame, and air will be able to bypass the WMC"
+   }
+  },
+  {
+   "id": "air-before-oil",
+   "title": "Air first, then oil",
+   "text": "Start the oil pumps before the exhaust valves have air in their springs, and oil can fill the valve housings and hold valves open. The engine cannot start until all are shut. A sister engine's manual: pumps off, then wait up to about half an hour while the oil is pressed out through a small hole.",
+   "part": "exhaust_valve",
+   "moment": "control: preparing the engine for starting",
+   "first_sign": "an exhaust valve standing open on a stopped engine",
+   "sound": "not stated in the source",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0810-1, p.1 and 2751-1, p.1",
+    "pdf_page": [
+     239,
+     317
+    ],
+    "opened": true,
+    "words": "Exhaust valve not closed by air spring, i.e. upper housing is filled up with oil in consequence of too early starting or too late stopping ... wait (up to about 30 min) until ... The lubricating oil pump and servo oil service pump must only be switched on after air spring air supply is ensured and with closed exhaust valves"
+   }
+  },
+  {
+   "id": "whistle",
+   "title": "The rail whistles",
+   "text": "Fuel waits in the common rail at hundreds of bar. When the valve that holds that pressure opens or leaks, the engine loses load or stops, though its fuel pumps are set higher than normal. You can hear the reason. A smaller sister engine's manual describes a loud noise like a whistle.",
+   "part": "common_rail",
+   "moment": "fault: fuel pressure control valve open or leaking",
+   "first_sign": "load drops with the fuel linkage high",
+   "sound": "a loud whistle",
+   "our_model": "not tested",
+   "source": {
+    "title": "RT-flex50-D Operation Manual",
+    "org": "Winterthur Gas & Diesel (this engine's maker, smaller bore, same common-rail family)",
+    "year": "2021 issue",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)",
+    "local": "OM50.pdf",
+    "page": "0515-1, p.6 and 0850-1",
+    "pdf_page": [
+     142,
+     273
+    ],
+    "opened": true,
+    "words": "'Whistling' noises with running engine ... if the fuel pressure control valve has a leak, you can hear a loud noise like a whistle"
+   }
+  },
+  {
+   "id": "ship-bends-engine",
+   "title": "Loading the ship bends the engine",
+   "text": "Load the ship and her hull bends, and takes the engine's bearings with it. Weight moves off main bearings 2 and 3 onto number 1, the one nearest the propeller. So this engine's manual asks the yard to give number 1 little load while the ship is light. Set them even, and they would not stay even.",
+   "part": "bedplate",
+   "moment": "the ship loads from light to full draught",
+   "first_sign": "not stated in the source",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+    "org": "Wartsila Switzerland",
+    "year": "not stated in the reference",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+    "local": "MIMrta.pdf",
+    "page": "L-5",
+    "pdf_page": 373,
+    "opened": true,
+    "words": "Experience show that the draught related ship hull bending is the most important factor influencing ... shifts the static load ... from main bearing #2 to aftermost main"
+   },
+   "more_sources": [
+    {
+     "title": "RT-flex96C-B Marine Installation Manual, version a2, part 2",
+     "org": "Wartsila",
+     "year": 2012,
+     "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf",
+     "local": "MIM2.pdf",
+     "page": "21-22",
+     "pdf_page": 296,
+     "opened": true,
+     "words": "It is expected that static load will be transferred from main bearing #2 ... and to a limited degree also from main bearing #3 ... low load has to be defined for main bearing #1"
+    }
+   ]
+  },
+  {
+   "id": "silent-twist",
+   "title": "The vibration nobody feels",
+   "text": "The shaft winds and unwinds along its length as it turns. The maker says you cannot perceive it in service, yet it adds stress. So some engines must pass quickly through a band of speed. Our model finds no such band on this engine while every cylinder runs, but we had to assume the shaft line.",
+   "part": "shaft",
+   "moment": "torsion view, all cylinders running; then with one cylinder's running gear out, near full speed",
+   "first_sign": "none that a person can sense",
+   "sound": "none",
+   "our_model": "no barred band from 20 to 110 rpm with all cylinders running, on an assumed shaft line. With one cylinder's running gear out the shaft passes the continuous limit above 98.1 to 101.5 rpm, depending on which cylinder; for cylinder 1 above 99.4. On other shaft lines we could have assumed, cylinder 1 gives 85 rpm to never. The limit itself is from memory of a class rule, not opened (analysis/torsion/thirteen.json, validation/dynamics.md)",
+   "source": {
+    "title": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+    "org": "Wartsila Switzerland",
+    "year": "not stated in the reference",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+    "local": "MIMrta.pdf",
+    "page": "D-7",
+    "pdf_page": 45,
+    "opened": true,
+    "words": "is not perceptible in service, but causes additional dynamic stresses in the shafting"
+   },
+   "more_sources": [
+    {
+     "title": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+     "org": "Wartsila Switzerland",
+     "year": "not stated in the reference",
+     "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+     "local": "MIMrta.pdf",
+     "page": "D-7",
+     "pdf_page": 45,
+     "opened": true,
+     "words": "has to be passed through rapidly"
+    }
+   ]
+  },
+  {
+   "id": "leave-the-scar",
+   "title": "Do not polish out the scar",
+   "text": "A liner is scuffed in places and cannot be replaced yet. Do not grind until the marks are gone, says the maker's guide: the wall could end up so uneven that gas blows past the rings. Break the torn surface and leave the scar. It is a temporary measure.",
+   "part": "liner",
+   "moment": "repair after scuffing",
+   "first_sign": "torn vertical marks",
+   "sound": "none",
+   "our_model": "not tested",
+   "source": {
+    "title": "Guide for judging condition of relevant piston-running components, version 5.0",
+    "org": "Winterthur Gas & Diesel",
+    "year": 2021,
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/",
+    "local": "judge.pdf",
+    "page": "p.21",
+    "pdf_page": 21,
+    "opened": true,
+    "words": "Possible action if a locally scuffed liner cannot be replaced (temporary measures) ... it is not the intention to remove them complete as this might result in a liner shape that is too uneven and causes blow by, but to break the surface"
+   }
+  }
+ ]
+}

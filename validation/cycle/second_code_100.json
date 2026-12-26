@@ -1,0 +1,57 @@
+{
+ "imep_bar": {
+  "cycle_js": 19.487,
+  "second_code": 19.4453,
+  "gap_pct": -0.21
+ },
+ "pmax_bar": {
+  "cycle_js": 146.0296,
+  "second_code": 145.7613,
+  "gap_pct": -0.18
+ },
+ "theta_pmax": {
+  "cycle_js": 11.75,
+  "second_code": 11.9044,
+  "gap_pct": 1.31
+ },
+ "p_tdc_bar": {
+  "cycle_js": 121.8873,
+  "second_code": 121.3981,
+  "gap_pct": -0.4
+ },
+ "trapped_kg": {
+  "cycle_js": 4.9979,
+  "second_code": 4.9828,
+  "gap_pct": -0.3
+ },
+ "purity": {
+  "cycle_js": 0.9767,
+  "second_code": 0.9768,
+  "gap_pct": 0.01
+ },
+ "air_kg_per_cycle": {
+  "cycle_js": 6.4386,
+  "second_code": 6.4426,
+  "gap_pct": 0.06
+ },
+ "exhaust_T_K": {
+  "cycle_js": 707.4523,
+  "second_code": 710.3935,
+  "gap_pct": 0.42
+ },
+ "wall_J": {
+  "cycle_js": 564887.8418,
+  "second_code": 565087.8106,
+  "gap_pct": 0.04
+ },
+ "Tmax_mean_K": {
+  "cycle_js": 1750.5,
+  "second_code": 1745.3098,
+  "gap_pct": -0.3
+ },
+ "inj_end": {
+  "cycle_js": 23.25,
+  "second_code": 23.1818,
+  "gap_pct": -0.29
+ }
+}

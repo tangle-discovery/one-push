@@ -1,0 +1,19 @@
+{
+ "rpm": 98.3,
+ "all_gear_out_tonnes": 287,
+ "piston_and_rod_only_out_tonnes": 73,
+ "share_left": 0.26,
+ "bridge_ratio_low_middle_high": {
+  "cylinder_1": [
+   0.27,
+   0.29,
+   0.34
+  ],
+  "cylinder_8": [
+   0.26,
+   0.28,
+   0.37
+  ]
+ },
+ "share_of_300_ships_calmer": 1
+}

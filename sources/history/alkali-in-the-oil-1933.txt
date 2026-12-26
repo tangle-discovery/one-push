@@ -1,0 +1,18 @@
+The Engineer, 30 June 1933, p.661, abstract of a report of the Institution of Automobile Engineers research committee. https://archive.org/details/sim_engineer_1933-02-24_155_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In addition to the foregoing, the corrosion hypothesis suggests certain possible remedies, and these are now receiving consideration. For example, it might be anticipated that cylinder wear would be reduced by using (a) materials of greater corrosion resistance, (b) lubricants of greater protective value, (c) certain alkaline additions to the fuel or lubricant
+
+---
+
+The same page, column 3.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Experiments are now in progress on the effect of various alkaline additions to the lubricating oil or petrol, the object being to neutralise any acids which might be deposited on the cylinder walls, but no results are yet available
+
+---
+
+The same page, column 1: the engine run on hydrogen.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The first method adopted was to run on hydrogen, because this fuel, while producing large quantities of water in the products of combustion, cannot give rise to any organic acids, aldehydes, sulphuric acid, or carbon dioxide

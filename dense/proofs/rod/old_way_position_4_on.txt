@@ -1,0 +1,30 @@
+files {'frame': '829756b61d14', 'bedplate': '21a3e40bf77f', 'shaft': '793ef501d117', 'fuel': 'c00e573c8274', 'gallery': '14f465b1dc54', 'running': 'e24107b11900', 'block': '059e390e2a83'}
+taken away before: {'piston with rod and gland': 425, 'caps, studs, trays, oil arm, return box, standpipe, sensors of this cylinder': 484, 'door on the fuel side with clamps and gasket': 128, 'grating in the crankcase': 15} | everything else stands; the rod with 37 pieces
+farthest point of the rod from the crank pin 3255 triangles 46640
+crank from (0.0, 0.0) to (-234.0, -55.0)
+  stand near the way: 219 {np.str_('bedplate'): 99, np.str_('frame'): 57, np.str_('shaft'): 2, np.str_('running'): 30, np.str_('pipes'): 13, np.str_('wiring'): 18} | not closed solids, not measured: {}
+    on the pin, everything but the crank it rides on part 0 of 95 poses 21 smallest so far 60.0 None 6 s
+    on the pin, everything but the crank it rides on part 12 of 95 poses 57 smallest so far 60.0 None 17 s
+    on the pin, everything but the crank it rides on part 24 of 95 poses 105 smallest so far 60.0 None 33 s
+    on the pin, everything but the crank it rides on part 36 of 95 poses 143 smallest so far 60.0 None 48 s
+    on the pin, everything but the crank it rides on part 48 of 95 poses 183 smallest so far 60.0 None 65 s
+    on the pin, everything but the crank it rides on part 60 of 95 poses 231 smallest so far 45.3 frame.wall_inner_plate_fuel_side 114 s
+    on the pin, everything but the crank it rides on part 72 of 95 poses 278 smallest so far 45.3 frame.wall_inner_plate_fuel_side 143 s
+    on the pin, everything but the crank it rides on part 84 of 95 poses 324 smallest so far 45.3 frame.wall_inner_plate_fuel_side 154 s
+PROVEN on the pin, everything but the crank it rides on : 364 poses, no gap between them; smallest room in the plane 45.3 (60 = as much or more) at [-127.1, -77.4, 997.0, 754.0, -77.4] to frame.wall_inner_plate_fuel_side piece at [-1565, 0, 2595]
+  stand near the way: 34 {np.str_('shaft'): 34} | not closed solids, not measured: {}
+    on the pin, against its own webs and journals (turn against the crank) part 0 of 95 poses 28 smallest so far 43.2 shaft.shrink_fit_witness_line 17 s
+    on the pin, against its own webs and journals (turn against the crank) part 12 of 95 poses 70 smallest so far 43.2 shaft.shrink_fit_witness_line 45 s
+    on the pin, against its own webs and journals (turn against the crank) part 24 of 95 poses 118 smallest so far 43.2 shaft.shrink_fit_witness_line 71 s
+    on the pin, against its own webs and journals (turn against the crank) part 36 of 95 poses 161 smallest so far 43.2 shaft.shrink_fit_witness_line 92 s
+    on the pin, against its own webs and journals (turn against the crank) part 48 of 95 poses 205 smallest so far 43.2 shaft.shrink_fit_witness_line 114 s
+    on the pin, against its own webs and journals (turn against the crank) part 60 of 95 poses 253 smallest so far 43.2 shaft.shrink_fit_witness_line 143 s
+    on the pin, against its own webs and journals (turn against the crank) part 72 of 95 poses 323 smallest so far 43.2 shaft.shrink_fit_witness_line 177 s
+    on the pin, against its own webs and journals (turn against the crank) part 84 of 95 poses 392 smallest so far 43.2 shaft.shrink_fit_witness_line 186 s
+PROVEN on the pin, against its own webs and journals (turn against the crank) : 452 poses, no gap between them; smallest room in the plane 43.2 (60 = as much or more) at [0.0, 0.0, -1250.0, 0.0] to shaft.shrink_fit_witness_line piece at [0, 189, -495]
+   nearest shaft.shrink_fit_witness_line 43.2 at [89.0, 0.0, -1250.0, 89.0]
+   nearest frame.wall_inner_plate_fuel_side 45.3 at [-127.1, -77.4, 997.0, 754.0, -77.4]
+   nearest shaft.crank_web_4 48.0 at [179.0, 0.0, -1250.0, 179.0]
+   nearest frame.wall_panel_fuel_side 48.1 at [-128.2, -77.7, 982.5, 772.8, -77.7]
+   nearest frame.wall_door_frame 52.5 at [-113.5, -72.8, 1146.7, 497.7, -72.8]
+WHOLE PART PROVEN

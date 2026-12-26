@@ -1,0 +1,30 @@
+{
+ "about": "What the page points at, as patterns over `subsystem.name`. facts.py measures them on the solids at every build.",
+ "lines": {
+  "fuel": "^fuel\\.(hp_pipe_\\d|hydraulic_arch(_1)?(_upper|_lower)?|fuel_rising_pipe_1|servo_rising_pipe_1|pump_delivery_pipe_outer|fuel_in_pipe|servo_delivery_riser|hydraulic_arch_riser|servo_supply_branch|rail_valve_cable_(1|6)|module_cable_13)$",
+  "pipes": "^pipes\\.(lube_riser|xh_oil_branch|valve_air_pipe|.*_drop|.*_branch|.*_floor_pipe|system_oil_inlet|crosshead_oil_(inlet|crossing|rise|branch_low)|ht_(in|out)_branch_[a-d]|lt_(in|out)_bend_upper(_b)?|lt_(in|out)_branch_b|scav.*(pipe|branch).*|scav_drain_b)(_o\\d+)?$",
+  "block": "^block\\.jacket_water_riser$",
+  "cover": "^cover\\.(cover_outlet_pipe|.*start.*pipe.*|.*main.*branch.*)$",
+  "valve": "^valve\\.(water_outlet_pipe|main_branch_air.*)$",
+  "running": "^running\\.crosshead_oil_feed_pipe$",
+  "wiring": "^wiring\\.(transmitter_cable_1_a|valve_box_cable_a)$",
+  "bedplate": "^bedplate\\.bearing_oil_(pipe|elbow)$"
+ },
+ "at": {
+  "cover": "^cover\\.cylinder_cover$", "cover_stud": "^cover\\.cover_stud", "tie_rod": "^frame\\.tie_rod$", "arch": "^fuel\\.hydraulic_arch_1_(upper|lower)$",
+  "web": "^shaft\\.crank_web", "journal": "^shaft\\.(main_journal|journal_)", "coupling_bolt": "^shaft\\.coupling_bolt$", "flywheel": "^shaft\\.flywheel", "main_cap": "^bedplate\\.main_bearing_cap", "girder": "^bedplate\\.bearing_girder",
+  "pin": "^running\\.crosshead_pin$", "piston": "^piston\\.crown_forging$", "quill": "^block\\.lubricating_quill$", "scav_drain": "^pipes\\.(scav_drain_b|under_piston_drain_branch)$", "lt_in_up": "^pipes\\.lt_in_bend_upper(_b)?(_o\\d+)?$", "lt_out_up": "^pipes\\.lt_out_bend_upper(_b)?(_o\\d+)?$", "lt_in_side": "^pipes\\.lt_in_branch(_b)?(_o\\d+)?$", "lt_out_side": "^pipes\\.lt_out_branch(_b)?(_o\\d+)?$", "lt_in_tee": "^pipes\\.lt_tee$", "ht_in_tee": "^pipes\\.ht_in_tee$", "ht_out_tee": "^pipes\\.ht_out_tee$", "relief_hood": "^frame\\.relief_valve_hood$", "relief_door": "^frame\\.door_leaf_exhaust$",
+  "fuel_rail": "^fuel\\.fuel_rail$", "servo_rail": "^fuel\\.servo_rail$", "injection_unit": "^fuel\\.rail_valve_block$", "arch_lagging": "^fuel\\.arch_lagging_1(_\\d+)?$", "unit_front": "^fuel\\.(control_box_door|rail_box_door)$", "servo_pump": "^fuel\\.servo_pump", "fuel_pump": "^fuel\\.(fuel_)?pump_(barrel|housing|body)",
+  "tube_bundle": "^air\\.tube_sheet_fore$", "silencer": "^turbo\\.silencer_disc_1$", "turbine": "^turbo\\.(turbine_)?(gas_)?outlet", "receiver": "^exhaust\\.(receiver_shell|cladding_band)", "ladder": "^gallery\\.stair"
+ },
+ "mains": {
+  "lube_main": "^pipes\\.(lube_oil_main|lube_main)",
+  "xh_oil": "^pipes\\.(crosshead_oil_main|xh_oil_main)",
+  "start_air": "^(cover|pipes)\\.start_air_main_spool",
+  "ht_in": "^pipes\\.ht_in_main",
+  "ht_out": "^pipes\\.ht_out_main",
+  "lt_in": "^pipes\\.lt_in_main",
+  "lt_out": "^pipes\\.lt_out_main",
+  "fuel_supply": "^(pipes|fuel)\\.fuel_supply_main"
+ }
+}

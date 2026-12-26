@@ -1,0 +1,6 @@
+// What the numbers of a card and of a step rest on. Used by main.js and by page/test/figures.mjs.
+import { guess } from './refs.js';
+/** the counts and claims of a note, then the word on the size of its row */
+export const refsOf = (note, row) => [...(note?.refs ?? []), ...(note?.claims ?? []), ...(row?.from && row.from !== 'not said' ? [{ kind: row.how === 'computed' ? 'calculated' : /^(published|measured|calculated|assumed)$/.test(row.how) ? row.how : 'assumed', text: row.from, source: row.how === 'published' ? row.from : 'dense/know, the note on the size of this part', own: true }] : [])];
+// a step says who it is from. Where several papers are named, nothing says which one a number is from, so it gets no word; weights and tools name their own page
+export const stepRefs = q => { const w = q.who ?? 'ours', all = [q.do, q.why].filter(Boolean).join(' '), part = w.split(/; /).filter(s => /^(weight|tool)/.test(s)).map(s => s.replace(/^[^:]*: /, ''))[0]; return { say: /^ours/.test(w) ? [guess(all, 'our own step and our own part, dense/order')] : w.includes(';') ? [] : [{ kind: 'published', text: all, source: w }], lift: part ? [{ kind: 'published', text: q.lift, source: part }] : [] }; };

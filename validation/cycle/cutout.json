@@ -1,0 +1,16 @@
+{
+ "source": {"title": "Investigation into the 2-Cycle Diesel Engine Performance Applying Cylinder Cut Technology", "journal": "Marine Engineering (Japan)", "volume": "49(6)", "year": 2014, "pages": "800-805", "doi": "10.5988/jime.49.800", "opened": "by an independent reader, not by us; we read only title and abstract, in the OpenAlex record", "words": "Fuel use rose about 3 to 15 per cent, and scavenge pressure and exhaust temperature rose."},
+ "engine": "7S65ME-C, one and two cylinders cut, 10 to 50 % load",
+ "prediction_commit": "34bbf7b",
+ "sentence_known_before_the_run": true,
+ "rows": [
+  {"quantity": "fuel per kWh, sign", "measured": "up", "model": "up", "verdict": "hit"},
+  {"quantity": "fuel per kWh, smallest rise, %", "measured": 3, "model": 1.6, "verdict": "miss"},
+  {"quantity": "fuel per kWh, largest rise, %", "measured": 15, "model": 5.0, "verdict": "miss"},
+  {"quantity": "scavenge pressure, sign", "measured": "up", "model": "up", "verdict": "hit"},
+  {"quantity": "exhaust temperature, sign", "measured": "up", "model": "up at the firing cylinders, about level before the turbine", "verdict": "cannot say"}
+ ],
+ "scored": false,
+ "why_not_scored": "no figure can be tied to a load, and the sentence was known before the run",
+ "effect_on_edge_study": {"note": "with the SO3 slope as first drawn; a measured, steeper slope moves the acid figures, see analysis/edge/result.md weak point 10", "acid_firing_pct": [55, 77], "acid_engine_pct": [-20, -9], "fuel_g_kWh": [48, 62], "published": {"acid_firing_pct": 70, "acid_engine_pct": -12, "fuel_g_kWh": 30}}
+}

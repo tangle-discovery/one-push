@@ -1,0 +1,10 @@
+Motorship, January 1924, p.40, the builder's own chief engineer on the test engine. https://archive.org/details/motorship_1924-01
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The attempt to obtain this by injecting water into the scavenge air failed, but better results were obtained by blowing water into the cylinder through the fuel valves. This method of operation actually reduced the wall temperatures by 50° C. All these attempts were finally abandoned, because the combustion became irregular and also deteriorated, resulting in a 5 per cent decrease of cylinder power
+
+---
+
+Wartsila Encyclopedia of Marine and Energy Technology, "Direct Water Injection (DWI)", read 24 December 2026. https://www.wartsila.com/encyclopedia/term/direct-water-injection-(dwi)
+
+The method used for reduction of NOx emissions by the injection of water directly into the combustion chamber via a separate nozzle: 50-60% NOx reduction with some fuel consumption penalty.

@@ -1,0 +1,166 @@
+{
+ "1": {
+  "liner_top_C": [
+   228,
+   274
+  ],
+  "deg15": {
+   "p_bar": 143.2,
+   "water_dew_C": 168,
+   "acid_dew_C": 223,
+   "liner_top_C": 258
+  },
+  "deg40": {
+   "p_bar": 60.5,
+   "water_dew_C": 136,
+   "acid_dew_C": 209,
+   "liner_top_C": 268
+  },
+  "deg90": {
+   "p_bar": 14.2,
+   "water_dew_C": 91,
+   "acid_dew_C": 184,
+   "liner_top_C": 249
+  },
+  "closest_to_water": {
+   "margin_K": 15,
+   "deg": 40,
+   "band": 2,
+   "wall_C": 150,
+   "dew_C": 136,
+   "bands_below": 0
+  },
+  "deepest_in_acid": {
+   "margin_K": -67,
+   "deg": 112,
+   "band": 12,
+   "wall_C": 111,
+   "dew_C": 178,
+   "bands_below": 12,
+   "bands": 16
+  }
+ },
+ "0.5": {
+  "liner_top_C": [
+   186,
+   244
+  ],
+  "deg15": {
+   "p_bar": 114.9,
+   "water_dew_C": 159,
+   "acid_dew_C": 219,
+   "liner_top_C": 243
+  },
+  "deg40": {
+   "p_bar": 33.8,
+   "water_dew_C": 116,
+   "acid_dew_C": 199,
+   "liner_top_C": 227
+  },
+  "deg90": {
+   "p_bar": 7.8,
+   "water_dew_C": 76,
+   "acid_dew_C": 172,
+   "liner_top_C": 207
+  },
+  "closest_to_water": {
+   "margin_K": 1,
+   "deg": 40,
+   "band": 2,
+   "wall_C": 118,
+   "dew_C": 116,
+   "bands_below": 0
+  },
+  "deepest_in_acid": {
+   "margin_K": -82,
+   "deg": 40,
+   "band": 2,
+   "wall_C": 118,
+   "dew_C": 199,
+   "bands_below": 12,
+   "bands": 16
+  }
+ },
+ "0.25": {
+  "liner_top_C": [
+   147,
+   202
+  ],
+  "deg15": {
+   "p_bar": 77.1,
+   "water_dew_C": 144,
+   "acid_dew_C": 213,
+   "liner_top_C": 202
+  },
+  "deg40": {
+   "p_bar": 21.6,
+   "water_dew_C": 103,
+   "acid_dew_C": 191,
+   "liner_top_C": 181
+  },
+  "deg90": {
+   "p_bar": 4.9,
+   "water_dew_C": 66,
+   "acid_dew_C": 163,
+   "liner_top_C": 164
+  },
+  "closest_to_water": {
+   "margin_K": -5,
+   "deg": 30,
+   "band": 1,
+   "wall_C": 113,
+   "dew_C": 117,
+   "bands_below": 2
+  },
+  "deepest_in_acid": {
+   "margin_K": -91,
+   "deg": 40,
+   "band": 2,
+   "wall_C": 101,
+   "dew_C": 191,
+   "bands_below": 13,
+   "bands": 16
+  }
+ },
+ "0.1": {
+  "liner_top_C": [
+   110,
+   150
+  ],
+  "deg15": {
+   "p_bar": 50.8,
+   "water_dew_C": 130,
+   "acid_dew_C": 206,
+   "liner_top_C": 149
+  },
+  "deg40": {
+   "p_bar": 13.8,
+   "water_dew_C": 91,
+   "acid_dew_C": 183,
+   "liner_top_C": 133
+  },
+  "deg90": {
+   "p_bar": 3.1,
+   "water_dew_C": 56,
+   "acid_dew_C": 154,
+   "liner_top_C": 121
+  },
+  "closest_to_water": {
+   "margin_K": -10,
+   "deg": 30,
+   "band": 1,
+   "wall_C": 94,
+   "dew_C": 104,
+   "bands_below": 2
+  },
+  "deepest_in_acid": {
+   "margin_K": -98,
+   "deg": 30,
+   "band": 1,
+   "wall_C": 94,
+   "dew_C": 192,
+   "bands_below": 13,
+   "bands": 16
+  }
+ }
+}

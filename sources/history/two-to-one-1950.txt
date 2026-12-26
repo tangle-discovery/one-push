@@ -1,0 +1,38 @@
+Journal of the American Society of Naval Engineers, February 1951, p.222, reprinting a paper from the Transactions of the Institute of Marine Engineers, London, June 1950. https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1
+Page number and words checked against the page image; copied from it.
+
+Any investigation into the various causes of cylinder liner wear is rendered difficult by the great variation in the wear rates of exactly similar liners working under apparently identical conditions. [...]
+
+In a ship with several years' service to its credit it is not unusual for the ratio of wear at the top of the most badly worn liner to the corresponding wear for the least worn liner to be as much as two to one, and the ratio of one-and-a-half to one is quite common. The reason for such wide variation in wear in a line of cylinders is not always apparent. Actually it may be more correct to say that in over 90 percent of cases the reason is obscure, since unequal wear takes place when all liners and piston rings are made of the same material and power developed and combustion efficiency the same in all cylinders and equal quantities of lubricating oil injected.
+
+---
+
+Diesel Progress, New York, June 1952, p.58, a monthly column by an operating engineer. https://archive.org/details/sim_diesel-progress_1952-06_18
+Checked against the page image.
+
+After a period of several months you have decided to pull the pistons and check rings and liner wear, and to your surprise you have found that the average liner wear per 1,000 hours of operation has varied, one liner with another. You have reassembled the unit and continued to operate it for several months more, trying to keep conditions as nearly uniform as possible from day to day. Then you have dismantled the unit again and checked on liner and ring wear and found a repetition of what you found before, a variation between that wear in respect of one liner to another. [...]
+
+The answer is that these causes are legion, and as a result who can say whether it is due to one certain type of lubricant, or an inherent characteristic of certain integral mechanisms in the makeup of the unit and its parts, or just what the cause might be.
+
+---
+
+Pacific Marine Review, San Francisco, August 1950, p.50. https://archive.org/details/pacificmarinerev4750paci
+Checked against the page image.
+
+There is no certainty as to what causes cylinder liner wear, although there are plenty of theories. [...] two sister ships not only had the same engines, but they also used the same kind of rings and the same oil. One's set of liners showed little wear over a long period -- the other consistently wore 3/4 mm every 1000 hours!
+
+---
+
+Engineering, London, 4 February 1955, p.150. https://archive.org/details/sim_engineering_1955-02-04_179_4645
+Checked against the page image. The numbers were read by us from the bars of Fig. 4.
+
+Fig. 4 Histogram based on the wear observed on 68 cylinder liners from double-acting two-stroke Diesel engines. [Life in thousands of hours, and liners: 4 to 6, 3; 6 to 8, 2; 8 to 10, 15; 10 to 12, 34; 12 to 14, 11; 14 to 16, 2; 16 to 18, 1.]
+
+From this it may be seen that no extraneous factor, such as the type of piston ring or grade of cylinder lubricating oil, has a major influence on wear within the limits of current practice.
+
+---
+
+Diesel Progress, New York, November 1948, p.51, on engines in the crushing plant of a garnet mine. https://archive.org/details/sim_diesel-progress_1948-11_14
+Checked against the page image.
+
+The cylinder liners adjacent to the air intake end of the engine had to be replaced twice a year while the No. 6 cylinder, the one farthest from the air intake, had a life of five years.

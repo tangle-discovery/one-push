@@ -1,0 +1,18 @@
+{
+ "rings": 20,
+ "gap_opened_over_2_pi_wear": {
+  "least": 0.83,
+  "middle": 0.92,
+  "most": 0.98
+ },
+ "mean_wear_mm_ring_1_to_5": [
+  5.18,
+  4.38,
+  4.09,
+  3.24,
+  2.79
+ ],
+ "top_ring_wear_mm_per_1000_h": 0.84,
+ "top_ring_loses_nm_per_turn": 0.12,
+ "widest_gap_share_of_the_circle": "1.7 %"
+}

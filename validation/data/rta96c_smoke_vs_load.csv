@@ -1,0 +1,17 @@
+# Source: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, p.10 (vector curves read from the PDF; estimated reading error 0.1 g/kWh and 0.003 FSN)
+# Measured filter smoke number, marine diesel oil.
+load_pct,fsn_rta96c,fsn_rtflex96c
+5,0.375,0.132
+10,0.273,0.120
+15,0.216,0.108
+20,0.171,0.095
+25,0.141,0.084
+30,0.125,0.076
+40,0.108,0.066
+50,0.100,0.058
+60,0.100,0.052
+70,0.106,0.047
+75,0.109,0.045
+80,0.110,0.046
+90,0.114,0.050
+100,0.123,0.052

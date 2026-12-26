@@ -1,0 +1,575 @@
+{
+ "made_by": "tolerances/stacks.py",
+ "solids": {
+  "bedplate": {
+   "built": "2026-12-24 17:40 UTC",
+   "sha256": "21a3e40bf77fff64"
+  },
+  "block": {
+   "built": "2026-12-24 18:51 UTC",
+   "sha256": "b6fd8e5361d48ceb"
+  },
+  "cover": {
+   "built": "2026-12-24 18:50 UTC",
+   "sha256": "323d13f82915df24"
+  },
+  "frame": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "fe759e604d883b28"
+  },
+  "fuel": {
+   "built": "2026-12-24 18:55 UTC",
+   "sha256": "47b297394474fe9d"
+  },
+  "piston": {
+   "built": "2026-12-24 17:04 UTC",
+   "sha256": "0a3d529d8587420e"
+  },
+  "running": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "e7ec270611c1c7cc"
+  },
+  "shaft": {
+   "built": "2026-12-24 18:38 UTC",
+   "sha256": "62e2ab9215ed6a10"
+  },
+  "valve": {
+   "built": "2026-12-24 18:53 UTC",
+   "sha256": "c59e357fb3fe7a00"
+  }
+ },
+ "stacks": [
+  {
+   "id": "crown",
+   "name": "piston crown under the cover at top dead centre",
+   "unit": "mm",
+   "drawn": 65.7,
+   "known_shifts": [
+    {
+     "why": "air at girder and column foot closes when the tie rods and cover studs are drawn tight",
+     "by": -0.6,
+     "origin": "measured"
+    },
+    {
+     "why": "air at column and block closes when the tie rods and cover studs are drawn tight",
+     "by": -0.4,
+     "origin": "measured"
+    },
+    {
+     "why": "air at block and support ring closes when the tie rods and cover studs are drawn tight",
+     "by": -1.0,
+     "origin": "measured"
+    },
+    {
+     "why": "air at support ring and liner closes when the tie rods and cover studs are drawn tight",
+     "by": -0.5,
+     "origin": "measured"
+    },
+    {
+     "why": "air at liner and joint ring closes when the tie rods and cover studs are drawn tight",
+     "by": -0.2,
+     "origin": "measured"
+    },
+    {
+     "why": "air at joint ring and cover closes when the tie rods and cover studs are drawn tight",
+     "by": -0.2,
+     "origin": "measured"
+    },
+    {
+     "why": "air at rod foot and shims closes",
+     "by": 1.0,
+     "origin": "measured"
+    },
+    {
+     "why": "air at crown and rod closes",
+     "by": 0.4,
+     "origin": "measured"
+    },
+    {
+     "why": "half the play of the main bearing, the running gear hangs low under load",
+     "by": 0.35,
+     "origin": "measured"
+    },
+    {
+     "why": "half the play of the bottom end, the running gear hangs low under load",
+     "by": 0.35,
+     "origin": "measured"
+    },
+    {
+     "why": "play under the crosshead pin, the running gear hangs low under load",
+     "by": 0.25,
+     "origin": "measured"
+    },
+    {
+     "why": "cold to warm: running gear 55 C, frame and block 45 C",
+     "by": -1.256,
+     "origin": "computed on assumed temperatures"
+    }
+   ],
+   "middle": 63.894,
+   "tolerances": [
+    {
+     "of": "bearing line to the top of the girder",
+     "plus_minus": 0.0925,
+     "origin": "assumed"
+    },
+    {
+     "of": "column",
+     "plus_minus": 0.4845,
+     "origin": "assumed"
+    },
+    {
+     "of": "block and support ring",
+     "plus_minus": 0.3856,
+     "origin": "assumed"
+    },
+    {
+     "of": "liner, collar to top",
+     "plus_minus": 0.0939,
+     "origin": "assumed"
+    },
+    {
+     "of": "joint ring",
+     "plus_minus": 0.0502,
+     "origin": "assumed"
+    },
+    {
+     "of": "hollow of the cover",
+     "plus_minus": 0.06,
+     "origin": "assumed"
+    },
+    {
+     "of": "crank radius",
+     "plus_minus": 0.175,
+     "origin": "assumed"
+    },
+    {
+     "of": "connecting rod between centres",
+     "plus_minus": 0.34,
+     "origin": "assumed"
+    },
+    {
+     "of": "crosshead pin, half",
+     "plus_minus": 0.095,
+     "origin": "assumed"
+    },
+    {
+     "of": "piston rod",
+     "plus_minus": 0.424,
+     "origin": "assumed"
+    },
+    {
+     "of": "piston crown",
+     "plus_minus": 0.0929,
+     "origin": "assumed"
+    }
+   ],
+   "worst_case": [
+    61.601,
+    66.188
+   ],
+   "root_of_squares": [
+    63.028,
+    64.761
+   ],
+   "allowed": [
+    20,
+    null
+   ],
+   "limit_is": "contact",
+   "limit_origin": "assumed: 20 mm keeps crown and cover apart when the engine races; no printed figure found",
+   "closes_worst_case": true,
+   "closes_root_of_squares": true,
+   "closes_as_drawn": true,
+   "meaning": "If this chain runs short the piston strikes the cover; if it runs long the engine compresses too little. The shims under the piston rod (5 and 2 mm) are there to take up what is left.",
+   "compression_ratio": {
+    "drawn": 18.1,
+    "middle": 18.31,
+    "worst_case": [
+     18.04,
+     18.59
+    ],
+    "root_of_squares": [
+     18.21,
+     18.42
+    ],
+    "allowed": [
+     15,
+     22
+    ],
+    "origin": "computed; allowed band: what the published pressures permit (params/engine.json)"
+   },
+   "shim_steps_mm": [
+    5,
+    2
+   ]
+  },
+  {
+   "id": "line",
+   "name": "main bearings in line, read as the opening of a crank web during a turn",
+   "unit": "mm",
+   "drawn": 0,
+   "known_shifts": [],
+   "middle": 0,
+   "tolerances": [
+    {
+     "of": "bore of the girder off the common line, bearing two before",
+     "plus_minus": 0.0126,
+     "origin": "assumed"
+    },
+    {
+     "of": "thickness of the lower shell, bearing two before",
+     "plus_minus": 0.0025,
+     "origin": "assumed"
+    },
+    {
+     "of": "journal out of round and out of line, bearing two before",
+     "plus_minus": 0.005,
+     "origin": "assumed"
+    },
+    {
+     "of": "bore of the girder off the common line, bearing one before",
+     "plus_minus": 0.0126,
+     "origin": "assumed"
+    },
+    {
+     "of": "thickness of the lower shell, bearing one before",
+     "plus_minus": 0.0025,
+     "origin": "assumed"
+    },
+    {
+     "of": "journal out of round and out of line, bearing one before",
+     "plus_minus": 0.005,
+     "origin": "assumed"
+    },
+    {
+     "of": "bore of the girder off the common line, bearing one behind",
+     "plus_minus": 0.0126,
+     "origin": "assumed"
+    },
+    {
+     "of": "thickness of the lower shell, bearing one behind",
+     "plus_minus": 0.0025,
+     "origin": "assumed"
+    },
+    {
+     "of": "journal out of round and out of line, bearing one behind",
+     "plus_minus": 0.005,
+     "origin": "assumed"
+    },
+    {
+     "of": "bore of the girder off the common line, bearing two behind",
+     "plus_minus": 0.0126,
+     "origin": "assumed"
+    },
+    {
+     "of": "thickness of the lower shell, bearing two behind",
+     "plus_minus": 0.0025,
+     "origin": "assumed"
+    },
+    {
+     "of": "journal out of round and out of line, bearing two behind",
+     "plus_minus": 0.005,
+     "origin": "assumed"
+    }
+   ],
+   "worst_case": [
+    -0.081,
+    0.081
+   ],
+   "root_of_squares": [
+    -0.028,
+    0.028
+   ],
+   "allowed": [
+    -0.17,
+    0.17
+   ],
+   "limit_is": "web opening",
+   "limit_origin": "published: Sulzer RTA96C Marine Installation Manual, issue V.04, table L6, p. L-11: +/-0.17 for the inner cranks, up and down, when the engine is aligned; WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 8-2 allows 0.76 before a repair",
+   "closes_worst_case": true,
+   "closes_root_of_squares": true,
+   "closes_as_drawn": true,
+   "meaning": "Four neighbouring bearings decide how far one crank opens. The gauge stands 848 from the shaft line, the bearings 1680 apart. A bearing may lie 0.17 off its line at worst, 0.34 by chance. The bend is taken as that of a jointed bar: the shaft is stiffer, so this is the unkind side. The table of planned sag (same manual, table L4) stops at 12 cylinders: for 14 nothing is printed."
+  },
+  {
+   "id": "guide",
+   "name": "guide shoe between its rails, whole play",
+   "unit": "mm",
+   "drawn": 0.8,
+   "known_shifts": [
+    {
+     "why": "rails and shoe warm up together with the frame at 45 C, shoe at 55 C, width 700 (assumed)",
+     "by": -0.084,
+     "origin": "computed on assumed temperatures"
+    }
+   ],
+   "middle": 0.716,
+   "tolerances": [
+    {
+     "of": "distance of the two rails, over their length",
+     "plus_minus": 0.3,
+     "origin": "assumed"
+    },
+    {
+     "of": "rail liners, thickness, two",
+     "plus_minus": 0.06,
+     "origin": "assumed"
+    },
+    {
+     "of": "shoe with its white metal, thickness",
+     "plus_minus": 0.1,
+     "origin": "assumed"
+    },
+    {
+     "of": "columns out of square after tightening the tie rods",
+     "plus_minus": 0.15,
+     "origin": "assumed"
+    },
+    {
+     "of": "shims, one step",
+     "plus_minus": 0.05,
+     "origin": "assumed"
+    }
+   ],
+   "worst_case": [
+    0.056,
+    1.376
+   ],
+   "root_of_squares": [
+    0.357,
+    1.075
+   ],
+   "allowed": [
+    0.2,
+    1.35
+   ],
+   "limit_is": "play",
+   "limit_origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-5 key 003, p. 69, tie rods tight",
+   "closes_worst_case": false,
+   "closes_root_of_squares": true,
+   "closes_as_drawn": true,
+   "meaning": "Below the range the shoe seizes, above it the crosshead slaps."
+  },
+  {
+   "id": "guide_side",
+   "name": "guide shoes along the shaft, both ends together",
+   "unit": "mm",
+   "drawn": 3.2,
+   "known_shifts": [],
+   "middle": 3.2,
+   "tolerances": [
+    {
+     "of": "distance of the rails",
+     "plus_minus": 0.3,
+     "origin": "assumed"
+    },
+    {
+     "of": "strips and shims",
+     "plus_minus": 0.1,
+     "origin": "assumed"
+    },
+    {
+     "of": "length of the crosshead pin and shoes",
+     "plus_minus": 0.15,
+     "origin": "assumed"
+    }
+   ],
+   "worst_case": [
+    2.65,
+    3.75
+   ],
+   "root_of_squares": [
+    2.85,
+    3.55
+   ],
+   "allowed": [
+    0.6,
+    2.0
+   ],
+   "limit_is": "play",
+   "limit_origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-5 key 005, p. 69",
+   "closes_worst_case": false,
+   "closes_root_of_squares": false,
+   "closes_as_drawn": false,
+   "meaning": "The shims under the side strips set this play. As drawn it is too wide before any tolerance is counted."
+  },
+  {
+   "id": "gear_crank",
+   "name": "play of the teeth, crankshaft wheel and intermediate wheel",
+   "unit": "mm",
+   "drawn": 0.475,
+   "known_shifts": [
+    {
+     "why": "the crankshaft lies on the bottom of its bearing, 0.35 low",
+     "by": 0.229,
+     "origin": "measured"
+    },
+    {
+     "why": "wheels at 55 C, frame at 45 C",
+     "by": -0.298,
+     "origin": "computed on assumed temperatures"
+    }
+   ],
+   "middle": 0.406,
+   "tolerances": [
+    {
+     "of": "tooth thickness of both wheels",
+     "plus_minus": 0.06,
+     "origin": "assumed"
+    },
+    {
+     "of": "wheels out of true",
+     "plus_minus": 0.05,
+     "origin": "assumed"
+    },
+    {
+     "of": "centres of the two shafts, bored in place",
+     "plus_minus": 0.2417,
+     "origin": "assumed"
+    },
+    {
+     "of": "half the play of the wheel on its axle",
+     "plus_minus": 0.1048,
+     "origin": "published range, X92DF table 3-11"
+    }
+   ],
+   "worst_case": [
+    -0.051,
+    0.862
+   ],
+   "root_of_squares": [
+    0.131,
+    0.681
+   ],
+   "allowed": [
+    0.38,
+    0.61
+   ],
+   "limit_is": "play",
+   "limit_origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-11, p. 77",
+   "closes_worst_case": false,
+   "closes_root_of_squares": false,
+   "closes_as_drawn": true,
+   "meaning": "Every 0.1 mm of centre distance is worth 0.073 of play. The crank sinks by about the size of the whole printed range, so wheel and axle must be set with the shaft lying in its bearings. No tolerance on drawings closes this chain: the centre is found at assembly, with a feeler between the teeth, and only then is the axle fixed."
+  },
+  {
+   "id": "gear_supply",
+   "name": "play of the teeth, intermediate wheel and wheel of the supply unit",
+   "unit": "mm",
+   "drawn": 0.365,
+   "known_shifts": [
+    {
+     "why": "wheels at 55 C, frame at 45 C",
+     "by": -0.177,
+     "origin": "computed on assumed temperatures"
+    }
+   ],
+   "middle": 0.188,
+   "tolerances": [
+    {
+     "of": "tooth thickness of both wheels",
+     "plus_minus": 0.06,
+     "origin": "assumed"
+    },
+    {
+     "of": "wheels out of true",
+     "plus_minus": 0.05,
+     "origin": "assumed"
+    },
+    {
+     "of": "centres of the two shafts, bored in place",
+     "plus_minus": 0.1587,
+     "origin": "assumed"
+    },
+    {
+     "of": "half the play of the wheel on its axle",
+     "plus_minus": 0.1048,
+     "origin": "published range, X92DF table 3-11"
+    }
+   ],
+   "worst_case": [
+    -0.186,
+    0.561
+   ],
+   "root_of_squares": [
+    -0.018,
+    0.393
+   ],
+   "allowed": [
+    0.28,
+    0.47
+   ],
+   "limit_is": "play",
+   "limit_origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-11, p. 77",
+   "closes_worst_case": false,
+   "closes_root_of_squares": false,
+   "closes_as_drawn": false,
+   "meaning": "The supply unit stands on the outside of the frame; its shims set this play at assembly, for the tolerances alone do not."
+  },
+  {
+   "id": "valve_drive",
+   "name": "free way of the oil piston above the closed exhaust valve",
+   "unit": "mm",
+   "drawn": 9.2,
+   "known_shifts": [
+    {
+     "why": "the hot spindle grows: stem at 140 C, head at 500 C",
+     "by": -3.65,
+     "origin": "computed on assumed temperatures"
+    },
+    {
+     "why": "cage and actuator grow at 80 C",
+     "by": 1.321,
+     "origin": "computed on assumed temperatures"
+    }
+   ],
+   "middle": 6.871,
+   "tolerances": [
+    {
+     "of": "length of the spindle",
+     "plus_minus": 0.236,
+     "origin": "assumed"
+    },
+    {
+     "of": "seat, cage, actuator, stacked height",
+     "plus_minus": 0.3502,
+     "origin": "assumed"
+    },
+    {
+     "of": "two joints pressed by their studs",
+     "plus_minus": 0.1,
+     "origin": "assumed"
+    },
+    {
+     "of": "oil piston and its cover",
+     "plus_minus": 0.1,
+     "origin": "assumed"
+    },
+    {
+     "of": "regrinding of the seats, set by new shims",
+     "plus_minus": 1.0,
+     "origin": "assumed"
+    }
+   ],
+   "worst_case": [
+    5.085,
+    8.657
+   ],
+   "root_of_squares": [
+    5.776,
+    7.966
+   ],
+   "allowed": [
+    0.5,
+    null
+   ],
+   "limit_is": "free way",
+   "limit_origin": "assumed: half a millimetre must stay free. No printed figure is used",
+   "closes_worst_case": true,
+   "closes_root_of_squares": true,
+   "closes_as_drawn": true,
+   "meaning": "If no way were left the oil piston would hold the hot valve off its seat; the gas would cut the seat within hours."
+  }
+ ]
+}

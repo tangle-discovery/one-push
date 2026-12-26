@@ -1,0 +1,20 @@
+[
+ {
+  "rpm": 102,
+  "pull_kN": 225,
+  "pulled_for_ms": 38,
+  "gap_mm": 0.45,
+  "dry_crosses_in_ms": 7.2,
+  "dry_strikes_at_mm_per_s": 125,
+  "full_moves_mm": 0.0247
+ },
+ {
+  "rpm": 80,
+  "pull_kN": 175,
+  "pulled_for_ms": 52,
+  "gap_mm": 0.45,
+  "dry_crosses_in_ms": 8.2,
+  "dry_strikes_at_mm_per_s": 110,
+  "full_moves_mm": 0.0265
+ }
+]

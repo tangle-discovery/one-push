@@ -1,0 +1,13 @@
+{
+ "^piston_out piston\\.piston_rod block\\.cylinder_block": "the foot, 652 x 420 with corners at radius 363, passes the bore of radius 341 only with its corners cut to radius 335 or with a wider bore",
+ "wiring\\.box_post": "the posts of the measurement box reach Z 9391, the load passes at Z 8600 to 9420: box and posts under Z 8600, or beside the way (outside Y -440..440 from the cylinder)",
+ "^bottom_end_cap ": "the cap has to be tipped to pass the door: only the lowering is judged",
+ "pipes\\.butterfly_disc_89": "the disc stands open inside the end of the pipe: draw it shut, or make the pipe shorter by its reach",
+ "pipes\\.valve_\\w+_b": "a union above the platform, so the tube can be taken off there",
+ "hex_m\\w+ cover\\.cylinder_cover|bolt_m\\w+ cover\\.cylinder_cover": "a tapped hole in the cover for each",
+ "^piston_out piston\\.\\S+ wiring\\.": "on the published way the foot (Z 8690) leaves over the fuel side between two studs; ladder, troughs and splice plates there reach Z 8867 from X -1240 to -1700: 190 mm lower, or a stretch of ladder at each cylinder that lifts out. Lifting the piston 190 mm more would need the hook at 13125, it stands at 13000 (published 12950)",
+ "bolt_m16x65 cover\\.start_air_bend_lagging|nut_m16 cover\\.start_air_bend_lagging": "the lagging reaches over the flange bolts: end it 90 mm short of each flange, or make it two halves with bands so that it comes off first",
+ "^rod_out \\S+ frame\\.(wall_|weld_)": "the opening behind the fuel-side door 1020 x 1502 in place of 960 x 1442 (the leaf laps 30 instead of 60), as the agent in charge of the running parts asks: the top end then passes the upper corner of the opening",
+ "^tie_check \\S+ gallery\\.inner_post": "post 255 clear of the rod's axis from Z 7060 to 7545, its head as well",
+ "^tie_check \\S+ exhaust\\.block_bracket": "cut the foot of the bracket back to 255 from the rod's axis, Z 7060 to 7545"
+}

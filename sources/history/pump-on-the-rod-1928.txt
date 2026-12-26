@@ -1,0 +1,26 @@
+Motorship, New York, February 1928, p.121, on the engines of a converted tanker: two single-acting two-strokes, four cylinders each, 1,650 hp at 90 rpm. https://archive.org/details/motorship_1928-02
+Page number and words checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+On account of the high pressures on the crosshead bearings, a' separate pump is attached to the connecting rod and driven by the angularity of the connecting rod. This pump takes its suction from the lubricating system and delivers the oil directly to the crosshead pin bearings under a pressure in excess of 400 lb. This makes a very positive high pressure system individual pump being located on each connecting rod.
+
+---
+
+Motorship, April 1926, p.288, by an engineer with two and a half years in a two-stroke tanker built at Kiel in 1912. https://archive.org/details/motorship_1926-04
+Page number and words checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Another departure from ordinary practice is found in the crosshead bearing lubrication system, each crosshead carrying its own pump. The pump housing is secured to the pin, while the varying angularity of the connecting rod actuates the lever connected to the plungers. For each side these pump housings are supplied by sight feeds or a gang oiler system.
+
+---
+
+Motorship, September 1920, p.805, by an engineer of a Kiel works. https://archive.org/details/motorship_1920-09
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In the two-cycle engine there is no reversal of the connecting-rod pressure, the bearings of the piston-pin, or in large engines of the cross-head receive pressure continually in one direction. Therefore it is very difficult to lubricate these bearings. For lubricating them after the method of Prof. Giimbel, special pumps have to be arranged, supplying lubricating oil under high pressure.
+
+---
+
+Wartsila, Sulzer RT-flex96C and RTA96C Technology Review, p.14, on this engine.
+
+It provides hydrostatic lubrication which lifts the crosshead pin off the shell during every revolution

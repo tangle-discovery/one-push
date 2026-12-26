@@ -1,0 +1,2955 @@
+[
+ {
+  "id": "crosshead_pin",
+  "sub": "running",
+  "match": "^crosshead_pin$",
+  "title": "Crosshead pin",
+  "first": "It carries the whole push of the piston, about 800 tonnes at the worst moment, and it never once goes round. The connecting rod only swings on it, 25 degrees each way.",
+  "does": "The piston rod stands on the flat on top. The connecting rod holds the pin from below and swings on it. Here a straight push becomes a turning one.",
+  "why": "A spinning shaft drags oil in under itself, the better the faster it goes. This pin only swings. When the hardest push comes, its surface moves less than half as fast as the crankpin’s. So it is given oil at higher pressure.",
+  "made": "Ground and polished. In 1950 it was told in Newcastle that one builder had tried several ways of finishing such pins. The best was a strip of emery cloth.",
+  "fails": "On some engines of a rival maker the bearing under this pin cracked, mostly after owners had shut off a turbocharger to save fuel at slow speed. Then the pin was never lifted off its shell.",
+  "learned": "This maker gives the pin its own oil at higher pressure, enough to lift it off the shell once in every turn. The maker writes that this proved crucial.",
+  "claims": [
+   {
+    "text": "810 tonnes at full load, 12 degrees after the top; where the swing stops 202 and 127; 25.5 degrees each way",
+    "kind": "calculated",
+    "source": "validation/whys/first20.json, crosshead.greatest_load_t, crosshead.stops",
+    "url": ""
+   },
+   {
+    "text": "the lower half of the bearing runs the full width; a separate supply lifts the pin off the shell during every revolution, and this has proved crucial",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "90 centimetres: worked out from the size and weight of a spare shell",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-14",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "emery cloth gave the best results",
+    "kind": "published",
+    "source": "The Engineer, vol. 190, Institution of Naval Architects, Joint Summer Meeting in Newcastle, 1950, p. 31",
+    "url": "https://archive.org/details/sim_engineer_1950-07-14_190_4929"
+   },
+   {
+    "text": "cracks, mostly with a turbocharger cut out; most bearings had no trouble",
+    "kind": "published",
+    "source": "Service Letter 2016-613, Updated Crosshead Bearing Design",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf"
+   },
+   {
+    "text": "why a bearing that only swings is harder to oil",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "2.0 metres a second at the pin, 5.3 at the crankpin, 12 degrees after the top, where the push is greatest",
+    "kind": "calculated",
+    "source": "validation/whys/first20.mjs",
+    "url": ""
+   },
+   {
+    "text": "oil on a turning surface is carried into the film and lifts the shaft",
+    "kind": "published",
+    "source": "Principles of Naval Engineering, 1970, pdf p. 118",
+    "url": "https://archive.org/details/ERIC_ED070580"
+   }
+  ],
+  "see": [
+   "crosshead_shell",
+   "slipper",
+   "crosshead_oil_pipe"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.mjs \"crosshead\"; the lifting oil: Technology Review p. 14"
+ },
+ {
+  "id": "crosshead_shell",
+  "sub": "running",
+  "match": "^crosshead_(shell_|white_metal_|bearing_cap$)",
+  "title": "Crosshead bearing",
+  "first": "In 1915 an old engineer told how he saved oil on a steam engine: he shut off nearly every automatic drip. Two he left running on each cylinder, the ones to the crosshead pins. He did not say why.",
+  "does": "A thin steel shell lined with soft white metal. The pin rides on the oil, not on the metal. If the oil fails for a moment, the soft metal gives way and the pin is saved.",
+  "why": "The two short shells above only hold on. The long one below does the work.",
+  "fails": "Tired white metal cracks. The rival maker who met it found most of the cases in engines run slowly with one turbocharger shut off.",
+  "learned": "In 1928 an American builder hung a small pump on each connecting rod. The rod swings anyway, so its swing worked the pump, and pressed oil into this bearing at more than 27 bar.",
+  "claims": [
+   {
+    "text": "all drips cut out except the two to the crosshead pins on each cylinder; his engine ran on steam",
+    "kind": "published",
+    "source": "International Marine Engineering, Economy Talks by Old Scotch, Lubrication, 1915, p. 129 (no number printed)",
+    "url": "https://archive.org/details/marine-engineering_1915-03"
+   },
+   {
+    "text": "thin-walled shells of white metal, with a full-width lower half",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "most defects appear in engines with turbocharger cut-out",
+    "kind": "published",
+    "source": "Service Letter 2016-613, Updated Crosshead Bearing Design",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf"
+   },
+   {
+    "text": "oil delivered to the crosshead pin at more than 400 pounds per square inch",
+    "kind": "published",
+    "source": "Motorship (New York), February 1928, p. 121",
+    "url": "https://archive.org/details/motorship_1928-02"
+   },
+   {
+    "text": "white metal is soft; hard crystals in a softer metal",
+    "kind": "published",
+    "source": "Wikipedia, Babbitt (alloy)",
+    "url": "https://en.wikipedia.org/wiki/Babbitt_(alloy)"
+   }
+  ],
+  "see": [
+   "crosshead_pin"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the push comes from above, so the lower shell carries it; softness of white metal: Wikipedia, Babbitt"
+ },
+ {
+  "id": "slipper",
+  "sub": "running",
+  "match": "^guide_(shoe|side_strip(_(l|d|l_d|with_strut))?$)",
+  "title": "Slipper",
+  "first": "The slanting rod shoves sideways with up to about 100 tonnes, first one way, then the other. These flat faces take all of it, so that the piston above never has to lean on its wall.",
+  "does": "It slides up and down between two rails, two and a half metres each way, up to 14 metres a second. The shallow grooves you see in the pale face carry oil across it.",
+  "why": "In a car the piston itself is pushed against the cylinder wall. Here the pushing is done down here, in clean oil, away from the fire. That is what a crosshead is for.",
+  "made": "A cast shoe faced with white metal. Bronze strips along the edges stop it wandering lengthwise.",
+  "fails": "In 1917 a man told of a ship that steamed into warm water. One engine began to knock and nothing was broken. A slipper was sticking at the bottom of its stroke. They eased the guide, and then the other engine began.",
+  "learned": "His explanation: too little cooling water, so the cylinders grew and spread the columns that hold the rails. In this engine the water is kept at a set temperature. The sea no longer has a say.",
+  "claims": [
+   {
+    "text": "largest sideways push 104 tonnes at full load, 103 degrees after the top; top speed 14.6 metres a second",
+    "kind": "calculated",
+    "source": "model/dynamics.js at 102 rpm",
+    "url": ""
+   },
+   {
+    "text": "warm water, a knock, a guide sticking, nothing broken",
+    "kind": "published",
+    "source": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\", p. 22",
+    "url": "https://archive.org/details/motorship_1917-05"
+   },
+   {
+    "text": "0.8 mm of play, both sides together",
+    "kind": "assumed",
+    "source": "usual practice; the maintenance manual would settle it (tolerances/fits.md)",
+    "url": ""
+   },
+   {
+    "text": "a crosshead takes the sideways force off the piston",
+    "kind": "published",
+    "source": "Wikipedia, Crosshead",
+    "url": "https://en.wikipedia.org/wiki/Crosshead"
+   }
+  ],
+  "see": [
+   "guide_rail",
+   "crosshead_pin"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Wikipedia, Crosshead: used \"to eliminate sideways force on the piston\""
+ },
+ {
+  "id": "big_end",
+  "sub": "running",
+  "match": "^bottom_end_(cap|shell|white_metal|dowel)",
+  "title": "Bottom end",
+  "first": "In 1912 a bolt of a cap like this broke, a few hours out of Rotterdam. The cap fell into the pit, the crank ran on to it and stopped dead. The rest of the engine did not.",
+  "does": "It holds the connecting rod to the crank. The push comes down through the rod and lands on the upper shell. The cap below mostly keeps the rod from flying off.",
+  "why": "The pin sits between two webs, so a whole ring could never get on to it. The shell is split, and the lower half hangs on two long studs. Taken off, it lets you see the pin without lifting the piston.",
+  "made": "The shell is a thin steel half-ring, 37 centimetres long, lined with white metal. A spare one weighs 91 kilos.",
+  "fails": "The flywheel kept turning when the crank stopped, and twisted the shaft. They drew the bent rod at sea and went on with five cylinders. Afterwards she smoked and ran less sweetly: the valves were out of time.",
+  "learned": "The report says that the bolt had been overstrained when the bearing was refitted. A bolt pulled too hard looks exactly like a good one. Here a jack stretches each stud to a pressure that can be read.",
+  "claims": [
+   {
+    "text": "the broken bolt, overstrained at refitting; the jammed crank; the twisted shaft; five cylinders",
+    "kind": "published",
+    "source": "The Engineer, 15 November 1912, \"The Motor Ship Juno, No. I\", p. 514",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement"
+   },
+   {
+    "text": "shell 1030 mm outside, 370 long, 91 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-14",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "all major fastenings are tightened hydraulically",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "that an overstrained bolt looks like a good one",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bottom_end_stud",
+   "crankpin",
+   "crank_web"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a whole ring cannot pass over the webs"
+ },
+ {
+  "id": "crankpin",
+  "sub": "shaft",
+  "match": "^crankpin$",
+  "title": "Crankpin",
+  "first": "There is no joint here. The pin and the two great webs beside it are one piece of steel, forged from a single ingot. The joints are where you would not look: at the journals.",
+  "does": "Every push of the piston ends here, 1.25 metres from the middle of the shaft. In one turn the pin goes round nearly eight metres, at 48 kilometres an hour.",
+  "why": "The wider and longer the pin, the more the push spreads out. Whether that or the strength of the shaft set its 99 centimetres, we do not know. The hole through the middle saves about a tonne.",
+  "fails": "In 1924 a builder in Connecticut told how his submarine engines broke their shafts. In one, the crack began at the oil hole in a crankpin. Most of the broken steel had flaws, so the steel was blamed first.",
+  "learned": "The rounded corner between pin and web is there against cracks. Steel tears from sharp corners. Run a finger along it: there is no edge.",
+  "claims": [
+   {
+    "text": "pin and webs forged from a solid ingot, the journals then shrunk in",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "13.4 metres a second at 102 turns a minute; push 683 tonnes at its greatest",
+    "kind": "calculated",
+    "source": "validation/whys/first20.json, crosshead.largest_t.crankpin, crosshead.surface_speed_crankpin_m_s",
+    "url": ""
+   },
+   {
+    "text": "99 centimetres: worked out from the size and weight of a spare shell",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-14",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "cracks starting from the oil hole in one crankpin; most shafts showed flaws",
+    "kind": "published",
+    "source": "Motorship (New York), crankshaft failures in submarines, 1924, p. 899",
+    "url": "https://archive.org/details/motorship_1924-12"
+   },
+   {
+    "text": "what the hole and the rounded corner are for",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crank_web",
+   "big_end"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a thicker pin spreads the push; that this set the size is not known"
+ },
+ {
+  "id": "crank_web",
+  "sub": "shaft",
+  "match": "^crank_web",
+  "title": "Crank web",
+  "first": "Nothing but friction holds this crank to its shaft. No key, no bolt, no weld. The hole was bored a little too small, the web was heated until it slipped over, and then it was left to cool.",
+  "does": "The web is the arm of the crank. It turns 700 tonnes of push into a twist that ends at the propeller.",
+  "why": "A shaft this size in one piece would be hard to forge and harder to turn round. So each crank is forged alone, and the round journals between are shrunk in.",
+  "made": "We take the journal to be 1.8 millimetres thicker than its hole. The web has to be about 230 degrees hotter before it drops over with a millimetre to spare. Once it is cold it grips, and in a sound engine it never lets go.",
+  "fails": "Let water into a cylinder and the piston stops as if it had hit a wall. The rest of the engine pushes on. Then a crank can turn on its journal, and every cylinder beyond that joint is out of step.",
+  "learned": "The manual of a smaller sister engine has two marks on every crank. After any violent stop, look at them. If they no longer meet, call the maker at once.",
+  "claims": [
+   {
+    "text": "semi-built: pin and webs in one, the journals shrunk in",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "1.77 mm, about 1/560 of the diameter",
+    "kind": "assumed",
+    "source": "a usual figure for such shafts; the shrink record would settle it (params/structure.json)",
+    "url": ""
+   },
+   {
+    "text": "about 233 degrees of heating for 1 mm to spare",
+    "kind": "calculated",
+    "source": "tolerances/fits.md",
+    "url": ""
+   },
+   {
+    "text": "the two marks MA, and what it means if they are out of line",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "why the shaft is not made in one piece",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "683 tonnes on the crankpin at full load",
+    "kind": "calculated",
+    "source": "validation/whys/first20.json, crosshead.largest_t.crankpin",
+    "url": ""
+   }
+  ],
+  "see": [
+   "witness_line",
+   "journal"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "grip: Technology Review p. 14, \"shrunk into the crank web\". That one piece would be too hard to forge: not found in a source"
+ },
+ {
+  "id": "witness_line",
+  "sub": "shaft",
+  "match": "^shrink_fit_witness_line$",
+  "title": "The painted line",
+  "first": "A stripe of white paint that costs nothing. If it no longer meets itself where web and journal join, the crank has turned on its shaft, and it is time to call the maker.",
+  "does": "It crosses the joint from the web to the journal. Anyone with a lamp can read it through the crankcase door.",
+  "learned": "In 1912 a crank jammed in a motor ship and the flywheel twisted her shaft. Afterwards she ran less sweetly than usual, and smoked. Her valves were out of time. On a shaft like ours a line would show it before the first start.",
+  "claims": [
+   {
+    "text": "twisted by the momentum of the flywheel; the timing of the valves was all anyhow; she was not running so sweetly as usual",
+    "kind": "published",
+    "source": "The Engineer, 15 November 1912, \"The Motor Ship Juno, No. I\", p. 514",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement"
+   },
+   {
+    "text": "a smaller sister engine has two marks MA on every cylinder for the same purpose",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "the painted line itself",
+    "kind": "assumed",
+    "source": "the manual we read speaks of marks; we drew a line so that you can see it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crank_web"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf p. 171: \"If the marks are not in line, the crank has turned\""
+ },
+ {
+  "id": "tie_rod",
+  "sub": "frame",
+  "match": "^tie_rod(_|$)",
+  "title": "Tie rod",
+  "first": "This rod is stretched, day and night. When it was tightened it grew by about 17 millimetres, a finger's width, and it has been trying to shrink back ever since.",
+  "does": "It runs from under the main bearing to the top of the cylinder block, nine and a half metres. Thirty-two of them press bedplate, columns and cylinders together into one tower.",
+  "why": "Each firing tries to throw the top off the engine with a thousand tonnes. Cast iron is strong when pressed and weak when pulled. With these rods it is only ever pressed a little less.",
+  "made": "The maker lists 1,220 kilos and 9.55 metres. From that you can work out the thickness, about 144 millimetres. The bronze rings hold it in the middle of its tube, so that it cannot swing and knock.",
+  "fails": "If the rods lose about a quarter of their pull, the joints open a crack at every firing and close again, 102 times a minute. The faces rub, turn to red dust, and the rod gets looser still.",
+  "claims": [
+   {
+    "text": "columns, bedplate and cylinder blocks are secured by pre-tensioned vertical tie rods",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "9,550 mm and 1,220 kg",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "17 mm of stretch; the joints open below 76 per cent of the pull; firing force 10.5 MN on a cylinder",
+    "kind": "calculated",
+    "source": "analysis/structure/tierod.py",
+    "url": ""
+   },
+   {
+    "text": "the bronze rings",
+    "kind": "assumed",
+    "source": "such rods are usually steadied somewhere; where and how is ours",
+    "url": ""
+   },
+   {
+    "text": "a pull of 400 MPa, 660 tonnes in each rod",
+    "kind": "assumed",
+    "source": "ordinary for such a rod, 1.3 times what keeps the joints shut (params/structure.json)",
+    "url": ""
+   },
+   {
+    "text": "red dust between joints that work loose",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "tie_rod"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.mjs \"lid\": the push on the lid and the push on the bearing cancel in the iron; how firmly: analysis/structure/tierod.py"
+ },
+ {
+  "id": "main_bearing",
+  "sub": "bedplate",
+  "match": "^(main_shell|white_metal)_",
+  "title": "Main bearing",
+  "first": "If one of these runs hot, do not wait for a noise. In 1931 engineers were told to fear the opposite: a big bearing that has been knocking and suddenly goes quiet.",
+  "does": "{{Word main_cap}} of them carry the shaft. A film of oil, thinner than a hair at its worst moment, keeps 415 tonnes of steel from touching the soft metal you see here.",
+  "why": "A bearing knocks because the shaft has room to move in it. Here that room is 0.7 millimetres. Heat swells the shaft into it. By our sum the room is gone when the shaft is 59 degrees hotter than its shell.",
+  "made": "White metal on a steel shell. It is soft: hard bits can sink into it. A shell is cheap. A crankshaft is not.",
+  "fails": "A ship's engineer of 1917 laid his hand on the shaft of a two-stroke. It came out of the bearing uncomfortably warm and almost dry. More oil only ran out at the ends. The push never lets up, he wrote.",
+  "learned": "If one bearing among {{word main_cap}} knocks and you cannot tell which, the journal of 1931 had a trick. Flood them with oil one after another. The knock that goes soft is the one.",
+  "claims": [
+   {
+    "text": "the sudden cessation of noise is one of the most alarming signs",
+    "kind": "published",
+    "source": "Lubrication, vol. 17 no. 7, Causes and Treatment of Hot Bearings, 1931, p. 82-83",
+    "url": "https://archive.org/details/sim_lubrication_september-october-1931_17_7"
+   },
+   {
+    "text": "bearing clearance 0.7 mm, journal 990 mm",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-21",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "crankshaft 414.6 tonnes in two parts",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "59 degrees, with a cool, stiff shell",
+    "kind": "calculated",
+    "source": "analysis/frontier/quiet_1931.mjs",
+    "url": ""
+   },
+   {
+    "text": "uncomfortably warm and almost dry",
+    "kind": "published",
+    "source": "Motorship, June 1917, \"My Experience With Ocean-Going Diesel Motorships\", p. 30",
+    "url": "https://archive.org/details/motorship_1917-06"
+   },
+   {
+    "text": "the bearing whose knock goes soft when it is flooded with oil",
+    "kind": "published",
+    "source": "Lubrication, vol. 17 no. 7, Causes and Treatment of Hot Bearings, 1931, p. 82-83",
+    "url": "https://archive.org/details/sim_lubrication_september-october-1931_17_7"
+   },
+   {
+    "text": "why the metal is soft",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing_cap",
+   "bearing_girder"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/quiet_1931.mjs: 59 degrees fill a room of 0.7 mm, with a cool, stiff shell"
+ },
+ {
+  "id": "thrust_pad",
+  "sub": "bedplate",
+  "match": "^(thrust_pad|pad_support_ring)",
+  "title": "Thrust pads",
+  "first": "The whole ship is pushed along by these. The propeller shoves the shaft, the collar on the shaft shoves these seven pads, and the pads shove the ship.",
+  "does": "Seven in front of the collar, seven behind for going astern. Each is free to tip by a hair. It tips by itself, and the oil is dragged into the wedge and holds collar and pad apart.",
+  "why": "A wedge of oil forms more easily than a flat film and carries more. A pad that can lean makes its own wedge at every speed.",
+  "made": "Each is 57 centimetres long and 12 thick and weighs 161 kilos, steel with a face of white metal. We cut ours a little shorter to fit the collar we had to assume.",
+  "fails": "Each side has its own thermometers. At 75 degrees they call, at 80 the engine slows down, at 90 it stops.",
+  "claims": [
+   {
+    "text": "thrust pads fore and aft: alarm 75, slow-down 80, shut-down 90 degrees",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "seven pads a side, 570 x 410 x 120 mm, 161 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-5",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the tilting-pad thrust bearing is integrated in the bedplate",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "about 400 tonnes of thrust at full speed",
+    "kind": "assumed",
+    "source": "worked back from power and an assumed ship speed (params/dynamics.json)",
+    "url": ""
+   },
+   {
+    "text": "radial length 358 mm instead of 410",
+    "kind": "assumed",
+    "source": "to suit our collar, whose size is not published",
+    "url": ""
+   },
+   {
+    "text": "how a pad that can tip keeps its oil",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "a wedge-shaped film of oil is more readily formed and carries heavier loads",
+    "kind": "published",
+    "source": "Principles of Naval Engineering, 1970, pdf p. 101",
+    "url": "https://archive.org/details/ERIC_ED070580"
+   }
+  ],
+  "see": [
+   "thrust_shaft"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Principles of Naval Engineering, 1970, pdf p. 101: a wedge-shaped film \"is more readily formed and maintained than a flat film\""
+ },
+ {
+  "id": "relief_valve",
+  "sub": "frame",
+  "match": "^relief_",
+  "title": "Crankcase relief valve",
+  "first": "It is a lid held shut by a spring, and with luck it never moves in the life of the engine. In 1947 a crankcase exploded on the trials of a passenger ship. Twenty-eight men died.",
+  "does": "If oil mist takes fire inside, the disc lifts and lets the pressure out. The stack of thin plates round the edge cools the flame, so that only smoke comes through. Then the spring shuts it again.",
+  "why": "It must shut again at once. In 1952 British researchers had set off over fifty explosions in a running engine. After each bang the pressure fell below that of the room. An open valve would let fresh air in to what is still hot.",
+  "fails": "A healthy crankcase holds air and drops of oil, an engine builder's chief wrote in 1949. It takes a hot spot, a dry bearing or a tight piston, to turn the drops into something that burns.",
+  "learned": "Stop the engine and leave the doors shut. A sister engine's manual says at least twenty minutes, standing clear of these valves. The hot spot is still in there, and an open door gives it air.",
+  "claims": [
+   {
+    "text": "September 1947, 28 dead; what a crankcase holds",
+    "kind": "published",
+    "source": "The Engineer, 1 April 1949, p. 368",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement"
+   },
+   {
+    "text": "over fifty explosions in a running engine; afterwards the pressure dropped below zero, more likely because the gases cooled on the metal",
+    "kind": "published",
+    "source": "The Engineer, 2 May 1952, p. 597-598, discussion of a paper on crankcase explosions",
+    "url": "https://archive.org/details/sim_engineer_1952-05-02_192"
+   },
+   {
+    "text": "do not open for at least 20 minutes; fresh air can light it",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "nine valves of this size",
+    "kind": "assumed",
+    "source": "their number, size and pattern are ours",
+    "url": ""
+   },
+   {
+    "text": "how the plates cool the flame",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crankcase_door",
+   "oil_mist_detector"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952: over fifty explosions, \"slow rate of pressure drop below zero\""
+ },
+ {
+  "id": "crankcase_door",
+  "sub": "frame",
+  "match": "^door_(lower|upper|dog|hinge|grab|gasket_(low|up)|number|stencil|sight_glass)",
+  "title": "Crankcase door",
+  "first": "In 1924 a course for ship's engineers told them to open this door once an hour, with the engine running, to look for smoke and listen for knocks. Today, if something smokes in there, the rule is the opposite: keep it shut.",
+  "does": "You climb in through it, with a lamp, to feel the bearings and read the marks. While she runs it keeps the oil in and you out.",
+  "why": "Many small clamps instead of a few big bolts: they pull the rubber down evenly all round, and they are quick to open.",
+  "fails": "In 1950 a New York journal told of a power-station engine that exploded twice. The first time a man was badly burned. A year and a half later five doors blew off and a ball of fire filled the space beside it. Nobody was hurt.",
+  "learned": "The men had learned to keep away from the doors. So if a bearing smokes: stop her, stand clear, and wait at least twenty minutes before you touch a clamp.",
+  "claims": [
+   {
+    "text": "open handhole doors, look for smoke and listen for knocks",
+    "kind": "published",
+    "source": "Marine Engineering and Shipping Age, Practical Diesel Engineering, part V, 1924, p. 670",
+    "url": "https://archive.org/details/marine-engineering_1924-11"
+   },
+   {
+    "text": "two explosions a year and a half apart",
+    "kind": "published",
+    "source": "Diesel Progress, June 1950, Diesel Crankcase Explosions, p. 62",
+    "url": "https://archive.org/details/sim_diesel-progress_1950-06_16"
+   },
+   {
+    "text": "at least 20 minutes, in the manual of a smaller sister engine",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "why there are many small clamps",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "relief_valve",
+   "oil_mist_detector"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "many clamps press a long rubber evenly"
+ },
+ {
+  "id": "piston_crown",
+  "sub": "piston",
+  "match": "^crown_(forging|scorched|soot)",
+  "title": "Piston crown",
+  "first": "On top, fire at 145 bar. Underneath, a cool shower of oil. The steel between has to live with both at the same time.",
+  "does": "The fire pushes on it and it pushes the ship. It weighs 1,420 kilos and goes up and down 102 times a minute.",
+  "why": "The hollows bored up from below bring the oil close behind the hot face. The maker says that such holes keep down the heat and the strain in the steel. The ribs between them carry the pressure.",
+  "made": "Forged steel, no coating on top. The oil is squirted into the bores by jets and shaken about by the piston's own motion. The maker calls it jet-shaker cooling.",
+  "fails": "In 1923 a ship crept through the Suez Canal on half her cylinders. Too slow to shake, the water in her pistons no longer reached the crowns. She sped up, it struck the hot metal, and four of them cracked.",
+  "learned": "Never read this part by its outlet pipe alone. A pipe that feels cool can mean that nothing is being cooled. By our sum the crown then gains 19 degrees in the first minute.",
+  "claims": [
+   {
+    "text": "forged steel crown, combined jet-shaker oil cooling, no coatings necessary",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "145 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 5",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "piston head 1,420 kg, 430 mm high",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-17",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "half the cylinders cut out, four pistons cracked; her pistons were cooled with water",
+    "kind": "published",
+    "source": "Motorship (New York), Interesting Case of Cracked Pistons, 1923, p. 710",
+    "url": "https://archive.org/details/motorship_1923-10"
+   },
+   {
+    "text": "a cool outlet is a sure sign that something is wrong",
+    "kind": "published",
+    "source": "Motorship, March 1917, \"My Experience With Ocean-Going Diesel Motorships\", p. 13",
+    "url": "https://archive.org/details/motorship_1917-03"
+   },
+   {
+    "text": "19 degrees in the first minute, the crown taken as one lump",
+    "kind": "calculated",
+    "source": "analysis/frontier/cold_pipe.mjs",
+    "url": ""
+   },
+   {
+    "text": "what the bored hollows and the ribs do",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_jets",
+   "piston_rings"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: bore cooling \"to control their temperatures, as well as thermal strains and mechanical stresses\""
+ },
+ {
+  "id": "piston_rings",
+  "sub": "piston",
+  "match": "^piston_ring_",
+  "title": "Piston rings",
+  "first": "You would expect a ring to wear most beside its gap, where the gas gets through. In 1947 a man measured twenty of them at nine points each. They had worn most on the opposite side.",
+  "does": "Four springs of iron that press outward on the wall and hold back the fire. The gas gets behind them and presses them harder than their own spring does.",
+  "why": "A ring must be free to slide and turn in its groove. The gap lets it follow the wall as it wears. When a ring thins by one millimetre, its gap opens by six.",
+  "made": "20 millimetres high, 30 deep, faced with chromium-ceramic and shaped beforehand to the form that running would give it. A cut across the end laps over, so that gas finds no straight way through.",
+  "fails": "Look at all of them, not just the top one. The maker's guide says that the first scuffing marks are often found on the lower rings. Use a mirror where your head will not go.",
+  "learned": "A ring needs time. A rival maker asks ninety minutes for the last fifth of the speed range on engines this wide. Heat changes the shape of ring, piston and liner, and the ring has to follow.",
+  "claims": [
+   {
+    "text": "greatest wear directly opposite the gap; twenty rings, all still free",
+    "kind": "published",
+    "source": "Journal of the American Society of Naval Engineers, vol. 60 no. 2, Burning Boiler Fuels in Marine Diesel Engines, 1948, p. 215-218",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1948-05_60_2"
+   },
+   {
+    "text": "gap opens about six times the wear (2 pi), if the ring follows the wall",
+    "kind": "calculated",
+    "source": "analysis/frontier/ring_gap_1947.mjs",
+    "url": ""
+   },
+   {
+    "text": "chromium-ceramic coated, pre-profiled rings in all grooves",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "ring section 20 x 30 mm",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-17",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "first marks often on the lower rings",
+    "kind": "published",
+    "source": "Guide for judging condition of relevant piston-running components, version 5.0",
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/"
+   },
+   {
+    "text": "90 minutes for bores of 80 cm and up",
+    "kind": "published",
+    "source": "Service Letter 2009-503, Load-up Program",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2009-503.pdf"
+   },
+   {
+    "text": "four rings, and the lapped gap",
+    "kind": "assumed",
+    "source": "measured roughly on the maker's section; the joint is ours",
+    "url": ""
+   }
+  ],
+  "see": [
+   "ring_grooves",
+   "cylinder_liner"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/ring_gap_1947.mjs: a ring that follows the wall opens its gap by 2 pi times the wear; geometry"
+ },
+ {
+  "id": "piston_rod",
+  "sub": "piston",
+  "match": "^piston_rod$",
+  "title": "Piston rod",
+  "first": "It passes through a hole in the floor. Above that floor are fire, soot and acid. Below it is the oil that every bearing lives on. This polished skin is the border.",
+  "does": "It stands on the crosshead and carries the piston. It never swings, so the hole in the floor can fit closely round it. The oil for the crown goes up inside it and comes back down.",
+  "why": "An engine whose rod swings right up to the piston cannot have that floor. Whatever the rings let past falls into the oil. This is why the tall engine burns the dirty fuel.",
+  "made": "37 centimetres thick, bored through, and hardened. The maker made the hard skin standard so that the scraper rings in the floor go on fitting for years.",
+  "fails": "A scored rod files its own seals away, and then dirt goes down and oil comes up at every stroke.",
+  "claims": [
+   {
+    "text": "hardened piston rods are now standard, for long-term stability of the gland",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "with a partition and a stuffing box, no products of combustion reach the lubricating oil, so the engine is insensitive to fuel quality",
+    "kind": "published",
+    "source": "Journal of the American Society of Naval Engineers, August 1952",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1952-08_64_3"
+   },
+   {
+    "text": "370 mm outside, 118 bored, measured on the maker's scaled section",
+    "kind": "calculated",
+    "source": "sources/measure_section.py",
+    "url": ""
+   },
+   {
+    "text": "oil up through an inner tube and back round it",
+    "kind": "assumed",
+    "source": "the published section does not show the direction",
+    "url": ""
+   },
+   {
+    "text": "what a scored rod does to its seals",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "stuffing_box",
+   "oil_tube"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Journal of the American Society of Naval Engineers, August 1952: \"no products of combustion can reach the lubricating oil\""
+ },
+ {
+  "id": "stuffing_box",
+  "sub": "piston",
+  "match": "^(gland_(housing|top|joint|flange_bolt)|oil_scraper|seal_ring|dirt_scraper|garter)",
+  "title": "Stuffing box",
+  "first": "The old name stayed, but nothing is stuffed. The rod runs through rings cut in pieces, and each ring is hugged round it by a long coil spring no thicker than a finger.",
+  "does": "The top rings scrape off what falls from the cylinder. The middle ones hold the air back. The lower ones wipe the bearing oil off the rod and send it home.",
+  "why": "A ring cut in pieces closes on the rod as it wears. A whole ring would only get looser.",
+  "made": "In two halves, so that it can go round a rod that is already standing. A spare box weighs 351 kilos.",
+  "fails": "It leaks both ways. Too much bearing oil goes up and is lost, or black sludge comes down and spoils the oil under every bearing in the engine.",
+  "learned": "The maker put a great deal of work into this one part, for those two reasons. The answer was gas-tight rings at the top and wide drains.",
+  "claims": [
+   {
+    "text": "extensive development because of crankcase oil consumption and the quality of the system oil; gas-tight top scraper rings and large drain areas",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "351 kg; scraper rings 420 mm outside",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-15",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the number and order of the rings",
+    "kind": "assumed",
+    "source": "drawn after the usual pattern; the maker's drawing would settle it",
+    "url": ""
+   },
+   {
+    "text": "why the rings are cut in pieces",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_rod",
+   "gland_drain"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a ring in pieces can close up as it wears"
+ },
+ {
+  "id": "cylinder_liner",
+  "sub": "block",
+  "match": "^cylinder_liner$",
+  "title": "Cylinder liner",
+  "first": "This wall needs a little acid. Take all of it away and the iron can go as smooth as a mirror, lose its oil and tear.",
+  "does": "It is the tube the piston runs in, three metres and nine tonnes of cast iron. The row of slots near the bottom lets the fresh air in when the piston has passed them.",
+  "why": "Cast iron is full of small flakes of graphite. A rival maker writes that a little corrosion keeps them open. Without it the wall slowly goes smooth, and a smooth wall can seize.",
+  "made": "Turned, then honed over its whole length, so that the peaks are cut off and fine crossed scratches remain to hold the oil.",
+  "fails": "Too much acid is no better. It is made from the sulphur in the fuel, and it settles where the wall is cold. Cold here means still far too hot for water.",
+  "learned": "If it is torn and there is no spare, do not grind until the marks are gone. Break the rough skin and leave the scar. A wall ground hollow lets the gas past.",
+  "claims": [
+   {
+    "text": "a controlled amount of corrosion; without it a liner can polish and scuff (another maker)",
+    "kind": "published",
+    "source": "Service Letter SL2018-659, Cermet-Coated Piston Rings for Operation on Low-Sulphur Fuels, p. 2",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2018-659.pdf"
+   },
+   {
+    "text": "3,237 mm, 9,000 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-6",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "careful turning and plateau honing over the full running length",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "acid settles on walls 55 to 95 degrees too hot for water",
+    "kind": "calculated",
+    "source": "analysis/frontier/water_on_the_wall.mjs",
+    "url": ""
+   },
+   {
+    "text": "break the surface, do not remove the marks completely",
+    "kind": "published",
+    "source": "Guide for judging condition of relevant piston-running components, version 5.0",
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/"
+   },
+   {
+    "text": "graphite in the iron, and acid from sulphur in the fuel",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "controlled corrosion keeps graphite lamellas open; without it the running surface is polished",
+    "kind": "published",
+    "source": "Service Letter SL2018-659, p. 2 (a rival maker)",
+    "url": "https://www.man-es.com"
+   }
+  ],
+  "see": [
+   "quill",
+   "antipolishing_ring",
+   "water_jacket"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Service Letter SL2018-659, p. 2: \"high number of open graphite lamellas\""
+ },
+ {
+  "id": "quill",
+  "sub": "block",
+  "match": "^(lubricating_quill|quill_(o_ring|flange|nonreturn|union))",
+  "title": "Lubricating quill",
+  "first": "Through each of these the wall gets about one raindrop of oil a turn. {{Word quill/N}} drops to keep a one-metre piston from tearing itself apart, 102 times a minute.",
+  "does": "It is a steel tube through the liner. Oil comes in from the lubricator outside and leaves through a small hole in the wall, just as the rings go by.",
+  "why": "The maker fitted {{word quill/N}} of them, and later cut a zig-zag groove as well, so that the oil spreads round the wall. The small valve in the head keeps the fire out of the oil.",
+  "fails": "Too little oil ruins a liner. So can too much, says this engine's maker. The rings get locked in oil, stop turning in their grooves, and the wall goes smooth.",
+  "learned": "The maker tried timed jets, and some liners scuffed, on this 96 above all. Then plain holes, which did not spread the oil. A zig-zag groove did it: the passing piston drives the oil along.",
+  "claims": [
+   {
+    "text": "63 cubic millimetres a turn for each of {{word quill/N}} points",
+    "kind": "calculated",
+    "source": "analysis/frontier/oil_pipe.mjs",
+    "url": ""
+   },
+   {
+    "text": "{{word quill/N}} quills in a liner",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-6",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "too much oil can scuff too",
+    "kind": "published",
+    "source": "Cylinder lubrication article, Wartsila Technical Journal 02.2010",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/wartsila-sp-a-id-2s-engines-d.pdf"
+   },
+   {
+    "text": "jets, plain outlets, then the zig-zag groove",
+    "kind": "published",
+    "source": "Cylinder lubrication article, Wartsila Technical Journal 02.2010",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/wartsila-sp-a-id-2s-engines-d.pdf"
+   },
+   {
+    "text": "what the small valve in the head does",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_liner",
+   "lubricator"
+  ],
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "the number is printed (Marine Installation Manual p. K-6); why so many is our reading. Spreading oil round the wall: Wärtsilä Technical Journal 02.2010"
+ },
+ {
+  "id": "water_jacket",
+  "sub": "block",
+  "match": "^(water_jacket_|cooling_bore_throttle)",
+  "title": "Water jacket",
+  "first": "The water goes only round the top. Further down the wall gets none, because down there it is already cool enough for acid to settle, by our model.",
+  "does": "Water comes in below, rises round the collar and through holes bored close behind the hot face, and goes on up into the cover.",
+  "why": "The top of the liner meets the full fire. Bored holes bring the water near the face while thick iron stands behind to hold the pressure. The maker tunes the heat of the wall to avoid being eaten.",
+  "fails": "A seal ring goes hard and weeps. Water runs down the outside of the liner, which you see, or inside, which you do not.",
+  "learned": "In 1949 a Dutch builder tied the water valve to the fuel lever. Less fuel, less water, and the wall stayed hot when the ship went slow. He wanted a cleaner fire and less wear.",
+  "claims": [
+   {
+    "text": "the liner is bore cooled; its temperatures are optimised, without insulation",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "cooling water coupled to the fuel lever",
+    "kind": "published",
+    "source": "The Engineer, 22 April 1949, p. 453",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement"
+   },
+   {
+    "text": "water only round the collar, rising from there to the cover",
+    "kind": "assumed",
+    "source": "our reading of the maker's section drawing; the passages are ours",
+    "url": ""
+   },
+   {
+    "text": "how a seal ring fails, and why the lower wall is left dry",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_liner"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"acid\": in our model the wall is above the point where acid settles only at its top; Technology Review p. 18 on liner temperature and corrosion"
+ },
+ {
+  "id": "main_bearing_cap",
+  "sub": "bedplate",
+  "match": "^(main_bearing_cap|cap_eyebolt|cap_side_liner)$",
+  "title": "Main bearing cap",
+  "first": "It weighs a tonne, and the shaft hardly ever pushes on it. The pistons press the shaft down, away from this cap. By our sum only six of the journals pull up at all, for a moment in each turn.",
+  "does": "It holds the upper half of the shell, and carries the oil in. The two rings on top are for lifting it off.",
+  "learned": "When the engine is built up, the maker wants these caps loose before the tie rods are pulled tight. The rods squeeze the whole frame together, bearing and all. A cap already bolted hard could not follow.",
+  "claims": [
+   {
+    "text": "1001 kilos",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-4",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "six journals with a load that turns upward, at full load and 102 turns a minute",
+    "kind": "calculated",
+    "source": "analysis/frontier/dry_journal.json",
+    "url": ""
+   },
+   {
+    "text": "bearing caps loose before tensioning the tie rods",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 20-73",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "why the caps must be loose",
+    "kind": "assumed",
+    "source": "our reading; the manual gives only the order of work",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_stud",
+   "main_bearing",
+   "tie_rod"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a cap already bolted hard could not follow the frame; the order of work: Installation Manual part 2, p. 20-73"
+ },
+ {
+  "id": "main_stud",
+  "sub": "bedplate",
+  "match": "^main_stud(_washer|_nut)?$",
+  "title": "Main bearing stud",
+  "first": "This nut was never pulled tight with a spanner. A jack takes hold of the bare thread above it and stretches the stud. The nut is then spun down by hand, and the jack lets go.",
+  "why": "The stud is long and slim. If the parts beneath it settle by a tenth of a millimetre, it keeps 89 percent of its pull, by our sum. One a fifth as long would keep less than half. The maker calls these studs elastic.",
+  "learned": "In 1931 the nuts of big bearings were driven round with a sledge hammer on a short wrench. The fitter listened. The sound of the blow, and how little the nut still moved, told him that it was home.",
+  "claims": [
+   {
+    "text": "caps held by two pairs of elastic studs; all major fastenings tightened hydraulically",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 14, 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "64 mm thick, 771 long",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-4",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "short heavy wrenches driven around by sledges; the sound of the sledge and the small movement of the nut show when it is home",
+    "kind": "published",
+    "source": "Lubrication, vol. 17 no. 7, Causes and Treatment of Hot Bearings, 1931",
+    "url": "https://archive.org/details/sim_lubrication_september-october-1931_17_7"
+   },
+   {
+    "text": "why a long slim stud holds better",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "89 percent left after settling by 0.1 mm at a pull of 250 MPa, which we chose",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, long_bolts.main_stud",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing_cap",
+   "tie_rod"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"long_bolts\"; Technology Review p. 14 calls them \"elastic holding down studs\""
+ },
+ {
+  "id": "bearing_girder",
+  "sub": "bedplate",
+  "match": "^(bearing_girder|cross_girder_(plate|rib|rib_low)|girder_(top_pad|bottom_flange|c_rib)|(inner|outer)_wall_|(top|foot)_flange_\\d|foot_shelf_|outer_wall_rib)",
+  "title": "Bedplate and bearing girder",
+  "first": "Load the ship, and her hull bends, and takes the whole bedplate with it. Then the last bearing, the one next to the propeller, takes weight that its neighbour carried before.",
+  "does": "It is a long steel box with {{word girder}} girders across it, each with a main bearing in its saddle. The push of the pistons goes down through them into the bottom of the ship.",
+  "fails": "In 1939 an engineer wrote of ships worked by heavy seas: holding-down bolts found slack or broken, and now and then a cast-iron bedplate cracked. He argued for welded steel, which can give a little.",
+  "learned": "So the yard sets that last bearing with little load while the ship is empty. Set them all even, and they would not stay even.",
+  "claims": [
+   {
+    "text": "the load moves to bearing 1 as the ship is loaded, so little load on it at first",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "broken and slack holding-down bolts, in some instances fractured bedplates; a fabricated steel bedplate suggested instead",
+    "kind": "published",
+    "source": "The Engineer, 20 January 1939, supplement",
+    "url": "https://archive.org/details/sim_engineer_1939-01-20_167_supplement"
+   },
+   {
+    "text": "the shape inside this girder",
+    "kind": "assumed",
+    "source": "drawn to fit the published outer sizes",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing",
+   "hold_down_bolt",
+   "resin_chock"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual, 25.72.07.40: the load moves to bearing 1 as the ship is loaded"
+ },
+ {
+  "id": "bearing_oil",
+  "sub": "bedplate",
+  "match": "^(bearing_oil_(pipe|elbow)|oil_distributor|lube_main_nozzle)$",
+  "title": "Oil to the main bearing",
+  "first": "The pump sends the oil in at 5 bar. Under the shaft it reaches several hundred. The pump does not do that. The turning shaft does: it drags the oil into the narrow gap and presses it there.",
+  "does": "This pipe brings the oil in at the top, where there is no load. The shaft does the rest.",
+  "fails": "In 1917 a ship's engineer told of a main bearing with a drain in its bottom, closed by a pipe joint. The bearing ran hot. The joint had blown out. They made it again, and it blew again.",
+  "learned": "He worked out that the shaft was acting as a pump. A hole or a groove under the load lets out the very oil that carries it. So the oil goes in at the top.",
+  "claims": [
+   {
+    "text": "main bearing oil at 4.8 to 6 bar",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. C-10",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "about 700 bar at the narrowest point of the busiest main bearing. Parts taken as stiff, so this is a rough figure",
+    "kind": "calculated",
+    "source": "analysis/bearings/film.py",
+    "url": ""
+   },
+   {
+    "text": "joints blown out again; the shaft was really acting as a pump",
+    "kind": "published",
+    "source": "Motorship, May 1917, \"My Experience With Ocean-Going Diesel Motorships\", p. 22",
+    "url": "https://archive.org/details/motorship_1917-05"
+   },
+   {
+    "text": "why the oil goes in where there is no load",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing",
+   "journal"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/bearings/film.py: about 700 bar at the narrowest point; oil dragged into a wedge: Principles of Naval Engineering, 1970, pdf p. 118"
+ },
+ {
+  "id": "bearing_temp_probe",
+  "sub": "bedplate",
+  "match": "^(bearing_temp_probe|bearing_probe_cable)$",
+  "title": "Bearing thermometer",
+  "first": "It is a thin steel finger with a bell and a brake behind it. When the oil leaves a main bearing at 65 degrees, the alarm sounds. At 70 it waits one minute, and then the engine slows down by itself.",
+  "why": "A bearing that runs hot tells nobody. It is deep inside, and the noise around it is enormous.",
+  "learned": "In 1924 a builder in Connecticut put a thermometer on every main bearing of an engine that kept breaking its shafts. One bearing heated at one bad speed, whatever the power. It was the shaft, twisting to and fro.",
+  "claims": [
+   {
+    "text": "oil out of main bearings 2 to 17: alarm at 65 degrees, slow-down at 70 after 60 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-10",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "one bearing heating at one bad speed",
+    "kind": "published",
+    "source": "Motorship (New York), crankshaft failures in submarines, 1924, p. 899",
+    "url": "https://archive.org/details/motorship_1924-12"
+   }
+  ],
+  "see": [
+   "main_bearing",
+   "oil_mist_detector"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the bearing is out of sight and hearing"
+ },
+ {
+  "id": "resin_chock",
+  "sub": "bedplate",
+  "match": "^resin_chock(_|$)",
+  "title": "Chock",
+  "first": "The whole engine, 2300 tonnes, stands on plastic. The black slab under the green foot was poured in as a liquid when the engine stood exactly in line. It filled whatever gap was there and set hard.",
+  "why": "No ship's floor is flat. A steel block has to be filed until it fits its own place and no other. Resin takes the shape it finds.",
+  "made": "When it has set, the screws that held the engine up are taken away. Only then are the bolts pulled down, from the propeller end forward, one side and then the other. Until then nobody may work on the foundation.",
+  "learned": "In 1943 the engine of a repaired navy ship stood 0.8 mm out of line. New steel chocks would take fifteen days and nights. They jacked the foundation back with the engine on it, hammered, and welded. It took a day and a night.",
+  "claims": [
+   {
+    "text": "chocks of epoxy resin poured after alignment; the jacking screws taken away before the studs are tightened; no work before the resin is cured",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-58, 18-59",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "misalignment 0.030 inch; not less than fifteen days and nights against one day and night; jacks, hammers and a welded angle iron",
+    "kind": "published",
+    "source": "Journal of the American Society of Naval Engineers, May 1950, p. 400-401",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1950-05_62_2"
+   },
+   {
+    "text": "45 mm thick here",
+    "kind": "assumed",
+    "source": "the manual allows 25 to 60",
+    "url": ""
+   },
+   {
+    "text": "steel chocks filed to fit",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "hold_down_bolt",
+   "side_stopper"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a liquid fills whatever gap is there; the work: Installation Manual part 2, pp. 18-58 and 18-59"
+ },
+ {
+  "id": "hold_down_bolt",
+  "sub": "bedplate",
+  "match": "^hold_down_",
+  "title": "Holding-down bolt",
+  "first": "Each of these is pulled with 65 tonnes before the engine has made a single turn. There are 122 of them here. The red cap only keeps the thread clean for the day when the jack has to grip it again.",
+  "does": "They press the engine down on its chocks so hard that friction holds it. A few near the thrust bearing stand in thick sleeves. Those pass the push of the propeller into the ship.",
+  "why": "The stud goes down through the foot and the resin and out under the ship's own plate. The longer it is, the more it can stretch, and the less it loses when something settles.",
+  "fails": "One slack bolt leaves its share to its neighbours. In 1939 broken and slack bolts were named as a sign that the ship had been bending the engine.",
+  "claims": [
+   {
+    "text": "650 kN in each stud, pulled at 1000 bar; thrust sleeves beside the thrust bearing",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-57, 18-60",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "broken and slack holding-down bolts as evidence of the movement of the hull in heavy weather",
+    "kind": "published",
+    "source": "The Engineer, 20 January 1939, supplement",
+    "url": "https://archive.org/details/sim_engineer_1939-01-20_167_supplement"
+   },
+   {
+    "text": "the number, 122",
+    "kind": "assumed",
+    "source": "counted in this model, which follows the published spacing",
+    "url": ""
+   },
+   {
+    "text": "what a slack bolt does to its neighbours",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "resin_chock",
+   "side_stopper"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"long_bolts\": the longer the stud, the less pull it loses when something settles"
+ },
+ {
+  "id": "side_stopper",
+  "sub": "bedplate",
+  "match": "^(side_stopper|stopper_key)(_|$)",
+  "title": "Side stopper",
+  "first": "The green bracket is welded to the ship and the engine only leans on it. The pale wedge on top goes in last of all, when every holding-down bolt is tight.",
+  "does": "The slanting connecting rods shove the engine sideways, now to one side, now to the other. The bolts hold it down. These brackets keep it from creeping across.",
+  "learned": "The clip over the wedge looks like nothing. Without it a wedge that is shaken day and night would work its way up and out, and leave a gap that you cannot see from above.",
+  "claims": [
+   {
+    "text": "stoppers welded in place before the resin is poured, wedges fitted after the studs are tightened",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-58, 18-59",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "up to 104 tonnes sideways from one cylinder at full load",
+    "kind": "calculated",
+    "source": "model/dynamics.js at 102 rpm",
+    "url": ""
+   },
+   {
+    "text": "a 12-cylinder engine has 14 of them",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 19",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "28 here, and a wedge with a clip",
+    "kind": "assumed",
+    "source": "our drawing; the number for 14 cylinders is not in what we have read",
+    "url": ""
+   }
+  ],
+  "see": [
+   "hold_down_bolt",
+   "slipper"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a bracket stops what slides; how it is fitted: Installation Manual part 2, p. 18-59"
+ },
+ {
+  "id": "drain_strainer",
+  "sub": "bedplate",
+  "match": "^drain_strainer$",
+  "title": "Oil drain",
+  "first": "All the oil that has been through the bearings and the pistons falls down here, about 320 litres every second. That is two bathtubs, warm, every second of the voyage.",
+  "does": "The oil runs through the grid into a tank in the bottom of the ship. A pump lifts it, a filter and a cooler clean and cool it, and it comes back.",
+  "why": "The grid is coarse. It lets oil through and keeps back what does not belong there: a nut, a rag, a glove.",
+  "learned": "In 1921 an oil company told motorists what stops up oil passages: large bits of carbon, but mostly lint from cotton waste and rags. The rags you carry into a crankcase are the rags you must carry out.",
+  "claims": [
+   {
+    "text": "1157 cubic metres an hour at full rating, divided by 3600",
+    "kind": "calculated",
+    "source": "the maker's heat balance, params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "lubricating oil flow 1157 cubic metres an hour",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 7-2",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "principally lint from cotton waste or rags used carelessly may clog the oil passages entirely; written about motor-car engines",
+    "kind": "published",
+    "source": "Lubrication, March 1921",
+    "url": "https://archive.org/details/lubrication_1921-03_7_3"
+   },
+   {
+    "text": "coarse grid",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bearing_oil",
+   "oil_pan"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "holes let oil through and keep big things back"
+ },
+ {
+  "id": "turning_pinion",
+  "sub": "bedplate",
+  "match": "^(turning_pinion|pinion_(shaft|end_disc)|interlock_switch|shift_fork|engaging_link)$",
+  "title": "Turning gear pinion",
+  "first": "A motor of 22 kilowatts, no more than a small motorcycle has, turns an engine of 80,000. It takes its time. And the engine must never start while this wheel is in mesh.",
+  "does": "When somebody has to work in the engine, or look at every piston from below, this pinion slides into the big ring and turns the shaft as slowly as you like.",
+  "fails": "If starting air came on now, the big ring would drive the little wheel ten times as fast as itself, and the motor behind its gears faster still.",
+  "learned": "So a switch sits beside the fork: as long as the pinion is in, no starting air can pass. A New York journal described such a lock in 1926, on an American engine.",
+  "claims": [
+   {
+    "text": "turning gear with a motor of 22 kW for fourteen cylinders",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-7",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "{{n DRIVE_END.flywheel_teeth.0}} teeth on the ring",
+    "kind": "calculated",
+    "source": "dense/layout.py; the number of teeth is assumed",
+    "url": ""
+   },
+   {
+    "text": "an interlocking device prevents starting air while the turning gear is in mesh with the rack on the flywheel",
+    "kind": "published",
+    "source": "Motorship, October 1926, p. 780",
+    "url": "https://archive.org/details/motorship_1926-10"
+   }
+  ],
+  "see": [
+   "turning_gear_ring"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Motorship, October 1926, p. 780: \"interlocking device to prevent admission of starting air\""
+ },
+ {
+  "id": "slip_ring",
+  "sub": "bedplate",
+  "match": "^(slip_ring_half|brush_(holder|spring_arm|arm|stay)|earthing_cable|earth_lug)$",
+  "title": "Earthing ring",
+  "first": "The propeller in salt water works like a battery, and the shaft is its wire. If the current finds no other way home, it jumps through the oil in the bearings and burns little pits in them.",
+  "does": "Two brushes rub on this copper band with its silvered face, and give the current an easier road to the hull. The third brush only measures.",
+  "why": "The oil film keeps the shaft and the ship apart. That is good for the bearing and, for electricity, it makes the propeller an island.",
+  "learned": "The maker of this family of engines likes to see less than a tenth of a volt between shaft and ship. It is the cheapest reading in the engine room, and it needs a clean ring.",
+  "claims": [
+   {
+    "text": "the oil film insulates the propeller; currents pit the bearings; a slip ring with silver track and brushes",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, p. 557",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "a monitoring brush; the potential should not rise above 100 mV; alloys with much silver wear well",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. H-91",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   }
+  ],
+  "see": [
+   "main_bearing",
+   "journal"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 557: the oil film insulates the propeller, and currents pit the bearings"
+ },
+ {
+  "id": "bearing_number",
+  "sub": "bedplate",
+  "match": "^bearing_(number|plate_outside)",
+  "title": "Bearing number",
+  "first": "{{Word N}} cylinders, {{word main_cap}} bearings. One stands on each side of every crank. The shaft is made in two halves, and each half wants a bearing at both its ends. The last one sits beside the thrust block, where the propeller pushes.",
+  "does": "A red tag on the cap and the same number outside on the wall. You can say over the telephone which bearing you mean.",
+  "learned": "The maker counts from the propeller. His number 1 is the bearing at the thrust block, and his list of alarms goes up to 17.",
+  "claims": [
+   {
+    "text": "bearing alarms numbered 2 to 17, and one more for the bearing at the thrust block",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-10, 17-11",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "the aftmost main bearing is number 1",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. L-10",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "{{word main_cap}} here, on our own drawing",
+    "kind": "assumed",
+    "source": "our drawing and our choice",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing_cap",
+   "coupling_bolt"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "one bearing on each side of every crank, and one more end because the shaft is in two halves; the counting: Marine Installation Manual p. L-10"
+ },
+ {
+  "id": "oil_pan",
+  "sub": "bedplate",
+  "match": "^(oil_pan_|pan_(joint_flange|rib_flange|cross_rib|end_plate)|drain_cock_|crankcase_(rung|grating))",
+  "title": "Oil pan and drain cock",
+  "first": "Look at the floor before you look up. If a grey flake lies here that bends between your fingers, it may be white metal, dropped from one of the bearings above your head.",
+  "does": "The pan catches the oil of every bearing and leads it to the drains. People climb down here on the bent steel steps, when she is stopped and somebody has made sure that nobody can turn her.",
+  "why": "Water is heavier than oil and sinks. The brass cock hangs at the lowest corner. What runs out of it first is the water, if there is any. Catch it in a glass and hold it to the light.",
+  "learned": "After a repair with one cylinder out, a smaller sister engine's manual has the doors opened twice: after fifteen minutes of running, and again after an hour. A bearing that means to fail may show it by then.",
+  "claims": [
+   {
+    "text": "crankcase opened after fifteen minutes and after an hour, bearings looked at",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "reading the floor, and the water in the glass",
+    "kind": "assumed",
+    "source": "common experience; no source opened",
+    "url": ""
+   },
+   {
+    "text": "pan, steps and cocks",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "drain_strainer",
+   "main_bearing",
+   "crankcase_door"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "water is heavier than oil and sinks"
+ },
+ {
+  "id": "journal",
+  "sub": "shaft",
+  "match": "^(main_journal|journal_with_coupling_flange|journal_end_cover)$",
+  "title": "Journal",
+  "first": "Take your hand away. When this shaft travels alone, the maker does not let anybody touch it with bare fingers once it is clean. We read that as a fear of rust.",
+  "does": "The shaft turns on {{word main_cap}} of these, 99 centimetres thick. They float on oil.",
+  "made": "After washing, the bare steel is sprayed with a waxy film, and then twice with a thicker one. The last coat dries for a day and a half. Before the shaft goes in, all of it comes off again.",
+  "fails": "Grit in the oil can cut rings around it. Stray current can pit it. If it runs dry it can wipe the white metal out of its shell.",
+  "claims": [
+   {
+    "text": "the cleaned crankshaft must not be touched with bare hands; coatings, drying times",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 20-16, 20-27",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "that a hand print starts rust",
+    "kind": "assumed",
+    "source": "the manual gives only the rule",
+    "url": ""
+   },
+   {
+    "text": "99 centimetres: from the size of the bearing shells",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-4",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "how a journal is scored, pitted or wiped",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "main_bearing",
+   "witness_line",
+   "slip_ring"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 2, pp. 20-16 and 20-27: not to be touched with bare hands. That a hand print starts rust is our reading"
+ },
+ {
+  "id": "deflection_button",
+  "sub": "shaft",
+  "match": "^deflection_gauge_button$",
+  "title": "Gauge point",
+  "first": "This small brass button is where you ask the engine whether its back is straight. A dial gauge stands between it and its twin on the web opposite, and somebody turns the shaft round once, very slowly.",
+  "does": "The limit for most cranks of this engine is 0.44 millimetres. No eye can see that. A dial can.",
+  "why": "If the bearings lie on a curve, the crank opens and closes a little as it turns, and the gauge shows it. Steel that is bent to and fro at every turn can crack in the end.",
+  "learned": "Do it with the engine cold, always the same way round, and write it down beside the old numbers. One reading says little. The change since last year says a lot.",
+  "claims": [
+   {
+    "text": "0.44 mm for the inner cylinders in service, 0.71 at the propeller end; the direction of turning is laid down",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-52, 21-53",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "a dial indicator between the crank webs, always at ambient temperature, compared with the first readings",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, p. 150",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "a brass button here",
+    "kind": "assumed",
+    "source": "our drawing; a punched dot does the same work",
+    "url": ""
+   },
+   {
+    "text": "that bending to and fro cracks a crank",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crank_web",
+   "bearing_girder"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 154: measured by a dial between the webs. That a crank breaks from it: not tested"
+ },
+ {
+  "id": "counterweight",
+  "sub": "shaft",
+  "match": "^counterweight",
+  "title": "Counterweight",
+  "first": "This block of steel does no work at all. It is there to pull the other way. Four of the {{word N}} cranks carry one here, and not the ones in the middle.",
+  "why": "Fourteen cranks balance one another nearly, but not along the length: one end wants to go up while the other goes down. The maker fits weights near the two ends to calm that.",
+  "learned": "In 1930 Sulzer told of a liner that made a voyage with the gear of one cylinder missing. That left a pull of 20 tons, once a turn. Nobody aboard felt it. The pull did not keep time with the ship.",
+  "claims": [
+   {
+    "text": "weights on cranks 2, 3, 12 and 13, counted from the propeller",
+    "kind": "calculated",
+    "source": "fitted near the ends is published (Sulzer RTA96C Marine Installation Manual, p. D-2); which cranks and how heavy: the lightest that bring our shaft near the maker's table 5.1, dense/subs/shaft.py",
+    "url": ""
+   },
+   {
+    "text": "20 tons free force once a turn; no vibration could be felt in the hull",
+    "kind": "published",
+    "source": "The Engineer, 25 April 1930, Causes and Prevention of Vibration in Motor Ships, p. 469",
+    "url": "https://archive.org/details/sim_engineer_1930-04-25_149_3876"
+   },
+   {
+    "text": "standard counterweights fitted to the ends of the crankshaft reduce the first-order moments",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual, p. D-2",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   }
+  ],
+  "see": [
+   "crank_web",
+   "connecting_rod"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-2: counterweights at the ends \"reduce the first order mass moments\""
+ },
+ {
+  "id": "coupling_bolt",
+  "sub": "shaft",
+  "match": "^coupling_",
+  "title": "Shaft coupling",
+  "first": "The crankshaft is two shafts. Together they weigh 415 tonnes, and here, between cylinders 7 and 8, they are bolted into one. Through these {{word coupling_bolt}} bolts goes the work of seven cylinders.",
+  "does": "At full power every bolt passes on about 36 tonnes, sideways, all the time. So the bolts are fitted: each goes into its hole without any play, and all of them pull together.",
+  "why": "A rival maker builds the shafts of all engines with nine cylinders or more in two parts. Neither he nor this maker says why. Half a shaft weighs about 200 tonnes, a whole one twice that, and somebody has to lift it.",
+  "fails": "A bolt with play carries nothing until its neighbours have given way a little.",
+  "claims": [
+   {
+    "text": "crankshaft in two parts, 214.6 and 200.0 tonnes",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "half of 80,080 kilowatts at 102 turns, on 16 bolts 665 mm from the middle; friction between the flanges left out",
+    "kind": "calculated",
+    "source": "our sum",
+    "url": ""
+   },
+   {
+    "text": "{{word coupling_bolt}} bolts, this size",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   },
+   {
+    "text": "why the bolts are fitted, and what a loose one does",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "for nine cylinders or more the crankshaft is supplied in two parts",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   }
+  ],
+  "see": [
+   "journal",
+   "crank_gear"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "a rival prints that such a shaft comes in two parts from nine cylinders on (K98ME-C7 guide, section 1.06); why, he does not say"
+ },
+ {
+  "id": "detuner",
+  "sub": "shaft",
+  "match": "^(detuner_|throttle_|free_end_shaft)",
+  "title": "Axial detuner",
+  "first": "A crankshaft also gets longer and shorter. Each time a piston pushes, the crank spreads its legs a little, and the end of the shaft moves out and in like the end of an accordion.",
+  "does": "A disc on the shaft sits in a drum full of oil. When the shaft wants to jump forward, the disc has to press the oil through a small opening, and that takes the jump out of it.",
+  "why": "Left alone, the maker says, this breathing puts too much stress into the crankshaft, and the top of the engine starts to nod forward and back.",
+  "fails": "Without oil it does nothing. If the oil pressure on either side falls to 1.7 bar, an alarm comes a minute later.",
+  "claims": [
+   {
+    "text": "axial vibration causes excessive stresses if nothing is done, and can shake the upper part of the engine lengthwise",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. D-8",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "integrated axial detuner at the free end, with monitoring as standard",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 19",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "alarm at 1.7 bar, aft and fore side, after 60 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-12",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "the inside of the drum",
+    "kind": "assumed",
+    "source": "our drawing; the maker shows no section that we have read",
+    "url": ""
+   },
+   {
+    "text": "how the disc in the oil takes out the jump",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "damper",
+   "crank_web"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-8: axial vibration causes \"excessive stresses in the crankshaft if no countermeasures are taken\""
+ },
+ {
+  "id": "damper",
+  "sub": "shaft",
+  "match": "^damper_",
+  "title": "Spring damper",
+  "first": "Under this cover, packs of steel leaves stand like the pages of a book. They bend to and fro in oil, and that is all they do. It turns the shaking of the shaft into heat, on some engines as much as 50 kettles.",
+  "why": "The pistons twist the shaft in jerks, and it springs back like a ruler on the edge of a table. If the jerks come in time with it, the swing grows. The leaves and the oil eat it up.",
+  "fails": "You would never know. The maker says that nobody can feel this twisting while the engine runs. It only costs strength, inside the steel.",
+  "learned": "The oil that lubricates also carries the heat away. If it stops, the heat stays in there. So this oil has a pressure alarm of its own.",
+  "claims": [
+   {
+    "text": "a spring damper can turn up to about 100 kW into heat, depending on the number of cylinders, and needs 10 to 20 cubic metres of oil an hour",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. D-8",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "torsional vibration is not perceptible in service but adds stress",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40, issue V.04",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "alarm for the damper oil at 1.0 bar",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-12",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "that this engine has a spring damper",
+    "kind": "assumed",
+    "source": "the maker offers viscous dampers as well",
+    "url": ""
+   },
+   {
+    "text": "steel leaves that bend in oil",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "detuner",
+   "flywheel"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-8: dampers reduce the stresses by absorbing part of the energy"
+ },
+ {
+  "id": "flywheel",
+  "sub": "shaft",
+  "match": "^flywheel$",
+  "title": "Flywheel",
+  "first": "You would think that a heavier flywheel is always better. In 1928 a builder in Sunderland had a very heavy one. When he changed the order of the cranks, the shaft began to twist to and fro. A lighter wheel cured it.",
+  "does": "With fourteen cylinders one piston or another is always pushing, so the wheel has little to smooth. Its other job is to be turned: look at the teeth on its rim.",
+  "why": "A shaft with weights on it has a note of its own, like a string. A heavier wheel makes the note deeper. That can take it out of step with the beat of the pistons, or bring it in. The maker wants the first.",
+  "claims": [
+   {
+    "text": "severe twisting vibration; the cure was to take off the flywheel and fit a lighter one",
+    "kind": "published",
+    "source": "The Engineer, 2 February 1951, lecture on thirty years of an opposed-piston engine, p. 163",
+    "url": "https://archive.org/details/sim_engineer_1951-02-02_191"
+   },
+   {
+    "text": "eight times this wheel would lower one note of our shaft from 595 to 495 beats a minute",
+    "kind": "calculated",
+    "source": "analysis/frontier/flywheel.mjs",
+    "url": ""
+   },
+   {
+    "text": "the size of the wheel",
+    "kind": "assumed",
+    "source": "published for sister engines, not for this one",
+    "url": ""
+   },
+   {
+    "text": "how a wheel changes the note of a shaft",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   },
+   {
+    "text": "torsional vibration can be reduced or shifted by a heavy flywheel",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual, p. D-8",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   }
+  ],
+  "see": [
+   "turning_gear_ring",
+   "damper"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"flywheel\": a wheel eight times as heavy lowers the shaft's second own speed from 595 to 495 a minute"
+ },
+ {
+  "id": "turning_gear_ring",
+  "sub": "shaft",
+  "match": "^(turning_gear_ring|degree_ring|dead_centre_plate)$",
+  "title": "Turning ring",
+  "first": "Watch this ring when the engine stops. It may not simply stop. Air shut in the cylinders can push it back, and it rocks to and fro a few times before it stands still.",
+  "does": "The teeth are for the small motor that turns the engine slowly when it is at rest. The painted marks tell you which piston is at the top.",
+  "learned": "In 1924 an engineer wrote that a skilful man reversed his engine just then. He watched the wheel and let in the starting air when she swung the way he wanted. It saved him air for the next start.",
+  "claims": [
+   {
+    "text": "oscillates back and forth several times; starting air admitted at the first swing in the wanted direction",
+    "kind": "published",
+    "source": "Marine Engineering and Shipping Age, Practical Diesel Engineering, part V, 1924, p. 669",
+    "url": "https://archive.org/details/marine-engineering_1924-11"
+   },
+   {
+    "text": "without friction, below about 4 turns a minute our engine could not climb over its own shut-in air",
+    "kind": "calculated",
+    "source": "analysis/frontier/rock_back_1924.mjs",
+    "url": ""
+   },
+   {
+    "text": "{{n DRIVE_END.flywheel_teeth.0}} teeth",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turning_pinion",
+   "flywheel"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Engineering and Shipping Age, 1924, p. 669: \"oscillate back and forth several times\""
+ },
+ {
+  "id": "crank_angle_pickup",
+  "sub": "shaft",
+  "match": "^(crank_angle_pickup|sensor_(toothed_disc|drive_stub|disc_nut|house))",
+  "title": "Crank angle sensor",
+  "first": "Older engines had a camshaft as long as themselves to open the valves in time. This engine has a disc the size of a dinner plate. The sensors count its teeth, and everything waits for what they say.",
+  "why": "One degree of turning lasts less than two thousandths of a second. Fuel, exhaust valve and starting air are all given by angle, so an error here is an error in all {{word N}} cylinders at once.",
+  "learned": "Nobody trusts one ear with that. The sensors are doubled, so that the engine can go on by the other when one fails.",
+  "claims": [
+   {
+    "text": "1.6 thousandths of a second per degree at 102 turns a minute",
+    "kind": "calculated",
+    "source": "our sum",
+    "url": ""
+   },
+   {
+    "text": "crank-angle sensors among the parts that are fitted twice",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "the disc and the number of pickups",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turning_gear_ring"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: 60 seconds over 102 turns over 360 degrees; doubled sensors: Technology Review p. 8"
+ },
+ {
+  "id": "crank_gear",
+  "sub": "shaft",
+  "match": "^(crank_gear_wheel_half|gear_wheel_clamp|intermediate_gear_wheel|intermediate_axle|supply_gear_wheel)",
+  "title": "Gear in the middle",
+  "first": "Our wheel is two halves bolted together. That is our own drawing. The maker writes that the wheel on a sister engine is in one piece, held on a flange. The shaft comes apart just here, so one could get it on.",
+  "does": "It drives a second wheel, and that a third, and the third turns the pumps for fuel and servo oil. That is all that is left of the long camshaft of older engines.",
+  "why": "A long shaft twists a little under load. From the middle of the engine it is only half a shaft to either end. That this is the maker's reason, we have not read.",
+  "claims": [
+   {
+    "text": "gear wheels drive the supply unit",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "a wheel in two halves, and the numbers of teeth",
+    "kind": "assumed",
+    "source": "our drawing; the size comes from the published layout",
+    "url": ""
+   },
+   {
+    "text": "why it sits in the middle",
+    "kind": "assumed",
+    "source": "our reading",
+    "url": ""
+   },
+   {
+    "text": "the main gear wheel on the crankshaft of the RTA96C is in one piece and flange-mounted",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 11",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   }
+  ],
+  "see": [
+   "coupling_bolt"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that a sister engine has a wheel in one piece: Technology Review p. 11"
+ },
+ {
+  "id": "thrust_shaft",
+  "sub": "shaft",
+  "match": "^thrust_shaft$",
+  "title": "Thrust collar",
+  "first": "The whole ship hangs on this one collar. The propeller pushes the shaft forward with some 400 tonnes, the collar passes it on, and not one patch of steel touches another.",
+  "does": "It is polished on both faces, because the ship also goes backwards.",
+  "why": "Old ships had a row of collars, one behind the other, like a stack of plates. In 1919 an American journal wrote that a single one with tilting blocks had only a twentieth of the friction.",
+  "learned": "It was the work of Michell, an Australian engineer, who had his patent in 1905. The British navy ran a first destroyer with it in August 1914, and then took it for all its ships. An American, Kingsbury, had worked on the same principle.",
+  "claims": [
+   {
+    "text": "patent of 1905; the whole load on a single collar; friction about one twentieth of the ordinary multi-collar type; first destroyer August 1914, then adopted universally; Kingsbury's thrust block rests on the same principle",
+    "kind": "published",
+    "source": "Motorship, May 1919",
+    "url": "https://archive.org/details/motorship_1919-05"
+   },
+   {
+    "text": "400 tonnes at full power",
+    "kind": "assumed",
+    "source": "estimated from power and speed, params/dynamics.json",
+    "url": ""
+   }
+  ],
+  "see": [
+   "thrust_pad",
+   "hold_down_bolt"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Motorship, May 1919: friction \"only about one twentieth of the ordinary multi-collar type\""
+ },
+ {
+  "id": "connecting_rod",
+  "sub": "running",
+  "match": "^connecting_rod$",
+  "title": "Connecting rod",
+  "first": "In 1923 a crew took the piston, crosshead and rod out of a broken cylinder. She shook too much. So they put crosshead and rod back, without a piston, and went on at twelve knots. The rod's only work was to be heavy.",
+  "does": "It is 4.17 metres long and weighs 7.9 tonnes. The oil for the lower bearing goes down through the middle of it.",
+  "why": "In a whole engine every moving weight has others that pull against it. Take one out and the rest miss it, once in every turn. By our sum 287 tonnes would be missing here with everything out, and 73 with only the piston gone.",
+  "fails": "It did not save that engine. Some time later a second frame of it broke the same way. The two men who told the story do not say why.",
+  "learned": "The manual of a smaller sister engine does the same today: for a wrecked piston, only the piston goes out. The rod keeps walking with nothing to do.",
+  "claims": [
+   {
+    "text": "too much vibration with everything out; crosshead and rod put back; later a second frame broke",
+    "kind": "published",
+    "source": "Motorship (New York), readers' letters, May 1923, p. 356",
+    "url": "https://archive.org/details/motorship_1923-05"
+   },
+   {
+    "text": "287 and 73 tonnes at 98 turns a minute",
+    "kind": "calculated",
+    "source": "analysis/frontier/rod_back_1923.mjs",
+    "url": ""
+   },
+   {
+    "text": "4170 mm, 7.9 tonnes",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. H-4",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "piston and rod out, crosshead and connecting rod left in",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   }
+  ],
+  "see": [
+   "crosshead_pin",
+   "big_end"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/rod_back_1923.mjs: 287 and 73 tonnes at 98 turns a minute"
+ },
+ {
+  "id": "bearing_shim",
+  "sub": "running",
+  "match": "^(bottom_end_shim|crosshead_shim)",
+  "title": "Shim",
+  "first": "See the thin gold line in the joint? That sheet is about as thick as a coin, and it decides how much room the oil has. One sheet out, and the cap comes down a hair closer to the pin.",
+  "does": "It fills the gap between the two halves of the bearing. How much room is left for oil is counted in tenths of a millimetre.",
+  "why": "Too little room and the pin has no space to grow when it warms. By our sum the crosshead pin would only have to get 42 degrees hotter than its shell, and the room is gone.",
+  "learned": "A century ago fitters laid soft lead wire on the pin and pulled the cap tight. Then they took it off again and measured the squashed lead. They called it taking a lead.",
+  "claims": [
+   {
+    "text": "a shim adjusts the clearance between mating parts, for example the two halves of a big end bearing",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, p. 559",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "taking a lead: soft lead wire squeezed under the cap shows the clearance",
+    "kind": "published",
+    "source": "Lubrication, vol. 17 no. 7, Causes and Treatment of Hot Bearings, 1931",
+    "url": "https://archive.org/details/sim_lubrication_september-october-1931_17_7"
+   },
+   {
+    "text": "42 degrees for a room of 0.45 mm on 900",
+    "kind": "calculated",
+    "source": "analysis/frontier/quiet_1931.mjs; the 0.45 is assumed",
+    "url": ""
+   },
+   {
+    "text": "shims here",
+    "kind": "assumed",
+    "source": "our drawing; bearings with thin shells may come to size without them",
+    "url": ""
+   }
+  ],
+  "see": [
+   "big_end",
+   "crosshead_shell"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/quiet_1931.mjs: 42 degrees for a room of 0.45 mm; that room is assumed"
+ },
+ {
+  "id": "bottom_end_stud",
+  "sub": "running",
+  "match": "^(bottom_end_(stud|hydraulic_nut|seat_washer)|stud_thread_cap)",
+  "title": "Bottom end stud",
+  "first": "In 1920 engineers at sea were told to take bolts like this out now and then, lay them in a clean fire until they glowed cherry red, and let them cool slowly. It was meant for steel that had grown tired.",
+  "does": "Two studs, eleven centimetres thick and more than a metre long, hold the cap to the rod. For a moment in every turn the rod tries to lift off the pin, and only these hold it.",
+  "fails": "The same writer thought that more of these bolts broke from nuts pulled too tight than from tired steel. If one breaks, the cap drops, and the crank meets it on the next turn.",
+  "learned": "So the pull is no longer left to a strong arm. A jack stretches the stud, and a gauge shows how hard.",
+  "claims": [
+   {
+    "text": "annealing at cherry-red heat; too much initial tension probably the cause of more failures; written about the marine Diesels of the time",
+    "kind": "published",
+    "source": "Motorship, February 1920, p. 127-128",
+    "url": "https://archive.org/details/motorship_1920-02"
+   },
+   {
+    "text": "two studs M110, 1145 mm long",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-14",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "a pull of up to 225 kN for 38 thousandths of a second in each turn, at full speed",
+    "kind": "calculated",
+    "source": "analysis/frontier/knock_1878.json",
+    "url": ""
+   },
+   {
+    "text": "major fastenings are tightened hydraulically",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   }
+  ],
+  "see": [
+   "big_end"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/knock_1878.json: a pull of up to 225 kN for 38 thousandths of a second in each turn"
+ },
+ {
+  "id": "lock_plate",
+  "sub": "running",
+  "match": "^(crosshead_nut_(lock_plate|m80)|crosshead_stud_|lock_plate_|bottom_end_nut_lock)",
+  "title": "Locking plate",
+  "first": "This little plate leans against one flat of the nut, and two short bolts hold it there. It does not hold the rod. It keeps the nut from turning, and the nut holds the rod.",
+  "why": "A nut that is shaken 100 times a minute, day and night, looks for a way to turn. Friction holds it nearly always. The plate is for the one time that it does not.",
+  "learned": "In 1920 the safest lock was said to be a castle nut with a split pin. Whatever the lock, count the locks before you close the door, not the nuts.",
+  "claims": [
+   {
+    "text": "nuts of bottom-end bolts securely locked; the safest method a castle nut and split pin",
+    "kind": "published",
+    "source": "Motorship, February 1920, p. 128",
+    "url": "https://archive.org/details/motorship_1920-02"
+   },
+   {
+    "text": "four studs M80 at the top of the rod",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-14",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the plate itself, and counting the locks",
+    "kind": "assumed",
+    "source": "our drawing; common practice",
+    "url": ""
+   },
+   {
+    "text": "that nuts can work loose when shaken",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bottom_end_stud",
+   "crosshead_pin"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a plate against a flat stops the nut from turning; that shaking loosens nuts: NASA Fastener Design Manual, 1990, pp. 10 to 12"
+ },
+ {
+  "id": "crosshead_oil_pipe",
+  "sub": "running",
+  "match": "^(toggle_|swivel_|crosshead_oil_(arm|feed_pipe)|oil_arm_|feed_(flange|pipe))",
+  "title": "Walking pipes",
+  "first": "The oil comes from a pipe that stands still, and has to get into a crosshead that runs up and down two and a half metres, 102 times a minute. So the pipe has an elbow and walks along.",
+  "does": "Two links, three joints. One pipe carries oil at 10 to 12 bar for the crosshead, the other the oil that cools the piston.",
+  "why": "The crosshead gets its oil at twice the pressure of the other bearings, from a pump of its own. It lifts the pin off its shell once in every turn. The maker ties the pumps together: this one can never run alone.",
+  "learned": "The men who ran such pipes a century ago called them walking pipes. In 1919 a journal wrote that such joints are bound to leak at times. With oil that does no great harm in here. With water it would.",
+  "claims": [
+   {
+    "text": "crosshead oil at 10 to 12 bar; the crosshead pumps interlocked so that they can never run alone",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. C-10, F-19",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "usually termed walking pipes; leakage which is bound to happen at times; it does no great harm where oil and not water is used",
+    "kind": "published",
+    "source": "Motorship, July 1919",
+    "url": "https://archive.org/details/motorship_1919-07"
+   },
+   {
+    "text": "which pipe carries what",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crosshead_pin",
+   "piston_oil_return"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual pp. C-10 and F-19: 10 to 12 bar, pumps interlocked"
+ },
+ {
+  "id": "piston_oil_return",
+  "sub": "running",
+  "match": "^(slotted_standpipe|standpipe_|piston_oil_return_cup|return_)",
+  "title": "Oil coming home",
+  "first": "Here a pipe moves inside another pipe and never touches it. The hot oil from the piston comes down, pours out through the slot, and runs home. Nothing is joined, so nothing can break.",
+  "does": "The oil has been up under the fire. If it comes back at 80 degrees, the alarm sounds. Each cylinder has its own return, so you know at once which piston is too hot.",
+  "learned": "In 1919 it was told of submarine engines that their piston oil ran back into an open funnel. You could see at a glance if it stopped, and try how warm it was. This is the same idea.",
+  "claims": [
+   {
+    "text": "piston cooling oil out of each cylinder: alarm at 80 degrees, slow-down at 85",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "delivered into a funnel, so that a stoppage can be seen at once and the temperature tried",
+    "kind": "published",
+    "source": "Motorship, July 1919",
+    "url": "https://archive.org/details/motorship_1919-07"
+   },
+   {
+    "text": "the slotted pipe",
+    "kind": "assumed",
+    "source": "our drawing, after common practice on engines of this size",
+    "url": ""
+   }
+  ],
+  "see": [
+   "flow_sensor",
+   "piston_jets"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "two pipes that do not touch cannot wear on each other"
+ },
+ {
+  "id": "flow_sensor",
+  "sub": "running",
+  "match": "^(flow_sensor_|temperature_sensor_)",
+  "title": "Flow sensor",
+  "first": "If the oil to one piston stops, the engine gives you fifteen seconds. Then it shuts down by itself, wherever the ship happens to be. Few other faults are treated so harshly.",
+  "does": "It watches the stream that comes back. A thermometer beside it tells whether the stream has done its work.",
+  "why": "A burning crown without oil does not wait. By our sum the steel warms by nearly 20 degrees in the first minute. After seven minutes it averages 300, and a hot piston is a fat piston.",
+  "claims": [
+   {
+    "text": "piston cooling oil, no flow: shut-down after 15 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "19 degrees in the first minute, 300 after 6.8 minutes, at full load",
+    "kind": "calculated",
+    "source": "analysis/frontier/cold_pipe.mjs",
+    "url": ""
+   },
+   {
+    "text": "that the sensor sits in the return",
+    "kind": "assumed",
+    "source": "our drawing; the maker lists it at the inlet of each cylinder",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_oil_return"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/cold_pipe.mjs: 19 degrees in the first minute, 300 after 6.8 minutes, the crown taken as one lump"
+ },
+ {
+  "id": "guide_rail",
+  "sub": "frame",
+  "match": "^guide_(rail_|liner_screw|oil_)",
+  "title": "Guide rail",
+  "first": "At full speed the slipper runs down this face at 50 kilometres an hour and leans on it with up to about 100 tonnes. A film of oil is meant to keep the two apart.",
+  "does": "It keeps the crosshead on a straight line. The little pipe beside it feeds oil to the face through six nozzles.",
+  "why": "The rail is a plate of its own, bolted on. If it is scored you change the plate and not the engine. The bolts are many because the push comes from both sides in every turn.",
+  "claims": [
+   {
+    "text": "14.6 metres a second, 104 tonnes at 103 degrees after the top",
+    "kind": "calculated",
+    "source": "model/dynamics.js at 102 rpm",
+    "url": ""
+   },
+   {
+    "text": "a separate plate, and six nozzles to a pipe",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "slipper",
+   "guide_wire"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a bolted plate can be changed"
+ },
+ {
+  "id": "guide_wire",
+  "sub": "frame",
+  "match": "^guide_bolt_locking_wire$",
+  "title": "Locking wire",
+  "first": "Follow the wire from one bolt head to the next. It is threaded so that a bolt which tries to come loose has to pull its neighbour tight. The two of them hold each other for years with a twist of wire.",
+  "why": "Where nobody can look for months, a nut that depends on friction alone is not good enough. A bolt that falls out in here lands among moving cranks.",
+  "learned": "Threaded the wrong way round it helps the bolt to open. It looks just as neat. So the one who checks it follows the wire with a finger and thinks about which way each bolt would turn.",
+  "claims": [
+   {
+    "text": "wire on these bolts, and how it is threaded",
+    "kind": "assumed",
+    "source": "common practice for bolts inside an engine; no source opened",
+    "url": ""
+   }
+  ],
+  "see": [
+   "guide_rail",
+   "lock_plate"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a wire that pulls tight when a bolt turns back"
+ },
+ {
+  "id": "column",
+  "sub": "frame",
+  "match": "^(column_(leg|web|diaphragm|bearing|manhole|lightening|edge|stiff|top_(flange|mach)|foot_(flange|mach))|wall_(panel|inner_plate|rib_vertical))",
+  "title": "Column and wall",
+  "first": "Step back and it is a letter A, with the whole upper half of the engine sitting on its two legs. Between the legs there is room for a crank that sweeps two and a half metres.",
+  "does": "The columns carry the cylinders and hold the rails. The green wall between them carries the doors and keeps the oil in.",
+  "why": "The slipper shoves it to and fro at every turn. A tall frame has a rocking beat of its own, and if the shoves fall into step with it, the top of the engine begins to sway.",
+  "made": "Welded from plate, two walls with ribs between them, like the wing of an aeroplane. The round holes save weight and let a lamp and an arm through.",
+  "learned": "In 1928 Sulzer could say that this had never yet happened to a ship with its engines. They were lower then. Today the maker's manual offers stays from the top platform to the ship's side.",
+  "claims": [
+   {
+    "text": "A-shaped, double-walled columns, welded",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "this vibration has never yet occurred on any Sulzer-engined ship",
+    "kind": "published",
+    "source": "Motorship (New York), a report on the maker's passenger-ship engines, 1928, p. 861",
+    "url": "https://archive.org/details/motorship_1928-10"
+   },
+   {
+    "text": "stays between the upper platform and the hull reduce rocking",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. D-6",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the ribs and holes",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "guide_rail",
+   "tie_rod"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual pp. D-5 and D-6: sideways forces on the crosshead make the engine rock, stays reduce it"
+ },
+ {
+  "id": "oil_mist_detector",
+  "sub": "frame",
+  "match": "^oil_mist_",
+  "title": "Oil mist detector",
+  "first": "It looks for fog. A small fan sucks air out of the crankcase through these pipes, past a lamp, and an eye watches how bright the lamp still is. If it goes dim, something in there is hot enough to boil oil.",
+  "does": "The alarm sounds at once. One minute later the engine slows down by itself. Nobody goes to look. Stand clear of the relief valves and keep the doors shut.",
+  "why": "The fog comes long before the bang. At one hundredth of the strength that can explode, it is already like a foggy road at night, where your lamps reach some thirty metres. That is what gives you time.",
+  "fails": "An English detector went on trial in five ships in 1955. Its eyes were selenium cells, and the heat and the wet blinded them bit by bit. The makers had to design it again from the beginning.",
+  "learned": "In 1952 British engineers argued whether such explosions could ever be prevented. If not, said one, call us the Institution of Pig-Iron Polishers. Find the first wisps of smoke, he said, and ring a bell.",
+  "claims": [
+   {
+    "text": "oil mist high: alarm, slow-down after 60 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "service trials on five ships; selenium cells unable to stand the temperature and moisture; completely redesigned",
+    "kind": "published",
+    "source": "Engineering, 6 September 1957, on the Graviner detector",
+    "url": "https://archive.org/details/sim_engineering_1957-09-06_184_4774_0"
+   },
+   {
+    "text": "Pig-Iron Polishers; a bell at the first smoke; a mist of about 1 per cent of the explosive strength looks like a fog with 30 to 40 yards of visibility",
+    "kind": "published",
+    "source": "The Engineer, 2 May 1952, p. 597, discussion of a paper on crankcase explosions",
+    "url": "https://archive.org/details/sim_engineer_1952-05-02_192"
+   },
+   {
+    "text": "doors stay shut for at least 20 minutes",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "a sampling head at each cylinder",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "relief_valve",
+   "crankcase_door"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952, p. 597: one percent of the explosive strength looks like fog \"with visibility about 30 to 40 yards\""
+ },
+ {
+  "id": "piston_jets",
+  "sub": "piston",
+  "match": "^(inner_jet|outer_jet|jet_drum|drum_|cooling_oil_)",
+  "title": "Jets under the crown",
+  "first": "A shower turned upside down. Seventy-eight brass jets stand under the crown, and each one shoots oil up into a hole that ends close behind the fire.",
+  "why": "A jet on its own would cool one spot. But the piston stops and turns back twice in every turn, and the oil in it is flung against the crown and down again, like water in a shaken bottle.",
+  "made": "A blocked jet makes no noise. So the plates are taken off when the piston is out, and you hold them up to the light.",
+  "fails": "Below about 22 turns a minute, by our sum, the oil is no longer flung, and only the jets are left. In 1923 a ship's pistons cracked over that very point. For her shorter stroke it lay at 40 turns.",
+  "claims": [
+   {
+    "text": "combined jet-shaker oil cooling of a bore-cooled crown",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "about 22 turns a minute",
+    "kind": "calculated",
+    "source": "analysis/frontier/splash_1923.mjs",
+    "url": ""
+   },
+   {
+    "text": "crowns overheated below 40 turns a minute, four cracked; cooled with water",
+    "kind": "published",
+    "source": "Motorship (New York), Interesting Case of Cracked Pistons, 1923, p. 710",
+    "url": "https://archive.org/details/motorship_1923-10"
+   },
+   {
+    "text": "the number of jets, and looking through them",
+    "kind": "assumed",
+    "source": "our drawing and common practice",
+    "url": ""
+   },
+   {
+    "text": "that a blocked jet gives no sign",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_crown",
+   "oil_tube"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/splash_1923.mjs: above about 22 turns a minute the oil is flung to and fro; Technology Review p. 17: \"jet-shaker oil cooling\""
+ },
+ {
+  "id": "ring_grooves",
+  "sub": "piston",
+  "match": "^ring_groove_",
+  "title": "Ring groove",
+  "first": "The ring hardly presses on the wall by its own spring. The fire does it. Gas slips in here behind the ring, at 50 to 140 bar when it counts, and pushes it outward. The harder the fire, the tighter the seal.",
+  "why": "So the ring has to stay loose. It has less than half a millimetre above it, room enough to move and for the gas to pass.",
+  "made": "The faces are plated with chromium. On these engines the maker has made the layer thicker than it used to be.",
+  "fails": "At every stroke the ring is slammed against one side of the groove. The groove wears hollow, and then the ring tips. Baked oil can do the opposite and glue it fast.",
+  "claims": [
+   {
+    "text": "50 to 140 bar behind the top ring",
+    "kind": "calculated",
+    "source": "analysis/frontier/wet_side_1950.json",
+    "url": ""
+   },
+   {
+    "text": "increased thickness of the chromium layer in the ring grooves",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "0.4 mm of play",
+    "kind": "assumed",
+    "source": "usual practice; tolerances/fits.md",
+    "url": ""
+   },
+   {
+    "text": "how a groove wears and how a ring sticks",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_rings",
+   "quill"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/wet_side_1950.json: 50 to 140 bar behind the top ring"
+ },
+ {
+  "id": "skirt",
+  "sub": "piston",
+  "match": "^(skirt_(casting|rubbing_band|bolt)|crown_stud_lockwire)",
+  "title": "Skirt and its two bands",
+  "first": "Iron on iron works vera fine, but steel on steel works nae so weel. An old engineer had that rhyme from a shipmate and printed it in 1915. Here the two bands of bronze keep steel from ever meeting the wall.",
+  "does": "It is a short collar under the crown. All it has to do is to keep the piston straight in its hole. The side push is taken far below, by the slipper.",
+  "why": "The bands stand out about a millimetre from the iron, so they touch the wall first. The maker lists them among the things that help the piston to run well. Why bronze, he does not say.",
+  "fails": "If the bands are worn away on one side only, do not blame the bands. The piston has been leaning.",
+  "claims": [
+   {
+    "text": "the rhyme; steel on steel had just seized in a steam valve",
+    "kind": "published",
+    "source": "International Marine Engineering, Economy Talks by Old Scotch, Watch Your Pistons!, 1915, p. 407 (no number printed)",
+    "url": "https://archive.org/details/marine-engineering_1915-09"
+   },
+   {
+    "text": "two bronze rubbing bands on a short skirt",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "308 mm high, 361 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-17",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "how far the bands stand out",
+    "kind": "assumed",
+    "source": "tolerances/fits.md",
+    "url": ""
+   },
+   {
+    "text": "why bronze is used, and what one-sided wear means",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "slipper",
+   "piston_rings"
+  ],
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "two bronze bands: Technology Review p. 17; how far they stand out and why bronze: ours"
+ },
+ {
+  "id": "compression_shim",
+  "sub": "piston",
+  "match": "^(compression_shim|foot_(stud|dowel|hydraulic|nut|thread))",
+  "title": "Plate under the rod",
+  "first": "Seven millimetres of plate under the foot of the rod decide how hard this cylinder squeezes its air. Take one plate out and the piston stops that much lower, at the top and at the bottom.",
+  "why": "At the top the crown comes within 73 millimetres of the cover. That slice of space is all the air has left. No two castings are quite alike, so the last bit is set here, with plates.",
+  "learned": "In 1923 an English maker sold an oil engine that could be turned into a gas engine in an hour or two. Gas must be squeezed less. The trick was to take out a plate like this one.",
+  "claims": [
+   {
+    "text": "shorten the connecting rod by removing the compression plate; one or two hours",
+    "kind": "published",
+    "source": "The Engineer, 18 May 1923",
+    "url": "https://archive.org/details/sim_engineer_1923-05-18_135_3516"
+   },
+   {
+    "text": "73.5 mm between crown and cover at the top",
+    "kind": "calculated",
+    "source": "tolerances/fits.md",
+    "url": ""
+   },
+   {
+    "text": "plates of 5 and 2 mm",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_crown",
+   "crosshead_pin"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "less plate, lower piston, more room; our plates"
+ },
+ {
+  "id": "oil_tube",
+  "sub": "piston",
+  "match": "^(oil_tube|tube_(seat|top))",
+  "title": "Tube in the rod",
+  "first": "The rod is a pipe, and there is a smaller pipe inside it. Oil at 45 degrees goes up through the middle, cools the crown, and comes down round the outside of the same tube, up to 30 degrees warmer.",
+  "why": "Everything the piston needs has to reach it through one round rod that slides through one round hole. There is no other way in.",
+  "fails": "A seal at the foot of the tube lets oil take the short way round. The pressure below looks good, the stream coming back looks good, and the crown gets less than its share.",
+  "claims": [
+   {
+    "text": "oil in at 40 to 50 degrees; piston oil at most 30 degrees warmer when it leaves",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. C-10",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "up inside, down outside, and the seals",
+    "kind": "assumed",
+    "source": "our drawing; the maker prints no section that we have read",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_jets",
+   "piston_rod"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the rod is the only link to the piston that never swings"
+ },
+ {
+  "id": "gland_drain",
+  "sub": "piston",
+  "match": "^(gland_drain_|sight_funnel|funnel_|return_spout_)",
+  "title": "Funnel under the gland",
+  "first": "About eight litres a day come down here from every cylinder, black and dirty, and that is when all is well. The funnel is open so that you can see it run.",
+  "does": "What the rings in the floor have scraped off the rod ends here: oil from below, oil from above, soot, and fine metal from things that rub.",
+  "why": "It must never run straight back to the bearings. It goes to a dirty tank, or through a cleaner of its own first.",
+  "learned": "The funnel says how the gland is doing better than any gauge. More than yesterday, and its rings are tired. Nothing at all, and the drain is blocked, and the dirt is going somewhere else.",
+  "claims": [
+   {
+    "text": "the scraper rings remove about 8 litres a day per cylinder; led directly to the sludge tank",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-60",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "drained oil is mixed with sludge and has to be cleaned before it goes back",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, p. 590",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "an open funnel here, and what its stream tells",
+    "kind": "assumed",
+    "source": "our drawing; common practice",
+    "url": ""
+   }
+  ],
+  "see": [
+   "stuffing_box"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. F-60: led directly to the sludge tank"
+ },
+ {
+  "id": "cylinder_block",
+  "sub": "block",
+  "match": "^(cylinder_block$|core_hole_|fitted_joint_|block_end_closure)",
+  "title": "Cylinder block",
+  "first": "You think this is one block. Look for the joints. It is {{word N}}, each cast alone, each as heavy as a loaded lorry, and bolted side by side until they behave like one.",
+  "does": "The liner hangs in it from the top. Around the slots at the foot of the liner the box is full of fresh air, pressed in by the turbochargers and waiting for the piston to let it through.",
+  "why": "The maker casts one box for each cylinder and bolts them together. In one piece it would be 25 metres long and 260 tonnes. The same box serves engines from six cylinders to fourteen.",
+  "made": "Cast iron, poured in sand. The round lids close the holes where the sand of the hollow spaces was raked out afterwards.",
+  "claims": [
+   {
+    "text": "assembled from individual cast-iron cylinder blocks, bolted together to form a rigid whole",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "260.4 tonnes and 24.78 metres for fourteen cylinders",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "built with 6 to 14 cylinders",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 5",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "18.6 tonnes each",
+    "kind": "calculated",
+    "source": "260.4 divided by 14",
+    "url": ""
+   },
+   {
+    "text": "the lids and what they close",
+    "kind": "assumed",
+    "source": "our drawing, after common foundry practice",
+    "url": ""
+   }
+  ],
+  "see": [
+   "tie_rod",
+   "cylinder_liner"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 13: \"individual cast-iron cylinder blocks, bolted together\"; that it saves patterns is our reading"
+ },
+ {
+  "id": "antipolishing_ring",
+  "sub": "block",
+  "match": "^antipolishing_ring$",
+  "title": "The ring that scrapes the piston",
+  "first": "This ring is narrower than the cylinder on purpose. Each time the piston comes up, its crown squeezes through, and the hard carbon that has grown on it is shaved off.",
+  "why": "Left to grow, that crust rubs on the wall like fine sandpaper. The wall goes bright, the oil no longer clings to it, and the rings begin to tear.",
+  "fails": "It is only a loose ring in a step at the top. It has to come out before the piston can, because the piston rings will not pass it.",
+  "learned": "In 2025 researchers suggested that the crust is not all bad: it may shield the rings from hot gas. A scraper leaves enough of it for that, they expect. They have not tried it.",
+  "claims": [
+   {
+    "text": "prevents deposits on the top land, which damage the oil film and cause bore polishing; two scraper edges",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "a carbon shield, and a scraper ring that would leave most of it; not tested",
+    "kind": "published",
+    "source": "Influence of combustion gas temperature on piston deposits, paper 189, 2025, p. 5",
+    "url": "https://www.osti.gov/servlets/purl/3002684"
+   },
+   {
+    "text": "a set of straps for taking the ring out",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. J-13",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "loose in a step",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   },
+   {
+    "text": "that it must come out before the piston",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_crown",
+   "cylinder_liner"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: deposits can \"damage the oil film on the liner and cause bore polishing\""
+ },
+ {
+  "id": "piston_underside_door",
+  "sub": "block",
+  "match": "^(piston_underside_door|door_(window|dog|handle|hinge))",
+  "title": "Door to the piston rings",
+  "first": "Behind this door you can read the health of a cylinder without taking anything apart. Somebody kneels here with a lamp and a mirror while the piston is let down past the ports, and the rings show themselves through the slots.",
+  "does": "Bright and wet is good. Black and dry is bad. Fine upright scratches are the beginning of the end, and they often show on a lower ring first.",
+  "fails": "Oily dirt gathers on the floor in there. If a ring leaks, sparks go down and light it. The exhaust of that cylinder gets hotter, and so does this door.",
+  "learned": "Do not put your palm on it to find out. Slow her down, stop that cylinder's fuel, give it all the oil you can. A sister engine's manual says that the fire should be out in 5 to 15 minutes.",
+  "claims": [
+   {
+    "text": "first marks often on the lower rings; use a mirror",
+    "kind": "published",
+    "source": "Guide for judging condition of relevant piston-running components, version 5.0",
+    "url": "https://web.archive.org/web/20220126052323/https://www.wingd.com/en/documents/w-2s/tribology/wingd-guide-for-judging-condition-of-relevant-piston-running-components-v5/"
+   },
+   {
+    "text": "exhaust and underside temperatures rise; out in 5 to 15 minutes",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "the space under the piston is reached from the supply unit side",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 13",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "what good and bad rings look like",
+    "kind": "assumed",
+    "source": "common experience",
+    "url": ""
+   }
+  ],
+  "see": [
+   "piston_rings",
+   "extinguishing_nozzle"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "judging guide, version 5.0: first marks often on the lower rings; the manual on fires: pdf p. 128"
+ },
+ {
+  "id": "lubricator",
+  "sub": "block",
+  "match": "^(lubricator_|oil_accumulator|accumulator_|pump_(plunger|stroke|feed)|quill_oil_pipe|quill_pipe_clip|cylinder_oil_main)",
+  "title": "Lubricator",
+  "first": "This oil is used once. It is laid on the wall, lives through a few strokes, and burns or is wiped away. At full power the engine loses about 1.7 tonnes of it a day. That is the price of a cylinder that lasts.",
+  "does": "The steel block is a row of small pumps, one for each copper pipe, all pushed by the same piston. The red bottle keeps the push ready.",
+  "fails": "In 1949 a man measured how cylinder oil really arrives. The pump gave one push a turn. At the far end of the pipe, in one test, it came out as a dribble that hardly stopped.",
+  "learned": "In 1925 the engineers of a ship with Sulzer two-strokes began with 12 gallons a day and found that 18 was better. For the same work that is about what this maker asks today.",
+  "claims": [
+   {
+    "text": "fresh oil straight into the cylinders, once through",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 9-1",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "0.9 to 1.3 grams for each kilowatt-hour",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. B-3",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "0.9 grams for each of 80,080 kilowatts, 24 hours",
+    "kind": "calculated",
+    "source": "our sum",
+    "url": ""
+   },
+   {
+    "text": "at best a continuous dribble, on a test imitating a four-stroke trunk engine",
+    "kind": "published",
+    "source": "The Engineer, 25 March 1949, paper on large propelling engines, p. 341",
+    "url": "https://archive.org/details/sim_engineer_1949-01-28_187_supplement"
+   },
+   {
+    "text": "more cylinder oil found advantageous on the first trips",
+    "kind": "published",
+    "source": "Motorship, Two- and Four-Cycle Engines Compared, 1926, p. 592",
+    "url": "https://archive.org/details/motorship_1926-08"
+   }
+  ],
+  "see": [
+   "quill"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "one piston pushes all the small pumps"
+ },
+ {
+  "id": "telltale",
+  "sub": "block",
+  "match": "^(telltale_|seal_telltale)",
+  "title": "Telltale",
+  "first": "This little funnel has one job: to stay dry. It is joined to the space between two rubber rings. If the first ring leaks, a drop comes out here, while the second still holds.",
+  "why": "Two seals without a hole between them are only as good as one, because nobody knows when the first one goes.",
+  "learned": "In 1931 a journal showed an engine with such a hole. Leaks seldom if ever occurred, it said. But water in the crankcase would be so serious that the hole was worth drilling.",
+  "claims": [
+   {
+    "text": "a tell-tale hole between two rubber rings on the liner; leaks seldom if ever occur, but the consequences would be serious",
+    "kind": "published",
+    "source": "The Engineer, 11 September 1931",
+    "url": "https://archive.org/details/sim_engineer_1931-09-11_152_3948"
+   },
+   {
+    "text": "funnel and pipe here",
+    "kind": "assumed",
+    "source": "our drawing",
+    "url": ""
+   },
+   {
+    "text": "why two seals need a hole between them",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "water_jacket"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 11 September 1931: water past the first ring \"is visible immediately at the tell-tale hole\""
+ },
+ {
+  "id": "extinguishing_nozzle",
+  "sub": "block",
+  "match": "^extinguishing_",
+  "title": "Fire nozzle",
+  "first": "It has never been used, one hopes. If the oily dirt under a piston burns, gas or steam comes in here. Steam has its price. When the fire is out, it starts to eat the engine.",
+  "does": "For one cylinder the maker reckons 30 kilos of carbon dioxide.",
+  "learned": "After steam the maker wants the space opened at once, cleaned, dried and oiled against rust. And steam never goes into the crankcase: it could ruin the shaft.",
+  "claims": [
+   {
+    "text": "steam permitted under the pistons but may cause corrosion; not suitable for the crankcase; 30 kg of carbon dioxide per cylinder",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. H-98",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "worn or broken rings and dirt below the piston",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine)",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   }
+  ],
+  "see": [
+   "piston_underside_door"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. H-98: steam may cause corrosion; 30 kg of carbon dioxide for a cylinder"
+ },
+ {
+  "id": "lube_oil_main",
+  "sub": "pipes",
+  "match": "^(lube_(oil_main|riser|reducer|main_start|frame_pad))",
+  "title": "Main oil pipe",
+  "first": "Five bar of oil is what stands between this engine and a pile of scrap. If the pressure falls to 4.1, she waits ten seconds and stops herself.",
+  "why": "A welder can leave beads and scale in a new pipe. The maker has the pipes flushed until neither metal nor dirt is found. It is cheaper to find a bead in a cloth bag than in a bearing.",
+  "made": "Before the pipe may touch the engine it is washed. Warm oil runs through it, past magnets and a sieve finer than a hair, and cloth bags hang on the ends. It goes on until nothing more is caught.",
+  "learned": "After the washing the engine is turned slowly by the motor while somebody looks in and checks that oil runs out of every bearing.",
+  "claims": [
+   {
+    "text": "main bearing oil: alarm at 4.8 bar, slow-down at 4.6, shut-down at 4.1 after 10 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-10",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "flushing with a mesh of at most 0.03 mm and magnets, cotton filter bags at the ends, until no metal and no residue is found; then turned with the turning gear",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-38, F-39",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "what a bead of weld does in a bearing",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bearing_oil",
+   "filter"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual pp. F-38 and F-39: flushed until neither metal nor dirt is found"
+ },
+ {
+  "id": "crosshead_oil_main",
+  "sub": "pipes",
+  "match": "^crosshead_oil_",
+  "title": "Crosshead oil pipe",
+  "first": "In 1878 a bottom end knocked badly on a worn-out collier. The second engineer poured oil down its pipe, and the noise all but went. A young man stood by. Twelve years later he had a patent for doing it with a pump.",
+  "does": "This pipe carries oil at 10 to 12 bar to the crossheads alone, twice the pressure of the rest.",
+  "why": "A pin can jump across an empty gap in seven thousandths of a second and strike like a hammer. If the gap is full, it first has to squeeze the oil out, and the pull is over before it gets there.",
+  "claims": [
+   {
+    "text": "the noise lessened at once and nearly disappeared; patent of 1890 for oil under pressure",
+    "kind": "published",
+    "source": "The Engineer, vol. 147, Obituary, 1929, p. 298-299",
+    "url": "https://archive.org/details/sim_engineer_1929-03-15_147_3818"
+   },
+   {
+    "text": "crosshead oil 10 to 12 bar, main bearing oil 4.8 to 6",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. C-10",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "7 thousandths of a second across 0.45 mm if empty; 0.025 mm of movement if full",
+    "kind": "calculated",
+    "source": "analysis/frontier/knock_1878.json; the 0.45 is assumed",
+    "url": ""
+   }
+  ],
+  "see": [
+   "crosshead_oil_pipe",
+   "crosshead_shell"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/knock_1878.json: 7 thousandths of a second across an empty gap of 0.45 mm, 0.025 mm of movement in a full one; the gap is assumed"
+ },
+ {
+  "id": "filter",
+  "sub": "pipes",
+  "match": "^(filter_|diff_gauge|changeover_|cock_(plug|spindle|arm|cover))",
+  "title": "Double filter",
+  "first": "There are two, and only one is at work. When it is dirty, somebody swings the red lever, the oil goes through the clean one, and the first is opened and washed. The engine never notices.",
+  "does": "The basket holds back anything thicker than a twentieth of a millimetre. The gauge beside it shows how much harder the oil must push to get through, and so how dirty it is.",
+  "why": "One lever moves both cocks, tied by a rod. A man in a hurry could turn one and forget the other, and shut the oil off with his own hand.",
+  "learned": "Look at what lies in the basket before you wash it. White metal is a bearing calling. Threads are somebody's rag.",
+  "claims": [
+   {
+    "text": "full flow can be diverted through either element of a duplex filter",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, p. 238",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "a duplex strainer allows change-over and cleaning while running",
+    "kind": "published",
+    "source": "Motorship, April 1926",
+    "url": "https://archive.org/details/motorship_1926-04"
+   },
+   {
+    "text": "mesh of at most 0.05 mm; alarm at 0.8 bar difference",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-24",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "baskets, lever and rod",
+    "kind": "assumed",
+    "source": "our drawing; the maker leaves the filter to the yard",
+    "url": ""
+   },
+   {
+    "text": "reading what lies in the basket",
+    "kind": "assumed",
+    "source": "common engineering knowledge; we opened no source for it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "lube_oil_main"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "one rod moves both cocks"
+ }
+]

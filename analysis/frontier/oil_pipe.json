@@ -1,0 +1,8 @@
+{
+ "dose_per_quill_per_turn_mm3": 63,
+ "oil_standing_in_the_pipe_mm3": 141372,
+ "pipe_takes_up_when_squeezed_mm3": 353,
+ "turns_of_dose_lost_in_the_squeeze": 5.6,
+ "pressure_wave_down_the_pipe_deg_of_crank": 2.3,
+ "turns_for_oil_to_travel_the_pipe": 2251
+}

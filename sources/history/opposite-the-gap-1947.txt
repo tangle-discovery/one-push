@@ -1,0 +1,52 @@
+Journal of the American Society of Naval Engineers, May 1948, p.217, reprinting extracts from a paper to the Institute of Marine Engineers, London, by way of The British Motor Ship, January 1948. https://archive.org/details/sim_naval-engineers-journal_1948-05_60_2
+Page numbers, words and table checked against the page images. The text below is copied from the image of p.217.
+
+Every piston ring (24 in number) in each of the four pistons examined was free to the extent that, in addition to being easily moved in and out of the grooves, they could be moved circumferentially in their grooves with ease. [...]
+
+The original radial thickness of the five upper piston rings was 21 mm., and when those in Nos. 3, 4, 5 and 6 pistons were gauged after one year's operation the radial thicknesses were found to be as shown in Table 8.
+
+Each piston ring was gauged at nine points and the greatest wear was found to have taken place directly opposite the gap. The opening between the ends (gap) of each ring when inserted in an unused cylinder liner is shown in Table 8, the original opening being 2 mm. [...]
+
+It will be observed that the wear of each of these concentric rings is very uneven, the difference being nearly 4 mm. in some rings. In every case the greatest wear occurred at a point opposite the gap and the least at each side of the gap. This proves the earlier statement that all piston rings were found quite free in their grooves, and that the cause of this uneven wear is due entirely to the uneven outward pressure of the rings.
+
+---
+
+The same, p.218, Table 8, two of the four pistons. Copied from the page image.
+
+Radial thicknesses, mm: max., min., mean | mean wear mm | gap mm
+No. 3 piston
+Top ring 16.2 14.2 15.20 | 5.80 | 35.5
+2nd 17.6 14.3 15.95 | 5.05 | 33.0
+3rd 17.7 15.6 16.65 | 4.35 | 26.0
+4th 18.7 16.6 17.65 | 3.35 | 22.0
+5th 19.1 17.9 18.50 | 2.50 | 16.5
+No. 6 piston
+Top ring 18.2 15.1 16.65 | 4.35 | 27.5
+2nd 18.2 16.5 17.35 | 3.65 | 23.0
+3rd 18.1 16.4 17.25 | 3.75 | 21.5
+4th 19.0 17.1 18.05 | 2.95 | 19.0
+5th 18.9 17.6 18.25 | 2.75 | 17.0
+
+---
+
+The same, p.216, wear of her four liners near the top, on the diameter, and of two in a sister ship. Copied from the page image.
+
+Per 1000 hrs. ... 0.1040 mm. or 0.00409 in.
+Per 1,000,000 revs. ... 0.0150 mm. or 0.00059 in.
+[...]
+The Goldmouth is propelled by an exactly similar engine, and when Nos. 2 and 7 cylinders were opened up and the liners gauged for wear, the engine had operated 5161 hrs. at full speed and made 33,549,300 revolutions on high-grade Diesel fuel. [...]
+Per 1000 hrs. ... 0.0980 mm. or 0.00386 in.
+Per 1,000,000 revs. ... 0.0150 mm. or 0.00059 in.
+
+---
+
+Winterthur Gas & Diesel, Guide for judging condition of relevant piston-running components, version 5.0, 2021, p.3.
+
+Liner specific wear rates (diametrical) from 0.03 to 0.10 mm/1000 hours are considered as acceptable [...] Top ring specific wear rates (radial) of ~0.01 mm/ 1000 hours are to be considered as acceptable
+
+---
+
+The journal of 1948 again, p.215, on the year.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+At the end of this period Nos. 3, 4, 5 and 6 cylinders were opened up and the cylinder liners, piston rings and piston-ring grooves gauged for wear, but before giving figures the author a mention again that the second voyage (8483 miles, 722 hrs, 5,000,000 revolutions) was. made on Diesel fuel.

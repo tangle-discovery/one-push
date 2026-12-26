@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-label="Shaft stress over its continuous limit against speed, with one cylinder's gear out and with cylinders 7 and 8 out" font-family="system-ui, sans-serif" font-size="13" fill="#666">
+<rect width="760" height="460" fill="#fff"/>
+<text x="64" y="28" font-size="17" font-weight="600" fill="#191919">One gap can overload the shaft near full speed. Two opposite gaps do not.</text>
+<text x="64" y="50" >Computed twist in 40 imagined propeller shafts, as a share of what each may carry day after day</text>
+<path d="M64 404H590" stroke="#e6e6e6"/><text x="54" y="408" text-anchor="end">0</text>
+<path d="M64 317.1578947368421H590" stroke="#e6e6e6"/><text x="54" y="321.1578947368421" text-anchor="end">0.5</text>
+<path d="M64 143.4736842105263H590" stroke="#e6e6e6"/><text x="54" y="147.4736842105263" text-anchor="end">1.5</text>
+<path d="M64 230.31578947368422H590" stroke="#191919" stroke-width="1.5"/><text x="54" y="234.31578947368422" text-anchor="end" fill="#191919">1</text><text x="70" y="223.31578947368422" fill="#191919">limit</text>
+<text x="83.48148148148148" y="424" text-anchor="middle">50</text><text x="180.88888888888889" y="424" text-anchor="middle">60</text><text x="278.2962962962963" y="424" text-anchor="middle">70</text><text x="375.7037037037037" y="424" text-anchor="middle">80</text><text x="473.11111111111114" y="424" text-anchor="middle">90</text><text x="570.5185185185185" y="424" text-anchor="middle">100</text><text x="327" y="448" text-anchor="middle">revolutions per minute</text>
+<path d="M64.0,379.7L180.9,369.3L297.8,346.5L414.7,265.6L473.1,197.3L492.6,171.3L512.1,159.1L531.6,153.9L551.0,138.3L570.5,112.2L590.0,112.2L590.0,292.3L570.5,300.7L551.0,311.9L531.6,318.7L512.1,323.4L492.6,326.7L473.1,333.0L414.7,348.9L297.8,374.3L180.9,381.6L64.0,387.6Z" fill="#257de0" fill-opacity=".2"/><path d="M64.0,383.9L180.9,375.2L297.8,363.5L414.7,319.6L473.1,286.1L492.6,276.2L512.1,268.7L531.6,258.3L551.0,233.3L570.5,211.2L590.0,199.1" fill="none" stroke="#257de0" stroke-width="2"/>
+<path d="M64.0,385.1L180.9,382.8L297.8,384.7L414.7,365.8L473.1,377.4L492.6,372.7L512.1,376.6L531.6,372.0L551.0,366.8L570.5,366.8L590.0,370.7L590.0,383.5L570.5,378.8L551.0,382.5L531.6,385.6L512.1,386.3L492.6,387.0L473.1,385.9L414.7,383.2L297.8,392.7L180.9,390.2L64.0,392.0Z" fill="#f47230" fill-opacity=".25"/><path d="M64.0,388.7L180.9,387.3L297.8,390.0L414.7,380.0L473.1,383.0L492.6,384.4L512.1,384.5L531.6,382.5L551.0,376.0L570.5,373.3L590.0,376.7" fill="none" stroke="#f47230" stroke-width="2"/>
+<text x="600" y="197.05263157894734" fill="#191919" font-weight="600">one cylinder out</text><text x="600" y="214.05263157894734" >line: middle shaft</text><text x="600" y="230.05263157894734" >band: 8 of 10 shafts</text>
+<text x="600" y="374.7315789473684" fill="#191919" font-weight="600">7 and 8 both out</text>
+</svg>

@@ -1,0 +1,8 @@
+International Marine Engineering, New York, March 1915, Economy Talks by "Old Scotch", Lubrication (page without a number, after 128). https://archive.org/details/marine-engineering_1915-03
+Words checked against the page image; copied from it.
+
+If you really want to find out how little oil a marine engine can run on with safety, just get caught out at sea about a thousand miles from home some time, and find that owing to the gage glass on your oil tank being filled, with the gage cocks at top and bottom shut off, you thought you had twice as much oil on hand as you really had. That occurred to me one time, and I have no doubts but what the same experience has fallen to the lot of many other engineers. It kind of makes you feel sick to find that you have only two days' quantity of oil on hand when you thought you had at least enough for a week's run. [...]
+
+"How did we do it?" did I hear you say? Well, my boy, it was simply a case of economy applied strictly on the ground of necessity. We made every drop of oil count, and we got into port with about ten gallons of oil to spare. [...]
+
+That experience taught me a good lesson, and one that I have profited by ever since. With an ordinary automatic lubricator secured to the engine casing I usually cut out all the oil drips except the two to the crosshead pins on each cylinder, and make the oilers oil all the other journals by hand. Crankpins, if watched closely, can be oiled by hand entirely

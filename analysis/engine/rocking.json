@@ -1,0 +1,105 @@
+{
+ "made_by": "analysis/engine/rocking.py",
+ "kind": "computed",
+ "solids": {
+  "shaft": "2026-12-24 18:38:05 62e2ab9215ed",
+  "running": "2026-12-24 19:12:57 6d03ecbf8d15",
+  "piston": "2026-12-24 19:12:57 0a3d529d8587",
+  "bedplate": "2026-12-24 19:13:28 9b0e319c2705"
+ },
+ "bearings": {
+  "crankpin": {
+   "at": 0.0,
+   "width": 356.0,
+   "shell": 356.0,
+   "off": 0.0,
+   "journal": 990.0,
+   "clearance": 0.35,
+   "across": 0.45
+  }
+ },
+ "assumed": {
+  "viscosity": 0.035,
+  "pin_clearance": 0.00035,
+  "pin_ring": 0.2,
+  "pin_supply": 500000.0,
+  "crosshead_clearance": 0.00025,
+  "crosshead_ring": 0.2,
+  "crosshead_supply": 1200000.0
+ },
+ "runs": [
+  {
+   "load": 1,
+   "bearing": "crankpin",
+   "grid": "48 x 6",
+   "steps_per_degree": 2,
+   "smallest_film_um": 9.33,
+   "at_deg": 272,
+   "film_in_the_middle_um": 14.43,
+   "most_pressure_bar": 552,
+   "most_load_kN": 6802,
+   "unsettled": 0
+  },
+  {
+   "load": 1,
+   "bearing": "crankpin",
+   "grid": "72 x 8",
+   "steps_per_degree": 2,
+   "smallest_film_um": 10.66,
+   "at_deg": 273,
+   "film_in_the_middle_um": 17.56,
+   "most_pressure_bar": 555,
+   "most_load_kN": 6802,
+   "unsettled": 0
+  },
+  {
+   "load": 1,
+   "bearing": "crankpin",
+   "grid": "96 x 12",
+   "steps_per_degree": 2,
+   "smallest_film_um": 10.59,
+   "at_deg": 250,
+   "film_in_the_middle_um": 18.59,
+   "most_pressure_bar": 557,
+   "most_load_kN": 6802,
+   "unsettled": 0
+  },
+  {
+   "load": 1,
+   "bearing": "crankpin",
+   "grid": "72 x 8",
+   "steps_per_degree": 4,
+   "smallest_film_um": 10.64,
+   "at_deg": 273,
+   "film_in_the_middle_um": 17.52,
+   "most_pressure_bar": 555,
+   "most_load_kN": 6802,
+   "unsettled": 0
+  },
+  {
+   "load": 0.75,
+   "bearing": "crankpin",
+   "grid": "72 x 8",
+   "steps_per_degree": 2,
+   "smallest_film_um": 10.9,
+   "at_deg": 244,
+   "film_in_the_middle_um": 17.32,
+   "most_pressure_bar": 591,
+   "most_load_kN": 7424,
+   "unsettled": 0
+  },
+  {
+   "load": 0.5,
+   "bearing": "crankpin",
+   "grid": "72 x 8",
+   "steps_per_degree": 2,
+   "smallest_film_um": 11.6,
+   "at_deg": 252,
+   "film_in_the_middle_um": 17.34,
+   "most_pressure_bar": 549,
+   "most_load_kN": 6704,
+   "unsettled": 0
+  }
+ ],
+ "missing": 0
+}

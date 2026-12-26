@@ -1,0 +1,563 @@
+{
+ "_doc": "made by analysis/engine/solids.py from dense/out; kg, m, kg m2; index 0 = free end; unbalance = [along the crank, across it in the direction of motion], kg m",
+ "cylinders": [
+  {
+   "crosshead_kg": 12617.301913,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.815887,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.285877
+  },
+  {
+   "crosshead_kg": 12617.301948,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.815795,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.286023
+  },
+  {
+   "crosshead_kg": 12617.301969,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.815531,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.286115
+  },
+  {
+   "crosshead_kg": 12617.302106,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.81675,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.288495
+  },
+  {
+   "crosshead_kg": 12617.301781,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.81513,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.285183
+  },
+  {
+   "crosshead_kg": 12617.302602,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.817167,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.289954
+  },
+  {
+   "crosshead_kg": 12617.302516,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.816277,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.287203
+  },
+  {
+   "crosshead_kg": 12617.302945,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.81805,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.291834
+  },
+  {
+   "crosshead_kg": 12622.146896,
+   "crosshead_centre_x": -0.001271,
+   "rod_kg": 7610.816652,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.288814
+  },
+  {
+   "crosshead_kg": 12617.302693,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.817027,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.289127
+  },
+  {
+   "crosshead_kg": 12617.30271,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.817383,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.290312
+  },
+  {
+   "crosshead_kg": 12617.302744,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.817291,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.289667
+  },
+  {
+   "crosshead_kg": 12617.302765,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.817027,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.289114
+  },
+  {
+   "crosshead_kg": 12617.302902,
+   "crosshead_centre_x": -0.001272,
+   "rod_kg": 7610.818246,
+   "rod_centre_from_pin": 1.562062,
+   "rod_centre_off_line": 0.005111,
+   "rod_inertia": 13211.292431
+  }
+ ],
+ "shaft": {
+  "mass": 446416.102668,
+  "moment_about_axis": [
+   4.142475,
+   202.014476
+  ],
+  "inertia": 351897.037773,
+  "damper_ring_inertia": 1988.52563,
+  "damper_ring_kg": 3223.258698,
+  "lumps": [
+   {
+    "name": "free end",
+    "kg": 2542.575091,
+    "y": -1.606729,
+    "unbalance": [
+     8e-06,
+     -2.4e-05
+    ],
+    "inertia": 625.958211
+   },
+   {
+    "name": "cylinder position 1",
+    "kg": 31577.407791,
+    "y": -0.110191,
+    "unbalance": [
+     9611.182343,
+     -8e-06
+    ],
+    "inertia": 21289.994546
+   },
+   {
+    "name": "cylinder position 2",
+    "kg": 27586.758604,
+    "y": 1.68,
+    "unbalance": [
+     9544.149824,
+     5.5e-05
+    ],
+    "inertia": 20758.7438
+   },
+   {
+    "name": "cylinder position 3",
+    "kg": 27599.798075,
+    "y": 3.36,
+    "unbalance": [
+     9534.153304,
+     0.000189
+    ],
+    "inertia": 20767.955879
+   },
+   {
+    "name": "cylinder position 4",
+    "kg": 27504.825032,
+    "y": 5.04,
+    "unbalance": [
+     9611.218244,
+     -2.8e-05
+    ],
+    "inertia": 20700.887138
+   },
+   {
+    "name": "cylinder position 5",
+    "kg": 27504.758237,
+    "y": 6.72,
+    "unbalance": [
+     9611.168233,
+     -2e-05
+    ],
+    "inertia": 20700.849192
+   },
+   {
+    "name": "cylinder position 6",
+    "kg": 27504.845121,
+    "y": 8.4,
+    "unbalance": [
+     9611.233181,
+     -0.000135
+    ],
+    "inertia": 20700.898963
+   },
+   {
+    "name": "cylinder position 7",
+    "kg": 31581.401711,
+    "y": 10.185812,
+    "unbalance": [
+     9611.211497,
+     6e-05
+    ],
+    "inertia": 21678.484666
+   },
+   {
+    "name": "cylinder position 8",
+    "kg": 31581.46634,
+    "y": 12.564188,
+    "unbalance": [
+     9611.258164,
+     8.1e-05
+    ],
+    "inertia": 21678.518205
+   },
+   {
+    "name": "cylinder position 9",
+    "kg": 27504.842701,
+    "y": 14.35,
+    "unbalance": [
+     9611.233894,
+     -7.2e-05
+    ],
+    "inertia": 20700.901371
+   },
+   {
+    "name": "cylinder position 10",
+    "kg": 27504.833916,
+    "y": 16.03,
+    "unbalance": [
+     9611.225683,
+     -3.7e-05
+    ],
+    "inertia": 20700.893302
+   },
+   {
+    "name": "cylinder position 11",
+    "kg": 27504.847233,
+    "y": 17.71,
+    "unbalance": [
+     9611.235913,
+     -5.9e-05
+    ],
+    "inertia": 20700.902676
+   },
+   {
+    "name": "cylinder position 12",
+    "kg": 27914.356168,
+    "y": 19.39,
+    "unbalance": [
+     9343.808909,
+     3.6e-05
+    ],
+    "inertia": 21005.314322
+   },
+   {
+    "name": "cylinder position 13",
+    "kg": 27578.829631,
+    "y": 21.07,
+    "unbalance": [
+     9550.438634,
+     6e-06
+    ],
+    "inertia": 20753.138753
+   },
+   {
+    "name": "cylinder position 14",
+    "kg": 23692.49415,
+    "y": 22.614834,
+    "unbalance": [
+     9611.272189,
+     2.6e-05
+    ],
+    "inertia": 20225.817772
+   },
+   {
+    "name": "gear bay",
+    "kg": 10130.054568,
+    "y": 11.375,
+    "unbalance": [
+     -0.221535,
+     -0.148808
+    ],
+    "inertia": 20114.786428
+   },
+   {
+    "name": "driving end",
+    "kg": 36378.749603,
+    "y": 24.752103,
+    "unbalance": [
+     -0.004533,
+     0.004111
+    ],
+    "inertia": 36804.466919
+   }
+  ],
+  "damper_leaves": [
+   [
+    355.0,
+    228.0,
+    11.0,
+    523.0,
+    24
+   ],
+   [
+    318.0,
+    228.0,
+    10.0,
+    560.1,
+    24
+   ],
+   [
+    266.0,
+    228.0,
+    9.4,
+    612.4,
+    24
+   ],
+   [
+    228.0,
+    214.0,
+    9.4,
+    664.8,
+    24
+   ]
+  ]
+ },
+ "other_moving_kg": 856.618556,
+ "by_name_t": {
+  "main_journal": 91.5,
+  "crankpin": 27.62,
+  "thrust_shaft": 18.73,
+  "crank_web_14": 17.88,
+  "crank_web_8": 17.88,
+  "crank_web_11": 17.88,
+  "crank_web_6": 17.88,
+  "crank_web_9": 17.88,
+  "crank_web_10": 17.88,
+  "crank_web_4": 17.88,
+  "crank_web_7": 17.88,
+  "crank_web_1": 17.88,
+  "crank_web_5": 17.88,
+  "crank_web_counterweighted_13": 17.87,
+  "crank_web_counterweighted_2": 17.87,
+  "crank_web_counterweighted_3": 17.87,
+  "crank_web_counterweighted_12": 17.87,
+  "journal_with_coupling_flange": 15.78,
+  "flywheel": 10.33,
+  "free_end_shaft": 7.89,
+  "crank_gear_wheel_half_b": 4.37,
+  "crank_gear_wheel_half": 4.37,
+  "intermediate_shaft": 3.91,
+  "flywheel_ring": 2.29,
+  "damper_inner_star": 1.69,
+  "damper_intermediate_piece": 1.43,
+  "flywheel_coupling_bolt": 0.69,
+  "damper_side_plate_front": 0.6,
+  "damper_side_plate_rear": 0.6,
+  "damper_clamping_ring": 0.6,
+  "gear_wheel_clamp_ring_half": 0.53,
+  "coupling_bolt": 0.48,
+  "counterweight_12": 0.41,
+  "journal_end_cover": 0.29,
+  "coupling_nut": 0.24,
+  "damper_hub_bolt": 0.21,
+  "flywheel_coupling_nut": 0.19,
+  "damper_spring_leaf_1": 0.17,
+  "flywheel_bolt": 0.15,
+  "damper_spring_leaf_2": 0.14
+ },
+ "crankshaft_kg": 411760.091995,
+ "crankshaft_fittings_kg": {
+  "web_lifting_plug": 114.342617,
+  "journal_end_cover": 286.310154,
+  "counterweight_2": 80.427051,
+  "counterweight_3": 93.477534,
+  "counterweight_12": 406.397833,
+  "counterweight_13": 72.43893,
+  "coupling_bolt": 481.471474,
+  "coupling_nut": 240.187784,
+  "crank_gear_wheel_half": 4365.63678,
+  "gear_wheel_clamp_ring_half": 530.733588,
+  "crank_gear_wheel_half_b": 4368.820268,
+  "hex_m56_210": 50.703621,
+  "nut_m56": 12.516073,
+  "clamp_screw_m30": 37.277188,
+  "clamp_screw_m24": 20.388141
+ },
+ "crankshaft_halves_kg": [
+  200458.493272,
+  211301.598722
+ ],
+ "crankshaft_halves_mm": [
+  12950,
+  13995
+ ],
+ "piston_kg": 5206.340914,
+ "crosshead_only_kg": 7410.960999,
+ "bearings": {
+  "crankpin": {
+   "at": 0.0,
+   "width": 356.0,
+   "shell": 356.0,
+   "off": 0.0,
+   "journal": 990.0,
+   "clearance": 0.35,
+   "across": 0.45
+  },
+  "crosshead": {
+   "at": 0.0,
+   "width": 872.0,
+   "shell": 872.0,
+   "off": 0.0,
+   "journal": 900.0,
+   "clearance": 0.25
+  },
+  "main": [
+   {
+    "at": -840.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 840.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 2520.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 4200.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 5880.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 7560.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 9240.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 10920.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 11830.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 13510.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 15190.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 16870.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 18550.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 20230.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 21910.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 23590.0,
+    "width": 334.0,
+    "shell": 334.0,
+    "off": -42.5,
+    "journal": 990.0,
+    "clearance": 0.35
+   },
+   {
+    "at": 24500.0,
+    "width": 419.0,
+    "shell": 419.0,
+    "off": 0.0,
+    "journal": 990.0,
+    "clearance": 0.35
+   }
+  ]
+ },
+ "made_from": {
+  "shaft": "2026-12-24 23:53:19 3149668ab84f",
+  "running": "2026-12-24 23:44:59 b2393087ab5a",
+  "piston": "2026-12-24 23:37:32 31801c51681f",
+  "bedplate": "2026-12-24 23:53:19 06514cfd69ff"
+ }
+}

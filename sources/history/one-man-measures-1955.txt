@@ -1,0 +1,45 @@
+The same page, first lines. Read on the page image.
+
+the double-acting two-stroke engine has a greatly increased wear rate on boiler oil despite the use of detergent cylinder oils.
+
+---
+
+The Engineer, 4 February 1955, p.154, by the chief superintendent engineer of a Liverpool shipping line. https://archive.org/details/sim_engineer_1955-02-04_199
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The first step to eliminate the sources of error was to appoint one man to take all the wear measurements since it was 125 - / a | ; 75 LN / ;~ LT V 9 23 4:4. 828 (2 R's Hours in Use (thousands) Fig. 6—Effective rate of wear of cylinder liner found that the errors of measurement as between individuals outweighed the wear due to 1000 hours of operating life
+
+---
+
+The same page: 83 liners, nine ships, by least squares.
+
+y=10x+4, where y is average wear per thousand hours and x is the ratio of time on boiler oil to time on diesel oil.
+
+[Wear is in thousandths of an inch: the limit on the same page is "160 thousandths of an inch total wear". The figure caption gives x as hours on boiler oil over hours on boiler and diesel oil.]
+
+---
+
+The same page.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+no extraneous factor such as the type of piston ring or grade of cylinder lubricating oil exerts a major influence on the wear, within, of course, the limits of the types and grades used
+
+---
+
+The same page.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+With this wear rate approximately one-third of the profit in using boiler fuel is lost in extra replacement of liners and rings
+
+---
+
+The same page: the sample.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+When sufficient data had been collected, statistical techniques were applied to a sample of eighty-three liners from nine ships with the following results :— (1) Fifteen liners were removed from service owing to cracking ; (2) Neglecting cracked liners, the method [...] of least squares gave the equation
+
+---
+
+The same page: his doubt, and the caption of Fig. 8.
+
+This is somewhat surprising and it will be interesting to see whether this conclusion is substantiated by experience of a much [...] larger sample in due course. [...] Histogram for sixty-eight liners

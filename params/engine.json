@@ -1,0 +1,1107 @@
+{
+ "_doc": "Single source of main dimensions. Every entry: value, unit, kind (published|measured|computed|assumed), ref, note. Everything downstream reads this file. Frame: X athwartships (+X exhaust/turbocharger side), Y along the shaft from cylinder 1 at the free end toward the driving end, Z up; origin on the crank axis at cylinder 1. Crank angle 0 = firing top dead centre, positive in rotation.",
+ "engine": {
+  "model": "Wartsila-Sulzer 14RT-flex96C (RTA96C with common rail)",
+  "rating": "R1 of the 2003-2007 rating: 80 080 kW at 102 rpm",
+  "sources": {
+   "TR": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf",
+   "MIM": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf",
+   "MIMflexB": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf",
+   "MIMflexA": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+  }
+ },
+ "n_cyl": {
+  "value": 14,
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "6-14 offered; 13 and 14 only as RT-flex"
+ },
+ "bore": {
+  "value": 960,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": ""
+ },
+ "stroke": {
+  "value": 2500,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": ""
+ },
+ "rpm": {
+  "value": 102,
+  "unit": "1/min",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "R1; layout field 92-102"
+ },
+ "power_cyl": {
+  "value": 5720,
+  "unit": "kW",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.5, 23",
+  "note": "R1 per cylinder. A later edition rates 6030 kW, 19.6 bar, Pmax 153 bar: do not mix the two sets"
+ },
+ "bmep": {
+  "value": 18.6,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.5, 23",
+  "note": "checks: P/(V*n) = 18.59 bar"
+ },
+ "p_max": {
+  "value": 145,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.5",
+  "note": "R1, 5720 kW rating"
+ },
+ "p_scav": {
+  "value": 3.6,
+  "unit": "bar abs",
+  "kind": "published",
+  "ref": "validation/data/rta96c_performance_curves.csv (RTA96C MIM Fig. L5 p.L-15)",
+  "note": "2.58 bar gauge at 101.6 rpm, read off a printed curve. The sheet is a specimen: the fields for engine number and rating are blank, so nothing shows that it was measured on any one engine, or on which"
+ },
+ "bsfc_r1": {
+  "value": 171,
+  "unit": "g/kWh",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "LHV 42.7 MJ/kg, ISO conditions, tolerance +5%; part load in validation/data/rtflex96c_bsfc_vs_load.csv"
+ },
+ "cyl_pitch": {
+  "value": 1680,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "difference of length A between 6 and 7 cylinders, and every later step"
+ },
+ "rod_length": {
+  "value": 2900,
+  "unit": "mm",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_firing.py from RTA96C Marine Installation Manual table D2 p.D-10",
+  "note": "+/-10. The maker's M4V/M2V ratio gives 2905-2909 for four engines, and the guide-force lever 1/0.241 = 4.149 m equals half the stroke + 2900. Two weaker readings are lower: 2870 on the scaled section, 2880 from the parts list"
+ },
+ "crosshead_to_crown": {
+  "value": 4450,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-30. Read as 4480 with a drawn pin height that implies a 2870 rod; reduced by 30 so that the crown height at TDC (8.60 m, 36 mm into the cover) stays as drawn with the 2900 rod"
+ },
+ "main_journal_d": {
+  "value": 990,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.21-21",
+  "note": "table 4.1, d_j. Shell mass had given 987"
+ },
+ "crankpin_d": {
+  "value": 990,
+  "unit": "mm",
+  "kind": "computed",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-14: shell 1030 OD x 370 long, 91 kg gives 990 mm bore",
+  "note": "+/-4"
+ },
+ "crosshead_pin_d": {
+  "value": 900,
+  "unit": "mm",
+  "kind": "computed",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-14: shell 940 OD x 875 long, 202 kg gives 898 mm bore; the section drawing gives 920",
+  "note": "+/-15; a detail drawing would settle it"
+ },
+ "piston_rod_d": {
+  "value": 370,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-8; scraper ring set is 420 OD (p.K-15)"
+ },
+ "exhaust_valve_d": {
+  "value": 510,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-12",
+  "note": "spindle disc diameter, spindle 1860 long, 236 kg. Seat insert 634 OD x 172; free seat bore not given, a little smaller"
+ },
+ "exhaust_valve_lift": {
+  "value": 140,
+  "unit": "mm",
+  "kind": "assumed",
+  "ref": "from memory; not yet found in a source",
+  "note": "sets the flow area near full lift; about the largest useful lift, since the curtain then nearly equals the throat"
+ },
+ "exh_open": {
+  "value": 120,
+  "unit": "deg after TDC",
+  "kind": "assumed",
+  "ref": "inside the 110-120 deg usual for the type (from memory, no source found)",
+  "note": "100 % load. Was 115 here and 120 in cycle.json until this became the only home"
+ },
+ "exh_close": {
+  "value": 262.2,
+  "unit": "deg after TDC",
+  "kind": "assumed",
+  "ref": "follows from compression_ratio_geom: the closing angle that gives compression over scavenge pressure 33.9 as on the trial sheet at 101 rpm (validation/data/rta96c_performance_curves.csv), found by analysis/cycle/compression.mjs",
+  "note": "100 % load. The sheet fixes only the pair: 6.7 degrees of closing for one unit of ratio. An indicator diagram with the valve lift marked would settle it. Was 262, then 258, before"
+ },
+ "scav_port_open": {
+  "value": 146.6,
+  "unit": "deg after TDC",
+  "kind": "computed",
+  "ref": "analysis/cycle/valve_area.py from the solids: rim of the crown at the top edge of the ports",
+  "note": "symmetric; the maker's section, measured by sources/measure_section.py, gives 147 +/-3"
+ },
+ "n_scav_ports": {
+  "value": 32,
+  "unit": "-",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "angular spacing of the drawn ports 11.0 +/-0.4 deg"
+ },
+ "compression_ratio_geom": {
+  "value": 18.37,
+  "unit": "-",
+  "kind": "computed",
+  "ref": "analysis/cycle/valve_area.py --write from flow/geometry_engine.json, cut from the solids of dense/out: 102.4 litres between crown, liner, cover and valve plus 1.8 litres round the crown down to the first ring",
+  "note": "full swept volume over clearance. No published figure fixes it: the trial sheet is met by every ratio from 15 to 22 with a closing angle to suit (validation/cycle/compression.json), the section drawing gives 25.6 (23-28 for +/-10 mm of rod length). BAND: 15 to 22 is what the published pressures allow; state it wherever the ratio is shown. The model takes what is drawn; the crown is not moved for the model's sake. A lead wire or the shim table of a real engine would settle it"
+ },
+ "z_bedplate_bottom": {
+  "value": -1800,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "dimension C: seating face of the bedplate"
+ },
+ "z_bedplate_top": {
+  "value": 424,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-10, joint to the columns"
+ },
+ "z_column_top": {
+  "value": 4770,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-10, underside of cylinder jacket"
+ },
+ "z_jacket_top": {
+  "value": 7020,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-10, top of the cast block; the liner shoulder sits higher, on the collar"
+ },
+ "z_engine_top": {
+  "value": 10925,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2",
+  "note": "dimension D: top of the exhaust valve actuator on Fig. H1. The exhaust manifold stands higher, see z_exhaust_manifold_top"
+ },
+ "width_bedplate": {
+  "value": 4480,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "dimension B"
+ },
+ "n_injectors": {
+  "value": 3,
+  "unit": "per cylinder",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.17",
+  "note": "symmetrically distributed in the cover"
+ },
+ "n_piston_rings": {
+  "value": 4,
+  "unit": "-",
+  "kind": "assumed",
+  "ref": "from memory; not yet found in a source",
+  "note": ""
+ },
+ "n_turbochargers": {
+  "value": 4,
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, October 2012, part 1 (wartsila.com, archived), p.2-3, 7-2",
+  "note": "14 cylinders: 4 x TPL85B14 (10.52 t each) or 4 x MET83MA (11.1 t each)"
+ },
+ "firing_order": {
+  "value": [
+   1,
+   6,
+   13,
+   10,
+   5,
+   3,
+   8,
+   12,
+   11,
+   2,
+   4,
+   9,
+   14,
+   7
+  ],
+  "unit": "-",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_14.py from RT-flex96C-B Marine Installation Manual table 5.1 p.5-2 (validation/data/rtflex96c_external_moments.csv)",
+  "note": "inferred from the maker's moment table, not printed by the maker. Uneven intervals, 19 to 31 deg. Mirror image and reverse fit equally, so which end is cylinder 1 is not determined; no rival order found in random-restart search, which is not a proof"
+ },
+ "mean_piston_speed": {
+  "value": 8.5,
+  "unit": "m/s",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.5",
+  "note": ""
+ },
+ "engine_length_A": {
+  "value": 25914,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "bedplate length, 14 cylinders"
+ },
+ "gear_bay_length": {
+  "value": 910,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "8 or more cylinders have a mid-engine drive bay: A(8)-A(7) = 2590 = 1680 + 910"
+ },
+ "overhang_I": {
+  "value": 723,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "free end of the drawing, beyond A"
+ },
+ "overhang_K": {
+  "value": 676,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "other end, beyond A"
+ },
+ "engine_height_D": {
+  "value": 10925,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2",
+  "note": "crank axis to top of valve actuator"
+ },
+ "width_exhaust_E": {
+  "value": 5232,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "crank axis to outermost face, turbocharger side"
+ },
+ "piston_dismantling_F": {
+  "value": 12950,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "crank axis to crane hook, vertical piston lift"
+ },
+ "z_oilpan_bottom": {
+  "value": -2594,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "dimension G: lowest point, sump below the seating"
+ },
+ "engine_mass": {
+  "value": 2300,
+  "unit": "t",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": "net, without oil and water"
+ },
+ "engine_mass_by_cyl": {
+  "value": {
+   "6": 1160,
+   "7": 1290,
+   "8": 1470,
+   "9": 1620,
+   "10": 1760,
+   "11": 1910,
+   "12": 2050,
+   "13": 2160,
+   "14": 2300
+  },
+  "unit": "t",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": ""
+ },
+ "engine_length_by_cyl": {
+  "value": {
+   "6": 11564,
+   "7": 13244,
+   "8": 15834,
+   "9": 17514,
+   "10": 19194,
+   "11": 20874,
+   "12": 22554,
+   "13": 24234,
+   "14": 25914
+  },
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": ""
+ },
+ "rating_corners": {
+  "value": {
+   "R1": [
+    5720,
+    102,
+    18.6,
+    171
+   ],
+   "R2": [
+    4000,
+    102,
+    13.0,
+    163
+   ],
+   "R3": [
+    5160,
+    92,
+    18.6,
+    171
+   ],
+   "R4": [
+    4000,
+    92,
+    14.4,
+    164
+   ]
+  },
+  "unit": "kW/cyl, rpm, bar, g/kWh",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.23",
+  "note": ""
+ },
+ "fuel_rail_pressure": {
+  "value": 1000,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.8, 9",
+  "note": "nominal"
+ },
+ "servo_oil_pressure": {
+  "value": 200,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.8, 9",
+  "note": ""
+ },
+ "starting_air_pressure": {
+  "value": 30,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.9",
+  "note": ""
+ },
+ "hydraulic_tool_pressure": {
+  "value": 1500,
+  "unit": "bar",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.21",
+  "note": "working pressure of the stud tensioning jacks"
+ },
+ "n_cover_studs": {
+  "value": 8,
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.17",
+  "note": "elastic studs"
+ },
+ "cyl_oil_feed_rate": {
+  "value": [
+   0.9,
+   1.1
+  ],
+  "unit": "g/kWh",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.18",
+  "note": "accumulator system 1.1, 0.9 after analysis; later Pulse Feed 0.7-0.8 (Wartsila Technical Journal 02.2010 p.44)"
+ },
+ "materials": {
+  "value": {
+   "cover": "forged steel, bore cooled",
+   "exhaust_valve": "Nimonic 80A",
+   "crown": "forged steel, jet-shaker oil cooled, no coating",
+   "cylinder_jacket": "individual cast-iron blocks bolted together",
+   "bedplate": "welded",
+   "columns": "welded, A-shaped, double-walled",
+   "main_bearing": "white metal shells",
+   "crosshead_bearing": "thin white metal shells, full-width lower half, separate elevated-pressure oil",
+   "rings": "chromium-ceramic coated",
+   "piston_skirt": "short, two bronze rubbing bands"
+  },
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.13-18",
+  "note": ""
+ },
+ "wear_tbo": {
+  "value": {
+   "cylinder_overhaul_interval": 3
+  },
+  "unit": "years",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.4, 17",
+  "note": "maker claim"
+ },
+ "crankshaft_construction": {
+  "value": "semi-built: solid-forged pin/web throws, journals shrunk in",
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C and RTA96C Technology Review, 01.2007 (wartsila.com, archived), p.14",
+  "note": ""
+ },
+ "z_exhaust_manifold_top": {
+  "value": 11450,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-20; same height on Fig. H19 (p.H-23). Highest point of the engine: 14.04 m above the sump bottom"
+ },
+ "cylinder_numbering": {
+  "value": "from the driving end (propeller) to the free end",
+  "unit": "-",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.B-4",
+  "note": "The frame of this file starts Y at the free-end cylinder: real cylinder number = n_cyl + 1 - index"
+ },
+ "rotation": {
+  "value": "clockwise seen from the propeller towards the engine",
+  "unit": "-",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.B-1",
+  "note": "seen that way the exhaust side is on the right: after TDC the crankpin moves towards the exhaust side (+X)"
+ },
+ "L_driving_end": {
+  "value": 1944,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2, H-23",
+  "note": "driving-end bedplate edge to nearest cylinder axis"
+ },
+ "N_free_end": {
+  "value": 1220,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2, H-23",
+  "note": "free-end cylinder axis to bedplate edge"
+ },
+ "camshaft_height_O": {
+  "value": 3460,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2",
+  "note": "crank axis to camshaft axis (RTA version); axis seen in Fig. B1"
+ },
+ "crankpin_bore": {
+  "value": 370,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-8"
+ },
+ "piston_rod_bore": {
+  "value": 118,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-8"
+ },
+ "scav_port_height": {
+  "value": 152,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-8; lower edge about 36 mm below the crown rim at BDC"
+ },
+ "z_liner_top": {
+  "value": 8562,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-10, joint to the cover"
+ },
+ "z_liner_bottom": {
+  "value": 5315,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-12"
+ },
+ "z_cover_top": {
+  "value": 9135,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-10"
+ },
+ "crown_above_liner_top_at_TDC": {
+  "value": 36,
+  "unit": "mm",
+  "kind": "measured",
+  "ref": "measured on the scaled section, RTA96C Marine Installation Manual Fig. B1 p.B-1, by sources/measure_section.py (scale from the 1250 mm throw; bedplate width checks to 0.3%)",
+  "note": "+/-12: at TDC the crown stands inside the cover recess"
+ },
+ "liner": {
+  "value": {
+   "length": 3237,
+   "od_collar": 1445,
+   "mass_kg": 9000,
+   "quills": 16
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-6, K-7, H-4",
+  "note": "complete 9.3 t in table H3"
+ },
+ "cover": {
+  "value": {
+   "size": [
+    1650,
+    1650,
+    570
+   ],
+   "mass_kg": 6890,
+   "mass_complete_kg": 10380,
+   "stud_mass_kg": 166
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-8, K-9, H-4",
+  "note": ""
+ },
+ "piston": {
+  "value": {
+   "assembly_mass_kg": 5465,
+   "assembly_length": 4096,
+   "head_mass_kg": 1420,
+   "head_height": 430,
+   "skirt_mass_kg": 361,
+   "skirt_height": 308,
+   "ring_set_kg": 59
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-17",
+  "note": "5.97 t, 4.85 m complete with rod in table H3 (with gland and rings)"
+ },
+ "ring_section": {
+  "value": [
+   20,
+   30
+  ],
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-17",
+  "note": "spare ring set 960 x 20 x 30"
+ },
+ "conrod": {
+  "value": {
+   "mass_kg": 7900,
+   "overall_length": 4170,
+   "top_cap": [
+    1250,
+    615,
+    880
+   ],
+   "bottom_cover": [
+    1410,
+    675,
+    370
+   ],
+   "bottom_stud": "110 dia x 1145, M110x6, 2 off",
+   "top_stud": "80 dia x 813, M80x6, 4 off"
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-4, K-14",
+  "note": ""
+ },
+ "crosshead_mass": {
+  "value": 7460,
+  "unit": "kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-4",
+  "note": "with guide shoes"
+ },
+ "tie_rod": {
+  "value": {
+   "length": 9550,
+   "mass_kg": 1220
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.18-3",
+  "note": "the older RTA96C manual p.H-4 lists 9410 mm and 2050 kg, thread M140x6 on its lifting nut: a slimmer rod in the later engine"
+ },
+ "exhaust_valve_mass": {
+  "value": 2910,
+  "unit": "kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-4",
+  "note": "complete unit, 2.53 m tall"
+ },
+ "gland_box_mass": {
+  "value": 351,
+  "unit": "kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-15",
+  "note": ""
+ },
+ "main_bearing": {
+  "value": {
+   "shell": [
+    1080,
+    425
+   ],
+   "shell_driving_end": [
+    1080,
+    340
+   ],
+   "cap_mass_kg": 1001,
+   "bolts_per_cap": 4,
+   "bolt": "M64 x 771"
+  },
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-4",
+  "note": ""
+ },
+ "thrust_pads": {
+  "value": {
+   "per_side": 7,
+   "size": [
+    570,
+    410,
+    120
+   ],
+   "mass_kg": 161
+  },
+  "unit": "mm, kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.K-5",
+  "note": ""
+ },
+ "crankshaft_mass_12cyl": {
+  "value": 358800,
+  "unit": "kg",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-4",
+  "note": "two sections, 186.9 t and 171.9 t. The 300 t quoted on the web for this engine cannot be the 14-cylinder shaft"
+ },
+ "crankshaft_mass": {
+  "value": 414600,
+  "unit": "kg",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.18-3",
+  "note": "driving-end part 214.6 t, 13.99 m; free-end part 200.0 t, 12.95 m. My estimate before reading this was 411 t"
+ },
+ "component_masses_12cyl": {
+  "value": {
+   "bedplate_t": [
+    111.5,
+    94.7
+   ],
+   "frame_t": [
+    85.4,
+    85.51
+   ],
+   "cylinder_block_t": 234.1,
+   "scavenge_receiver_t": 36.0,
+   "flywheel_t": [
+    4.6,
+    23
+   ]
+  },
+  "unit": "t",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-4",
+  "note": ""
+ },
+ "turbocharger_types": {
+  "value": {
+   "12cyl_R1": "3 x ABB TPL85-B12 or 3 x MET83SEII or 4 x MAN NA70/T9",
+   "mass_t": 10.4
+  },
+  "unit": "-",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.C-6 to C-9",
+  "note": "14-cylinder choice: see the RT-flex96C-B manual"
+ },
+ "engine_inertia_by_cyl": {
+  "value": {
+   "6": 262000,
+   "7": 298600,
+   "8": 341700,
+   "9": 383700,
+   "10": 420600,
+   "11": 456500,
+   "12": 490900
+  },
+  "unit": "kg m2",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.F-57",
+  "note": "smallest flywheel included, no damper"
+ },
+ "heat_balance_12cyl_R1": {
+  "value": {
+   "power_kW": 68640,
+   "jacket_kW": 11286,
+   "scav_cooler_kW": 23414,
+   "lube_kW": 7599,
+   "radiation_kW": 500,
+   "scav_air_kg_h": 506426,
+   "exhaust_kg_h": 513305,
+   "t_after_turbine_C": 314,
+   "ambient": "tropical: air 45 C, sea 32 C, scavenge coolant 36 C"
+  },
+  "unit": "kW",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.F-4",
+  "note": "all sizes in validation/data/rta96c_heat_balance.csv"
+ },
+ "scav_air_flow_14cyl": {
+  "value": 590830,
+  "unit": "kg/h",
+  "kind": "computed",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.F-4, 12-cylinder value x 14/12",
+  "note": "164 kg/s, tropical design conditions"
+ },
+ "operating_values": {
+  "value": {
+   "jacket_water_in_out_C": [
+    73,
+    90
+   ],
+   "jacket_out_range_C": [
+    85,
+    95
+   ],
+   "lube_in_C": 45,
+   "piston_oil_rise_max_C": 30,
+   "main_bearing_oil_bar": [
+    4.8,
+    6.0
+   ],
+   "crosshead_oil_bar": [
+    10,
+    12
+   ],
+   "exhaust_after_cylinder_max_C": 515,
+   "exhaust_deviation_C": 50,
+   "starting_air_bar": [
+    25,
+    30
+   ],
+   "valve_air_spring_bar": [
+    6.5,
+    8.0
+   ],
+   "cooler_dp_new_fouled_mbar": [
+    30,
+    50
+   ],
+   "system_oil_kg_cyl_day": 12
+  },
+  "unit": "-",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.B-3, C-10, F-3",
+  "note": ""
+ },
+ "crank_deflection_limits": {
+  "value": {
+   "vertical_inner": [
+    -0.17,
+    0.17
+   ],
+   "vertical_first_and_last": [
+    -0.21,
+    0.17
+   ],
+   "horizontal": [
+    -0.07,
+    0.07
+   ]
+  },
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.L-11, table L6",
+  "note": "alignment limits, TDC minus BDC web gap"
+ },
+ "overspeed": {
+  "value": {
+   "continuous_pct": 104,
+   "trial_pct": 108,
+   "overload_pct_1h": 110
+  },
+  "unit": "%",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.C-2, C-3",
+  "note": ""
+ },
+ "gap_mid": {
+  "value": 910,
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Sulzer RTA96C Marine Installation Manual, 25.72.07.40 issue V.04 (wartsila.com, archived), p.H-2, H-23",
+  "note": "extra distance at the mid-engine drive: 2590 (M2) - 1680 (M1), split 1295 + 1295 about the gear"
+ },
+ "gap_after_cyl": {
+  "value": 7,
+  "unit": "cylinder",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.18-3",
+  "note": "14-cylinder frame is built in two equal halves of 12.39 m, crankshaft 214.6 t + 200.0 t (7 + 7 throws). The same from either end"
+ },
+ "main_bearing_support": {
+  "value": {
+   "shaft_drop_mm": 0.7,
+   "stiffness_N_per_m": 5000000000.0,
+   "housing_height_h_mm": 1800,
+   "journal_to_throw_mm": 840,
+   "equivalent_throw_diameter_mm": 620,
+   "force_per_throw_N": 434348,
+   "coupling_flange_d_mm": 1458
+  },
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.21-21",
+  "note": "two-dimensional shaft model of table 4.1; force per throw is throw plus running gear weight, 44.3 t; bearing clearance column 0.7 mm"
+ },
+ "crank_deflection_service": {
+  "value": {
+   "cyl_1_driving_end": [
+    -0.71,
+    0.71
+   ],
+   "other_cylinders": [
+    -0.44,
+    0.44
+   ],
+   "last_cylinder_with_damper": [
+    -0.46,
+    0.44
+   ],
+   "horizontal": [
+    -0.18,
+    0.18
+   ],
+   "max_step_between_neighbours_vertical": 0.27,
+   "max_step_horizontal": 0.11
+  },
+  "unit": "mm",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.21-53",
+  "note": "table 7.1; the neighbour steps are investigation triggers, not limits"
+ },
+ "main_bearing_min_static_load": {
+  "value": {
+   "bearing_1_kN": 20,
+   "others_kN": 30
+  },
+  "unit": "kN",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.21-54",
+  "note": ""
+ },
+ "component_masses_14cyl": {
+  "value": {
+   "bedplate_t": [
+    123.5,
+    107.5
+   ],
+   "bedplate_m": [
+    13.27,
+    12.6
+   ],
+   "frame_t": [
+    105,
+    106
+   ],
+   "frame_m": [
+    12.39,
+    12.39
+   ],
+   "crankshaft_t": [
+    214.6,
+    200.0
+   ],
+   "cylinder_block_t": 260.4,
+   "cylinder_block_m": 24.78,
+   "rail_unit_t": 22.58,
+   "supply_unit_t": 3.36
+  },
+  "unit": "t, m (driving end, free end)",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, part 2 (wartsila.com, archived), p.18-3, 18-4",
+  "note": "flywheel mass left blank for 14 cylinders"
+ },
+ "engine_inertia_14cyl": {
+  "value": 565600,
+  "unit": "kg m2",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, October 2012, part 1 (wartsila.com, archived), p.11-2",
+  "note": "without damper and front disc, smallest flywheel included"
+ },
+ "heat_balance_14cyl_R1": {
+  "value": {
+   "power_kW": 80080,
+   "jacket_water_kW": 12628,
+   "scavenge_cooler_kW": 31700,
+   "lube_oil_kW": 8741,
+   "radiation_kW": 563,
+   "exhaust_kW": 24516,
+   "exhaust_flow_t_h": 623.8,
+   "exhaust_after_turbine_C": 308,
+   "scavenge_flow_t_h": 616,
+   "jacket_flow_m3_h": 655,
+   "lube_flow_m3_h": 1157,
+   "crosshead_oil_m3_h": 154
+  },
+  "unit": "-",
+  "kind": "published",
+  "ref": "Wartsila RT-flex96C-B Marine Installation Manual, version a2, October 2012, part 1 (wartsila.com, archived), p.7-2 to 7-4",
+  "note": "cost-optimised turbocharging, 4 x TPL85B14. exhaust_kW is only the part recoverable in a boiler with 170 C gas outlet (footnote *2, p.7-7), not the whole exhaust loss"
+ },
+ "firing_angles_computed": {
+  "value": [
+   0,
+   229.5,
+   130.0,
+   255.9,
+   106.4,
+   29.0,
+   332.5,
+   151.9,
+   285.2,
+   75.4,
+   210.5,
+   180.7,
+   51.8,
+   310.9
+  ],
+  "unit": "deg, cylinder 1 to 14",
+  "kind": "computed",
+  "ref": "validation/torsion/infer_14.py from RT-flex96C-B Marine Installation Manual table 5.1 p.5-2 (validation/data/rtflex96c_external_moments.csv)",
+  "note": "+/-0.1; rests on the assumed six-cylinder order 1-5-3-4-2-6"
+ },
+ "exhaust_valve_area": {
+  "value": {
+   "lift_mm": [
+    0.0,
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0,
+    130.0,
+    140.0
+   ],
+   "area_m2": [
+    0.0,
+    0.006,
+    0.0118,
+    0.0235,
+    0.0351,
+    0.0467,
+    0.0582,
+    0.0695,
+    0.0805,
+    0.0912,
+    0.1015,
+    0.1112,
+    0.1195,
+    0.1202,
+    0.1206,
+    0.121
+   ],
+   "disc_d_mm": 510
+  },
+  "unit": "m2 at mm of lift",
+  "kind": "computed",
+  "ref": "analysis/cycle/valve_area.py from the solids of dense/out: narrowest way between spindle and seat ring, cage and cover",
+  "note": "geometric; exh_cd multiplies it. Narrowest radius 203.0 mm; the maker's section (RTA96C Marine Installation Manual p. K-12) gives 203.6 and 202.7 on two printed scales, read by the lead"
+ },
+ "scav_port_area": {
+  "value": {
+   "uncovered_mm": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0,
+    130.0,
+    140.0,
+    150.0,
+    152.0
+   ],
+   "area_m2": [
+    0.0,
+    0.00263,
+    0.00842,
+    0.01585,
+    0.02418,
+    0.03342,
+    0.04327,
+    0.06301,
+    0.08274,
+    0.10248,
+    0.12221,
+    0.14195,
+    0.16169,
+    0.18142,
+    0.20116,
+    0.22089,
+    0.24063,
+    0.26023,
+    0.2752,
+    0.27737
+   ],
+   "bore_mm": 960,
+   "stroke_mm": 2500
+  },
+  "unit": "m2 at mm of port uncovered",
+  "kind": "computed",
+  "ref": "analysis/cycle/valve_area.py from the solids of dense/out: open share of the bore circle at every height of the liner, added up from the top edge down",
+  "note": "geometric, on the bore; scav_cd multiplies it. All ports 0.2774 m2; the piston leaves the lowest 29 mm covered at bottom dead centre, so 0.2275 m2 is the most ever open. No published port area or width of this engine was found; number and height of the ports are measured on the maker's section"
+ }
+}

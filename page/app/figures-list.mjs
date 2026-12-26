@@ -1,0 +1,8 @@
+// The numbers in notes/*.json and dense/know/*.json that no statement carries: for whoever writes the texts.   node page/app/figures-list.mjs [words]      words: small counts in words as well
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import { figures, rests } from './figures.mjs';
+const here = path.dirname(fileURLToPath(import.meta.url)), rd = f => { const j = JSON.parse(fs.readFileSync(f, 'utf8')); return Array.isArray(j) ? j : j.notes ?? j.items ?? j.rows; }, all = process.argv[2] === 'words'; const n = { yes: 0, digits: 0, words: 0 };
+const see = (who, field, text, refs) => { for (const f of figures(text ?? '')) { if (rests(f, refs)) { n.yes++; continue; } const w = !f.digits && f.raw <= 20 && !f.unit; n[w ? 'words' : 'digits']++; if (!w || all) console.log(`${who} | ${field} | ${text.slice(f.from, f.to)} | ${text.slice(Math.max(0, f.from - 40), f.to + 30)}`); } };
+const clean = s => s?.replace(/\{\{[^}]*\}\}/g, 'N');
+for (const f of ['lower', 'upper']) for (const x of rd(path.join(here, 'notes', f + '.json'))) for (const k of ['first', 'does', 'without', 'why', 'made', 'fails', 'learned']) see('note ' + x.id, k, clean(x[k]), x.claims ?? []);
+const d = path.join(here, '../../dense/know'); for (const f of fs.readdirSync(d).filter(f => f.endsWith('.json')).sort()) for (const x of rd(path.join(d, f))) for (const k of ['does', 'without', 'made']) see(f.slice(0, -5) + ' ' + x.name, k, x[k], [{ kind: x.size?.how, text: x.size?.from ?? '' }]);
+console.log(`${n.yes} numbers rest on a statement; ${n.digits} do not; besides ${n.words} small counts in words do not`);

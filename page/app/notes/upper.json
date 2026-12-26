@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "exhaust_valve",
+  "sub": "valve",
+  "match": "^(valve_spindle|stem_chrome_layer)$",
+  "title": "Exhaust valve",
+  "first": "This valve weighs as much as three men, and at full speed it is thrown open and shut 102 times a minute. No cam and no steel spring touch it. Oil pushes it down, and a cushion of air pushes it back up.",
+  "does": "It lets the burnt gas out at the top while fresh air comes in at the bottom. So the cylinder is swept in one direction, like a chimney.",
+  "why": "At the moment it has to open, the gas below still holds it shut with about 13 tonnes, by our sum, and the cushion of air pushes the same way. So whatever opens it has to push hard. Here that is oil at 200 bar.",
+  "made": "The head is half a metre wide. It is Nimonic, a nickel alloy that stays strong at a heat where steel goes soft.",
+  "fails": "Its underside slowly burns away. On one of a rival's engines the head runs hotter when the ship goes slower. You would think the opposite. Such valves were designed for ships in a hurry.",
+  "learned": "A worn valve is not thrown away. New metal is welded on and turned to shape. When ships slowed down and valves wore faster, that rival looked again, and now allows it three times instead of two.",
+  "claims": [
+   {
+    "text": "spindle 236 kg, head 510 mm, 1860 mm long",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-12",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "Nimonic 80A; opened by oil from a rail at 200 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, pp. 8 and 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "air for the exhaust valve air springs",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-57",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "temperature rises when load falls (8K90MC-C); designs and materials were optimised for high load; rewelding up to three times instead of two",
+    "kind": "published",
+    "source": "MAN Diesel & Turbo, Service Letter SL2013-573 (a rival's engines), pp. 1 and 2",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2013-573.pdf"
+   },
+   {
+    "text": "9.1 bar below the 510 mm disc and 3.1 bar above it leave 124 kN, 13 tonnes; the opening angle of 120 degrees is assumed",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, exhaust_valve.force_kN",
+    "url": ""
+   }
+  ],
+  "see": [
+   "vane_wheel",
+   "hydraulic_arch",
+   "valve_seat",
+   "air_spring"
+  ],
+  "path": "exhaust",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"exhaust_valve\": 9.1 bar below, 3.1 above; the angle at which it opens is assumed"
+ },
+ {
+  "id": "vane_wheel",
+  "sub": "valve",
+  "match": "^vane_wheel$",
+  "title": "Rotating vanes",
+  "first": "The gas turns this valve by itself. It blows past these small slanted vanes and nudges the spindle round a little every time. A mark on top would creep round as you watch.",
+  "does": "It keeps the valve turning slowly while the engine runs. There is no motor and no gear.",
+  "why": "Why the maker wants it to turn, we found on no page. Our guess: a valve that stood still would meet its seat at the same spot every time, and one bit of dirt would be hammered in there.",
+  "fails": "If it stops turning, nothing breaks at once. The valve then lands on its seat in the same position every time.",
+  "claims": [
+   {
+    "text": "valve spindle with rotation ring",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-12",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the spindle slowly rotates, driven by the exhaust gas acting on small vanes fixed to it",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   },
+   {
+    "text": "why it helps: even heat and an even seat",
+    "kind": "assumed",
+    "source": "common engineering reasoning; we opened no page of this maker that says it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "exhaust_valve",
+   "valve_seat"
+  ],
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that the gas turns the valve is printed (K98ME-C7 project guide, section 1.06); why the maker wants it to turn, no page we opened says"
+ },
+ {
+  "id": "hydraulic_arch",
+  "sub": "fuel",
+  "match": "^(hydraulic_arch|arch_(coupling|top_coupling))$",
+  "title": "White arch",
+  "first": "This curved pipe is a push rod made of oil. Press at one end and the valve at the other end moves. On the older sister engine a cam did the pressing. Here a small electric signal does.",
+  "does": "It carries the push from the control unit beside the rail, up and over, to the top of the exhaust valve.",
+  "why": "Oil can go round a corner and a steel rod cannot. And the valve can open earlier or later as the engine needs, because no cam fixes the moment.",
+  "made": "One thick tube in one sweep, without a joint on the way. The older engine's was 100 millimetres thick and came in three lengths.",
+  "fails": "Air in the oil would make it springy, and the valve would open late. We know that from other hydraulics, not from a page about this engine.",
+  "learned": "Run the oil pumps before the valve's air is on, and oil can fill the housings and hold valves open. The engine will not start. A sister engine's manual says to wait up to half an hour while it drains.",
+  "claims": [
+   {
+    "text": "operated by a hydraulic pushrod, the energy coming from a servo oil rail at 200 bar; timing fully flexible",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "hydraulic pipe 100 mm, in three sections",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-27",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "upper housing filled with oil; wait up to about 30 min",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0810-1, p. 1",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "air makes it springy",
+    "kind": "assumed",
+    "source": "general hydraulics",
+    "url": ""
+   }
+  ],
+  "see": [
+   "exhaust_valve",
+   "servo_rail",
+   "valve_actuator"
+  ],
+  "path": "servo",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"full flexibility in timing for valve opening and closing\""
+ },
+ {
+  "id": "injector",
+  "sub": "fuel",
+  "match": "^injector_(holder|nozzle_nut|nozzle_tip|needle|spindle|spring)$",
+  "title": "Fuel injector",
+  "first": "Three of these feed one cylinder. In about four hundredths of a second each one pushes in a small coffee cup of hot fuel, and then has to shut without a drop.",
+  "does": "The pressure of the fuel itself lifts the needle. When the pressure goes, the spring shuts it.",
+  "why": "The exhaust valve sits in the middle, so the fuel comes from three places round it. At dead slow some are switched off, and the maker says that helps to keep the smoke below what can be seen.",
+  "fails": "A worn nozzle drips. The drops burn late and leave carbon, and the exhaust of that one cylinder grows hotter.",
+  "learned": "For slow ships the maker's first advice is about this part: check that the nozzle is in good condition, and give it more attention than at full speed.",
+  "claims": [
+   {
+    "text": "three injection valves, symmetrically distributed; individual injectors shut off at very low speed",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, pp. 10 and 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "171 g/kWh at 5720 kW and 102 rpm is 160 g a turn in each cylinder, 53 g from each injector, about 60 ml",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "22 degrees of crank, 36 thousandths of a second",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json",
+    "url": ""
+   },
+   {
+    "text": "fuel valves opened by the pressure of the fuel, closed by a spring (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   },
+   {
+    "text": "ensure the injector nozzle condition is correct; more attention than in normal operation",
+    "kind": "published",
+    "source": "Wärtsilä Technical Journal 02.2010, Slow steaming, p. 53",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf"
+   },
+   {
+    "text": "exhaust hotter with a worn nozzle",
+    "kind": "calculated",
+    "source": "faults.md F28; the share that burns late is assumed",
+    "url": ""
+   }
+  ],
+  "see": [
+   "hp_pipes",
+   "fuel_rail"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17 (three valves \"symmetrically distributed\", one exhaust valve in the centre) and p. 10 (injectors shut off at very low speed)"
+ },
+ {
+  "id": "hp_pipes",
+  "sub": "fuel",
+  "match": "^hp_pipe_[123]$",
+  "title": "High-pressure fuel pipe",
+  "first": "This is a pipe inside a pipe. At every shot the inner one is hit by fuel at 1000 bar, a tonne on every square centimetre. The outer one is there for the day the inner one cracks.",
+  "does": "It takes the fuel from the injection unit to one injector. Three go up to every cylinder, as near the same length as the space allows.",
+  "why": "In 2017 fuel sprayed onto the hot exhaust pipe of a car carrier’s main engine, and the engine room burned. So a leak must never reach the open air. It runs down between the two walls to an alarm.",
+  "made": "Drawn steel tube with a thick wall, bent cold in wide curves, with no weld and no elbow along the way.",
+  "fails": "It seldom bursts. It weeps, mostly at the ends, where steel is pressed on bare steel. Then the outer pipe earns its keep: the leak goes down the gap and rings a bell, and nothing burns.",
+  "claims": [
+   {
+    "text": "1000 bar nominal",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "alarms for fuel leaking in the rail unit and the fuel pipes",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "high-pressure pipes are of the double-wall type",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   },
+   {
+    "text": "the ends weep first",
+    "kind": "assumed",
+    "source": "general experience with pipes that seal metal on metal",
+    "url": ""
+   },
+   {
+    "text": "drawn tube, bent cold; the lengths in our model",
+    "kind": "assumed",
+    "source": "usual practice; we opened no drawing",
+    "url": ""
+   },
+   {
+    "text": "fuel sprayed from a fuel pump onto the hot exhaust pipe and ignited",
+    "kind": "published",
+    "source": "NTSB, fire aboard the vehicle carrier Alliance St. Louis, DCA17FM005",
+    "url": "https://www.ntsb.gov/investigations/pages/DCA17FM005.aspx"
+   }
+  ],
+  "see": [
+   "injector_leak",
+   "injector"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "NTSB, fire aboard Alliance St. Louis, DCA17FM005: \"fuel spray onto the engine’s hot exhaust gas pipe manifold\""
+ },
+ {
+  "id": "fuel_rail",
+  "sub": "fuel",
+  "match": "^fuel_rail$",
+  "title": "Fuel rail",
+  "first": "Put your hand near it and you feel nothing move. Yet inside this pipe the fuel for seven cylinders waits at 1000 bar, all the time, whether the engine runs fast or crawls.",
+  "does": "The pumps keep it full and the injection units take from it. Pumping and injecting no longer have to happen at the same moment.",
+  "why": "Here the pressure in the rail does not depend on how fast the engine turns. The maker gives that as the main reason why this engine burns without smoke even at dead slow.",
+  "fails": "If the valve that holds the pressure leaks, power drops though the pumps give more than usual. You can hear why. A sister engine's manual describes a loud noise like a whistle.",
+  "claims": [
+   {
+    "text": "a manifold running the length of the engine, just below the cylinder covers, fed with heated fuel at nominally 1000 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "pressure maintained irrespective of engine speed; no visible smoke at any ship speed",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 10",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "a loud noise like a whistle",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0850-1",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "in two lengths of seven cylinders",
+    "kind": "assumed",
+    "source": "our layout, after photographs; no drawing opened",
+    "url": ""
+   }
+  ],
+  "see": [
+   "injection_unit",
+   "hp_pipes",
+   "fuel_pump"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 10: pressure \"at the optimum level irrespective of engine speed\""
+ },
+ {
+  "id": "servo_rail",
+  "sub": "fuel",
+  "match": "^servo_rail$",
+  "title": "Servo oil rail",
+  "first": "Fourteen exhaust valves are worked from this one pipe. The oil in it stands at 200 bar, and an engine that once needed a camshaft as long as itself now needs only this.",
+  "does": "It holds oil under pressure for the units that open the valves. A small valve lets a push of it through, and the exhaust valve far above goes down.",
+  "why": "A camshaft fixes every moment in steel. With a rail the moments are numbers, and numbers can be changed while she runs.",
+  "claims": [
+   {
+    "text": "servo oil rail at 200 bar; instead of the camshaft and its gear drive",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "in two lengths of seven",
+    "kind": "assumed",
+    "source": "our layout, after photographs",
+    "url": ""
+   }
+  ],
+  "see": [
+   "hydraulic_arch",
+   "valve_actuator",
+   "servo_pump"
+  ],
+  "path": "servo",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"full flexibility in timing\""
+ },
+ {
+  "id": "control_box",
+  "sub": "fuel",
+  "match": "^(module_box|module_box_lid|box_circuit_board)$",
+  "title": "Control box",
+  "first": "This little box took the place of a camshaft. Each cylinder has its own, and it decides when the fuel goes in and when the exhaust valve opens, 102 times a minute.",
+  "does": "It asks where the crank stands, works out the moment, and sends short pulses to the small valves beside it. Electricity is quick and weak, so it moves a few grams. Oil under pressure does the rest.",
+  "why": "Each cylinder has a box of its own, and the computers that watch over them all come in twos. The maker counts that among the reasons why the engine can go on when something fails.",
+  "fails": "What fails first in such a box we do not know. Plugs and cables are the easiest to look at, so begin there.",
+  "learned": "The maker said ship's engineers would need no special skill for it: the time once spent teaching the camshaft would go to this. The usual course stayed one week long.",
+  "claims": [
+   {
+    "text": "separate microprocessor control units for each cylinder; duplicated units for overall control",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "one-week courses; training time for the camshaft is given to the RT-flex system instead",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "one can fail and the others go on; plugs fail first",
+    "kind": "assumed",
+    "source": "our reading of separate units, and general experience with electronics on engines",
+    "url": ""
+   }
+  ],
+  "see": [
+   "injection_unit",
+   "crank_angle_pickup"
+  ],
+  "path": "current",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"separate microprocessor control units for each cylinder\", overall control \"by duplicated\" units"
+ },
+ {
+  "id": "cover_stud",
+  "sub": "cover",
+  "match": "^cover_stud$",
+  "title": "Cover stud",
+  "first": "Eight of these hold the lid on. At every firing the gas tries to lift it with more than a thousand tonnes, and nothing may move. So each stud is stretched like a spring before the engine ever fires.",
+  "does": "It pulls the cover, the ring under it and the liner together, harder than the fire can push them apart.",
+  "why": "It is long and slim, and that helps. If the joint settles by a tenth of a millimetre, this stud keeps 97 percent of its pull, by our sum. One a tenth as long would keep 70.",
+  "made": "No spanner tightens it. A hydraulic jack at 1500 bar pulls the top up, the nut is run down by hand with a small bar, and the jack lets go.",
+  "claims": [
+   {
+    "text": "eight elastic studs; jacks at 1500 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, pp. 17 and 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "M110, 2773 mm long, 166 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-9",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "145 bar on a 960 mm bore is 10.5 MN, 1070 tonnes",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "the nut is run down by hand",
+    "kind": "assumed",
+    "source": "the usual way with such jacks",
+    "url": ""
+   },
+   {
+    "text": "stretched by 3.4 mm at a pull of 250 MPa, which we chose; a joint that settles by 0.1 mm takes 3 percent of that",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, long_bolts.cover_stud",
+    "url": ""
+   }
+  ],
+  "see": [
+   "hydraulic_nut",
+   "tension_hose",
+   "cylinder_cover"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"long_bolts\": plain stretching of steel; the pull of 250 MPa is ours"
+ },
+ {
+  "id": "starting_valve",
+  "sub": "cover",
+  "match": "^starting_valve_(body|spindle|piston|top)$",
+  "title": "Starting-air valve",
+  "first": "She is started by nothing but air. At 30 bar it goes in on top of a piston and leans on it with more than two hundred tonnes, and the shaft, the propeller and fourteen pistons begin to move.",
+  "does": "It opens for a moment when its piston is just past the top. One cylinder after another gets a push, until the fuel catches.",
+  "why": "An electric motor of 22 kilowatts turns her in port, very slowly. At 15 turns a minute the rubbing alone would take eight times that, by our sum. Air can be saved up in bottles, and is there when the lights are out.",
+  "fails": "If it does not shut tight, fire from the cylinder can reach the air pipe. If oil lies in that pipe, the pipe itself can explode.",
+  "learned": "Never oxygen. In 1922 bottles of it came to a motorship in Brooklyn by mistake instead of air. The chief engineer coupled them up, and the explosion killed him.",
+  "claims": [
+   {
+    "text": "30 bar starting air",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 9",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "99 kg complete",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-11",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "30 bar on a 960 mm bore is 2.17 MN, 221 tonnes",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "the motor that turns the engine in port has 22 kW",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-7",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "one turn in many minutes with the motor",
+    "kind": "assumed",
+    "source": "usual for turning gears; we opened no page that gives the time",
+    "url": ""
+   },
+   {
+    "text": "the oxygen accident",
+    "kind": "published",
+    "source": "Motorship (New York), January 1923, pp. 34 and 21",
+    "url": "https://archive.org/details/motorship_1923-01"
+   },
+   {
+    "text": "about 180 kW of friction at 15 turns a minute; friction is assumed in our model",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, starting.friction_at_15_rpm_kW",
+    "url": ""
+   },
+   {
+    "text": "fire can run back into an oily air pipe",
+    "kind": "assumed",
+    "source": "no page opened that says it for this engine",
+    "url": ""
+   }
+  ],
+  "see": [
+   "flame_arrester",
+   "start_air_main"
+  ],
+  "path": "start",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"starting\": rubbing alone takes about 180 kW at 15 turns a minute, the turning motor has 22; friction is assumed in our model"
+ },
+ {
+  "id": "cylinder_relief",
+  "sub": "cover",
+  "match": "^relief_valve_(body|disc|spring|guard)$",
+  "title": "Cylinder relief valve",
+  "first": "If you ever hear this valve, the engine has just been lucky. It opens when something is in the cylinder that should not be there, such as water, oil or too much fuel.",
+  "does": "Inside the red guard a strong spring holds it shut against every normal firing. Above that it lets go, with a bang and a flame.",
+  "why": "It cannot save an engine from a cylinder full of water: the piston pushes seventeen times as much as this hole lets out, by our sum. Take it as a warning that something came close.",
+  "fails": "Look after it opens, not only at the valve. A sister engine's manual sends you to the crankshaft, to see whether one crank has turned on its journal.",
+  "learned": "In 1919 an engineer comforted his readers. A little fuel lying in a cylinder can burn only with the air that is there. By our sum the bang is then hardly worse than full load. Water is another matter.",
+  "claims": [
+   {
+    "text": "one per cylinder, 6.1 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-13",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "too much fuel, oil, water or a shut exhaust valve can cause it to open; check the marks on the crankshaft",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0546-1, p. 1",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "no more oil burned than will use up the air",
+    "kind": "published",
+    "source": "Motorship (New York), September 1919, p. 41",
+    "url": "https://archive.org/details/motorship_1919-09"
+   },
+   {
+    "text": "138 to 148 bar against 145 at full load",
+    "kind": "calculated",
+    "source": "analysis/frontier/oil_in_the_cylinder_1919.mjs",
+    "url": ""
+   },
+   {
+    "text": "a hole of 50 mm, our size, lets out 275 litres a second at 200 bar; 20 degrees before the top the piston pushes 4660",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, water.valve_lets_out_litres_per_s",
+    "url": ""
+   }
+  ],
+  "see": [
+   "lead_seal",
+   "indicator_cock"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"water\": 275 litres a second can leave, the piston pushes 4660"
+ },
+ {
+  "id": "indicator_cock",
+  "sub": "cover",
+  "match": "^(indicator_cock|cock_spindle|cock_handwheel)$",
+  "title": "Indicator cock",
+  "first": "Before she starts, this little tap is opened on all {{word N}} cylinders and the engine is turned slowly. Then everybody watches what comes out. A spit of water here can save a crankshaft.",
+  "does": "It is the smallest window into the cylinder. Open it and the cylinder breathes at you. Screw a gauge on and it tells you how hard each stroke is.",
+  "why": "Water hardly squeezes. If more of it lies on the piston than fits into the space at the top, about 104 litres, the piston stops dead and the shaft behind it does not.",
+  "learned": "The manual of a sister engine says it plainly: neither water, nor oil, nor fuel may spray out. If anything does, nobody starts that engine until they know where it came from.",
+  "claims": [
+   {
+    "text": "neither water, oil nor fuel may spray out of the indicator valves",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), PDF p. 70",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "one per cylinder, 2.5 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-13",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "104 litres between piston and cover at the top; the squeeze of 18.4 to 1 is worked out, not printed",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, water.room_litres",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_relief",
+   "cylinder_cover"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"water\": 104 litres of room over the piston at the top"
+ },
+ {
+  "id": "turbo_rotor",
+  "sub": "turbo",
+  "match": "^(compressor_wheel|rotor_shaft)$",
+  "title": "Turbocharger rotor",
+  "first": "The great shaft below turns 102 times a minute. This wheel turns more than ten thousand times, and its rim moves faster than the sound of your voice. Nothing drives it but waste gas.",
+  "does": "The turbine at the other end takes heat and pressure from the exhaust. This wheel uses that to squeeze the air for the cylinders to more than three times the pressure outside.",
+  "why": "Without it, and with only a fan to push the air in, a cylinder would keep about a fifth of the air, by our model, and could burn only that much less fuel.",
+  "made": "Milled from one block, every blade cut free, then spun and trimmed until it runs without a shiver. We assume that from how such wheels are usually made.",
+  "fails": "At slow speed unburnt oil settles in the exhaust pipe. When the captain asks for speed it can catch fire, and this rotor is driven faster than it was built for.",
+  "learned": "So the maker asks a slow ship to run hard for an hour, twice a week, to blow the pipe clean before there is enough to burn.",
+  "claims": [
+   {
+    "text": "10 828 a minute at 101 rpm on a specimen trial sheet for the sister engine, with no engine number on it; 3.6 bar in the receiver",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. L-15",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "10 796 a minute at full load; rim about 460 metres a second with the 82 cm wheel of our model",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.tcSpeed; the wheel's size is assumed",
+    "url": ""
+   },
+   {
+    "text": "deposits can ignite; sudden over-speeding; twice a week, at least 70 % load for an hour",
+    "kind": "published",
+    "source": "Wärtsilä Technical Journal 02.2010, Slow steaming, p. 53",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf"
+   },
+   {
+    "text": "milled from one block",
+    "kind": "assumed",
+    "source": "usual practice, not this maker's page",
+    "url": ""
+   },
+   {
+    "text": "1.09 kg instead of 5.01 at 1.04 bar",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, turbo_rotor.share",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turbine_blade",
+   "silencer",
+   "exhaust_grid"
+  ],
+  "path": "air",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"turbo_rotor\": 1.09 kg of air left in a cylinder instead of 5.01, in our model"
+ },
+ {
+  "id": "exhaust_receiver",
+  "sub": "exhaust",
+  "match": "^(receiver_shell_course_|shell_girth_|stiffening_ring_|dished_end|length_flange|bellows_ring_flange|stub_(pipe|flange|saddle)|gas_elbow_|gas_guide_sleeve|manhole_)",
+  "title": "Exhaust receiver",
+  "first": "Fourteen cylinders shout into this pipe one after another, and at its far end the gas flows out as smooth as a river. That is its whole job: it is big so that it can be calm.",
+  "does": "It gathers the puffs and hands the turbochargers a steady stream.",
+  "why": "With a tenth of the room the pressure in it would swing nearly three times as much, by our model. The maker wants it steady for the turbines and calls it constant-pressure charging.",
+  "made": "Steel plate, rolled and welded in rings, wrapped in wool and then in bright sheet. What you see from outside is only its coat.",
+  "fails": "On a slow ship oil and soot gather in the bottom. They wait there until the engine is hot enough to light them.",
+  "claims": [
+   {
+    "text": "the fluctuating pressures from the cylinders are equalised; insulated and covered by steel plating",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 15.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198404725.pdf"
+   },
+   {
+    "text": "constant-pressure turbocharging",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 18",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "unburnt fuel and lubricating oil accumulate in the manifold",
+    "kind": "published",
+    "source": "Wärtsilä Technical Journal 02.2010, Slow steaming, p. 53",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf"
+   },
+   {
+    "text": "the pressure in it swings by 0.044 bar, with a tenth of the room by 0.119; the room of 14 cubic metres is an estimate of ours",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, receivers.as_drawn.exhaust_swing_bar",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bellows",
+   "cladding",
+   "exhaust_grid",
+   "turbo_rotor"
+  ],
+  "path": "exhaust",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"receivers\": pressure swings by 0.04 bar, with a tenth of the room by 0.12, in our model"
+ },
+ {
+  "id": "scavenge_flap",
+  "sub": "air",
+  "match": "^flap_",
+  "title": "Reed flap",
+  "first": "A strip of steel two millimetres thick and as long as your forearm. It opens to let air through and slaps shut when the air tries to come back, and it has no hinge. It simply bends.",
+  "does": "It is a one-way door between the cooler and the cylinders. When the electric blowers help at low speed, it stops their air from running back out.",
+  "why": "It has to be light to be quick. A heavy door would still be opening when it ought to be shut.",
+  "fails": "On a rival's engines there is a load, near where the blowers cut in, at which these flaps hammer. You can hear it. Stay there and they break, and the pieces travel on.",
+  "learned": "The cure is the cheapest there is: listen, and do not stay at that speed.",
+  "claims": [
+   {
+    "text": "flap 2 mm thick, 439 to 554 mm long, 1.4 to 2 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-26",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "non-return valves close when the auxiliary blowers supply the air",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 14.02 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198400902.pdf"
+   },
+   {
+    "text": "a distinct hammering noise from the flap valves will damage or break them after a short period",
+    "kind": "published",
+    "source": "MAN Diesel & Turbo, Service Letter SL2011-544 (a rival's engines), pp. 2 and 3",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-544.pdf"
+   }
+  ],
+  "see": [
+   "scavenge_receiver",
+   "aux_blower"
+  ],
+  "path": "air",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a light thing is quicker to start and to stop; the maker lists 2 mm of steel (Marine Installation Manual p. K-26)"
+ },
+ {
+  "id": "valve_seat",
+  "sub": "valve",
+  "match": "^seat_(ring|gasket|oring)$",
+  "title": "Valve seat",
+  "first": "All the fire's pressure is held back here by a ring of bare metal pressed on bare metal. No rubber and no gasket would last one stroke.",
+  "does": "The valve head comes down on this ring and shuts the cylinder. While it rests there, it also gives heat away through the ring into water.",
+  "why": "A valve head has water nowhere near it. It cools through this ring while it sits there. If the ring took only a quarter of that heat, the valve would be 176 degrees hotter, by our model. So the ring is drilled for water.",
+  "fails": "A flake of carbon gets caught, the seat leaks there, and the leaking gas cuts a groove like a torch. On a slow ship the maker warns of burnt seats.",
+  "claims": [
+   {
+    "text": "bore cooling for cylinder covers and exhaust valve seats",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), section B",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "seat 634 mm across, 142 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-12",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "exhaust below 450 degrees C after the blowers cut out, to avoid burnt valve seats",
+    "kind": "published",
+    "source": "Wärtsilä Technical Journal 02.2010, Slow steaming, p. 53",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf"
+   },
+   {
+    "text": "a flake starts the leak",
+    "kind": "assumed",
+    "source": "general experience with exhaust valves",
+    "url": ""
+   },
+   {
+    "text": "466 degrees, and 642 if the seat takes only a quarter of the heat; the contact between valve and seat is assumed",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, valve_seat.poor_contact_C",
+    "url": ""
+   }
+  ],
+  "see": [
+   "exhaust_valve",
+   "valve_cage"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"valve_seat\": 466 degrees, 642 if the seat takes only a quarter of the heat; how well it takes heat is assumed"
+ },
+ {
+  "id": "air_spring",
+  "sub": "valve",
+  "match": "^air_spring_(piston|cylinder|cover)$",
+  "title": "Air spring",
+  "first": "On much older engines a steel spring sat here. Now there is only air in a cylinder, and it throws a quarter of a tonne of valve shut 102 times a minute.",
+  "does": "When the oil pushes the valve open, this piston goes down with it and squeezes the air underneath. The oil lets go, and the air pushes the valve home.",
+  "why": "Air cannot snap, as a steel spring can. And a little more is let in every time the valve has shut, so what leaks away is made up.",
+  "fails": "Lose the air and the valve no longer closes in time. So the engine watches this pressure: at 5.5 bar it calls, at 5 it slows down, at 4.5 it stops itself.",
+  "claims": [
+   {
+    "text": "air spring pressure: alarm 5.5 bar, slow-down 5.0, shut-down 4.5",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "spindle 236 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-12",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "the space of the air spring fills up again after each stroke",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), pdf p. 317",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   }
+  ],
+  "see": [
+   "exhaust_valve",
+   "valve_actuator"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf p. 317: after the valve closes the air spring space \"fills up again\". That a steel spring would do worse: not tested"
+ },
+ {
+  "id": "valve_cage",
+  "sub": "valve",
+  "match": "^(valve_cage|cage_exhaust_branch|core_hole_cover)$",
+  "title": "Valve cage",
+  "first": "This whole tower can be lifted out as one piece, valve and all: three tonnes, on the crane, with the next one waiting beside it. That is how you grind a valve without keeping a ship in port.",
+  "does": "It guides the valve, carries the exhaust round the bend, and cools itself with water. Where the gas goes out at the side the iron still gets so hot that the paint has burned off.",
+  "made": "Cast iron. The round plates on its flanks close the holes through which the foundry shook out the sand.",
+  "fails": "Run her very slowly for long, and the exhaust can get so cool that acid settles out of it and eats iron. The maker wants the gas behind the cylinders kept above 250 degrees.",
+  "claims": [
+   {
+    "text": "exhaust valve complete 3050 kg, 2360 mm high",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-12",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "exhaust valve in a bolted-on cage",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "burnt paint and round plates",
+    "kind": "assumed",
+    "source": "after photographs of such engines",
+    "url": ""
+   },
+   {
+    "text": "cast-iron housing, water cooled (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   },
+   {
+    "text": "exhaust above 250 degrees C against cold corrosion",
+    "kind": "published",
+    "source": "Wärtsilä Technical Journal 02.2010, Slow steaming, p. 53",
+    "url": "https://www.wartsila.com/docs/default-source/Service-catalogue-files/Engine-Services---2-stroke/slow-steaming-a-viable-long-term-option.pdf"
+   }
+  ],
+  "see": [
+   "valve_seat",
+   "bellows"
+  ],
+  "path": "exhaust",
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Technical Journal 02.2010, p. 53: exhaust \"kept above 250ºC in order to reduce cold corrosion\""
+ },
+ {
+  "id": "valve_actuator",
+  "sub": "valve",
+  "match": "^actuator_(piston|cylinder|damper|cover|port_coupling)$",
+  "title": "Oil piston of the exhaust valve",
+  "first": "The oil that comes over the arch ends here, on a piston no wider than a saucer. For a few hundredths of a second it presses with about 36 tonnes, if that piston is as wide as we assume.",
+  "does": "It drives the valve down against the gas. On the way back a ring in here chokes the oil, so that the valve does not land like a hammer.",
+  "why": "Without some brake the valve would slam into its seat at every turn. A patent for such valves uses this one: the oil has to squeeze out through a narrow gap, and the valve lands gently. That this maker did the same is our guess.",
+  "claims": [
+   {
+    "text": "200 bar on a piston of 150 mm is 353 kN, 36 tonnes; the 150 mm are assumed",
+    "kind": "calculated",
+    "source": "our own sum",
+    "url": ""
+   },
+   {
+    "text": "servo oil at 200 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "the ring that chokes the oil",
+    "kind": "assumed",
+    "source": "usual for such valves; drawn by us",
+    "url": ""
+   },
+   {
+    "text": "oil forced through a narrow gap lets the valve land gently",
+    "kind": "published",
+    "source": "patent WO2006081829A1, large two-stroke engine with hydraulic exhaust valves",
+    "url": "https://patents.google.com/patent/WO2006081829A1/en"
+   }
+  ],
+  "see": [
+   "hydraulic_arch",
+   "air_spring"
+  ],
+  "path": "servo",
+  "why_kind": "source opened",
+  "why_ref": "patent WO2006081829A1, a rival’s valve of the same kind: \"lands gently on the valve seat\"; not read for this maker"
+ },
+ {
+  "id": "bellows",
+  "sub": "valve",
+  "match": "^bellows_(ply_\\d|flange|liner_sleeve|tie_(bar|nut|washer))$",
+  "title": "Exhaust bellows",
+  "first": "It looks like the one weak thing up here, a crinkled skin among all this iron. It is weak on purpose. Something has to give when everything else grows with the heat.",
+  "does": "It joins a valve that stays with its cylinder to a long pipe that creeps when it warms. It bends a little, so nothing has to tear.",
+  "why": "Three thin skins bend nine times as easily as one skin of the same steel in one piece, and hold the same pressure.",
+  "fails": "When one cracks, ask why. Perhaps something keeps it from moving. Soot on the blanket shows you where the gas gets out.",
+  "claims": [
+   {
+    "text": "compensators between the valve housings, the receiver and the turbocharger (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 15.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198404725.pdf"
+   },
+   {
+    "text": "three plies; how it fails",
+    "kind": "assumed",
+    "source": "our choice, usual for such joints; the failure is general experience",
+    "url": ""
+   }
+  ],
+  "see": [
+   "exhaust_receiver",
+   "receiver_feet",
+   "bellows_blanket"
+  ],
+  "path": "exhaust",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"skins\": bending goes with the third power of the thickness, holding pressure with the first; plain mechanics"
+ },
+ {
+  "id": "bellows_blanket",
+  "sub": "valve",
+  "match": "^(bellows_mattress_half|branch_mattress|mattress_(hook|wire|strap))$",
+  "title": "Blanket with laces",
+  "first": "It is laced up with wire like a boot. Whoever sewed it knew that somebody tired would have to take it off at sea, and put it back on.",
+  "does": "It keeps hot metal away from hands and from leaking oil, and it keeps the heat out of the engine room.",
+  "why": "Rule of the trade: nothing a man may touch should be hotter than about 70 degrees unless it is covered.",
+  "learned": "A blanket soaked with oil is worse than none. It is a wick. If it is wet, it goes in the drum.",
+  "claims": [
+   {
+    "text": "surfaces that people are likely to touch: not above 71 degrees C, or insulated or shielded",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, Insulation of hot surfaces, PDF p. 319",
+    "url": "https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf"
+   },
+   {
+    "text": "oil in insulation can catch fire",
+    "kind": "assumed",
+    "source": "general experience on board",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bellows"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "encyclopedia, pdf p. 319: surfaces people may touch not above 71 degrees, or \"insulated or shielded\""
+ },
+ {
+  "id": "cylinder_cover",
+  "sub": "cover",
+  "match": "^(cylinder_cover|cover_joint_ring|cover_insulation_|insulation_blanket|cover_lifting_eye)",
+  "title": "Cylinder cover",
+  "first": "This lid weighs almost seven tonnes. You could lay your glove on top of it, while half a metre lower, 102 times a minute, a flame burns that is hot enough to melt it.",
+  "does": "It is the roof of the fire. Three injectors, the starting valve, the relief valve and a little tap all go through it, with the big valve in the middle.",
+  "why": "It is more than half a metre thick. The holes are drilled close behind the hot face, and water runs through them. The maker says that this keeps down the heat, and with it the strain in the steel.",
+  "made": "One solid block of forged steel. Where the fuel flames touch it, a coat of tougher metal is welded on against burning away.",
+  "learned": "Before 1917 the cylinders of a big test engine in Nuremberg cracked one after another round their valve pockets. The cure was a thin wall with water close behind it. The same idea is at work in this one.",
+  "claims": [
+   {
+    "text": "6890 kg, 1650 by 1650 by 570 mm",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-8",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "solid forged steel, bore-cooled; anti-corrosion cladding downstream of the injection nozzles",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "flame about 2100 degrees C at its hottest",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json",
+    "url": ""
+   },
+   {
+    "text": "a thin ring with water passages cured the cracks at Nuremberg",
+    "kind": "published",
+    "source": "Motorship (New York), September 1923, p. 630",
+    "url": "https://archive.org/details/motorship_1923-09"
+   }
+  ],
+  "see": [
+   "cover_stud",
+   "cooling_plug",
+   "exhaust_valve",
+   "injector"
+  ],
+  "path": "heat",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: bore cooling is used \"to control their temperatures, as well as thermal strains and mechanical stresses\""
+ },
+ {
+  "id": "cooling_plug",
+  "sub": "cover",
+  "match": "^cooling_bore_plug$",
+  "title": "Brass plug",
+  "first": "Forty-eight little brass plugs, all round the lid. Behind each is a long hole, drilled at a slant to within a finger's breadth of the fire, and water races through it.",
+  "why": "The lid is forged from one solid piece, so its water passages have to be drilled. A drill has to come in from outside, and what it leaves open somebody has to plug.",
+  "fails": "If a hole silts up, that one spot goes uncooled and nothing outside shows it. Old covers do crack, and some of the cracks start at these holes.",
+  "claims": [
+   {
+    "text": "bore-cooled cover",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 17",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "48 bores; how near the fire they end",
+    "kind": "assumed",
+    "source": "our drawing: the maker prints no number we could find",
+    "url": ""
+   },
+   {
+    "text": "cracks starting at the cooling bores",
+    "kind": "assumed",
+    "source": "read in a Wärtsilä brochure on reconditioned parts to which we have no link any more",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_cover"
+  ],
+  "path": "water",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: \"solid forged steel, bore-cooled cylinder cover\"; cracks: Wärtsilä brochure on reconditioned parts, p. 3, \"cracking from the cooling bores\""
+ },
+ {
+  "id": "hydraulic_nut",
+  "sub": "cover",
+  "match": "^(hydraulic_stud_nut|nut_oil_nipple|stud_cap)$",
+  "title": "Nut under a yellow cap",
+  "first": "Under the yellow cap sits a nut of 13 kilos that holds more than a hundred tonnes, and somebody turned it by hand with a little bar. The pulling was done by oil.",
+  "does": "It holds the stud stretched. All eight are pulled at once by the same pump, so they share the load evenly. On cylinders 5 and 12 two caps are off, and the hose for the jacks hangs ready beside them.",
+  "why": "Turn a nut with a spanner and about nine tenths of the work goes into rubbing. How tight the bolt really is depends on how well it slides. Oil pressure you can read on a gauge.",
+  "fails": "Water in the thread and rust. So there is a cap, painted so that a missing one shows from the far end of the platform.",
+  "claims": [
+   {
+    "text": "nut 13.2 kg",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. K-9",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "hydraulic jacks at 1500 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "1070 tonnes of firing load on eight studs is 134 tonnes each",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "yellow so that a missing one shows",
+    "kind": "assumed",
+    "source": "our reading; the colour follows photographs",
+    "url": ""
+   },
+   {
+    "text": "friction under the nut takes about 50 percent of the torque, the thread 40",
+    "kind": "published",
+    "source": "Wikipedia, Bolted joint",
+    "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+   }
+  ],
+  "see": [
+   "cover_stud",
+   "tension_hose"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "Wikipedia, Bolted joint: of the turning effort about half goes into friction under the nut and 40 percent into the thread"
+ },
+ {
+  "id": "lead_seal",
+  "sub": "cover",
+  "match": "^(lead_seal|seal_wire)$",
+  "title": "Lead seal",
+  "first": "A crumb of lead on a twist of wire. It could not hold a kitten. But if it is gone, somebody has turned the screw that decides when this cylinder may let go.",
+  "why": "The spring under it was set on a test bench. A man in a hurry, tired of a valve that spits, could tighten it and have quiet. The seal does not stop him. It tells on him.",
+  "claims": [
+   {
+    "text": "the valve is sealed after setting",
+    "kind": "assumed",
+    "source": "usual with safety valves everywhere; no page of this maker opened",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_relief"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a broken seal shows that somebody turned the screw"
+ },
+ {
+  "id": "flame_arrester",
+  "sub": "cover",
+  "match": "^flame_arrester_",
+  "title": "Flame trap",
+  "first": "Ten thin bronze plates in a pot, full of holes. A flame that tries to run back into the starting-air pipe has to squeeze through them, and comes out cold.",
+  "does": "It lets air through to the cylinder and stops fire coming the other way.",
+  "why": "A flame needs heat to go on. Force it past enough cold metal, and it comes out too cool to light what lies beyond.",
+  "fails": "Oil film and soot. The holes slowly close, the cylinder gets less air at starting, and the first sign is an engine that is slow to start.",
+  "claims": [
+   {
+    "text": "one at every cylinder; ten plates",
+    "kind": "assumed",
+    "source": "class rules ask for protection of the starting-air line; number and shape are ours",
+    "url": ""
+   },
+   {
+    "text": "a flame arrester cools the flame below the temperature that would light the gas on the other side",
+    "kind": "published",
+    "source": "Wärtsilä Encyclopedia of Ship Technology, 2015, pdf p. 254",
+    "url": "https://www.wartsila.com/encyclopedia"
+   }
+  ],
+  "see": [
+   "starting_valve",
+   "start_air_main"
+  ],
+  "path": "start",
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 254: a matrix of metal that \"can cool a deflagration flame\""
+ },
+ {
+  "id": "start_air_main",
+  "sub": "cover",
+  "match": "^(start_air_|main_drain_|main_support|main_strap|main_blind_flange)",
+  "title": "Starting-air pipe",
+  "first": "Nearly all its life this pipe is empty and cold. For a few seconds in each voyage it carries 30 bar and everybody holds their breath, because the next ship is a hundred metres away.",
+  "does": "It brings air from two bottles as big as garden sheds to all {{word N}} cylinders. A valve at each cylinder lets it in at the right moment.",
+  "why": "The two bottles must be good for twelve starts, ahead and astern in turn, without a compressor running.",
+  "fails": "Squeezed air gives up water as it cools. It gathers here, and the small cock underneath lets it out before every manoeuvre.",
+  "learned": "In 1950 an engineer warned that starting air wets the cylinder just when its oil film is thinnest. By our sum one filling can bring a tablespoon of water.",
+  "claims": [
+   {
+    "text": "twelve consecutive starts, alternating ahead and astern, without refilling; two bottles of 16.8 cubic metres at 30 bar for the twelve-cylinder engine",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-57",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "drained before every manoeuvre",
+    "kind": "assumed",
+    "source": "usual practice on board",
+    "url": ""
+   },
+   {
+    "text": "starting air carries water; oil each cylinder by hand before the first start",
+    "kind": "published",
+    "source": "Journal of the American Society of Naval Engineers, February 1951, pp. 221 and 226",
+    "url": "https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1"
+   },
+   {
+    "text": "about 15 grams of water in one filling of a cylinder",
+    "kind": "calculated",
+    "source": "frontier.jsonl, oil-before-air-1950: 30 bar, 30 degrees C, air fully damp",
+    "url": ""
+   }
+  ],
+  "see": [
+   "starting_valve",
+   "flame_arrester"
+  ],
+  "path": "start",
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. F-57: twelve starts, ahead and astern in turn, without refilling. Why twelve: not said there"
+ },
+ {
+  "id": "cover_number",
+  "sub": "cover",
+  "match": "^(number_[0-9]|number_plate)$",
+  "title": "Painted number",
+  "first": "Ask two engineers which end is number one and you may start a quarrel. This maker counts from the propeller, and so do our plates. Others count from the free end. A wrong guess here means the wrong cylinder taken apart.",
+  "why": "So the number stands on the cylinder itself, large enough to read with sweat in your eyes, and nobody has to count.",
+  "claims": [
+   {
+    "text": "the engine components are numbered from the propeller end (the maker writes: driving end) to the free end",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. B-4",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "that others count from the free end is general knowledge; our plates follow the maker",
+    "kind": "assumed",
+    "source": "a choice made early in our model",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_cover"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a number on the part needs no counting; the counting order: Marine Installation Manual p. B-4"
+ },
+ {
+  "id": "tension_hose",
+  "sub": "cover",
+  "match": "^(tension_hose_coil|hose_coupling)$",
+  "title": "Coiled hose",
+  "first": "An ordinary-looking hose, hung on a yellow hook. When it is in use nobody stands near it. It carries 1500 bar, and if it bursts the oil goes through a hand like a needle.",
+  "does": "It feeds the jacks that stretch the cover studs. Eight jacks, one pump, all pulling the same.",
+  "learned": "Never feel for a leak with your fingers. Use a piece of cardboard.",
+  "claims": [
+   {
+    "text": "hydraulic jacks at 1500 bar",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 21",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "the danger of a fine jet; the cardboard",
+    "kind": "assumed",
+    "source": "taught in every workshop that uses high-pressure oil",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cover_stud",
+   "hydraulic_nut"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "it leads oil from one pump to eight jacks"
+ },
+ {
+  "id": "water_outlet_valve",
+  "sub": "cover",
+  "match": "^(outlet_valve_|cover_water_elbow|cover_outlet_pipe|outlet_pipe_flange|outlet_flange_weld)",
+  "title": "Water leaving the cylinder",
+  "first": "The cooling water comes out here at 90 degrees, hotter than you can drink tea, and it is meant to be. If it goes in colder than 70, an alarm calls the engineer.",
+  "does": "With this valve one cylinder can be shut off from the others, and opened up while the rest stay full.",
+  "why": "Fuel has sulphur in it, and that makes acid, which settles where the wall is cool. Hot water keeps the top of the wall clear of it, by our model. Water fifty degrees colder would not.",
+  "fails": "At 95 degrees the alarm goes, at 97 she slows herself down.",
+  "learned": "Open such valves slowly. When something big is switched into this water, the maker lets its temperature change by two degrees a minute, no faster. Otherwise pistons can scuff in their cylinders.",
+  "claims": [
+   {
+    "text": "cylinder water outlet 90 degrees C",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-2",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "inlet alarm at 70; outlet of each cylinder alarm at 95, slow-down at 97 degrees C",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-10",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "thermal shock may lead to scuffing of the pistons; not more than two degrees per minute at the engine inlet",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 8-10",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "at full load the top of the wall is 14 degrees too hot for acid; with water 50 degrees colder it is 24 degrees too cool for that, and lower down plain water settles",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, acid.normal.margin_to_acid_K",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cylinder_cover",
+   "cooling_water_main"
+  ],
+  "path": "water",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"acid\": 50 degrees colder, and the top of the wall falls below the point where acid settles; lower down acid settles anyway, and then water too. Installation Manual part 1, pdf p. 89: kept warm \"To prevent corrosive liner wear\""
+ },
+ {
+  "id": "injection_unit",
+  "sub": "fuel",
+  "match": "^(injection_control_body|quantity_(piston|sleeve|sensor))$",
+  "title": "Injection unit",
+  "first": "This steel block measures out the fuel, a glass at a time, against 1000 bar. A small piston moves, its sensor reads how far, and by that the computer knows what it gave.",
+  "does": "It stands between the rail and the injectors. On a signal it opens the way, and when the piston has gone far enough it shuts.",
+  "why": "The rail is always under pressure. If an injector stuck open and nothing stood in between, the whole rail would empty into one cylinder. Here only one measure can get through.",
+  "fails": "Tiny leaks past the piston, worse with thin fuel. It was built for thick black oil. Ships changed to cleaner, thinner fuels. The maker warned that this may shorten its life, and brought out a tougher one.",
+  "claims": [
+   {
+    "text": "a separate injection control unit for each cylinder; precise volumetric control, with integrated flow-out security",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "one measure at most can get through",
+    "kind": "assumed",
+    "source": "how we read the maker's words flow-out security",
+    "url": ""
+   },
+   {
+    "text": "earlier units were designed for residual fuels; long use with low-viscosity fuels may shorten their life",
+    "kind": "published",
+    "source": "Wärtsilä press release, 25 May 2020, on the unit for the RT-flex96C-B",
+    "url": "https://www.wartsila.com/media/news/25-05-2020-upgrading-of-wartsila-fuelflex-injection-control-unit-enables-reliable-operation-with-low-sulphur-fuels-2714488"
+   }
+  ],
+  "see": [
+   "fuel_rail",
+   "hp_pipes",
+   "control_box"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"integrated flow-out security\". That it means one measure at most is our reading"
+ },
+ {
+  "id": "injector_leak",
+  "sub": "fuel",
+  "match": "^(leak_union|leak_tank|level_float|injector_leak_ring_|sleeve_leak_pipe|tank_drain_pipe)",
+  "title": "Leak pipes",
+  "first": "The thinnest pipes here are the most honest. Fuel that gets out of an inner pipe is led through them, down to a tank with a float. The float lifts, and a bell rings.",
+  "why": "A hole a tenth of a millimetre wide would let out a cup of fuel in half an hour. You would smell it before you saw it, if the outer pipe did not bring it here.",
+  "claims": [
+   {
+    "text": "alarm for leakage from the fuel pipes and in the rail unit",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "about 0.14 litres a minute at 1000 bar, but the pipe is under pressure for only 22 of 360 degrees: 0.2 litres in 24 minutes",
+    "kind": "calculated",
+    "source": "flow through a sharp-edged hole; validation/cycle/point_100.json for the 22 degrees",
+    "url": ""
+   },
+   {
+    "text": "leaks from the high-pressure pipes go to a drain box with an alarm (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 7.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198766090.pdf"
+   }
+  ],
+  "see": [
+   "hp_pipes"
+  ],
+  "path": "fuel",
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: flow through a sharp-edged hole at 1000 bar for 22 of 360 degrees, about 0.2 litres in 24 minutes"
+ },
+ {
+  "id": "fuel_pump",
+  "sub": "fuel",
+  "match": "^fuel_pump_(plunger|body|barrel|housing|cylinder)",
+  "title": "Fuel pump",
+  "first": "The heart of the fuel side is a steel finger in a steel hole. The gap between them is thinner than a hair, and no ring or seal closes it. The fit alone holds 1000 bar.",
+  "does": "A roller below rides over a shaft with several humps and pushes the finger up. Several of them work in turn, so the rail never runs low.",
+  "why": "One pump could do for several cylinders, since pumping and injecting are now separate. There are more than needed, so one can stop at sea and the ship goes on.",
+  "fails": "Hard grains in the fuel, left from the refinery, are about as thick as that gap. That is why fuel is spun and filtered before it gets here.",
+  "claims": [
+   {
+    "text": "high-pressure pumps running on multi-lobe cams; ample capacity and duplication in the supply pumps",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "grains of 10 to 20 microns are the most dangerous",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 10-3",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "the gap and the shape",
+    "kind": "assumed",
+    "source": "usual for such pumps; ours is drawn without a maker's drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "fuel_rail",
+   "pump_cam"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: \"duplication in the supply pumps\""
+ },
+ {
+  "id": "pump_cam",
+  "sub": "fuel",
+  "match": "^(pump_camshaft|pump_roller)$",
+  "title": "The last camshaft",
+  "first": "They say this engine has no camshaft. Here is a small one, tucked away in the middle. It no longer decides anything. It only pumps.",
+  "why": "A cam that opens a valve has to do it at the right moment, and that moment is another one when the engine runs astern. These humps only have to lift oil or fuel, so any moment will do.",
+  "fails": "Roller on cam is steel on steel, and only a film of oil keeps them apart. How it would sound without, we cannot say.",
+  "claims": [
+   {
+    "text": "supply unit pumps driven by multi-lobe cams",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   }
+  ],
+  "see": [
+   "fuel_pump"
+  ],
+  "path": "fuel",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the pump may lift at any moment, because the rail stores; Technology Review p. 8: multi-lobe cams"
+ },
+ {
+  "id": "servo_pump",
+  "sub": "fuel",
+  "match": "^servo_pump_",
+  "title": "Servo oil pump",
+  "first": "The camshaft is gone, but its work still has to be paid for. These pumps take power from the crankshaft through gears and turn it into oil at 200 bar.",
+  "why": "We drew them as pumps that give more oil when more is asked for. Then none is pumped round just to be let off again. How the maker did it, we have not read.",
+  "fails": "They live on clean oil. A grain you could not feel between your fingers scratches them.",
+  "claims": [
+   {
+    "text": "servo oil at 200 bar from high-pressure pumps in the supply unit; central gear drive",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, pp. 8 and 9",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "controlled delivery; the drive drawn here",
+    "kind": "assumed",
+    "source": "usual for such pumps; not read from a drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "servo_rail",
+   "pump_cam"
+  ],
+  "path": "servo",
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that these pumps give only what is asked for is usual; we read no drawing of them"
+ },
+ {
+  "id": "rail_panel",
+  "sub": "fuel",
+  "match": "^(rail_box_|casing_number(_|$))",
+  "title": "Green doors",
+  "first": "Behind these plain green doors is 1000 bar. They keep fingers and torches out, and if a pipe behind them ever lets go, they keep the fuel in.",
+  "does": "Lift one off by its handle and you see the two rails, one above the other, and the units of that cylinder.",
+  "learned": "Do not open one while she is running just to have a look. Look at the gauge, and at the leak tank below.",
+  "claims": [
+   {
+    "text": "the rails run just below cylinder cover level, beneath the top platform; control units on the front of the rail unit",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 8",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "panels, handles and the advice",
+    "kind": "assumed",
+    "source": "ours, after photographs and common sense",
+    "url": ""
+   }
+  ],
+  "see": [
+   "fuel_rail",
+   "servo_rail",
+   "injector_leak"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a door in front of the pipes"
+ },
+ {
+  "id": "turning_interlock",
+  "sub": "cover",
+  "match": "^interlock_(valve_body|roller_lever)$",
+  "title": "The little lever that says no",
+  "first": "This small lever is stronger than the captain. While the gear that turns the engine in port is still in, the lever is held down, and no starting air gets past it, whatever the bridge orders.",
+  "does": "It keeps two things apart. One is a motor of 22 kilowatts behind a set of gears. The other is air that leans on each piston with two hundred tonnes. If they met, the motor would be flung to pieces.",
+  "why": "People forget, above all when they are tired and in a hurry. So nobody has to remember. The lever does it for them.",
+  "learned": "Do not tie it up with wire because it is in your way. It is in the way because that is its job.",
+  "claims": [
+   {
+    "text": "turning gear with a motor of 22 kW for fourteen cylinders",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-7",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "basic interlocks: turning gear engaged (sister engine)",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. G-5",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "30 bar on a 960 mm bore is 2.17 MN, 221 tonnes",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "what would happen to the motor; the lever's form",
+    "kind": "assumed",
+    "source": "our judgement and our drawing",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turning_pinion",
+   "starting_valve"
+  ],
+  "path": "start",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "an interlock does what a tired man may forget; that there is one: Marine Installation Manual p. G-5"
+ },
+ {
+  "id": "turbine_blade",
+  "sub": "turbo",
+  "match": "^(turbine_blade|turbine_blade_damping_wire|turbine_disc|disc_balancing_weight)$",
+  "title": "Turbine blade",
+  "first": "Take one of these blades in your hand and it weighs a kilo. At full speed it pulls outward like fifty tonnes, and only the shape of its root holds it in the disc.",
+  "does": "The exhaust leans on these blades and turns the shaft. One wheel of them makes the six thousand kilowatts and more that the air wheel at the other end needs.",
+  "why": "A wire is threaded through all of them. In turbines, dampers that rub are used to protect blades from shaking until they crack. Whether these blades have such a wire is our guess.",
+  "fails": "One crumb of dirt on one blade, and the wheel shakes. Look for the small weights on the disc: they were put there to make it run quietly.",
+  "learned": "So they are cleaned while running, with water for the air side and a blast of nutshells or rice for the gas side.",
+  "claims": [
+   {
+    "text": "1.2 kg at a radius of 319 mm and 10 796 turns a minute: 41 000 times its weight, 49 tonnes",
+    "kind": "calculated",
+    "source": "our own blade shape, which is assumed, and validation/cycle/point_100.json, summary.tcSpeed",
+    "url": ""
+   },
+   {
+    "text": "38 kg of air a second for each of the four, 161 degrees hotter after the compressor: 6.2 MW",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.airflow, summary.TcompOut; air taken in at 25 degrees C",
+    "url": ""
+   },
+   {
+    "text": "water washing on the compressor side, soft blast cleaning on the turbine side (a rival's guide)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 15.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198404725.pdf"
+   },
+   {
+    "text": "nutshells or rice; the wire against humming",
+    "kind": "assumed",
+    "source": "well-known practice; not in the pages we opened",
+    "url": ""
+   },
+   {
+    "text": "friction dampers protect blades from high stresses caused by vibration",
+    "kind": "published",
+    "source": "Wikipedia, Turbine blade",
+    "url": "https://en.wikipedia.org/wiki/Turbine_blade"
+   }
+  ],
+  "see": [
+   "turbo_rotor",
+   "exhaust_grid"
+  ],
+  "path": "exhaust",
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that a wire is there and why: no page of the turbocharger's maker opened"
+ },
+ {
+  "id": "turbo_casing",
+  "sub": "turbo",
+  "match": "^(compressor_volute_casing|volute_inspection_cover|gas_(inlet|outlet)_casing|bearing_casing|casing_(sheet|lagging)_|casing_seam_band|(front|rear)_(end_(sheet|lagging)|corner_trim)|inlet_(jacket|mattress)_|neck_(sheet|lagging|band)|cladding_door)",
+  "title": "Turbocharger casing",
+  "first": "Two worlds share one shaft here. At one end the gas is at 400 degrees, at the other the air comes in no warmer than the engine room, and the shaft between them is little more than two metres long.",
+  "does": "The big grey snail leads the air round and grows wider on the way, so that speed turns into pressure. The hot end wears a bright coat of sheet and wool.",
+  "why": "We drew it thick. If the wheel inside ever burst, the pieces should stay in the house. There are people on the platform beside it.",
+  "made": "Four of them stand along this engine, ten and a half tonnes each.",
+  "claims": [
+   {
+    "text": "four turbochargers of 10 520 kg each for fourteen cylinders",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-3",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "426 degrees C before the turbine at full load",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.texh",
+    "url": ""
+   },
+   {
+    "text": "the casing must hold a burst wheel",
+    "kind": "assumed",
+    "source": "a general requirement for turbochargers; we did not open the rule",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turbo_rotor",
+   "silencer",
+   "uptake"
+  ],
+  "path": "air",
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that such a casing must hold a burst wheel: we did not open the rule"
+ },
+ {
+  "id": "silencer",
+  "sub": "turbo",
+  "match": "^(silencer_|felt_retaining_mesh)",
+  "title": "Silencer",
+  "first": "Stand here and you stand at the loudest place of the whole engine. It is not the fire you hear. It is a wheel cutting air, more than ten thousand times a minute, and it screams.",
+  "does": "The air slips in sideways between discs covered with felt. The felt is there to take the sound.",
+  "why": "The intake has to stay open, so you cannot just put a lid on it.",
+  "fails": "Oil mist and dust clog the felt and the mesh. The engine gets less air and every exhaust gets hotter at once, which is how you find out.",
+  "learned": "Never walk past it with a loose rag in your pocket. The grille is there for a reason.",
+  "claims": [
+   {
+    "text": "near the air intake of the turbocharger the noise is about 3 to 5 dB(A) above the engine's average",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 19-3",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "felt discs; how it clogs; the rag",
+    "kind": "assumed",
+    "source": "usual design and ordinary caution, not from this maker's page",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turbo_rotor"
+  ],
+  "path": "air",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the way for the air has to stay open"
+ },
+ {
+  "id": "turbo_bearing",
+  "sub": "turbo",
+  "match": "(bearing_bush|bearing_white_metal)$|^thrust_(pad|collar)$|^emergency_oil|^level_glass|^tank_(filler|vent)|^run_down_oil_",
+  "title": "Turbocharger bearing",
+  "first": "No balls, no rollers. The fastest shaft on this ship lies in a plain ring of soft metal, and once it turns it does not touch it. It rides on oil thinner than a sheet of paper.",
+  "does": "It carries the shaft and lets it wander a little to find its own middle. The flat pads beside it hold the push along the shaft.",
+  "fails": "Oil too thin, or a moment without oil, and the soft metal wipes away. That is why a drop to 0.6 bar stops the whole engine.",
+  "learned": "When the lights go out and the pumps stop, the engine soon stands still, but this shaft goes on spinning. The tank above it holds oil for just those minutes. It needs no pump. The oil only has to fall.",
+  "claims": [
+   {
+    "text": "oil at the inlet of each turbocharger: alarm 1.0 bar, slow-down 0.8, shut-down 0.6",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-12",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "plain bearings, and a tank above them",
+    "kind": "assumed",
+    "source": "our drawing of a common arrangement; we opened no page of the turbocharger's maker",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turbo_rotor"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a shaft on oil; our drawing of a common arrangement"
+ },
+ {
+  "id": "uptake",
+  "sub": "turbo",
+  "match": "^(uptake_|bellows_sleeve_ring|bellows_tie_|spring_hanger_)",
+  "title": "Way to the funnel",
+  "first": "From cold to full speed this flange walks 8 millimetres along the ship and climbs 4. You cannot see it move. But a stiff pipe bolted here would tear itself or the engine.",
+  "does": "Behind it hangs the whole pipe to the funnel. Springs carry it, and the folded skin takes up the walking.",
+  "why": "The gas is still about 280 degrees hot here. A boiler up there can make steam from it. But cool it too far and acid settles out of it.",
+  "learned": "In 1914 a builder's neighbours complained of the noise, so he sprayed water into the silencer of his test engine. In 35 days half a ton of steel plate had disappeared.",
+  "claims": [
+   {
+    "text": "movement of the turbocharger outlet: up to 8.0 mm along, 4.4 up, 1.8 across",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. H-5",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "281 degrees C after the turbine at full load",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.texhAfterTurbine",
+    "url": ""
+   },
+   {
+    "text": "about half a ton of half-inch plate had completely disappeared",
+    "kind": "published",
+    "source": "The Engineer, 26 January 1951, p. 131",
+    "url": "https://archive.org/details/sim_engineer_1951-01-26_191"
+   }
+  ],
+  "see": [
+   "turbo_casing",
+   "bellows"
+  ],
+  "path": "exhaust",
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Technical Journal 02.2010, p. 53: gas kept warm \"in order to reduce cold corrosion\""
+ },
+ {
+  "id": "scavenge_receiver",
+  "sub": "air",
+  "match": "^(receiver_(?!nut)|partition_|ring_stiffener|longitudinal_stiffener|block_neck|walkway_)",
+  "title": "Scavenge air receiver",
+  "first": "You can walk through this pipe from one end of the engine to the other. There is a grating to walk on, and there are lamps. At sea the same room is full of air at three and a half times the pressure outside.",
+  "does": "All four turbochargers blow into it, and {{word N}} cylinders drink from it, more than six kilos of air each at every turn.",
+  "why": "With a tenth of the room the pressure in it would swing a hundred times as much, by our model. In a pipe this big one cylinder can take a gulp and the next one hardly notices.",
+  "fails": "Oily dirt collects at its bottom. Sparks that get past worn piston rings can light it, and then there is a fire inside a closed steel pipe.",
+  "learned": "Before anybody goes in, the engine is locked and somebody stands at the door. The tools are counted going in and again coming out.",
+  "claims": [
+   {
+    "text": "2.5 bar above the air outside at 101 turns, on a specimen trial sheet for the sister engine",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. L-15",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "153 kg of air a second, 6.4 kg into each cylinder a turn",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.airflow, summary.delivered",
+    "url": ""
+   },
+   {
+    "text": "sparks that pass the rings light the dirt below the piston",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0450-1, p. 1",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "that one can walk the whole length; rules for going in",
+    "kind": "assumed",
+    "source": "our drawing; ordinary practice for closed spaces",
+    "url": ""
+   },
+   {
+    "text": "swing of 0.0056 bar, with a tenth of the room 0.56; the room of 45 cubic metres is an estimate",
+    "kind": "calculated",
+    "source": "validation/whys/notes.json, receivers.as_drawn.air_swing_bar",
+    "url": ""
+   },
+   {
+    "text": "171 kg of air a second as a design figure for hot climates",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, as looked up in validation/recount/README.md",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   }
+  ],
+  "see": [
+   "scavenge_flap",
+   "receiver_door",
+   "piston_rings"
+  ],
+  "path": "air",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"receivers\": pressure swings by 0.006 bar, with a tenth of the room by 0.56, in our model"
+ },
+ {
+  "id": "receiver_door",
+  "sub": "air",
+  "match": "^(manhole_door|dog_clamp|door_(handle|peephole_glass|peephole_ring))$",
+  "title": "Door to the air space",
+  "first": "At full load the air inside leans on this little door with six tonnes. Ten iron dogs hold it. You do not open it just to have a look. For that there is the small window.",
+  "does": "In port it is the way in. From inside you can look through the ports at the piston rings of a cylinder without taking anything apart.",
+  "why": "It opens outward, so the dogs carry everything. Look at them before the door: if one is loose, the others have been working for it.",
+  "fails": "After a fire inside, it stays shut until everything is cold. Let fresh air onto hot oil and you start it again, in your own face.",
+  "claims": [
+   {
+    "text": "2.6 bar above the air outside on an opening of 0.22 square metres is 5.9 tonnes",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json and the size of our door",
+    "url": ""
+   },
+   {
+    "text": "the rule after a fire",
+    "kind": "assumed",
+    "source": "general practice; the size of the door is ours",
+    "url": ""
+   }
+  ],
+  "see": [
+   "scavenge_receiver",
+   "receiver_relief"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "the door opens outward against the pressure, so all of it hangs on the dogs"
+ },
+ {
+  "id": "receiver_relief",
+  "sub": "air",
+  "match": "^(relief_valve_(disc|cap|spring|seat)|flame_trap_plate)$",
+  "title": "Lid with a spring",
+  "first": "A light lid on a soft spring. If the oily air behind it ever burns all at once, the lid flies open for a blink, and the steel wall beside it does not.",
+  "does": "The stack of thin plates behind it cools the flame on its way out, so what reaches the platform is hot air and a fright.",
+  "learned": "In January 1912 a big test engine blew up in Nuremberg, with men trapped in the fire. One report blamed vapour in the scavenge air. The builder's engineer blamed oil lying in the pipe. Either way, it was a space like this.",
+  "claims": [
+   {
+    "text": "vapour from the overheated bearings entered the engine through the scavenge air",
+    "kind": "published",
+    "source": "Motorship (New York), September 1923, p. 631",
+    "url": "https://archive.org/details/motorship_1923-09"
+   },
+   {
+    "text": "lid, spring and plates",
+    "kind": "assumed",
+    "source": "class rules ask for relief on such spaces; the shape is ours",
+    "url": ""
+   }
+  ],
+  "see": [
+   "receiver_door",
+   "scavenge_receiver"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a lid on a spring opens when the pressure rises; the cooling of a flame in plates: Wärtsilä Encyclopedia of Ship Technology, pdf p. 254"
+ },
+ {
+  "id": "charge_air_cooler",
+  "sub": "air",
+  "match": "^(cooler_|fin_block|tube_?sheet_|water_box_|bundle_|rail_roller|water_nozzle_flange)",
+  "title": "Air cooler",
+  "first": "No fire has touched this air, and still it arrives here at 186 degrees, hot enough to bake in. Squeezing alone did that. A moment later it is no warmer than a hot summer's day.",
+  "does": "Water runs inside the tubes, air between the thin fins outside. The heat goes into the water, and from there to the sea. The air slows down in here, so that it has time to give it up.",
+  "why": "Cool air is dense air. More of it fits into the cylinder, more fuel can burn, and the piston crown stays cooler.",
+  "made": "The whole bundle rolls out sideways on rails, four and a half tonnes, so it can be cleaned or changed without cutting anything.",
+  "fails": "Oil and dust from the engine room stick between the fins. Two gauges show it, one before and one behind: when they drift apart, the air has to push harder to get through.",
+  "claims": [
+   {
+    "text": "186 degrees C after the compressor, 38 after the cooler, at full load",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.TcompOut, summary.Tscav",
+    "url": ""
+   },
+   {
+    "text": "four coolers for fourteen cylinders, fresh-water cooled, 4550 kg each for the insert",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-3",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "the cooler may hold the air back by 30 mbar when new and 50 when fouled",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. C-10, Table C5",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "rails and rollers",
+    "kind": "assumed",
+    "source": "after photographs of such coolers",
+    "url": ""
+   },
+   {
+    "text": "without the cooler 3.45 kg of air stay in the cylinder instead of 5.01, and the top of the piston is 88 degrees hotter",
+    "kind": "calculated",
+    "source": "validation/whys/first20.mjs",
+    "url": ""
+   }
+  ],
+  "see": [
+   "water_separator",
+   "turbo_rotor"
+  ],
+  "path": "sea",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.mjs \"cooler\""
+ },
+ {
+  "id": "water_separator",
+  "sub": "air",
+  "match": "^separator_(vane|frame|comb_bar)$",
+  "title": "Water separator",
+  "first": "When this engine works in the tropics it rains in here. A cooler that wrings out wet air can make a bathtub of water a minute. These forty-nine bent steel leaves catch it before it reaches the cylinders.",
+  "does": "The air slips round each bend. The drops are heavier, cannot follow, hit the steel and run down.",
+  "why": "A rival maker writes that water in the air may damage the film of oil between the rings and the wall. Then iron rubs on iron.",
+  "fails": "A rival found loose or broken bolts on some of his. The air pushed the catcher off its frame and went round it, wet, and cylinder walls were scuffed.",
+  "learned": "The maker writes that good piston running depends on this part and on its drains. He calls them absolutely essential.",
+  "claims": [
+   {
+    "text": "up to 0.16 kg of water for each kWh in extremely humid conditions (sister engine)",
+    "kind": "published",
+    "source": "Sulzer RTA96C Marine Installation Manual (the camshaft sister of this engine), p. F-60",
+    "url": "https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf"
+   },
+   {
+    "text": "at 80 080 kW that is 214 litres a minute",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "vane-type separators and good drains are absolutely essential for good piston running",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 18",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "loose or broken bolts on the catcher led to scuffing",
+    "kind": "published",
+    "source": "MAN Diesel & Turbo, Service Letter SL2011-542 (a rival's engines), p. 1",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-542.pdf"
+   }
+  ],
+  "see": [
+   "charge_air_cooler",
+   "condensate_box",
+   "cylinder_liner"
+  ],
+  "path": "air",
+  "why_kind": "source opened",
+  "why_ref": "Service Letter SL2011-542, p. 1: water \"may damage the oil film between the piston rings and the cylinder liner\""
+ },
+ {
+  "id": "condensate_box",
+  "sub": "air",
+  "match": "^(condensate_box|condensate_water|level_alarm|sight_glass_(body|pane))$",
+  "title": "Water box with a window",
+  "first": "This is the engine's rain gauge. On a cold, dry day at sea next to nothing comes. In the wet heat off Singapore it can run faster than any bath tap, all day and all night.",
+  "does": "It gathers what the separator caught and lets it out through a narrow hole, so that water leaves and the costly air does not.",
+  "fails": "If the drain blocks, the water climbs. So a float watches, and after a minute the engine is slowed down. Water on a piston is no small matter.",
+  "claims": [
+   {
+    "text": "214 litres a minute at the worst, shared by four coolers: 53 each",
+    "kind": "calculated",
+    "source": "the sister engine's 0.16 kg for each kWh, Marine Installation Manual p. F-60",
+    "url": ""
+   },
+   {
+    "text": "water separator level: alarm, then slow-down after 60 seconds",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "drained through an orifice to prevent major losses of air (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 14.05 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198768490.pdf"
+   },
+   {
+    "text": "more in hot, damp seas than in winter",
+    "kind": "assumed",
+    "source": "damp air holds more water when warm; the places are examples",
+    "url": ""
+   }
+  ],
+  "see": [
+   "water_separator",
+   "charge_air_cooler"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 14.05: a narrow hole \"to prevent major losses of scavenge air\""
+ },
+ {
+  "id": "aux_blower",
+  "sub": "air",
+  "match": "^(blower_|motor_(frame|fan|fan_cowl|flange_shield|rear_shield)$)",
+  "title": "Auxiliary blower",
+  "first": "This great engine cannot breathe by itself when it is slow. At starting and at a crawl, electric fans have to blow for it. They run before the engine does.",
+  "does": "Below about a third of full load the exhaust is too weak to drive the turbochargers. The fans fill the gap, and stop by themselves when she gets going.",
+  "why": "The piston does not suck air in, as in a car. Somebody must push it through the ports. At the first turns the turbochargers cannot yet do it.",
+  "fails": "A little hole beside the shaft seal must stay open. On a rival's engines somebody had plugged it here and there, dirt was blown through the bearing, and blowers broke.",
+  "claims": [
+   {
+    "text": "electric blowers for manoeuvring and low power; three for fourteen cylinders, 159 kW each",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, pp. 2-7 and 2-8",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "start before the engine; cut in at about 25 to 35 per cent load (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 14.02 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198400902.pdf"
+   },
+   {
+    "text": "plugged venting hole",
+    "kind": "published",
+    "source": "MAN Diesel & Turbo, Service Letter SL2011-544 (a rival's engines), p. 2",
+    "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-544.pdf"
+   },
+   {
+    "text": "our machine has three, as the maker lists",
+    "kind": "assumed",
+    "source": "we placed them before we had the maker's table",
+    "url": ""
+   }
+  ],
+  "see": [
+   "scavenge_flap",
+   "turbo_rotor"
+  ],
+  "path": "air",
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 14.02, and Technology Review p. 18: blowers help at starting and slow running"
+ },
+ {
+  "id": "cladding",
+  "sub": "exhaust",
+  "match": "^(cladding_|wool_mat_|end_(pie|wool|hub)|elbow_(sheet|wool)|stub_(wool|collar|cladding)|joint_box|flange_box|outlet_box|bellows_box|blanket_|lower_bend_blanket|flange_blanket|gas_bellows_blanket|latch_|box_handle)",
+  "title": "Bright sheet and wool",
+  "first": "The pretty part of the engine is a coat. Under the sheet lies a hand's breadth of mineral wool, and under that a pipe at 400 degrees. Without the coat you could not walk past it.",
+  "does": "It keeps the heat out of the engine room. Bare, this shell would give off about two megawatts, by our sum, and burn whoever touched it. And oil that leaks must never meet steel this hot.",
+  "made": "Cut and bent by a tinsmith, sheet by sheet, and held with latches, so one man can open one place and leave the rest.",
+  "fails": "One dent does no harm. One dark, wet patch does. Oil has soaked in there, and wool full of oil will burn when it gets hot enough.",
+  "claims": [
+   {
+    "text": "insulated, and covered by steel plating (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 15.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198404725.pdf"
+   },
+   {
+    "text": "426 degrees C before the turbine",
+    "kind": "calculated",
+    "source": "validation/cycle/point_100.json, summary.texh",
+    "url": ""
+   },
+   {
+    "text": "thickness; the danger of oily wool",
+    "kind": "assumed",
+    "source": "ours, and general experience",
+    "url": ""
+   },
+   {
+    "text": "two megawatts from 150 square metres of bare shell; the turbine would hardly notice: its gas would be 6 degrees cooler. The heat transfer is assumed",
+    "kind": "calculated",
+    "source": "validation/whys/first20.mjs",
+    "url": ""
+   },
+   {
+    "text": "fuel sprayed onto a hot exhaust pipe and ignited",
+    "kind": "published",
+    "source": "NTSB, fire aboard the vehicle carrier Alliance St. Louis, DCA17FM005",
+    "url": "https://www.ntsb.gov/investigations/pages/DCA17FM005.aspx"
+   }
+  ],
+  "see": [
+   "exhaust_receiver"
+  ],
+  "path": "exhaust",
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.mjs \"coat\"; the oil: NTSB, fire aboard Alliance St. Louis"
+ },
+ {
+  "id": "receiver_feet",
+  "sub": "exhaust",
+  "match": "^(foot_|roller_|leaf_|fixed_column|saddle_|base_beam|expansion_bellows_ply_|gas_bellows_ply_)",
+  "title": "Feet and folds that give way",
+  "first": "This pipe is as long as the engine, and when it gets hot it wants to be 13 centimetres longer. So it stands on rollers and on tall thin plates that bend, and only here and there is it held fast.",
+  "does": "The feet carry the weight and let the length go where it likes. The thin folded skins between the lengths of pipe squeeze together and make room for it.",
+  "why": "Hold a hot pipe at both ends and it pushes with hundreds of tonnes. No bolt here would win that fight, so nobody starts it.",
+  "learned": "Rust and paint can stop a roller as well as a wedge can. Look for the bright stripe where it moved. No stripe, no movement.",
+  "claims": [
+   {
+    "text": "24.5 m of steel from 20 to 426 degrees C: 129 mm in all, shared among the bellows; held fast it would push with far more than a thousand tonnes before it buckled",
+    "kind": "calculated",
+    "source": "13 millionths per degree; validation/cycle/point_100.json, summary.texh; wall of our model",
+    "url": ""
+   },
+   {
+    "text": "the scavenge air receiver carries the fixed foot of the exhaust manifold",
+    "kind": "published",
+    "source": "Wärtsilä, RT-flex96C and RTA96C Technology Review, 2007, p. 19",
+    "url": "https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf"
+   },
+   {
+    "text": "rollers and leaf plates",
+    "kind": "assumed",
+    "source": "our choice, after photographs",
+    "url": ""
+   }
+  ],
+  "see": [
+   "bellows",
+   "exhaust_receiver"
+  ],
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: length times warming times 13 millionths a degree; plain mechanics"
+ },
+ {
+  "id": "exhaust_grid",
+  "sub": "exhaust",
+  "match": "^grid_",
+  "title": "Grid before the turbine",
+  "first": "Bars as thick as a finger, standing in the hottest wind on the ship. They wait for something that should never come: a piece of broken ring or valve, on its way to a wheel turning 10 000 times a minute.",
+  "why": "The grid lets the gas through and stops bits of iron. What one bit would do to the wheel we have not tested, and we would not like to see it.",
+  "fails": "It burns thin with the years. A bar that breaks loose becomes the very thing it was put there to stop.",
+  "claims": [
+   {
+    "text": "a protective grating between the exhaust receiver and the turbocharger (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 15.01 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198404725.pdf"
+   },
+   {
+    "text": "how it wears; what a coin of iron would do",
+    "kind": "assumed",
+    "source": "general experience",
+    "url": ""
+   }
+  ],
+  "see": [
+   "turbine_blade",
+   "piston_rings"
+  ],
+  "path": "exhaust",
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 15.01: \"protective grating\" before the turbocharger; what it is to catch is our reading"
+ },
+ {
+  "id": "exhaust_thermometer",
+  "sub": "exhaust",
+  "match": "^(thermowell|thermocouple_)",
+  "title": "Exhaust thermometer",
+  "first": "Fourteen of these sit in a row, one behind each cylinder, and they gossip. If one cylinder has a worn injector or a leaking valve, or has not fired at all, its own thermometer tells on it.",
+  "does": "The engine compares them all the time. Fifty degrees away from the others, and it calls. Seventy, and it slows itself down.",
+  "learned": "In 1912 the engineer of a motor ship said that number one had not fired when they started. The journal does not say how he knew. They looked, and he was right.",
+  "claims": [
+   {
+    "text": "after each cylinder: alarm at 515 degrees C or 50 away from the mean, slow-down at 530 or 70 away",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "he felt sure that it had not fired when starting up",
+    "kind": "published",
+    "source": "The Engineer, 18 October 1912, supplement, p. 437",
+    "url": "https://archive.org/details/sim_engineer_1912-10-18_114_supplement"
+   }
+  ],
+  "see": [
+   "injector",
+   "exhaust_valve",
+   "indicator_cock"
+  ],
+  "path": "exhaust",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "one thermometer behind each cylinder shows which one differs"
+ },
+ {
+  "id": "cable_tie",
+  "sub": "wiring",
+  "match": "^cable_((tie_)?(wide|narrow)|tray|ladder)|^dropout_|_cable(_|$)|_conduit(_|$)|^tray_",
+  "title": "Cable and tie",
+  "first": "The little black tie round it costs less than a sweet. Without it this cable could rub on an edge at every shake of the engine, until the copper shows.",
+  "why": "Everything on this engine shakes a little, all the time. A cable is copper, and copper that is bent often enough breaks inside, where you cannot see it.",
+  "learned": "Cut the tail flush. A tie cut off at a slant is a razor, and the next hand down this tray will be yours.",
+  "claims": [
+   {
+    "text": "102 turns a minute, 147 000 a day",
+    "kind": "calculated",
+    "source": "params/engine.json",
+    "url": ""
+   },
+   {
+    "text": "what loose cables do",
+    "kind": "assumed",
+    "source": "any ship's electrician",
+    "url": ""
+   }
+  ],
+  "see": [
+   "control_box"
+  ],
+  "path": "current",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a tied cable cannot rub; the story of the stop is a warning and no case we know"
+ },
+ {
+  "id": "transmitter",
+  "sub": "wiring",
+  "match": "^(transmitter_(?!cable)|manifold_|impulse_pipe_)",
+  "title": "Pressure transmitter",
+  "first": "Three grey heads with glass faces, side by side at every cylinder. Each feels a pulse through a tube thinner than a finger. The pressure comes along the tube, and the heat and the worst of the shaking stay behind.",
+  "does": "Inside, a metal skin bends by less than you could ever see, and that becomes a number on a screen.",
+  "why": "The small valves below it let you shut the tube, take the instrument off and put a gauge on, with the engine running.",
+  "learned": "When a number looks wrong, first doubt the instrument, then the pipe to it, and only then the engine. But do not take long over it.",
+  "claims": [
+   {
+    "text": "how it works and where it stands",
+    "kind": "assumed",
+    "source": "ordinary instruments; the places on this engine are ours",
+    "url": ""
+   }
+  ],
+  "see": [
+   "control_box"
+  ],
+  "path": "current",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "with the tube shut, the instrument can be taken off"
+ },
+ {
+  "id": "earth_lug",
+  "sub": "wiring",
+  "match": "^(earth_lug|box_earth_top|earth_stud_m8)$",
+  "title": "Earth lug",
+  "first": "A small tongue of bare copper that seems to do nothing. It leads stray electricity home. Without it a wandering current looks for its own way, and one of the ways goes through a bearing.",
+  "fails": "Paint under the lug. It looks perfect and connects nothing. Scrape to bright metal first, then bolt, then paint.",
+  "claims": [
+   {
+    "text": "currents not directed to earth can damage components, cause fires, and disturb instruments",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, section 18.6",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "paint under the lug",
+    "kind": "assumed",
+    "source": "every electrician has met it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "slip_ring",
+   "main_bearing"
+  ],
+  "path": "current",
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 2, section 18.6: currents not led to earth can damage components and disturb instruments"
+ },
+ {
+  "id": "grating",
+  "sub": "gallery",
+  "match": "^(grating|chequer)_panel_",
+  "title": "Grating",
+  "first": "Look down through it and you see the floors below. Warm air and dripping oil go through it too.",
+  "why": "Some floors here are ribbed plate, which lets nothing fall through. Which floors are open and which are closed on a real one, we do not know.",
+  "fails": "The clips work loose. A panel without its clips is a trapdoor.",
+  "learned": "Lift one, and you put a chain round the hole, even if you are gone for only a minute. People have fallen in that minute.",
+  "claims": [
+   {
+    "text": "which floors are open and which closed",
+    "kind": "assumed",
+    "source": "the layout is ours, after photographs",
+    "url": ""
+   }
+  ],
+  "see": [
+   "tool_board"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a floor with holes lets air and oil through; why it is open: no source found"
+ },
+ {
+  "id": "engine_stay",
+  "sub": "gallery",
+  "match": "^bracing_(eye_bar|side_plate|friction_bolt|pin|hull_eye|engine_seat)$",
+  "title": "Engine stay",
+  "first": "The top of this engine is held steady by friction. Two plates are squeezed together by bolts, just tightly enough to carry its shaking into the ship, and just loosely enough to slide when the ship bends.",
+  "does": "Every push on a crosshead tries to rock the engine sideways. At the top it would sway. These arms lean it on the hull.",
+  "why": "A loaded ship is not the same shape as an empty one. The maker sets the bolts so tight that the shaking goes into the hull, and so loose that the stay can slip when the hull bends.",
+  "learned": "The maker prints eight pages on how to fit these arms and calls it vital. Bolts too tight, and the bending hull drags at the engine. Too loose, and the engine shakes itself.",
+  "claims": [
+   {
+    "text": "friction stays: the clamping force passes on the engine's pulsating forces, and lets the stay follow the hull when loading and unloading",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 18-130",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "it is vital that the stays are fitted correctly to ensure proper operation; assembly instruction, 8 pages",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 18-130",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "too tight or too loose",
+    "kind": "assumed",
+    "source": "how we read that instruction",
+    "url": ""
+   }
+  ],
+  "see": [
+   "column",
+   "crosshead_pin"
+  ],
+  "path": "force",
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 2, pdf p. 152: the stays can \"adapt the deformations of the ship's hull\""
+ },
+ {
+  "id": "extinguisher",
+  "sub": "gallery",
+  "match": "^extinguisher_",
+  "title": "Fire extinguisher",
+  "first": "Good for a rag, a puddle, a waste bin. For the fire this engine fears most it is of no use at all, because that one burns inside, under a piston, behind a steel door.",
+  "does": "For that there are pipes. They fill the space under one cylinder with carbon dioxide or steam, from outside, with nobody near.",
+  "learned": "Know where it hangs before you need it. In smoke you find it with your hands, so it always hangs in the same place.",
+  "claims": [
+   {
+    "text": "the engine has pipes that lead the extinguishing agent into the spaces under the pistons and the air receiver; carbon dioxide, or steam, which may cause rust",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, section 18.8",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "places of the extinguishers",
+    "kind": "assumed",
+    "source": "ours",
+    "url": ""
+   }
+  ],
+  "see": [
+   "extinguishing_nozzle",
+   "scavenge_receiver"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a hand extinguisher cannot reach behind a closed steel door; the pipes: Installation Manual part 2, section 18.8"
+ },
+ {
+  "id": "tool_board",
+  "sub": "gallery",
+  "match": "^(tool_board|spanner_\\d+)$",
+  "title": "Tool board",
+  "first": "Eleven spanners, eleven hooks. The board is not there to be tidy. An empty hook at the end of a job means a spanner may still be inside the engine.",
+  "learned": "So nobody says finished until the board is full.",
+  "claims": [
+   {
+    "text": "the habit",
+    "kind": "assumed",
+    "source": "taught in every engine room; no figure to go with it",
+    "url": ""
+   }
+  ],
+  "see": [
+   "big_end"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "an empty hook shows a missing spanner"
+ },
+ {
+  "id": "scavenge_drain",
+  "sub": "pipes",
+  "match": "^(scav_drain_(a|b|pad)|under_piston_drain_branch.*)$",
+  "title": "Drain you must touch",
+  "first": "Lay your hand on it. It should be warm. If this one is as cold as the room while its neighbours are warm, it is blocked, and oil is gathering in the dark under that piston.",
+  "does": "It carries away the dirty oil that is scraped down from each cylinder wall.",
+  "why": "Oil that stays there can be lit by a spark from above. A sister engine's manual calls it a major fire risk.",
+  "learned": "It costs nothing: fourteen pipes, one hand, once a watch. That manual tells you to do just this.",
+  "claims": [
+   {
+    "text": "touch the individual drain pipes; if one has only the surrounding temperature it is blocked by carbon",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0240-1, p. 3",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   },
+   {
+    "text": "blocked drains lead to a major fire risk",
+    "kind": "published",
+    "source": "RT-flex50-D Operation Manual (a smaller sister engine), 0450-1, p. 1",
+    "url": "https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)"
+   }
+  ],
+  "see": [
+   "piston_underside_door",
+   "stuffing_box"
+  ],
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf pp. 97 and 127: blocked drains lead to a \"major fire risk\""
+ },
+ {
+  "id": "steam_tracing",
+  "sub": "pipes",
+  "match": "^(steam_tracing_jump_|fuel_(supply|return)_|lagging_core_|cladding_(lap|end)_)",
+  "title": "Fuel pipe in a coat",
+  "first": "The fuel in this pipe is hotter than boiling water, and it is kept going round even when the engine stands still. If it stopped and cooled, it would set like tar in the pipe.",
+  "does": "It brings thick black fuel, heated until it runs like light oil, and takes back what was not used. The thin copper pipe beside it carries steam.",
+  "why": "The engine wants its fuel neither too thick nor too thin. It watches for that and calls. How thick it is depends on how hot it is.",
+  "fails": "Above 150 degrees the fuel itself begins to spoil.",
+  "claims": [
+   {
+    "text": "about 130 degrees C for the common heavy fuel of 380 cSt; above 150 not recommended",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 10-2",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "viscosity alarms at 13 and 17 cSt",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 2, p. 17-13",
+    "url": "https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf"
+   },
+   {
+    "text": "fuel goes on circulating through valves and pipes when the engine is stopped (a rival's engine)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 1.06 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198461395.pdf"
+   },
+   {
+    "text": "cold heavy fuel cannot be pumped (a rival's guide)",
+    "kind": "published",
+    "source": "MAN Diesel, K98ME-C7 project guide, section 7.04 (a rival's engine of 98 cm bore)",
+    "url": "https://man-es.com/applications/projectguides/2stroke/content/198676841.pdf"
+   }
+  ],
+  "see": [
+   "fuel_rail",
+   "injector"
+  ],
+  "path": "fuel",
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 2, p. 17-13: alarms when the fuel is too thick or too thin; part 1, p. 10-2: heated to reach it"
+ },
+ {
+  "id": "cooling_water_main",
+  "sub": "pipes",
+  "match": "^(ht_(?!vent)|jacket_water_|jacket_inlet_tee)",
+  "title": "Cylinder water pipe",
+  "first": "The crew may well shower in this heat. On many ships the warmth of this water boils sea water under a vacuum, and what steams off is drunk, cooked with and washed in.",
+  "does": "It gathers the 90-degree water of all {{word N}} cylinders and takes it to be cooled, and brings it back.",
+  "why": "The same water goes round and round. It has to be free of salts and treated against rust. Tap water is for emergencies only, and not for long.",
+  "claims": [
+   {
+    "text": "fresh-water generator using the heat of the cylinder water",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, pp. 8-11 and 8-12",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "only totally demineralised water or condensate; tap water only in an emergency and for a limited time",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 8-10",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "outlet 90 degrees C",
+    "kind": "published",
+    "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, 2012, part 1, p. 2-2",
+    "url": "https://web.archive.org/web/20131102073753/http://www.wartsila.com/file/Wartsila/en/1278524041142a1267106724867-wartsila-o-e-rt-flex-mim-96c-b-part1.pdf"
+   },
+   {
+    "text": "boiling under a vacuum; something against rust",
+    "kind": "assumed",
+    "source": "how such generators usually work, and usual treatment of such water",
+    "url": ""
+   }
+  ],
+  "see": [
+   "water_outlet_valve",
+   "water_jacket"
+  ],
+  "path": "water",
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 8-10: only water without salts; treated against rust"
+ },
+ {
+  "id": "flow_arrow",
+  "sub": "pipes",
+  "match": "^(flow_arrow_|colour_band_)",
+  "title": "Band and arrow",
+  "first": "In the dark, in smoke, with a torch in his teeth, a man from another ship must know what is in this pipe and which way it goes. That is all this paint is for.",
+  "learned": "If you paint one, walk the pipe to both its ends first. An arrow that points the wrong way is worse than none.",
+  "claims": [
+   {
+    "text": "the bands and arrows on our pipes; the story of the youngest",
+    "kind": "assumed",
+    "source": "general custom; colours for pipes follow a standard we did not open",
+    "url": ""
+   }
+  ],
+  "see": [
+   "cooling_water_main"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "an arrow shows which way it flows"
+ },
+ {
+  "id": "handrail",
+  "sub": "gallery",
+  "match": "^(top_rail|knee_rail|stair_|stanchion|toe_board|kick_strip|ladder_|cover_grab_rail|rail_sleeve|knee_sleeve)",
+  "title": "Rail and stairs",
+  "first": "The rule is as old as sailing ships: one hand for yourself, one for the ship. In a storm this floor tilts like a roof, and the rail is all that stands between you and the drop.",
+  "does": "The bar at knee height is there for somebody who falls. The strip along the floor is there for the spanner that rolls.",
+  "learned": "Stairs as steep as these you go down backwards, with your face to the steps and both hands free. Whoever carries something in his hands sends it down on a rope.",
+  "claims": [
+   {
+    "text": "the saying, the stairs and the rope",
+    "kind": "assumed",
+    "source": "custom on ships; no page opened",
+    "url": ""
+   }
+  ],
+  "see": [
+   "grating",
+   "tool_board"
+  ],
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a bar to hold, a strip that stops what rolls"
+ },
+ {
+  "id": "glass_thermometer",
+  "sub": "pipes",
+  "match": "^thermo_(glass|case|pocket)_",
+  "title": "Glass thermometer",
+  "first": "A thread of coloured spirit in a glass tube. It needs no current and no computer, and when every screen on the ship goes dark it still tells the truth.",
+  "does": "It stands in a closed pocket, so it can be pulled out and changed without letting any water out of the pipe.",
+  "learned": "Write down what it says, not what you wrote last time. One ship's log in the 1920s showed the same fuel on every watch. The builder's man fed her engines from another tank for an hour, and the log showed no change.",
+  "claims": [
+   {
+    "text": "the report for that watch showed no change in the rate of fuel consumption",
+    "kind": "published",
+    "source": "Motorship (New York), April 1926, p. 284",
+    "url": "https://archive.org/details/motorship_1926-04"
+   },
+   {
+    "text": "the pocket",
+    "kind": "assumed",
+    "source": "usual for such thermometers",
+    "url": ""
+   }
+  ],
+  "see": [
+   "exhaust_thermometer",
+   "cooling_water_main"
+  ],
+  "path": "water",
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "it needs no current"
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "line_energy_MJ": 83.2,
+ "would_lift_the_engine_m": 3.69,
+ "slip_torque_MNm": {
+  "0.15": 13.401921170689857,
+  "0.2": 17.86922822758648,
+  "0.25": 22.336535284483098
+ },
+ "full_speed": [
+  {
+   "friction": 0.15,
+   "turned_deg": {
+    "cyl 1": 326,
+    "cyl 7": 268,
+    "cyl 14": 218
+   }
+  },
+  {
+   "friction": 0.2,
+   "turned_deg": {
+    "cyl 1": 237,
+    "cyl 7": 190,
+    "cyl 14": 161
+   }
+  },
+  {
+   "friction": 0.25,
+   "turned_deg": {
+    "cyl 1": 176,
+    "cyl 7": 142,
+    "cyl 14": 113
+   }
+  }
+ ],
+ "least_speed_that_slips": [
+  {
+   "jam": "cyl 1",
+   "rpm": {
+    "friction 0.15": 8,
+    "friction 0.2": 10,
+    "friction 0.25": 12
+   }
+  },
+  {
+   "jam": "cyl 7",
+   "rpm": {
+    "friction 0.15": 10,
+    "friction 0.2": 12,
+    "friction 0.25": 15
+   }
+  },
+  {
+   "jam": "cyl 14",
+   "rpm": {
+    "friction 0.15": 14,
+    "friction 0.2": 17,
+    "friction 0.25": 21
+   }
+  }
+ ],
+ "late": [
+  {
+   "this_cylinder_late_by_deg": 0,
+   "its_peak_pressure_bar": 145.1,
+   "its_exhaust_C": 356
+  },
+  {
+   "this_cylinder_late_by_deg": 2,
+   "its_peak_pressure_bar": 134,
+   "its_exhaust_C": 362
+  },
+  {
+   "this_cylinder_late_by_deg": 5,
+   "its_peak_pressure_bar": 118.1,
+   "its_exhaust_C": 373
+  },
+  {
+   "this_cylinder_late_by_deg": 10,
+   "its_peak_pressure_bar": 96.5,
+   "its_exhaust_C": 393
+  }
+ ]
+}

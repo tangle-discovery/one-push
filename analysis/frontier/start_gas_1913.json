@@ -1,0 +1,27 @@
+{
+ "trapped_gas_C": {
+  "30 bar": {
+   "oxygen": 453,
+   "air": 480
+  },
+  "120 bar": {
+   "oxygen": 744,
+   "air": 807
+  }
+ },
+ "bottle_1919": {
+  "full_750_psi_C": 15.7,
+  "fallen_300_psi_C": -18.4
+ },
+ "tank_1936": {
+  "volume_m3": 0.888,
+  "gas_kg": 22.7,
+  "worked_out_psi_if_tank_was_empty": 175,
+  "worked_out_psi_if_it_held_plain_air": 190,
+  "written_psi": 175
+ },
+ "our_engine": {
+  "cylinder_at_105_deg_m3": 1.44,
+  "kg_for_one_turn_at_10_bar": 364
+ }
+}

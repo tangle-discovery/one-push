@@ -1,0 +1,16 @@
+{
+ "flow_coefficient_of_our_run": 0.884,
+ "start_pressure_bar": 3.85,
+ "start_temperature_K": 885,
+ "opening_time_s": 0.0271,
+ "rms_bar": 0.073,
+ "band_s": [
+  0.0249,
+  0.0302
+ ],
+ "band_from": "start pressure 3.8 to 3.9 bar, start temperature 850 to 980 K (both runs of the 2022 paper)",
+ "with_4_35_bar": [
+  0.0145,
+  0.2179
+ ]
+}

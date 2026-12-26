@@ -1,0 +1,44 @@
+The Engineer, 1 April 1949, p.368, abstract of a paper to the Institution of Mechanical Engineers by the chief technical engineer of a Belfast engine builder. https://archive.org/details/sim_engineer_1949-01-28_187_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The content of a normal crankcase is usually —and in the author’s opinion erroneously— visualised as being a mixture of oil vapour and air, over-rich and therefore outside the inflammability range. The normal content of a crankcase consists simply of air. This air is prolifically charged with globules of oil of many different sizes, ranging from large droplets to tiny particles. Normally, in the author’s opinion—and this opinion is reinforced by actual tests on ships in service—there is little, if any, oil vapour present. But, if a hot spot develops somewhere, the oil particles in the neighbourhood can become vaporised, and, with the continued generation of heat, this evaporation of particles proceeds apace until, locally, an inflammable mixture may be caused. If the generation of heat at the hot spot is not arrested and if all circumstances are propitious, there may be an explosion—mild or severe, according to all the circumstances
+
+---
+
+The same, p.369.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+When there is reason to suspect something wrong—an engineer’s sense of smell is his primary guide—it is axiomatic that crankcase doors should not be taken off a hot engine until an adequate amount of time has been allowed to elapse
+
+---
+
+The Engineer, 25 March 1949, p.335: the same engineer closing the discussion. https://archive.org/details/sim_engineer_1949-01-28_187_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+It had been his unkindly fate quite recently to be involved in what was the greatest engine-room mishap that had ever occurred in the British mercantile marine in peacetime. He could not refer to | the ship, because the matters were still before the Court on the claims of the people who were killed and injured, but he could say that the ship was seventeen years old and had had a remarkably successful life and done wonderful things during the war. She had been undergoing reconversion, which was over, and had had two or three days’ successful trials, and then the mishap occurred which led to the loss of the lives of twenty-eight men
+
+---
+
+The Engineer, 18 June 1948: the inquiry into the explosion of 11 September 1947. https://archive.org/details/sim_engineer_1948-04-30_185_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+an analysis of crankcase contents in a similar engine revealed an oxygen content of the order of 20 per cent. During the seventeen years the ship had been in commission five pistons had become over. heated. In the view of the court, the causo of these trunk type pistons overheating is that the diametrical clearances were made to an absolute minimum in order to avoid piston “ slap ” and consequent excessive noise
+
+---
+
+The Engineer, 18 June 1948, the same report of the inquiry: evidence that points the other way. The name of the witness is left out.
+
+Reference is made to some experiments conducted by [...] the Engineer-in-Chief of the French Navy, which were directed to establishing that the crankcase of a diesel engine, when operating normally, is able to propagate flame, and that [...] the origin of the ignition of crankcase contents can he traced to serious overheating of some moving part in the crankcase.
+
+---
+
+Wartsila Encyclopedia of Ship Technology, PDF p.154, "Crankcase explosion". https://www.wartsila.com/docs/default-source/marine-documents/encyclopedia/wartsila-o-marine-encyclopedia.pdf
+
+A crankcase explosion is caused by ignition of oil mist, itself created by the presence of a hot spot, which led to the evaporation of lubricating oil and its condensation into an oil mist.
+
+---
+
+Diesel Progress, New York, June 1950, p.62: the usual belief, still in print. https://archive.org/details/sim_diesel-progress_1950-06_16
+Checked against the page image.
+
+In a diesel engine the lubricating oil vapor mixed with the air in the crankcase is necessarily a rich oil-air mixture and may be somewhat contaminated by the gaseous products of combustion which blow past leaky piston rings; therefore, the crankcase vapors are naturally a slow burning mixture rather than a dangerous explosive mixture.

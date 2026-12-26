@@ -1,0 +1,59 @@
+{
+ "spread_mm_between_half_planes": {
+  "crown": 0.01,
+  "valve_face": 0.19,
+  "valve_back": 0.08,
+  "chamber": 0.17,
+  "seat_and_cage": 1.09
+ },
+ "clearance_m3_chamber": 0.10237,
+ "clearance_m3_gap_to_first_ring": 0.00178,
+ "compression_ratio_full_stroke": 18.37,
+ "scavenge_space_m3": 3.1344,
+ "port_area_on_bore_m2": 0.27773,
+ "inlet_area_m2": 0.5615,
+ "ports": {
+  "n": 32,
+  "height_mm": [
+   6068.6,
+   6220.6
+  ],
+  "angle_to_radius_deg": -18.14,
+  "at_radius_mm": 526.1,
+  "sense": "negative = the air enters turning from +Y to +X, clockwise from above"
+ },
+ "behind_the_wall_m3_left_out": 0.0687,
+ "exhaust_m3": 0.2467,
+ "outlet_area_m2": 0.2497,
+ "cage_face_area_m2": 0.136,
+ "joint": {
+  "height_mm": 9037.5,
+  "area_below_m2": 0.13588,
+  "area_above_m2": 0.136
+ },
+ "left_out": [
+  "vane wheel on the spindle (six blades, 139 mm radius)",
+  "shape of the gap between piston top and liner above the first ring: its volume is kept by setting the crown lower",
+  "injector tips and small bores of the cover",
+  "space under the piston inside the liner and its pumping"
+ ],
+ "valve_seat_bore_mm": 203.2,
+ "stem_radius_mm": 46.0,
+ "injector_deg": [
+  30,
+  150,
+  270
+ ],
+ "solids": {
+  "crown_forging": "e1ba0a8cd0f2",
+  "piston_rod": "8fb19028d885",
+  "cylinder_cover": "0126da2849a5",
+  "seat_ring": "dc2a14b694f9",
+  "valve_cage": "63a3b14eb68d",
+  "valve_spindle": "c5d6b6a138ab",
+  "guide_bush": "61f9708b7a5f",
+  "bellows_liner_sleeve": "d28963fd5c6d",
+  "cylinder_liner": "b5bbda6d27a2",
+  "cylinder_block_free_end": "1a073104f73f"
+ }
+}

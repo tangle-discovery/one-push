@@ -1,0 +1,41 @@
+Motorship, New York, January 1923, p.34. https://archive.org/details/motorship_1923-01
+Page number and words checked against the page image; copied from it. The name of the dead man is left out here.
+
+Through an error in supplying tanks containing oxygen when tanks of compressed air were ordered, an explosion occurred on board the motorship [...] at a shipyard in Brooklyn, on December 9, resulting in the death of her chief-engineer [...] and severely injuring several assistants.
+
+Not knowing that a mistake had been made, the chief-engineer coupled the tanks containing oxygen in line with the vessel's own air-bottles for starting the auxiliary-engine, the whole machinery being at that time opened up for annual survey. The union of the oxygen with the air and possibly traces of oil produced the explosion, which was not in any way contributable to the vessel's own equipment.
+
+---
+
+The same issue, p.21, checked against the page image.
+
+The true cause of the accident [...] was ignorance as to what can and what cannot be done with oxygen bottles. These should never be used in connection with oil or with a Diesel-engine, as oxygen coming in contact with oil produces a violent explosion; no ignition of the mixture is required.
+
+---
+
+The Engineer, London, 5 December 1913, p.607, a letter from Alexandria. https://archive.org/details/sim_engineer_1913-11-28_116_supplement
+Checked against the page image.
+
+The use of oxygen in the attempt to start the engine can scarcely be described as "an act of gross negligence," since some makers actually suggest its use in case of loss of air pressure, and it has been used with success, as [...] points out in his report on the Bray accident.
+
+Had greater publicity been given to the accidents to Diesel engines and their causes the engineer who was killed would probably have known the danger of using compressed oxygen.
+
+---
+
+International Marine Engineering, New York, February 1914, p.88, an abstract of a factory inspector's report on the explosion of a diesel engine in Ireland. https://archive.org/details/marine-engineering_1914-02
+Checked against the page image.
+
+Since the autumn of 1909 there have been no fewer than eighteen reported cases of breakdowns with Diesel engines, nearly all of which were due to explosion. [...] Compressed oxygen, on account of its intense chemical affinity for combustible gases, like hydrogen, should not be used for the purpose of recharging air vessels and a warning to this effect should be issued by the makers of Diesel engines.
+
+---
+
+Motorship, New York, September 1919, p.40. https://archive.org/details/motorship_1919-09
+Checked against the page image.
+
+If compressed air is not available, compressed carbonic acid may be used to fill up the bottles, but under no circumstances may oxygen, hydrogen or any other gasses be used.
+
+---
+
+Wartsila, RT-flex96C-B Marine Installation Manual, part 2, PDF page 186, on the gas-filled accumulator of the hydraulic device that steadies the engine sideways. https://web.archive.org/web/20130618104452/http://www.wartsila.com/file/Wartsila/en/1278524041943a1267106724867-Wartsila-O-E-RT-flex96C-B-MIM-part2of2.pdf
+
+Never use oxygen to inflate the accumulator.

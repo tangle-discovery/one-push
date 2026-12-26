@@ -1,0 +1,996 @@
+{
+ "load": 0.85,
+ "out": {
+  "rings stuck": {
+   "faults": {
+    "ring": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4741,
+   "blowBy_kg_s": 0.206,
+   "acidMarginTop": 13.6,
+   "signs": [
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 19.01,
+     "unit": "%",
+     "alarm": 10,
+     "level": 1.9
+    },
+    {
+     "gauge": "scavenge space temperature",
+     "change": 11.52,
+     "unit": "K",
+     "alarm": 15,
+     "level": 0.8
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 5.23,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -1.31,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 0.3
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -1.64,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 13.46,
+     "unit": "K",
+     "alarm": 10,
+     "level": 1.3
+    }
+   ]
+  },
+  "rings half stuck": {
+   "faults": {
+    "ring": 0.5
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4801,
+   "blowBy_kg_s": 0.109,
+   "acidMarginTop": 6.9,
+   "signs": [
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 9.62,
+     "unit": "%",
+     "alarm": 10,
+     "level": 1
+    },
+    {
+     "gauge": "scavenge space temperature",
+     "change": 5.76,
+     "unit": "K",
+     "alarm": 15,
+     "level": 0.4
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 2.65,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 6.82,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.7
+    }
+   ]
+  },
+  "exhaust valve burnt": {
+   "faults": {
+    "valveLeak": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4374,
+   "blowBy_kg_s": 0.009,
+   "acidMarginTop": -2.3,
+   "signs": [
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -5.42,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 1.4
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -6.74,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 1.3
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 43.92,
+     "unit": "K",
+     "alarm": 40,
+     "level": 1.1
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": 1.26,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.4
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": 0.04,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 0.3
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": 78.83,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -3,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.3
+    }
+   ]
+  },
+  "exhaust valve starting to leak": {
+   "faults": {
+    "valveLeak": 0.2
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4761,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -0.5,
+   "signs": [
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -1.11,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 0.3
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -1.38,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.3
+    }
+   ]
+  },
+  "injector dribbling": {
+   "faults": {
+    "injector": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4709,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -4.4,
+   "signs": [
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -3.61,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.7
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 14.76,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.4
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": -3.12,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -4.99,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -8,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.4
+    }
+   ]
+  },
+  "nozzle holes worn": {
+   "faults": {
+    "nozzleWear": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4699,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -5,
+   "signs": [
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 12.74,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -5.06,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -5.79,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.3
+    }
+   ]
+  },
+  "injection 3 deg early": {
+   "faults": {
+    "injTiming": -3
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4932,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -0.4,
+   "signs": [
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": 18.37,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 3.7
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 5.89,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.6
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": 15.12,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.8
+    }
+   ]
+  },
+  "injection 3 deg late": {
+   "faults": {
+    "injTiming": 3
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4765,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": 0,
+   "signs": [
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -17.54,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 3.5
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": -5.08,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 11.45,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.3
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -13.05,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.7
+    }
+   ]
+  },
+  "one cylinder over-fuelled 10 %": {
+   "faults": {
+    "overFuel": 0.1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 5244,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": 9.9,
+   "signs": [
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 37.9,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.9
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 8.56,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.9
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 4.71,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 11.1,
+     "unit": "K",
+     "alarm": 10,
+     "level": 1.1
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": 12.11,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.6
+    }
+   ]
+  },
+  "one cylinder cut out": {
+   "faults": {
+    "misfire": true
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": -334,
+   "blowBy_kg_s": 0.008,
+   "acidMarginTop": -109.3,
+   "signs": [
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": -98.77,
+     "unit": "%",
+     "alarm": 10,
+     "level": 9.9
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": -356.76,
+     "unit": "K",
+     "alarm": 40,
+     "level": 8.9
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": -76.86,
+     "unit": "%",
+     "alarm": 10,
+     "level": 7.7
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -32.4,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 6.5
+    },
+    {
+     "gauge": "fuel index",
+     "change": 9.33,
+     "unit": "%",
+     "alarm": 3,
+     "level": 3.1
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": 5.76,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 1.4
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": 2.56,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.9
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": 0.09,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 0.6
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": 156.46,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.5
+    },
+    {
+     "gauge": "peak pressure, other cylinders",
+     "change": 2.3,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.5
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -138.73,
+     "unit": "K",
+     "alarm": 10,
+     "level": 13.9
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -197.39,
+     "unit": "K",
+     "alarm": 20,
+     "level": 9.9
+    }
+   ]
+  },
+  "scavenge fire": {
+   "faults": {
+    "scavFire": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4481,
+   "blowBy_kg_s": 0.009,
+   "acidMarginTop": 35.2,
+   "signs": [
+    {
+     "gauge": "scavenge space temperature",
+     "change": 121.82,
+     "unit": "K",
+     "alarm": 15,
+     "level": 8.1
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 176.67,
+     "unit": "K",
+     "alarm": 40,
+     "level": 4.4
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 32.75,
+     "unit": "%",
+     "alarm": 10,
+     "level": 3.3
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 25.54,
+     "unit": "%",
+     "alarm": 10,
+     "level": 2.6
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -10.81,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 2.2
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -6.68,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 1.7
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": 0.06,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 0.4
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": 107.24,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.4
+    },
+    {
+     "gauge": "peak pressure, other cylinders",
+     "change": 1.46,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.3
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": 0.84,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 38.71,
+     "unit": "K",
+     "alarm": 10,
+     "level": 3.9
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": 65.62,
+     "unit": "K",
+     "alarm": 20,
+     "level": 3.3
+    }
+   ]
+  },
+  "turbocharger fouled": {
+   "faults": {
+    "fouledTC": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4862,
+   "blowBy_kg_s": 0.009,
+   "acidMarginTop": 4,
+   "signs": [
+    {
+     "gauge": "exhaust temperature after turbine",
+     "change": 107.96,
+     "unit": "K",
+     "alarm": 25,
+     "level": 4.3
+    },
+    {
+     "gauge": "exhaust temperature before turbine",
+     "change": 98.98,
+     "unit": "K",
+     "alarm": 25,
+     "level": 4
+    },
+    {
+     "gauge": "surge margin",
+     "change": -18.44,
+     "unit": "points",
+     "alarm": 5,
+     "level": 3.7
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 99.02,
+     "unit": "K",
+     "alarm": 40,
+     "level": 2.5
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": -0.35,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 2.4
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -7.25,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 1.8
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -5.92,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 1.2
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": -173.23,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.6
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": 1.69,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.6
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 4.12,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.4
+    },
+    {
+     "gauge": "fuel index",
+     "change": 1,
+     "unit": "%",
+     "alarm": 3,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 4.73,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": 5.82,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.3
+    }
+   ]
+  },
+  "air cooler fouled": {
+   "faults": {
+    "fouledCooler": 1
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4862,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": 9.4,
+   "signs": [
+    {
+     "gauge": "scavenge space temperature",
+     "change": 25.22,
+     "unit": "K",
+     "alarm": 15,
+     "level": 1.7
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": 342.66,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 1.1
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": 0.15,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 1
+    },
+    {
+     "gauge": "exhaust temperature before turbine",
+     "change": 23.32,
+     "unit": "K",
+     "alarm": 25,
+     "level": 0.9
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": 2.67,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.9
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 8.1,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.8
+    },
+    {
+     "gauge": "surge margin",
+     "change": -4.02,
+     "unit": "points",
+     "alarm": 5,
+     "level": 0.8
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": 6.44,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.6
+    },
+    {
+     "gauge": "exhaust temperature after turbine",
+     "change": 15.37,
+     "unit": "K",
+     "alarm": 25,
+     "level": 0.6
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": 2.39,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 0.6
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": 23.32,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.6
+    },
+    {
+     "gauge": "fuel index",
+     "change": 1.58,
+     "unit": "%",
+     "alarm": 3,
+     "level": 0.5
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": 10.04,
+     "unit": "K",
+     "alarm": 10,
+     "level": 1
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": 16.55,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.8
+    }
+   ]
+  },
+  "scavenge air 15 K colder": {
+   "faults": {
+    "scavAirT": 292
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4862,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -6.6,
+   "signs": [
+    {
+     "gauge": "scavenge space temperature",
+     "change": -18.27,
+     "unit": "K",
+     "alarm": 15,
+     "level": 1.2
+    },
+    {
+     "gauge": "scavenge air pressure",
+     "change": -0.14,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 0.9
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": -254.3,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.8
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -2.75,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 0.7
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": -1.81,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.6
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": -5.61,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.6
+    },
+    {
+     "gauge": "exhaust temperature before turbine",
+     "change": -11.6,
+     "unit": "K",
+     "alarm": 25,
+     "level": 0.5
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": -4.56,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "fuel index",
+     "change": -1.07,
+     "unit": "%",
+     "alarm": 3,
+     "level": 0.4
+    },
+    {
+     "gauge": "surge margin",
+     "change": 1.66,
+     "unit": "points",
+     "alarm": 5,
+     "level": 0.3
+    },
+    {
+     "gauge": "exhaust temperature, this cylinder",
+     "change": -11.59,
+     "unit": "K",
+     "alarm": 40,
+     "level": 0.3
+    },
+    {
+     "gauge": "peak pressure, this cylinder",
+     "change": -1.35,
+     "unit": "bar",
+     "alarm": 5,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -7.04,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.7
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -11.71,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.6
+    }
+   ]
+  },
+  "water carry-over 5 g/kg": {
+   "faults": {
+    "waterCarryover": 0.005
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4862,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -4.6,
+   "signs": [
+    {
+     "gauge": "scavenge air pressure",
+     "change": -0.09,
+     "unit": "bar",
+     "alarm": 0.15,
+     "level": 0.6
+    },
+    {
+     "gauge": "turbocharger speed",
+     "change": -154.77,
+     "unit": "1/min",
+     "alarm": 300,
+     "level": 0.5
+    },
+    {
+     "gauge": "compression pressure, this cylinder",
+     "change": -2.05,
+     "unit": "bar",
+     "alarm": 4,
+     "level": 0.5
+    },
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": -3.79,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.4
+    },
+    {
+     "gauge": "specific fuel consumption",
+     "change": -0.97,
+     "unit": "g/kWh",
+     "alarm": 3,
+     "level": 0.3
+    },
+    {
+     "gauge": "heat to piston cooling oil, this cylinder",
+     "change": -3.2,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.3
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -4.86,
+     "unit": "K",
+     "alarm": 10,
+     "level": 0.5
+    },
+    {
+     "gauge": "crown surface temperature",
+     "change": -8.23,
+     "unit": "K",
+     "alarm": 20,
+     "level": 0.4
+    }
+   ]
+  },
+  "liner coolant 30 K cold": {
+   "faults": {
+    "coldLiner": 30,
+    "scope": "all"
+   },
+   "converged": true,
+   "limited": false,
+   "power_kW": 4862,
+   "blowBy_kg_s": 0.01,
+   "acidMarginTop": -24,
+   "signs": [
+    {
+     "gauge": "heat to jacket water, this cylinder",
+     "change": 3.63,
+     "unit": "%",
+     "alarm": 10,
+     "level": 0.4
+    },
+    {
+     "gauge": "liner top temperature",
+     "change": -24.01,
+     "unit": "K",
+     "alarm": 10,
+     "level": 2.4
+    }
+   ]
+  }
+ }
+}

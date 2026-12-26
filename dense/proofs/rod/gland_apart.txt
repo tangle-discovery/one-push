@@ -1,0 +1,12 @@
+pieces of the gland Counter({'oil_scraper_segment': 20, 'garter_spring': 14, 'seal_ring_lower_segment': 12, 'seal_ring_upper_segment': 12, 'seal_segment_locating_pin': 12, 'gland_box_screw': 6, 'gland_joint_bolt': 4, 'gland_joint_nut': 4, 'gland_joint_dowel': 4, 'dirt_scraper_segment': 4, 'gland_floor_oring': 2, 'gland_ring_joint_bolt': 2, 'gland_ring_joint_nut': 2, 'gland_box_half_fuel_side': 1, 'gland_ring_half_fuel_side': 1, 'gland_box_half_exhaust_side': 1, 'gland_ring_half_exhaust_side': 1, 'gland_lip_oring': 1})
+ok   screws between box and ring 6 one by one
+ok   nuts and bolts of the ring joint 4 one by one
+rubber rings, off with the ring halves 3
+ok   exhaust half of the outer ring away from the rod 1
+ok   fuel half of the outer ring away from the rod 1
+ok   nuts and bolts of the box joint 8 one by one
+garter springs, unhooked through the gap when the halves are off; not judged 14
+ok   exhaust half of the box away from the rod 1
+ok   fuel half with the dowels 5
+left of the gland Counter()
+ok   segments away from the rod: the upper lifted off its pin first, the lower with its pin 48

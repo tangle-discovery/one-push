@@ -1,0 +1,8 @@
+429 pieces; crosshead axis = z 0
+foot, supply | ball 6 mm | from (0, 0, 700) | bore of the crosshead pin REACHED ; arm, 727 up not reached ; return annulus not reached ; spout not reached
+foot, return | ball 6 mm | from (48, 0, 700) | spout, open end REACHED ; tube not reached
+shaft of the rod, supply | ball 6 mm | from (0, 0, 650) | top of the tube REACHED ; annulus not reached
+shaft of the rod, return | ball 6 mm | from (48, 0, 650) | annulus on top REACHED ; tube not reached
+crown | ball 2.8 mm | from (0, 0, 3900) | drum REACHED ; chamber under the outer jet plate REACHED ; chamber over the outer jet plate REACHED ; space under the crown REACHED ; hole back through the ring REACHED ; annulus round the tube REACHED
+crown | ball 8.0 mm | from (0, 0, 3900) | drum REACHED ; chamber under the outer jet plate REACHED ; chamber over the outer jet plate not reached ; space under the crown not reached ; hole back through the ring not reached ; annulus round the tube not reached
+crown, return side | ball 8.0 mm | from (48, 3, 3880) | drum not reached ; chamber under the outer jet plate not reached ; chamber over the outer jet plate REACHED ; space under the crown REACHED ; hole back through the ring REACHED ; annulus round the tube REACHED ; tube not reached

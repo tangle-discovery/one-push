@@ -1,0 +1,110 @@
+{
+ "crosshead_bearing_max_MN": {
+  "value": 7.9462,
+  "tol": 0.02
+ },
+ "piston_rod_foot_max_MN": {
+  "value": 9.3126,
+  "tol": 0.02
+ },
+ "crankpin_max_MN": {
+  "value": 6.6956,
+  "tol": 0.02
+ },
+ "guide_max_MN": {
+  "value": 1.0191,
+  "tol": 0.03
+ },
+ "main_bearing_max_MN": {
+  "value": 4.6663,
+  "tol": 0.03
+ },
+ "indicated_power_MW": {
+  "value": 83.931,
+  "tol": 0.02
+ },
+ "M1V_kNm": {
+  "value": 44.159,
+  "tol": 0.02
+ },
+ "M4V_kNm": {
+  "value": 594.73,
+  "tol": 0.02
+ },
+ "H4_kNm": {
+  "value": 978.4,
+  "tol": 0.04
+ },
+ "X3_kNm": {
+  "value": 3227.5,
+  "tol": 0.05
+ },
+ "torque_variation_kNm": {
+  "value": 1400.6,
+  "tol": 0.05
+ },
+ "mode1_cpm": {
+  "value": 139.26,
+  "tol": 0.002
+ },
+ "mode2_cpm": {
+  "value": 595.27,
+  "tol": 0.002
+ },
+ "shaft_peak_MPa": {
+  "value": 6.327,
+  "tol": 0.1
+ },
+ "shaft_peak_cut_MPa": {
+  "value": 25.333,
+  "tol": 0.1
+ },
+ "gallery_mm_s": {
+  "value": 23.173,
+  "tol": 0.06
+ },
+ "gallery_fuel_cut_mm_s": {
+  "value": 28.179,
+  "tol": 0.06
+ },
+ "bridge_gear_out_mm_s": {
+  "value": 7.1186,
+  "tol": 0.06
+ },
+ "pin_min_65rpm_kN": {
+  "value": -47.315,
+  "tol": 0.12
+ },
+ "pin_min_65rpm_tc_cut_kN": {
+  "value": 10.102,
+  "tol": 0.4
+ },
+ "liner_top_mm_1000h": {
+  "value": 0.029562,
+  "tol": 0.03
+ },
+ "wear_25pct": {
+  "value": 0.26362,
+  "tol": 0.1
+ },
+ "shaft_over_limit_1_out": {
+  "value": 1.223,
+  "tol": 0.05
+ },
+ "free_force_1_out_kN": {
+  "value": 3027.3,
+  "tol": 0.01
+ },
+ "piston_only_free_force_kN": {
+  "value": 803.02,
+  "tol": 0.01
+ },
+ "pitching_1_out_MNm": {
+  "value": 34.223,
+  "tol": 0.01
+ },
+ "shrink_margin": {
+  "value": 1.6211,
+  "tol": 0.03
+ }
+}

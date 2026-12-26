@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# flow/lib/foam [-n N] COMMAND...: an OpenFOAM 2412 command in its environment, on N processes. Flow solvers start only with the friction correction of transpose.C in front (built by lib/build.sh) and are refused without it.
+# Mesh tools solve no flow and run as they are. FOAM_AS_SHIPPED=1 leaves the correction out; only validation/lid.py uses that, to show the fault. The parallel library is named because the package starts its parallel part as a stand-in.
+n=1; [ "$1" = -n ] && { n=$2; shift 2; }; fix=$(cd "$(dirname "$0")/.." && pwd)/case/foam-transpose.so
+case "$1" in sprayDyMFoam) [ -n "$FOAM_AS_SHIPPED" ] && fix= || [ -e "$fix" ] || { echo "flow/lib/foam: $fix is missing and friction would be wrong; run: bash flow/lib/build.sh" >&2; exit 1; };; *) fix=;; esac
+unset LD_LIBRARY_PATH; export OMP_NUM_THREADS=1 FOAM_FIX=$fix; S=${SHOP:-$HOME/shop}
+exec "$S/bin/micromamba" run -r "$S/mamba" -n foam bash -c 'n=$1; shift; if [ "$n" -gt 1 ]; then exec mpirun --bind-to none -env LD_PRELOAD "$FOAM_FIX:$FOAM_LIBBIN/mpich-3.3/libPstream.so" -np "$n" "$@" -parallel; else LD_PRELOAD=$FOAM_FIX exec "$@"; fi' foam "$n" "$@"

@@ -1,0 +1,11 @@
+Marine Engineering and Shipping Age, New York, November 1924, p.669, "Practical Diesel Engineering", part V, "Maneuvering the Ship". https://archive.org/details/marine-engineering_1924-11
+Page number and words checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+While these events are occurring the inertia of the flywheel and propeller will be sufficient to keep the engine turning, so that when the valve gear is in position for starting in the new direction and the com[footnote of the page]pression release gear is out of action the engine is still turning slowly, and before it stops compression will have occurred again in some of the cylinders. When the engine does stop this compression causes it to roll back in the other direction for a part of a revolution and sometimes oscillate back and forth several times before coming to a dead stop. A skillful operator can take advantage of this | and, by watching the flywheel or some other moving part, admit starting air just at the instant the first oscillation
+
+---
+
+The sentence goes on, past a picture. Copied from the page image.
+
+admit starting air just at the instant the first oscillation in the reverse direction begins and the compression will assist the starting air to accelerate the moving parts, thus reducing the amount of starting air required.

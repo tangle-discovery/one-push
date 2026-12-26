@@ -1,0 +1,7 @@
+cylinder 4
+PLANTED FAULT: closed ring in place of swivel_bush_wide_short
+565 pieces; crosshead axis = z 0
+rod tube, crosshead pin, arm, first hinge, inner pipe | from [0, 0, 600] to [-430, 240, 656] | NOT reached | crankcase not reached
+inner pipe, elbow, outer pipe | from [-333, 240, 929] to [-459, 315, 1065] | REACHED | crankcase not reached
+outer pipe, wall hinge, feed pipe | from [-1115, 315, 887] to [-1212, 540, 1019] | REACHED | crankcase not reached
+faults 1

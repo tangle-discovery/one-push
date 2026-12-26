@@ -1,0 +1,254 @@
+[
+ {
+  "file": "dense/order/order.py",
+  "step": "safe_stop",
+  "verdict": "TRUE",
+  "known_by": "RT-flex50-D Operation Manual, 0460-1, pdf p. 131: \"at least 20 minutes, to prevent ignition by access to fresh air\". The manual says it for a stop because running gear is suspected of overheating; that we wait after every stop is our own, stricter rule",
+  "replacement": null
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "safe_gas",
+  "verdict": "ONLY PARTLY",
+  "known_by": "X92DF Maintenance Manual, printed p. 50: \"no fire extinguisher gases can be automatically released\". That it suffocates is not said there",
+  "replacement": "The maker of a younger sister engine asks that this gas cannot come by itself while people are in the engine room."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "safe_gear",
+  "verdict": "TRUE",
+  "known_by": "X92DF Maintenance Manual, printed p. 87: \"Water current (for instance if the ship is tugged) can cause the propeller shaft to turn\"",
+  "replacement": null
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "safe_oil",
+  "verdict": "NOT TESTED",
+  "known_by": "ours; no source opened for gas from hot oil",
+  "replacement": "People have to stand on that floor."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "safe_air",
+  "verdict": "TRUE",
+  "known_by": "X92DF Maintenance Manual, printed p. 204: \"Poisonous gas can stay in the cylinder liner. There is a risk of suffocation.\"",
+  "replacement": null
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "door_fuel_low",
+  "verdict": "TRUE",
+  "known_by": "RT-flex50-D Operation Manual, 0460-1, pdf p. 131, the 20 minutes, there for suspected overheating, here after every stop; the rest is plain",
+  "replacement": null
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "tie_check",
+  "verdict": "ONLY PARTLY",
+  "known_by": "X92DF Maintenance Manual, printed p. 68: \"All main bearing clearances are only applicable when the tie rod studs are tight.\" Main bearings, not every bearing",
+  "replacement": "The clearances of the main bearings hold only with tight tie rods, so this comes before any measuring."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "cables",
+  "verdict": "NOT TESTED",
+  "known_by": "that they would tear is a guess",
+  "replacement": "They cross from the cover, which leaves, to the platform, which stays."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "injectors",
+  "verdict": "NOT TESTED",
+  "known_by": "nothing shows that they break",
+  "replacement": "Their tips stand out below the cover, and the cover is set down on that side."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "look_cover",
+  "verdict": "ONLY PARTLY",
+  "known_by": "now or not at all is too much",
+  "replacement": "With the cover on the engine these faces cannot be seen."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "joint_ring",
+  "verdict": "NOT TESTED",
+  "known_by": "ours; no page opened that says so",
+  "replacement": "It lies loose on the liner now that the cover is off."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "look_edge",
+  "verdict": "NOT TESTED",
+  "known_by": "X92DF Maintenance Manual, printed p. 533 asks for this look at this moment, but gives no reason",
+  "replacement": "The maker of a younger sister engine asks for this look before the piston is drawn; he gives no reason."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "look_guides",
+  "verdict": "ONLY PARTLY",
+  "known_by": "plain",
+  "replacement": "Once the bearings are open, these gaps can no longer be measured."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "look_piston",
+  "verdict": "ONLY PARTLY",
+  "known_by": "X92DF Maintenance Manual, printed p. 561, for the sister engine: under 10 mm the burn is ground smooth, over 10 mm the crown is built up again by welding",
+  "replacement": "On a younger sister engine a burn of less than ten millimetres is ground smooth and a deeper one is welded up; the limit of this engine we have not seen."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "look_gland",
+  "verdict": "NOT TESTED",
+  "known_by": "X92DF Maintenance Manual, printed p. 281 says only to compare the wear with the limits and to replace worn parts",
+  "replacement": "Worn parts of the gland can be changed now."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "quills",
+  "verdict": "NOT TESTED",
+  "known_by": "that they would be sheared off is a guess",
+  "replacement": "They go through the support ring into the liner, which leaves."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "shoe_1",
+  "verdict": "ONLY PARTLY",
+  "known_by": "renewed on the bench: not shown",
+  "replacement": "Its sliding faces can be looked over on the bench."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "pin_out",
+  "verdict": "WRONG CAUSE",
+  "known_by": "our solids: the crosshead pin is 900 mm thick, the crankpin 992. It is not the largest journal; the lathe has no source",
+  "replacement": "Outside, the whole pin can be looked over."
+ },
+ {
+  "file": "dense/order/order.py",
+  "step": "rod_out",
+  "verdict": "ONLY PARTLY",
+  "known_by": "one way was found with the crank turning (dense/rodway.json); that it is the only one was not shown",
+  "replacement": "This is the way we found: the turning crank carries the foot of the rod past the shaft."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "mist_tubes",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "They are thin and can be bent."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "sensors",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "They are small and can be broken."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "alarm_sensors",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "They are small and stick out of the pipes."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "oil_store_",
+  "verdict": "NOT TESTED",
+  "known_by": "heaviest: not weighed",
+  "replacement": "They stand loose on the platform that goes next."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "bracing",
+  "verdict": "ONLY PARTLY",
+  "known_by": "Marine Installation Manual part 1, section 5.3.1, pdf p. 56: the stays reduce \"transmitted vibration and lateral rocking\"",
+  "replacement": "The engine stands on its own bolts; the stays are there against vibration and rocking."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "cover_studs",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "They stand up out of the block, which is lifted later."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "receiver_sections",
+  "verdict": "WRONG CAUSE",
+  "known_by": "not weighed; the scavenge receiver on the same side comes later and carries it",
+  "replacement": "It stands on the scavenge receiver, which leaves after it."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "rail_risers",
+  "verdict": "WRONG CAUSE",
+  "known_by": "our solids have two rising pipes for fuel and two for servo oil",
+  "replacement": "It joins the supply unit to the rail."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "receiver_doors",
+  "verdict": "WRONG CAUSE",
+  "known_by": "the scavenge receiver holds air, not exhaust gas, while the engine runs",
+  "replacement": "Nobody knows what gas stands inside until it is measured."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "receiver_walkway",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "It lies in the section that is lifted later."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "lubricators",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "It hangs on the side of the block, which is lifted later."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "crankcase_doors",
+  "verdict": "TRUE",
+  "known_by": "RT-flex50-D Operation Manual, 0460-1, pdf p. 131, there for suspected overheating, here after every hot stop",
+  "replacement": null
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "cap_shackles",
+  "verdict": "NOT TESTED",
+  "known_by": "a guess",
+  "replacement": "They hang loose under the column that is lifted."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "pickups",
+  "verdict": "NOT TESTED",
+  "known_by": "set by hundredths: no source",
+  "replacement": "They sit close to parts that are moved next."
+ },
+ {
+  "file": "dense/order/lines.py",
+  "step": "gears",
+  "verdict": "NOT TESTED",
+  "known_by": "no source that the pumps of a common rail need a fixed timing to the crank",
+  "replacement": "Mark two teeth that mesh before the first is moved, so that they can be put back as they were."
+ },
+ {
+  "file": "dense/order/whole.py",
+  "step": "charger_cartridge",
+  "verdict": "ONLY PARTLY",
+  "known_by": "ours; never is too much",
+  "replacement": "Rotor and bearing casing leave as one piece."
+ },
+ {
+  "file": "dense/order/together.py",
+  "step": "run_in",
+  "verdict": "NOT TESTED",
+  "known_by": "no source that a warm bearing shows in the first minutes; the waiting time: RT-flex50-D Operation Manual, 0460-1, pdf p. 131",
+  "replacement": "After this short run the bearings can be felt by hand."
+ }
+]

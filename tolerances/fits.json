@@ -1,0 +1,2961 @@
+{
+ "made_by": "tolerances/fits.py",
+ "solids": {
+  "bedplate": {
+   "built": "2026-12-24 17:40 UTC",
+   "sha256": "21a3e40bf77fff64"
+  },
+  "block": {
+   "built": "2026-12-24 18:51 UTC",
+   "sha256": "b6fd8e5361d48ceb"
+  },
+  "cover": {
+   "built": "2026-12-24 18:50 UTC",
+   "sha256": "323d13f82915df24"
+  },
+  "frame": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "fe759e604d883b28"
+  },
+  "fuel": {
+   "built": "2026-12-24 18:55 UTC",
+   "sha256": "47b297394474fe9d"
+  },
+  "piston": {
+   "built": "2026-12-24 17:04 UTC",
+   "sha256": "0a3d529d8587420e"
+  },
+  "running": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "e7ec270611c1c7cc"
+  },
+  "shaft": {
+   "built": "2026-12-24 18:38 UTC",
+   "sha256": "62e2ab9215ed6a10"
+  },
+  "valve": {
+   "built": "2026-12-24 18:53 UTC",
+   "sha256": "c59e357fb3fe7a00"
+  }
+ },
+ "temperatures_C": {
+  "origin": "assumed",
+  "crown": 300,
+  "crown_ring_belt": 160,
+  "antipolish": 200,
+  "band": 95,
+  "liner_top": 175,
+  "liner_mid": 115,
+  "liner_ports": 70,
+  "ring_top": 190,
+  "rod": 60,
+  "bearing": 60,
+  "journal": 55,
+  "stem": 140,
+  "stem_bush": 95,
+  "spring": 70,
+  "pump": 80,
+  "body": 70,
+  "needle": 160
+ },
+ "growth_per_K": {
+  "origin": "assumed, handbook values",
+  "steel": 1.2e-05,
+  "cast": 1.1e-05,
+  "bronze": 1.75e-05,
+  "nimonic": 1.3e-05,
+  "crmo": 1.3e-05
+ },
+ "fits": [
+  {
+   "id": "main_bearing",
+   "group": "shaft",
+   "name": "main bearing: journal in its white metal, all 17",
+   "owner": "bedplate",
+   "kind": "run",
+   "nominal": 990.0,
+   "drawn": [
+    0.7,
+    0.7
+   ],
+   "places": 51,
+   "pairs": [
+    {
+     "shaft": "main_journal",
+     "hole": "white_metal_lower",
+     "places": 12,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "white_metal_upper_a",
+     "places": 12,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "white_metal_upper_b",
+     "places": 12,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "journal_with_coupling_flange",
+     "hole": "white_metal_lower",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "journal_with_coupling_flange",
+     "hole": "white_metal_upper_a",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "journal_with_coupling_flange",
+     "hole": "white_metal_upper_b",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "free_end_shaft",
+     "hole": "white_metal_lower",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "free_end_shaft",
+     "hole": "white_metal_upper_a",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "free_end_shaft",
+     "hole": "white_metal_upper_b",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_lower",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_upper_a",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_upper_b",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_lower_2",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_upper_a_2",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "white_metal_upper_b_2",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.4,
+   "largest": 0.7,
+   "tolerance": "shaft 990 h6 (0 / -0.056), bore +0.40 / +0.644: the grade of the shaft is assumed, the bore gets what is left of the play",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-4, p. 68: 0.4 to 0.7 when new, 0.9 worn out, 0.95 for the wide one. For this engine Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, table 4.1, p. 21-21, prints 0.7 as the clearance of its alignment sum",
+   "hot": {
+    "change": 0.059,
+    "smallest": 0.459,
+    "largest": 0.759,
+    "shaft": "steel at 55 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The oil film has no room, the metal runs hot and wipes.",
+   "too_large": "The shaft pounds in its bearing and leaves its line; oil runs out at the sides and the next bearings starve.",
+   "wrong": []
+  },
+  {
+   "id": "main_shell_seat",
+   "group": "shaft",
+   "name": "main bearing shells in girder and cap",
+   "owner": "bedplate",
+   "kind": "press",
+   "nominal": 1079.4,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 49,
+   "pairs": [
+    {
+     "shaft": "main_shell_lower",
+     "hole": "bearing_girder",
+     "places": 13,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_lower",
+     "hole": "bearing_girder_gear_bay_a",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_lower",
+     "hole": "bearing_girder_gear_bay_b",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper",
+     "hole": "bearing_girder",
+     "places": 13,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper",
+     "hole": "bearing_girder_gear_bay_a",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper",
+     "hole": "bearing_girder_gear_bay_b",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper",
+     "hole": "main_bearing_cap",
+     "places": 16,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_lower_2",
+     "hole": "bearing_girder_thrust",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper_2",
+     "hole": "bearing_girder_thrust",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_shell_upper_2",
+     "hole": "main_bearing_cap_2",
+     "places": 1,
+     "d_shaft": 1079.4,
+     "d_hole": 1080.0,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.25,
+   "largest": 0,
+   "tolerance": "seat H7, shell pressed by its two joint faces (amount assumed, the maker measures it as crush)",
+   "origin": "assumed: a thin shell is held by being a little longer than its seat, so it must press outward; outside 1080 published, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-4",
+   "hot": null,
+   "too_small": "The shell is bent inward and pinches the shaft.",
+   "too_large": "The shell moves in its seat, frets, blocks its own oil hole or turns with the shaft.",
+   "wrong": [
+    "drawn 0.60, at most 0 allowed"
+   ],
+   "remark": "drawn loose, made to the drawing air of BUILDERS.md rule 4 (0.3 to 1 mm between fitted faces), not to a fit"
+  },
+  {
+   "id": "crankpin_vertical",
+   "group": "running gear",
+   "name": "bottom-end bearing on the crankpin, up and down",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 990.0,
+   "drawn": [
+    0.7,
+    0.7
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "crankpin",
+     "hole": "bottom_end_white_metal",
+     "places": 14,
+     "d_shaft": 990.0,
+     "d_hole": null,
+     "clearance": 0.7
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.65,
+   "largest": 0.95,
+   "tolerance": "shaft 990 h6 (0 / -0.056), bore +0.65 / +0.894: the grade of the shaft is assumed, the bore gets what is left of the play",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-9 key 004, p. 73; 1.15 worn out",
+   "hot": {
+    "change": 0.059,
+    "smallest": 0.709,
+    "largest": 1.009,
+    "shaft": "steel at 55 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "No room for the oil film, the metal wipes and can weld to the pin.",
+   "too_large": "The rod hammers on its pin every turn; white metal cracks and breaks out.",
+   "wrong": []
+  },
+  {
+   "id": "crankpin_side",
+   "group": "running gear",
+   "name": "the same, across, at the joint of the two halves",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 990.0,
+   "drawn": [
+    0.7,
+    0.7
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "crankpin",
+     "hole": "bottom_end_white_metal_upper",
+     "places": 14,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    },
+    {
+     "shaft": "crankpin",
+     "hole": "bottom_end_white_metal_lower",
+     "places": 14,
+     "d_shaft": 990.0,
+     "d_hole": 990.7,
+     "clearance": 0.7
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.75,
+   "largest": 1.05,
+   "tolerance": "white metal of each half bored a little wider at its joint",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-9 keys 005 and 006, p. 73",
+   "hot": {
+    "change": 0.059,
+    "smallest": 0.809,
+    "largest": 1.109,
+    "shaft": "steel at 55 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The joint edge scrapes the oil off the pin.",
+   "too_large": "Oil escapes before it reaches the loaded side.",
+   "wrong": [
+    "drawn 0.70, at least 0.75 wanted"
+   ]
+  },
+  {
+   "id": "crankpin_shell_seat",
+   "group": "running gear",
+   "name": "bottom-end shells in rod and cap",
+   "owner": "running",
+   "kind": "press",
+   "nominal": 1049.4,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "bottom_end_shell_upper",
+     "hole": "connecting_rod",
+     "places": 14,
+     "d_shaft": 1049.4,
+     "d_hole": 1050.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "bottom_end_shell_upper",
+     "hole": "bottom_end_cap",
+     "places": 14,
+     "d_shaft": 1049.4,
+     "d_hole": 1050.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "bottom_end_shell_lower",
+     "hole": "connecting_rod",
+     "places": 14,
+     "d_shaft": 1049.4,
+     "d_hole": 1050.0,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "bottom_end_shell_lower",
+     "hole": "bottom_end_cap",
+     "places": 14,
+     "d_shaft": 1049.4,
+     "d_hole": 1050.0,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.25,
+   "largest": 0,
+   "tolerance": "seat H7, shell pressed by its joint faces",
+   "origin": "assumed, as for the main shells; outside 1030 published, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14",
+   "hot": null,
+   "too_small": "The shell buckles inward.",
+   "too_large": "The shell works in its seat and turns.",
+   "wrong": [
+    "drawn 0.60, at most 0 allowed"
+   ],
+   "remark": "drawn loose, made to the drawing air of BUILDERS.md rule 4 (0.3 to 1 mm between fitted faces), not to a fit"
+  },
+  {
+   "id": "crosshead_vertical",
+   "group": "running gear",
+   "name": "crosshead bearing, up and down",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 900.0,
+   "drawn": [
+    0.85,
+    0.85
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "crosshead_pin",
+     "hole": "crosshead_white_metal",
+     "places": 14,
+     "d_shaft": 900.0,
+     "d_hole": null,
+     "clearance": 0.85
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.7,
+   "largest": 1.0,
+   "tolerance": "shaft 900 h7 (0 / -0.090), bore +0.70 / +0.910: the grade of the shaft is assumed, the bore gets what is left of the play; h7 of the pin is what the same manual prints for its own, 920 0/-0.09 (table 3-5 key 007, p. 69)",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-9 key 001, p. 73; 1.15 worn out",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.7,
+    "largest": 1.0,
+    "shaft": "steel at 60 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "This bearing only rocks and never builds a full film: too tight and it wipes at once.",
+   "too_large": "The pin is thrown from side to side of its bearing when the load changes, and knocks.",
+   "wrong": []
+  },
+  {
+   "id": "crosshead_side_lower",
+   "group": "running gear",
+   "name": "crosshead bearing, lower half, across",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 900.0,
+   "drawn": [
+    0.5,
+    0.5
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "crosshead_pin",
+     "hole": "crosshead_white_metal_lower",
+     "places": 14,
+     "d_shaft": 900.0,
+     "d_hole": 900.5,
+     "clearance": 0.5
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.5,
+   "largest": 0.85,
+   "tolerance": "bore of the lower half",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-9 key 003, p. 73",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.5,
+    "largest": 0.85,
+    "shaft": "steel at 60 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The oil pocket at the joint is closed.",
+   "too_large": "The load sits on a narrow strip of the metal.",
+   "wrong": []
+  },
+  {
+   "id": "crosshead_side_upper",
+   "group": "running gear",
+   "name": "crosshead bearing, upper half, across",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 900.0,
+   "drawn": [
+    1.2,
+    1.2
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "crosshead_pin",
+     "hole": "crosshead_white_metal_upper",
+     "places": 28,
+     "d_shaft": 900.0,
+     "d_hole": 901.2,
+     "clearance": 1.2
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.6,
+   "largest": 0.9,
+   "tolerance": "bore of the upper half; to keep the play up and down it must be bored off centre",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-9 key 002, p. 73",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.6,
+    "largest": 0.9,
+    "shaft": "steel at 60 C",
+    "hole": "steel at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The cap pinches the pin.",
+   "too_large": "Oil at high pressure escapes at the joint before it lifts the pin.",
+   "wrong": [
+    "drawn 1.20, at most 0.9 allowed"
+   ]
+  },
+  {
+   "id": "shoe_bush",
+   "group": "running gear",
+   "name": "guide shoe on the end of the crosshead pin",
+   "owner": "running",
+   "kind": "run",
+   "nominal": 900.0,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "crosshead_pin",
+     "hole": "guide_shoe_bush",
+     "places": 28,
+     "d_shaft": 900.0,
+     "d_hole": 900.6,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.18,
+   "largest": 0.46,
+   "tolerance": "shaft 900 h7 (0 / -0.090), bore +0.18 / +0.370: the grade of the shaft is assumed, the bore gets what is left of the play",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-5 key 008, p. 69: 0.09 to 0.23 on the radius, so twice that on the diameter; 0.25 on the radius worn out",
+   "hot": {
+    "change": 0.198,
+    "smallest": 0.378,
+    "largest": 0.658,
+    "shaft": "steel at 60 C",
+    "hole": "bronze at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The shoe cannot follow the pin and tips in its guide.",
+   "too_large": "The shoe knocks when the side push changes direction, twice a turn.",
+   "wrong": [
+    "drawn 0.60, at most 0.46 allowed"
+   ]
+  },
+  {
+   "id": "shoe_bush_seat",
+   "group": "running gear",
+   "name": "bush of the guide shoe in the shoe",
+   "owner": "running",
+   "kind": "press",
+   "nominal": 926.0,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "guide_shoe_bush",
+     "hole": "guide_shoe",
+     "places": 28,
+     "d_shaft": 926.0,
+     "d_hole": 926.6,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.5,
+   "largest": 0,
+   "tolerance": "shoe H7, bush oversize",
+   "origin": "assumed: a bronze bush pressed in, up to half a thousandth of the diameter",
+   "hot": null,
+   "too_small": "The bush closes on the pin after pressing in and must be bored again.",
+   "too_large": "The bush turns or walks out sideways.",
+   "wrong": [
+    "drawn 0.60, at most 0 allowed"
+   ],
+   "remark": "drawn loose, made to the drawing air of BUILDERS.md rule 4 (0.3 to 1 mm between fitted faces), not to a fit"
+  },
+  {
+   "id": "guide_play",
+   "group": "running gear",
+   "name": "guide shoe between its rails, across the engine, both sides together",
+   "owner": "running",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    0.8,
+    0.8
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "guide_shoe_white_metal",
+     "hole": "guide_rail_liner",
+     "places": 28,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.8
+    },
+    {
+     "shaft": "guide_shoe_white_metal",
+     "hole": "guide_rail_liner",
+     "places": 0,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.8
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.2,
+   "largest": 1.35,
+   "tolerance": "set with shims at assembly",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-5 key 003, p. 69; 1.50 worn out; only with the tie rods tight",
+   "hot": null,
+   "too_small": "The shoe seizes as soon as the frame warms unevenly.",
+   "too_large": "The crosshead slaps from rail to rail and the piston rod rubs its gland.",
+   "wrong": []
+  },
+  {
+   "id": "guide_side_play",
+   "group": "running gear",
+   "name": "guide shoes along the shaft, both ends together",
+   "owner": "running",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    3.2,
+    3.2
+   ],
+   "places": 96,
+   "pairs": [
+    {
+     "shaft": "guide_side_strip",
+     "hole": "guide_rail_bracket_mirror",
+     "places": 96,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 3.2
+    },
+    {
+     "shaft": "guide_side_strip_l_d",
+     "hole": "guide_rail_bracket",
+     "places": 0,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 3.2
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.6,
+   "largest": 2.0,
+   "tolerance": "set with the shims under the side strips",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-5 key 005, p. 69; 2.5 worn out",
+   "hot": null,
+   "too_small": "The strips bind when the shaft grows warm and moves its cranks along.",
+   "too_large": "The rod may walk along the pin; its bearing loads one edge.",
+   "wrong": [
+    "drawn 3.20, at most 2 allowed"
+   ]
+  },
+  {
+   "id": "thrust",
+   "group": "shaft",
+   "name": "thrust collar between its pads, whole play along the shaft",
+   "owner": "bedplate",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    1.602,
+    1.602
+   ],
+   "places": 7,
+   "pairs": [
+    {
+     "shaft": "thrust_shaft",
+     "hole": "thrust_pad_white_metal",
+     "places": 7,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.602
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "thrust_pad_white_metal",
+     "places": 0,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.602
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.8,
+   "largest": 1.3,
+   "tolerance": "set with the shims behind the pads",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-3 key 001, p. 66: 0.8 to 1.3, 2.5 worn out",
+   "hot": null,
+   "too_small": "The pads tilt too little to draw in oil; collar and pads burn.",
+   "too_large": "The whole shaft shuttles when the propeller changes direction, and the crank webs load the rod bearings from the side.",
+   "wrong": [
+    "drawn 1.60, at most 1.3 allowed"
+   ]
+  },
+  {
+   "id": "shrink",
+   "group": "shaft",
+   "name": "main journals shrunk into the crank webs",
+   "owner": "shaft",
+   "kind": "press",
+   "nominal": 990.0,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_1",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_4",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_5",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_6",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_7",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_8",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_9",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_10",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_11",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_14",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_counterweighted_2",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_counterweighted_3",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_counterweighted_12",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "main_journal",
+     "hole": "crank_web_counterweighted_13",
+     "places": 2,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "journal_with_coupling_flange",
+     "hole": "crank_web_7",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "journal_with_coupling_flange",
+     "hole": "crank_web_8",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "free_end_shaft",
+     "hole": "crank_web_1",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "thrust_shaft",
+     "hole": "crank_web_14",
+     "places": 1,
+     "d_shaft": 990.0,
+     "d_hole": 990.6,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -1.94,
+   "largest": -1.15,
+   "tolerance": "interference 1.77 +/- 0.10, each part ground to +/- 0.05 (assumed)",
+   "origin": "computed: least = what just carries the largest twist of the shaft with all cylinders firing (11.0 MNm, analysis/structure/results.json), most = where the web begins to yield; friction 0.2 and yield 350 MPa assumed (params/structure.json). Wanted 1.77 mm, 1/559 of the diameter, assumed",
+   "hot": null,
+   "too_small": "The web stretches past its yield point and the grip is lost for good.",
+   "too_large": "The journal creeps round in the web, the cranks lose their angles and the engine wrecks its own timing.",
+   "wrong": [
+    "drawn 0.60, at most -1.15 allowed"
+   ],
+   "remark": "the solids show no grip at all: the hole is drawn wider than the journal",
+   "pressure_MPa": 135.7,
+   "slips_at_MNm": 16.9,
+   "slips_at_MNm_over_the_friction_range": [
+    12.7,
+    21.1
+   ],
+   "safety_all_firing": 1.54,
+   "worst_case": "running gear out of 13",
+   "safety_worst_case": 0.89,
+   "web_stress_MPa": 319,
+   "gripped_length_mm": 404,
+   "web_heated_by_K": 233,
+   "method": "Lame's thick rings; the web counts as a ring of 1960 mm, found by finite elements on the older web (analysis/structure/shrink.py)"
+  },
+  {
+   "id": "crown",
+   "group": "cylinder",
+   "name": "edge of the piston crown in the liner",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": 949.4,
+   "drawn": [
+    10.6,
+    10.6
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "crown_forging",
+     "hole": "cylinder_liner",
+     "places": 14,
+     "d_shaft": 949.4,
+     "d_hole": 960.0,
+     "clearance": 10.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 2.54,
+   "largest": 14,
+   "tolerance": "liner bore 960 H8 (+0.14 / 0), crown 0 / -0.20, both assumed",
+   "origin": "computed: the crown grows 1.84 more than the liner, and must still leave the 0.7 of the bronze bands, so that these touch first; upper end assumed",
+   "hot": {
+    "change": -1.837,
+    "smallest": 0.703,
+    "largest": 12.163,
+    "shaft": "crmo at 300 C",
+    "hole": "cast at 175 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The steel crown rubs the iron liner and both score within hours.",
+   "too_large": "A deep ring of dead gas round the crown: unburnt fuel, soot and heat on the top ring.",
+   "wrong": []
+  },
+  {
+   "id": "antipolish",
+   "group": "cylinder",
+   "name": "edge of the crown in the antipolishing ring",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": 949.4,
+   "drawn": [
+    2.6,
+    2.6
+   ],
+   "places": 1,
+   "pairs": [
+    {
+     "shaft": "crown_forging",
+     "hole": "antipolishing_ring",
+     "places": 1,
+     "d_shaft": 949.4,
+     "d_hole": 952.0,
+     "clearance": 2.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 2.07,
+   "largest": 4,
+   "tolerance": "ring bore H8, crown 0 / -0.20, assumed",
+   "origin": "computed: as for the crown, with the ring at 200 C: the crown grows 1.23 more; upper end assumed, the ring must stand inside the liner bore to scrape the coke off",
+   "hot": {
+    "change": -1.234,
+    "smallest": 0.836,
+    "largest": 2.766,
+    "shaft": "crmo at 300 C",
+    "hole": "crmo at 200 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The crown strikes the ring at each top centre.",
+   "too_large": "Coke builds up on the crown and polishes the oil off the liner.",
+   "wrong": []
+  },
+  {
+   "id": "bands",
+   "group": "cylinder",
+   "name": "bronze bands of the piston skirt in the liner",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": 959.3,
+   "drawn": [
+    0.7,
+    0.7
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "skirt_rubbing_band",
+     "hole": "cylinder_liner",
+     "places": 28,
+     "d_shaft": 959.3,
+     "d_hole": 960.0,
+     "clearance": 0.7
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.7,
+   "largest": 0.94,
+   "tolerance": "liner 960 H8 (+0.14 / 0), bands 959.3 0 / -0.1",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-10 key 003, p. 74: skirt 919.3 0/-0.1 in a bore of 920; the bore tolerance (H8) is assumed",
+   "hot": {
+    "change": -0.257,
+    "smallest": 0.443,
+    "largest": 0.683,
+    "shaft": "bronze at 95 C",
+    "hole": "cast at 115 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "Hot, the bands seize in the liner.",
+   "too_large": "The piston leans, and the edge of the crown takes the side push.",
+   "wrong": []
+  },
+  {
+   "id": "ring_gap",
+   "group": "cylinder",
+   "name": "gap between the ends of a piston ring, cold, in a new bore",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    6.2,
+    6.2
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "piston_ring_gas_tight",
+     "hole": "its own two ends",
+     "places": 14,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 6.2
+    },
+    {
+     "shaft": "piston_ring_top_relieved",
+     "hole": "its own two ends",
+     "places": 14,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 6.2
+    },
+    {
+     "shaft": "piston_ring_grooved",
+     "hole": "its own two ends",
+     "places": 28,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 6.2
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 5.0,
+   "largest": 8.0,
+   "tolerance": "+/- 1.5",
+   "origin": "computed: a ring at 190 C in a liner of 70 C at the ports closes by 4.0; one millimetre must be left (assumed), three more are allowed (assumed)",
+   "hot": null,
+   "too_small": "The ends meet, the ring bows outward, breaks and tears the liner.",
+   "too_large": "Hot gas blows past and cuts a groove.",
+   "wrong": [],
+   "remark": "every millimetre worn off the radius of the liner opens the gap by 6.3 mm: seen through the ports it is a wear gauge"
+  },
+  {
+   "id": "ring_height",
+   "group": "cylinder",
+   "name": "piston rings up and down in their grooves",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    1.5,
+    1.5
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "piston_ring_gas_tight",
+     "hole": "ring groove",
+     "places": 14,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.5
+    },
+    {
+     "shaft": "piston_ring_grooved",
+     "hole": "ring groove",
+     "places": 28,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.5
+    },
+    {
+     "shaft": "piston_ring_top_relieved",
+     "hole": "ring groove",
+     "places": 14,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.5
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.45,
+   "largest": 0.58,
+   "tolerance": "groove +0.50 / +0.45, ring 0 / -0.03",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-10, p. 74 and 75: 0.50 to 0.58 for the top ring, 0.45 to 0.53 below; 0.80 to 1.00 worn out",
+   "hot": null,
+   "too_small": "Coke jams the ring, it no longer follows the liner and gas blows by.",
+   "too_large": "The ring is beaten up and down and hammers its groove wide.",
+   "wrong": [
+    "drawn 1.50, at most 0.58 allowed"
+   ],
+   "remark": "section 20 by 30 is published (Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-17); the ring in the solids is 19.1 high"
+  },
+  {
+   "id": "liner_block",
+   "group": "cylinder",
+   "name": "cylinder liner through the deck of the block",
+   "owner": "block",
+   "kind": "run",
+   "nominal": 1172.0,
+   "drawn": [
+    3.0,
+    3.0
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "cylinder_liner",
+     "hole": "cylinder_block",
+     "places": 12,
+     "d_shaft": 1172.0,
+     "d_hole": 1175.0,
+     "clearance": 3.0
+    },
+    {
+     "shaft": "cylinder_liner",
+     "hole": "cylinder_block_free_end",
+     "places": 1,
+     "d_shaft": 1172.0,
+     "d_hole": 1175.0,
+     "clearance": 3.0
+    },
+    {
+     "shaft": "cylinder_liner",
+     "hole": "cylinder_block_drive_end",
+     "places": 1,
+     "d_shaft": 1172.0,
+     "d_hole": 1175.0,
+     "clearance": 3.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 1,
+   "largest": 4,
+   "tolerance": "as cast and turned, +/- 0.5",
+   "origin": "assumed: the liner hangs from its collar and must be free below it; rubber rings seal",
+   "hot": {
+    "change": -0.58,
+    "smallest": 0.42,
+    "largest": 3.42,
+    "shaft": "cast at 115 C",
+    "hole": "cast at 70 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The liner cannot grow and cracks under its collar.",
+   "too_large": "The rubber rings are squeezed out and water runs into the scavenge space.",
+   "wrong": []
+  },
+  {
+   "id": "antipolish_seat",
+   "group": "cylinder",
+   "name": "antipolishing ring in its recess in the liner",
+   "owner": "block",
+   "kind": "run",
+   "nominal": 977.2,
+   "drawn": [
+    0.8,
+    0.8
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "antipolishing_ring",
+     "hole": "cylinder_liner",
+     "places": 14,
+     "d_shaft": 977.2,
+     "d_hole": 978.0,
+     "clearance": 0.8
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.5,
+   "largest": 1.6,
+   "tolerance": "recess H9, ring -0.6 / -0.8",
+   "origin": "computed low end: ring at 200 C, liner at 175 C, ring steel grows 0.6 more; both assumed; high end assumed",
+   "hot": {
+    "change": -0.621,
+    "smallest": -0.121,
+    "largest": 0.979,
+    "shaft": "crmo at 200 C",
+    "hole": "cast at 175 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The hot ring bursts the top of the liner.",
+   "too_large": "Coke packs behind the ring and lifts it.",
+   "wrong": []
+  },
+  {
+   "id": "water_jackets",
+   "group": "cylinder",
+   "name": "water guide jackets round liner collar and cover",
+   "owner": "block, cover",
+   "kind": "run",
+   "nominal": 1288.0,
+   "drawn": [
+    1.0,
+    2.6
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "cylinder_liner",
+     "hole": "water_guide_jacket",
+     "places": 14,
+     "d_shaft": 1288.0,
+     "d_hole": 1290.6,
+     "clearance": 2.6
+    },
+    {
+     "shaft": "cylinder_cover",
+     "hole": "water_guide_jacket",
+     "places": 14,
+     "d_shaft": 1305.0,
+     "d_hole": 1306.0,
+     "clearance": 1.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.7,
+   "largest": 1.4,
+   "tolerance": "set by the turned diameters",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-6 keys 001 to 004, p. 70: 0.70 to 1.40 at four places of the jacket on the cover; which place is which is not told apart here",
+   "hot": null,
+   "too_small": "The jacket sticks on the cover and does not come off at an overhaul.",
+   "too_large": "The rubber rings are squeezed out and cooling water is lost.",
+   "wrong": [
+    "drawn 2.60, at most 1.4 allowed"
+   ]
+  },
+  {
+   "id": "gland_box",
+   "group": "cylinder",
+   "name": "piston rod through the box of the gland",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": 370.0,
+   "drawn": [
+    6.0,
+    6.0
+   ],
+   "places": 28,
+   "pairs": [
+    {
+     "shaft": "piston_rod",
+     "hole": "gland_box_half_fuel_side",
+     "places": 14,
+     "d_shaft": 370.0,
+     "d_hole": 376.0,
+     "clearance": 6.0
+    },
+    {
+     "shaft": "piston_rod",
+     "hole": "gland_box_half_exhaust_side",
+     "places": 14,
+     "d_shaft": 370.0,
+     "d_hole": 376.0,
+     "clearance": 6.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 3,
+   "largest": 8,
+   "tolerance": "box turned to +/- 0.2",
+   "origin": "computed low end: twice the play of guide shoe and bands, 1.35 and 0.94, and a margin; high end assumed",
+   "hot": {
+    "change": -0.015,
+    "smallest": 2.985,
+    "largest": 7.985,
+    "shaft": "steel at 60 C",
+    "hole": "cast at 60 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The steel rod rubs iron and scores along its whole length.",
+   "too_large": "The rings have too little to rest on and tilt.",
+   "wrong": []
+  },
+  {
+   "id": "gland_rings",
+   "group": "cylinder",
+   "name": "scraper and sealing rings on the piston rod",
+   "owner": "piston",
+   "kind": "press",
+   "nominal": 370.0,
+   "drawn": [
+    0.6,
+    0.6
+   ],
+   "places": 672,
+   "pairs": [
+    {
+     "shaft": "piston_rod",
+     "hole": "oil_scraper_segment",
+     "places": 280,
+     "d_shaft": 370.0,
+     "d_hole": 370.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "piston_rod",
+     "hole": "seal_ring_lower_segment",
+     "places": 168,
+     "d_shaft": 370.0,
+     "d_hole": 370.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "piston_rod",
+     "hole": "seal_ring_upper_segment",
+     "places": 168,
+     "d_shaft": 370.0,
+     "d_hole": 370.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "piston_rod",
+     "hole": "dirt_scraper_segment",
+     "places": 56,
+     "d_shaft": 370.0,
+     "d_hole": 370.6,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.05,
+   "largest": 0,
+   "tolerance": "rod 370 -0.062 / -0.119: the maker prints these two figures for his rod of 360 (WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-10 key 004, p. 75)",
+   "origin": "assumed: springs press the segments on the rod, there is no play at all",
+   "hot": null,
+   "too_small": "The rod runs dry and hot.",
+   "too_large": "Oil from the crankcase goes up into the scavenge air, soot comes down into the oil.",
+   "wrong": [
+    "drawn 0.60, at most 0 allowed"
+   ],
+   "remark": "drawn 0.3 off the rod all round"
+  },
+  {
+   "id": "gland_ring_height",
+   "group": "cylinder",
+   "name": "scraper rings up and down in their grooves",
+   "owner": "piston",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    0.1,
+    0.9
+   ],
+   "places": 324,
+   "pairs": [
+    {
+     "shaft": "oil_scraper_segment",
+     "hole": "gland_box_half_fuel_side",
+     "places": 324,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.1
+    },
+    {
+     "shaft": "oil_scraper_segment",
+     "hole": "gland_box_half_exhaust_side",
+     "places": 0,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.9
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.1,
+   "largest": 0.17,
+   "tolerance": "groove and ring ground together",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-7 key 006, p. 71; 0.20 worn out",
+   "hot": null,
+   "too_small": "The ring sticks and no longer follows the rod.",
+   "too_large": "Oil is pumped past the ring at every stroke.",
+   "wrong": [
+    "drawn 0.90, at most 0.17 allowed"
+   ]
+  },
+  {
+   "id": "valve_stem",
+   "group": "exhaust valve",
+   "name": "stem of the exhaust valve in its guide",
+   "owner": "valve",
+   "kind": "run",
+   "nominal": 92.0,
+   "drawn": [
+    0.36,
+    0.36
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "stem_chrome_layer",
+     "hole": "guide_bush",
+     "places": 14,
+     "d_shaft": 92.0,
+     "d_hole": 92.36,
+     "clearance": 0.36
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.33,
+   "largest": 0.405,
+   "tolerance": "bush H7, spindle -0.33 / -0.37",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-8, p. 72: spindle 90 -0.33/-0.37 in a bush 90 +0.035/0. Worn out when the spindle is 89.40 or the bush 90.45 (91.45 at its other end)",
+   "hot": {
+    "change": -0.023,
+    "smallest": 0.307,
+    "largest": 0.382,
+    "shaft": "nimonic at 140 C",
+    "hole": "bronze at 95 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The hot stem grows fast in its bush and the valve hangs open.",
+   "too_large": "Gas climbs the stem, burns the seal, and the valve sits crooked on its seat.",
+   "wrong": []
+  },
+  {
+   "id": "valve_bush_seat",
+   "group": "exhaust valve",
+   "name": "guide bush in the valve cage",
+   "owner": "valve",
+   "kind": "press",
+   "nominal": 136.0,
+   "drawn": [
+    0.0,
+    0.0
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "guide_bush",
+     "hole": "valve_cage",
+     "places": 14,
+     "d_shaft": 136.0,
+     "d_hole": 136.0,
+     "clearance": 0.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.12,
+   "largest": 0,
+   "tolerance": "cage H7, bush oversize",
+   "origin": "assumed: pressed in cold (dense/know/valve.json), up to 0.9 thousandths of the diameter",
+   "hot": null,
+   "too_small": "The bush closes on the stem.",
+   "too_large": "The bush works loose and gas passes behind it.",
+   "wrong": [],
+   "remark": "drawn loose, made to the drawing air of BUILDERS.md rule 4 (0.3 to 1 mm between fitted faces), not to a fit"
+  },
+  {
+   "id": "air_spring",
+   "group": "exhaust valve",
+   "name": "piston of the air spring in its cylinder",
+   "owner": "valve",
+   "kind": "run",
+   "nominal": 338.4,
+   "drawn": [
+    1.6,
+    1.6
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "air_spring_piston",
+     "hole": "air_spring_cylinder",
+     "places": 14,
+     "d_shaft": 338.4,
+     "d_hole": 340.0,
+     "clearance": 1.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.6,
+   "largest": 1.8,
+   "tolerance": "cylinder H8, piston -0.8 / -1.5",
+   "origin": "assumed: the rings seal, the piston must never touch",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.6,
+    "largest": 1.8,
+    "shaft": "steel at 70 C",
+    "hole": "steel at 70 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "Piston and cylinder seize and the valve stays open.",
+   "too_large": "The rings hang out of their grooves and break.",
+   "wrong": []
+  },
+  {
+   "id": "actuator",
+   "group": "exhaust valve",
+   "name": "oil piston that opens the valve, in its liner",
+   "owner": "valve",
+   "kind": "run",
+   "nominal": 159.8,
+   "drawn": [
+    0.2,
+    0.2
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "actuator_piston",
+     "hole": "actuator_liner",
+     "places": 14,
+     "d_shaft": 159.8,
+     "d_hole": 160.0,
+     "clearance": 0.2
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.1,
+   "largest": 0.25,
+   "tolerance": "liner H7, piston -0.10 / -0.20",
+   "origin": "assumed: a piston with two rings at 200 bar",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.1,
+    "largest": 0.25,
+    "shaft": "steel at 70 C",
+    "hole": "steel at 70 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "It seizes and the valve does not open.",
+   "too_large": "Oil leaks past and the valve opens late and too little.",
+   "wrong": []
+  },
+  {
+   "id": "valve_seat_ring",
+   "group": "exhaust valve",
+   "name": "valve seat ring in the cylinder cover",
+   "owner": "valve",
+   "kind": "run",
+   "nominal": 634.0,
+   "drawn": [
+    0.4,
+    0.4
+   ],
+   "places": 14,
+   "pairs": [
+    {
+     "shaft": "seat_ring",
+     "hole": "cylinder_cover",
+     "places": 14,
+     "d_shaft": 634.0,
+     "d_hole": 634.4,
+     "clearance": 0.4
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.1,
+   "largest": 0.7,
+   "tolerance": "cover H8, ring -0.1 / -0.4",
+   "origin": "assumed: put in by hand, sealed by rubber rings; outside 634 published, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-12",
+   "hot": null,
+   "too_small": "The hot ring grips the cover and cannot be drawn.",
+   "too_large": "Cooling water passes the rubber rings into the exhaust.",
+   "wrong": []
+  },
+  {
+   "id": "plunger",
+   "group": "fuel",
+   "name": "plunger of the fuel pump in its barrel",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 45.94,
+   "drawn": [
+    0.06,
+    0.06
+   ],
+   "places": 8,
+   "pairs": [
+    {
+     "shaft": "fuel_pump_plunger",
+     "hole": "fuel_pump_barrel",
+     "places": 8,
+     "d_shaft": 45.94,
+     "d_hole": 46.0,
+     "clearance": 0.06
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.05,
+   "largest": 0.076,
+   "tolerance": "lapped as a pair",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-13 key 001, p. 81: on the radius 0.025 to 0.028 below and 0.035 to 0.038 at the pressure end, plungers of 42, 44 and 46; twice that on the diameter; 0.045 on the radius worn out",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.05,
+    "largest": 0.076,
+    "shaft": "steel at 80 C",
+    "hole": "steel at 80 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The plunger seizes when the hot fuel arrives before the barrel is warm.",
+   "too_large": "At 1000 bar the fuel leaks back, the rail loses pressure and the engine its power.",
+   "wrong": [],
+   "remark": "a leak goes with the third power of the play: drawn as it is, some 150 times the leak of the printed pair"
+  },
+  {
+   "id": "roller_pin",
+   "group": "fuel",
+   "name": "cam roller on its pin",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 49.0,
+   "drawn": [
+    0.06,
+    0.06
+   ],
+   "places": 8,
+   "pairs": [
+    {
+     "shaft": "pump_roller_pin",
+     "hole": "pump_roller",
+     "places": 8,
+     "d_shaft": 49.0,
+     "d_hole": 49.06,
+     "clearance": 0.06
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.02,
+   "largest": 0.106,
+   "tolerance": "pin 0 / -0.013, bore +0.04 / +0.01",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-13 key 003, p. 81: 0.010 to 0.053 on the radius; 0.08 worn out",
+   "hot": null,
+   "too_small": "The roller stops turning and is ground flat by the cam.",
+   "too_large": "The roller hammers its pin three times a turn of the camshaft.",
+   "wrong": []
+  },
+  {
+   "id": "camshaft",
+   "group": "fuel",
+   "name": "camshaft of the fuel pumps and its wheel shaft in their bearings",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 120.0,
+   "drawn": [
+    0.4,
+    0.4
+   ],
+   "places": 6,
+   "pairs": [
+    {
+     "shaft": "pump_camshaft",
+     "hole": "camshaft_bearing",
+     "places": 1,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "pump_camshaft",
+     "hole": "camshaft_mid_bearing",
+     "places": 3,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "supply_wheel_shaft",
+     "hole": "wheel_shaft_bush",
+     "places": 2,
+     "d_shaft": 190.0,
+     "d_hole": 190.4,
+     "clearance": 0.4
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.306,
+   "largest": 0.474,
+   "tolerance": "journals h6, bearings bored to what is left",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-12 key 002, p. 79: 0.153 to 0.237 on the radius; 0.33 worn out",
+   "hot": null,
+   "too_small": "The bearing wipes.",
+   "too_large": "The gear wheels leave their pitch line and the teeth knock.",
+   "wrong": []
+  },
+  {
+   "id": "servo_bearing",
+   "group": "fuel",
+   "name": "shaft of a servo oil pump in its bearing",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 69.7,
+   "drawn": [
+    0.5,
+    0.5
+   ],
+   "places": 12,
+   "pairs": [
+    {
+     "shaft": "servo_pump_rotor",
+     "hole": "servo_pump_bearing",
+     "places": 12,
+     "d_shaft": 69.7,
+     "d_hole": 70.2,
+     "clearance": 0.5
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.28,
+   "largest": 0.504,
+   "tolerance": "shaft h6, bearing bored to what is left",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-12 key 005, p. 79: 0.14 to 0.252 on the radius; 0.31 worn out",
+   "hot": null,
+   "too_small": "The bearing wipes.",
+   "too_large": "The small pinion tips and its teeth carry on one edge.",
+   "wrong": []
+  },
+  {
+   "id": "needle",
+   "group": "fuel",
+   "name": "injector needle in the tip that guides it",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 16.0,
+   "drawn": [
+    0.008,
+    0.008
+   ],
+   "places": 42,
+   "pairs": [
+    {
+     "shaft": "injector_needle",
+     "hole": "injector_nozzle_tip",
+     "places": 42,
+     "d_shaft": 16.0,
+     "d_hole": 16.008,
+     "clearance": 0.008
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.004,
+   "largest": 0.012,
+   "tolerance": "lapped as a pair",
+   "origin": "assumed: lapped pairs of this kind are quoted at a few thousandths of a millimetre; no printed figure found",
+   "hot": {
+    "change": 0.0,
+    "smallest": 0.004,
+    "largest": 0.012,
+    "shaft": "steel at 160 C",
+    "hole": "steel at 160 C",
+    "origin": "computed from assumed metal temperatures and handbook growth (assumed)"
+   },
+   "too_small": "The needle sticks open and fuel burns the tip off.",
+   "too_large": "The needle comes down beside its seat and dribbles.",
+   "wrong": []
+  },
+  {
+   "id": "quantity_piston",
+   "group": "fuel",
+   "name": "fuel quantity piston in its sleeve",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": 45.96,
+   "drawn": [
+    0.04,
+    0.04
+   ],
+   "places": 42,
+   "pairs": [
+    {
+     "shaft": "quantity_piston",
+     "hole": "quantity_sleeve",
+     "places": 42,
+     "d_shaft": 45.96,
+     "d_hole": 46.0,
+     "clearance": 0.04
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.02,
+   "largest": 0.06,
+   "tolerance": "ground and lapped",
+   "origin": "assumed: a lapped piston at 1000 bar, taken between needle and plunger",
+   "hot": null,
+   "too_small": "It sticks and the cylinder gets no fuel.",
+   "too_large": "Fuel passes the piston and the measured quantity is wrong.",
+   "wrong": []
+  },
+  {
+   "id": "idler_bush",
+   "group": "gears",
+   "name": "intermediate gear wheel on its axle",
+   "owner": "shaft",
+   "kind": "run",
+   "nominal": 300.0,
+   "drawn": [
+    0.8,
+    0.8
+   ],
+   "places": 1,
+   "pairs": [
+    {
+     "shaft": "intermediate_axle",
+     "hole": "axle_bush",
+     "places": 1,
+     "d_shaft": 300.0,
+     "d_hole": 300.8,
+     "clearance": 0.8
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.182,
+   "largest": 0.288,
+   "tolerance": "shaft 300 h6 (0 / -0.032), bore +0.18 / +0.256: the grade of the shaft is assumed, the bore gets what is left of the play",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-11 key 003, p. 77",
+   "hot": null,
+   "too_small": "The bush wipes, the wheel stops and the teeth shear.",
+   "too_large": "The wheel leans and the teeth carry on one end.",
+   "wrong": [
+    "drawn 0.80, at most 0.288 allowed"
+   ]
+  },
+  {
+   "id": "idler_axial",
+   "group": "gears",
+   "name": "intermediate gear wheel along its axle, whole play",
+   "owner": "shaft",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    1.2,
+    1.2
+   ],
+   "places": 1,
+   "pairs": [
+    {
+     "shaft": "intermediate_gear_wheel",
+     "hole": "axle_thrust_washer",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.2
+    },
+    {
+     "shaft": "intermediate_gear_wheel",
+     "hole": "axle_thrust_washer",
+     "places": 0,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 1.2
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.6,
+   "largest": 1.1,
+   "tolerance": "set by the thrust washers",
+   "origin": "published: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920, a younger engine, not this one), table 3-11 key 001, p. 77; 1.5 worn out",
+   "hot": null,
+   "too_small": "The washers wipe.",
+   "too_large": "The wheel walks to and fro and its teeth wear a step.",
+   "wrong": [
+    "drawn 1.20, at most 1.1 allowed"
+   ]
+  },
+  {
+   "id": "gear_crank",
+   "group": "gears",
+   "name": "teeth: wheel on the crankshaft and intermediate wheel",
+   "owner": "shaft",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    0.47,
+    0.48
+   ],
+   "places": 2,
+   "pairs": [
+    {
+     "shaft": "crankshaft wheel and intermediate wheel",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.47
+    },
+    {
+     "shaft": "crankshaft wheel and intermediate wheel",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.48
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.38,
+   "largest": 0.61,
+   "tolerance": "tooth thickness",
+   "origin": "published: printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 005",
+   "hot": null,
+   "too_small": "Teeth press on both flanks, heat up and pit.",
+   "too_large": "The teeth knock at every firing and the pumps run out of step.",
+   "wrong": [],
+   "remark": "measured by analysis/engine/gears.py on the solids of 2026-12-24 18:51 UTC, not here: run that first"
+  },
+  {
+   "id": "gear_supply",
+   "group": "gears",
+   "name": "teeth: intermediate wheel and wheel of the supply unit",
+   "owner": "shaft",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    0.36,
+    0.37
+   ],
+   "places": 2,
+   "pairs": [
+    {
+     "shaft": "intermediate wheel and wheel of the supply unit",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.36
+    },
+    {
+     "shaft": "intermediate wheel and wheel of the supply unit",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.37
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.28,
+   "largest": 0.47,
+   "tolerance": "tooth thickness",
+   "origin": "published: printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 006",
+   "hot": null,
+   "too_small": "Teeth press on both flanks, heat up and pit.",
+   "too_large": "The teeth knock at every firing and the pumps run out of step.",
+   "wrong": [],
+   "remark": "measured by analysis/engine/gears.py on the solids of 2026-12-24 18:51 UTC, not here: run that first"
+  },
+  {
+   "id": "gear_servo",
+   "group": "gears",
+   "name": "teeth: servo wheel and its six pinions",
+   "owner": "fuel",
+   "kind": "run",
+   "nominal": null,
+   "drawn": [
+    0.23,
+    0.24
+   ],
+   "places": 12,
+   "pairs": [
+    {
+     "shaft": "servo wheel and pinion of servo pump 1",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 1",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 2",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 2",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 3",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 3",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 4",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 4",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 5",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 5",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 6",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.23
+    },
+    {
+     "shaft": "servo wheel and pinion of servo pump 6",
+     "hole": "play along the pitch circle",
+     "places": 1,
+     "d_shaft": null,
+     "d_hole": null,
+     "clearance": 0.24
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.16,
+   "largest": 0.3,
+   "tolerance": "tooth thickness",
+   "origin": "published: printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004",
+   "hot": null,
+   "too_small": "Teeth press on both flanks, heat up and pit.",
+   "too_large": "The teeth knock at every firing and the pumps run out of step.",
+   "wrong": [],
+   "remark": "measured by analysis/engine/gears.py on the solids of 2026-12-24 18:51 UTC, not here: run that first"
+  },
+  {
+   "id": "tie_ring",
+   "group": "bolts",
+   "name": "tie rod in the rings that steady it",
+   "owner": "frame",
+   "kind": "run",
+   "nominal": 144.0,
+   "drawn": [
+    1.0,
+    1.0
+   ],
+   "places": 192,
+   "pairs": [
+    {
+     "shaft": "tie_rod",
+     "hole": "tie_rod_centring_ring",
+     "places": 192,
+     "d_shaft": 144.0,
+     "d_hole": 145.0,
+     "clearance": 1.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0.5,
+   "largest": 2.5,
+   "tolerance": "+/- 0.5",
+   "origin": "assumed: free to stretch, too tight to swing",
+   "hot": null,
+   "too_small": "The rod hangs in the ring and its lower half stays slack.",
+   "too_large": "The rod swings and can break from it.",
+   "wrong": [],
+   "remark": "the shank is drawn 144 thick and the rod weighs 1197 kg; the maker prints 1220 kg (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3), which wants a shank of about 146",
+   "shank_mm": 144.0,
+   "mass_kg": 1197,
+   "mass_published_kg": 1220,
+   "pull_at_assumed_stress_MN": 6.51,
+   "assumed_stress_MPa": 400,
+   "firing_force_on_a_rod_MN": 5.25,
+   "pull_over_firing_force": 1.24
+  },
+  {
+   "id": "tie_thread",
+   "group": "bolts",
+   "name": "thread of the tie rods and their nuts",
+   "owner": "frame",
+   "kind": "thread",
+   "nominal": 140.766,
+   "drawn": [
+    3.234,
+    3.234
+   ],
+   "places": 64,
+   "pairs": [
+    {
+     "shaft": "tie_rod",
+     "hole": "tie_rod_nut",
+     "places": 64,
+     "d_shaft": 140.766,
+     "d_hole": 144.0,
+     "clearance": 3.234
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [
+    "drawn 3.23, at most 0 allowed"
+   ],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "cover_thread",
+   "group": "bolts",
+   "name": "thread of the cover studs and their hydraulic nuts",
+   "owner": "cover",
+   "kind": "thread",
+   "nominal": 105.0,
+   "drawn": [
+    -3.5,
+    -3.5
+   ],
+   "places": 112,
+   "pairs": [
+    {
+     "shaft": "cover_stud",
+     "hole": "hydraulic_stud_nut",
+     "places": 112,
+     "d_shaft": 105.0,
+     "d_hole": 101.5,
+     "clearance": -3.5
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "cover_stud_block",
+   "group": "bolts",
+   "name": "lower end of the cover studs in the block",
+   "owner": "cover, block",
+   "kind": "thread",
+   "nominal": 105.0,
+   "drawn": [
+    -3.5,
+    -3.5
+   ],
+   "places": 112,
+   "pairs": [
+    {
+     "shaft": "cover_stud",
+     "hole": "cylinder_block",
+     "places": 96,
+     "d_shaft": 105.0,
+     "d_hole": 101.5,
+     "clearance": -3.5
+    },
+    {
+     "shaft": "cover_stud",
+     "hole": "cylinder_block_free_end",
+     "places": 8,
+     "d_shaft": 105.0,
+     "d_hole": 101.5,
+     "clearance": -3.5
+    },
+    {
+     "shaft": "cover_stud",
+     "hole": "cylinder_block_drive_end",
+     "places": 8,
+     "d_shaft": 105.0,
+     "d_hole": 101.5,
+     "clearance": -3.5
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "main_thread",
+   "group": "bolts",
+   "name": "main bearing studs, their nuts and the tapped girder",
+   "owner": "bedplate",
+   "kind": "thread",
+   "nominal": 64.0,
+   "drawn": [
+    0.3,
+    0.4
+   ],
+   "places": 132,
+   "pairs": [
+    {
+     "shaft": "main_stud",
+     "hole": "bearing_girder",
+     "places": 52,
+     "d_shaft": 64.0,
+     "d_hole": 64.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "main_stud",
+     "hole": "bearing_girder_gear_bay_a",
+     "places": 4,
+     "d_shaft": 64.0,
+     "d_hole": 64.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "main_stud",
+     "hole": "bearing_girder_gear_bay_b",
+     "places": 4,
+     "d_shaft": 64.0,
+     "d_hole": 64.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "main_stud",
+     "hole": "bearing_girder_thrust",
+     "places": 4,
+     "d_shaft": 64.0,
+     "d_hole": 64.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "main_stud",
+     "hole": "main_stud_nut",
+     "places": 68,
+     "d_shaft": 64.0,
+     "d_hole": 64.3,
+     "clearance": 0.3
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [
+    "drawn 0.40, at most 0 allowed"
+   ],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "rod_thread",
+   "group": "bolts",
+   "name": "studs of the bottom end and their nuts",
+   "owner": "running",
+   "kind": "thread",
+   "nominal": 110.0,
+   "drawn": [
+    0.0,
+    0.0
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "bottom_end_stud",
+     "hole": "bottom_end_hydraulic_nut",
+     "places": 56,
+     "d_shaft": 110.0,
+     "d_hole": 110.0,
+     "clearance": 0.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "crosshead_thread",
+   "group": "bolts",
+   "name": "studs of the crosshead cap and their nuts",
+   "owner": "running",
+   "kind": "thread",
+   "nominal": 80.0,
+   "drawn": [
+    -1.6,
+    -1.6
+   ],
+   "places": 112,
+   "pairs": [
+    {
+     "shaft": "crosshead_stud_m80",
+     "hole": "crosshead_nut_m80",
+     "places": 112,
+     "d_shaft": 80.0,
+     "d_hole": 78.4,
+     "clearance": -1.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "foot_thread",
+   "group": "bolts",
+   "name": "studs of the piston rod foot and their nuts",
+   "owner": "piston",
+   "kind": "thread",
+   "nominal": 68.0,
+   "drawn": [
+    0.0,
+    0.0
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "foot_stud",
+     "hole": "foot_hydraulic_nut",
+     "places": 56,
+     "d_shaft": 68.0,
+     "d_hole": 68.0,
+     "clearance": 0.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "cage_thread",
+   "group": "bolts",
+   "name": "studs of the valve cage and their nuts",
+   "owner": "valve",
+   "kind": "thread",
+   "nominal": 72.0,
+   "drawn": [
+    0.0,
+    0.0
+   ],
+   "places": 56,
+   "pairs": [
+    {
+     "shaft": "cage_stud",
+     "hole": "cage_stud_nut",
+     "places": 56,
+     "d_shaft": 72.0,
+     "d_hole": 72.0,
+     "clearance": 0.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "hold_thread",
+   "group": "bolts",
+   "name": "holding-down bolts and their nuts",
+   "owner": "bedplate",
+   "kind": "thread",
+   "nominal": 64.0,
+   "drawn": [
+    0.3,
+    0.3
+   ],
+   "places": 260,
+   "pairs": [
+    {
+     "shaft": "hold_down_bolt",
+     "hole": "hold_down_nut",
+     "places": 130,
+     "d_shaft": 64.0,
+     "d_hole": 64.3,
+     "clearance": 0.3
+    },
+    {
+     "shaft": "hold_down_bolt",
+     "hole": "hold_down_lower_nut",
+     "places": 130,
+     "d_shaft": 64.0,
+     "d_hole": 64.3,
+     "clearance": 0.3
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [
+    "drawn 0.30, at most 0 allowed"
+   ],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "coupling_thread",
+   "group": "bolts",
+   "name": "bolts of the shaft couplings and their nuts",
+   "owner": "shaft",
+   "kind": "thread",
+   "nominal": 100.0,
+   "drawn": [
+    0.6,
+    1.0
+   ],
+   "places": 80,
+   "pairs": [
+    {
+     "shaft": "coupling_bolt",
+     "hole": "coupling_nut",
+     "places": 32,
+     "d_shaft": 100.0,
+     "d_hole": 101.0,
+     "clearance": 1.0
+    },
+    {
+     "shaft": "flywheel_coupling_bolt",
+     "hole": "flywheel_coupling_nut",
+     "places": 48,
+     "d_shaft": 84.8,
+     "d_hole": 85.4,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -6.5,
+   "largest": 0,
+   "tolerance": "6g in 6H",
+   "origin": "computed: the hole must lie between the root and the crest of the thread; a metric thread of pitch 6 is 1.0825 x 6 deep on the diameter (pitch 6 published for the rod studs, Sulzer RTA96C Marine Installation Manual, issue V.04, p. K-14; assumed for the others)",
+   "hot": null,
+   "too_small": "The nut cannot be turned on.",
+   "too_large": "Nothing holds: the nut would slide over the thread.",
+   "wrong": [
+    "drawn 1.00, at most 0 allowed"
+   ],
+   "remark": "crest measured on the drawn ridges, after their edges are broken"
+  },
+  {
+   "id": "coupling_fitted",
+   "group": "bolts",
+   "name": "fitted bolts that join the two halves of the crankshaft",
+   "owner": "shaft",
+   "kind": "press",
+   "nominal": 106.0,
+   "drawn": [
+    0.4,
+    0.4
+   ],
+   "places": 32,
+   "pairs": [
+    {
+     "shaft": "coupling_bolt",
+     "hole": "journal_with_coupling_flange",
+     "places": 32,
+     "d_shaft": 106.0,
+     "d_hole": 106.4,
+     "clearance": 0.4
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.022,
+   "largest": 0.035,
+   "tolerance": "hole H7 (+0.035 / 0), bolt made to its hole",
+   "origin": "published in words: hole H7, bolt with \"a medium fit, but not requiring heavy hammer blows\", Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-114, for the coupling to the ship; the figures are computed from ISO 286 table of standard tolerances, as printed in the Wikipedia article \"IT Grade\" (the standard itself was not opened)",
+   "hot": null,
+   "too_small": "The bolt has to be driven with force and scores its hole.",
+   "too_large": "A few bolts carry all the twist and shear one after the other.",
+   "wrong": [
+    "drawn 0.40, at most 0.035 allowed"
+   ]
+  },
+  {
+   "id": "flywheel_fitted",
+   "group": "bolts",
+   "name": "fitted bolts of flywheel and propeller shaft",
+   "owner": "shaft",
+   "kind": "press",
+   "nominal": 94.8,
+   "drawn": [
+    0.6,
+    0.8
+   ],
+   "places": 96,
+   "pairs": [
+    {
+     "shaft": "flywheel_coupling_bolt",
+     "hole": "thrust_shaft",
+     "places": 24,
+     "d_shaft": 94.8,
+     "d_hole": 95.6,
+     "clearance": 0.8
+    },
+    {
+     "shaft": "flywheel_coupling_bolt",
+     "hole": "intermediate_shaft",
+     "places": 24,
+     "d_shaft": 94.8,
+     "d_hole": 95.6,
+     "clearance": 0.8
+    },
+    {
+     "shaft": "flywheel_bolt",
+     "hole": "thrust_shaft",
+     "places": 24,
+     "d_shaft": 60.0,
+     "d_hole": 60.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "flywheel_bolt",
+     "hole": "flywheel",
+     "places": 24,
+     "d_shaft": 60.0,
+     "d_hole": 60.6,
+     "clearance": 0.6
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.022,
+   "largest": 0.035,
+   "tolerance": "hole H7 (+0.035 / 0), bolt made to its hole",
+   "origin": "published: 95 across, hole H7, Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-115 and 18-114; figures from ISO 286 table of standard tolerances, as printed in the Wikipedia article \"IT Grade\" (the standard itself was not opened)",
+   "hot": null,
+   "too_small": "As above.",
+   "too_large": "As above.",
+   "wrong": [
+    "drawn 0.80, at most 0.035 allowed"
+   ]
+  },
+  {
+   "id": "block_fitted",
+   "group": "bolts",
+   "name": "fitted bolts between the cylinder blocks",
+   "owner": "block",
+   "kind": "press",
+   "nominal": 36.0,
+   "drawn": [
+    1.0,
+    1.0
+   ],
+   "places": 616,
+   "pairs": [
+    {
+     "shaft": "fitted_joint_bolt",
+     "hole": "cylinder_block",
+     "places": 528,
+     "d_shaft": 36.0,
+     "d_hole": 37.0,
+     "clearance": 1.0
+    },
+    {
+     "shaft": "fitted_joint_bolt",
+     "hole": "cylinder_block_free_end",
+     "places": 44,
+     "d_shaft": 36.0,
+     "d_hole": 37.0,
+     "clearance": 1.0
+    },
+    {
+     "shaft": "fitted_joint_bolt",
+     "hole": "cylinder_block_drive_end",
+     "places": 44,
+     "d_shaft": 36.0,
+     "d_hole": 37.0,
+     "clearance": 1.0
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.016,
+   "largest": 0.025,
+   "tolerance": "hole H7, bolt made to its hole",
+   "origin": "assumed H7 with a medium fit, as the part is called fitted; figures from ISO 286 table of standard tolerances, as printed in the Wikipedia article \"IT Grade\" (the standard itself was not opened)",
+   "hot": null,
+   "too_small": "The bolt has to be driven with force.",
+   "too_large": "The blocks slide on each other and the row of cylinders loses its line.",
+   "wrong": [
+    "drawn 1.00, at most 0.025 allowed"
+   ]
+  },
+  {
+   "id": "thrust_sleeve",
+   "group": "bolts",
+   "name": "thrust sleeves in the foot of the bedplate",
+   "owner": "bedplate",
+   "kind": "press",
+   "nominal": 120.0,
+   "drawn": [
+    0.4,
+    0.4
+   ],
+   "places": 26,
+   "pairs": [
+    {
+     "shaft": "thrust_sleeve",
+     "hole": "foot_flange_1680_720_380_130_-120_-540_p720",
+     "places": 4,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "thrust_sleeve",
+     "hole": "foot_flange_2368_935_647_376_165_-46_-292_-516_-740_-964_p-1304",
+     "places": 9,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "thrust_sleeve",
+     "hole": "foot_flange_1680_-720_-380_-130_120_540_p-720",
+     "places": 4,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "thrust_sleeve",
+     "hole": "foot_flange_2620_-809_-521_-250_-39_172_418_642_866_1090_p1430",
+     "places": 9,
+     "d_shaft": 120.0,
+     "d_hole": 120.4,
+     "clearance": 0.4
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 0,
+   "largest": 0.057,
+   "tolerance": "hole H7, sleeve h6",
+   "origin": "published: the sleeve is fitted in the foot, Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-42 to 18-60; H7 with h6 assumed, figures from ISO 286 table of standard tolerances, as printed in the Wikipedia article \"IT Grade\" (the standard itself was not opened)",
+   "hot": null,
+   "too_small": "The sleeve does not go in.",
+   "too_large": "The push of the propeller moves the engine before the sleeve takes it.",
+   "wrong": [
+    "drawn 0.40, at most 0.057 allowed"
+   ]
+  },
+  {
+   "id": "dowels",
+   "group": "bolts",
+   "name": "dowels of bottom end, rod foot and piston crown",
+   "owner": "running, piston",
+   "kind": "press",
+   "nominal": 24.6,
+   "drawn": [
+    0.3,
+    0.8
+   ],
+   "places": 224,
+   "pairs": [
+    {
+     "shaft": "bottom_end_dowel",
+     "hole": "connecting_rod",
+     "places": 56,
+     "d_shaft": 24.6,
+     "d_hole": 25.4,
+     "clearance": 0.8
+    },
+    {
+     "shaft": "bottom_end_dowel",
+     "hole": "bottom_end_cap",
+     "places": 56,
+     "d_shaft": 24.6,
+     "d_hole": 25.4,
+     "clearance": 0.8
+    },
+    {
+     "shaft": "foot_dowel",
+     "hole": "piston_rod",
+     "places": 28,
+     "d_shaft": 40.0,
+     "d_hole": 40.4,
+     "clearance": 0.4
+    },
+    {
+     "shaft": "foot_dowel",
+     "hole": "crosshead_pin",
+     "places": 28,
+     "d_shaft": 40.0,
+     "d_hole": 40.6,
+     "clearance": 0.6
+    },
+    {
+     "shaft": "crown_locating_dowel",
+     "hole": "crown_forging",
+     "places": 28,
+     "d_shaft": 25.0,
+     "d_hole": 25.3,
+     "clearance": 0.3
+    },
+    {
+     "shaft": "crown_locating_dowel",
+     "hole": "piston_rod",
+     "places": 28,
+     "d_shaft": 25.0,
+     "d_hole": 25.3,
+     "clearance": 0.3
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": -0.02,
+   "largest": 0.05,
+   "tolerance": "hole H7, pin h6 or m6",
+   "origin": "assumed: reamed H7, pin h6 or m6; figures from ISO 286 table of standard tolerances, as printed in the Wikipedia article \"IT Grade\" (the standard itself was not opened)",
+   "hot": null,
+   "too_small": "The parts cannot be put together by hand.",
+   "too_large": "The dowel locates nothing: a bearing bored in one piece goes back together with a step.",
+   "wrong": [
+    "drawn 0.80, at most 0.05 allowed"
+   ]
+  },
+  {
+   "id": "through_bolts",
+   "group": "bolts",
+   "name": "studs and bolts through plain holes, air in per cent of the thread",
+   "owner": "running, piston, bedplate",
+   "kind": "bolt",
+   "nominal": 108.0,
+   "drawn": [
+    8.333,
+    15.77
+   ],
+   "places": 428,
+   "pairs": [
+    {
+     "shaft": "bottom_end_stud",
+     "hole": "connecting_rod",
+     "places": 28,
+     "d_shaft": 108.0,
+     "d_hole": 118.0,
+     "clearance": 9.25925925925926
+    },
+    {
+     "shaft": "bottom_end_stud",
+     "hole": "bottom_end_cap",
+     "places": 28,
+     "d_shaft": 108.0,
+     "d_hole": 118.0,
+     "clearance": 9.25925925925926
+    },
+    {
+     "shaft": "crosshead_stud_m80",
+     "hole": "connecting_rod",
+     "places": 56,
+     "d_shaft": 80.0,
+     "d_hole": 87.0,
+     "clearance": 8.75
+    },
+    {
+     "shaft": "crosshead_stud_m80",
+     "hole": "crosshead_bearing_cap",
+     "places": 56,
+     "d_shaft": 80.0,
+     "d_hole": 87.0,
+     "clearance": 8.75
+    },
+    {
+     "shaft": "foot_stud",
+     "hole": "piston_rod",
+     "places": 56,
+     "d_shaft": 63.92,
+     "d_hole": 74.0,
+     "clearance": 15.76971214017522
+    },
+    {
+     "shaft": "column_bolt",
+     "hole": "top_flange_1680",
+     "places": 196,
+     "d_shaft": 36.0,
+     "d_hole": 39.0,
+     "clearance": 8.333333333333332
+    },
+    {
+     "shaft": "column_bolt",
+     "hole": "top_flange_406",
+     "places": 8,
+     "d_shaft": 36.0,
+     "d_hole": 39.0,
+     "clearance": 8.333333333333332
+    }
+   ],
+   "faces_not_found": [],
+   "smallest": 2,
+   "largest": 16,
+   "tolerance": "drilled",
+   "origin": "assumed: at least 1 to 2 mm (dense/CREW.md); at most what the washer still covers. The largest printed one is 74 for the M64 holding-down bolts, 16 per cent, Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-112",
+   "hot": null,
+   "too_small": "The bolt bends when the parts shift.",
+   "too_large": "The nut sinks into the hole.",
+   "wrong": [],
+   "unit": "%"
+  }
+ ]
+}

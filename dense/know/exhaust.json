@@ -1,0 +1,951 @@
+[
+ {
+  "kinds": [
+   "receiver_shell_course_*"
+  ],
+  "name": "receiver shell",
+  "does": "A drum 1.79 m across in two lengths that takes the gas blows of fourteen cylinders and turns them into one steady stream for the turbines.",
+  "without": "The turbines would feel the separate blows of the cylinders.",
+  "made": "14 mm heat-resisting plate rolled to a cylinder, welded along and around, openings cut by plasma.",
+  "size": {
+   "how": "measured",
+   "from": "axis 2400 out and 10 426 up by dimension in Sulzer RTA96C Marine Installation Manual, page H-16, Fig. H12, ours the same; the circle scaled there, 1000 +-12, is the lagged outside, and the shell is what 106 mm of lagging leave inside it: 894, assumed. An earlier state was 41 thicker all round; cured. Bore 1760, that is 2.43 square metres; if a quarter of the gas of four coolers' air (4 x 55 kg/s, printed) passes one section at 515 degrees, the maker's limit (same manual, part 1, page 2-10), and 3.6 bar, assumed because the manual prints neither pressure nor gas flow, it runs at 14 m/s. Wall 14 assumed: about 17 N per square mm from the pressure, little even for hot steel; ours, not a strength proof"
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"receivers\": with a tenth of the room the pressure swings nearly three times as much, in our model"
+ },
+ {
+  "kinds": [
+   "shell_girth_weld*"
+  ],
+  "name": "girth welds of the shell",
+  "does": "Join the rolled courses of the drum into one gas-tight length.",
+  "without": "The rolled pieces of the drum would not hold together.",
+  "made": "Root run from one side, then filler and cap with the drum turning on rollers; ground where a ring has to sit.",
+  "size": {
+   "how": "assumed",
+   "from": "width follows from the 14 mm plate, itself assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stiffening_ring_*"
+  ],
+  "name": "stiffening rings",
+  "does": "Rings round the outside of the thin drum.",
+  "without": "Only its ends, flanges and feet would help the thin wall to keep the drum round.",
+  "made": "Two flat bars, one on edge and one across its top, bent to half rings and welded to the shell in the shape of a T.",
+  "size": {
+   "how": "assumed",
+   "from": "section and pitch assumed; a strength calculation of the drum would settle them"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cladding_carrier_*",
+   "carrier_standoff"
+  ],
+  "name": "carrier for the cladding",
+  "does": "Rings on short standoffs that hold the outer sheets about 100 mm away from the hot shell.",
+  "without": "The cladding would have nothing to be fixed to over the wool.",
+  "made": "Steel strip rolled and drilled for screws; standoffs cut from bar and welded to shell and ring.",
+  "size": {
+   "how": "assumed",
+   "from": "spacing assumed from the sheet lengths"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wool_mat_*"
+  ],
+  "name": "mineral wool mats on the receiver",
+  "does": "Keep the heat out of the engine room, and hands and oil off the hot drum.",
+  "without": "The engine room would get some two megawatts of heat, by our model, and hot metal would lie bare.",
+  "made": "Stitched mats of mineral wool cut on a table with a knife, laid with staggered joints and wired on.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness follows from shell and cladding, about 100 mm of space; assumed"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.json: without the coat the engine room gets two megawatts of heat, the turbines hardly less; heat transfer is assumed"
+ },
+ {
+  "kinds": [
+   "cladding_sheet_*"
+  ],
+  "name": "cladding sheets of the receiver",
+  "does": "Smooth sheets over the wool.",
+  "without": "There would be nothing over the wool.",
+  "made": "1.2 mm sheet cut, rolled, its edges beaded on a swaging machine, drilled at site to fit.",
+  "size": {
+   "how": "measured",
+   "from": "outside from the circle in Sulzer RTA96C Marine Installation Manual, page H-16, Fig. H12; sheet thickness assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that oil-soaked wool burns: not tested by us"
+ },
+ {
+  "kinds": [
+   "cladding_band*"
+  ],
+  "name": "bands round the cladding",
+  "does": "Pull the laps of the sheets tight all round.",
+  "without": "The laps of the sheets would have no bands round them.",
+  "made": "Stainless strip cut to length, ends folded and riveted to a buckle.",
+  "size": {
+   "how": "assumed",
+   "from": "30 mm class strip as sold for insulation work, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "band_buckle"
+  ],
+  "name": "buckles of the bands",
+  "does": "Draw a cladding band together and hold it.",
+  "without": "The band would have nothing to draw it together.",
+  "made": "Pressed from stainless strip, spot-welded.",
+  "size": {
+   "how": "assumed",
+   "from": "bought part, size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cladding_screw",
+   "cladding_rivet",
+   "rivet_5"
+  ],
+  "name": "sheet screws and rivets",
+  "does": "Hold sheets, collars and small plates to one another so that any one sheet can be taken off.",
+  "without": "Sheets, collars and small plates would have nothing to join them.",
+  "made": "Cold-headed from wire, with rolled threads.",
+  "size": {
+   "how": "assumed",
+   "from": "usual size for sheet of about 1 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "latch_*"
+  ],
+  "name": "toggle latches",
+  "does": "Hold the covers over flanges and bellows and open without a tool.",
+  "without": "The covers would have no latches.",
+  "made": "Stamped plate, bent wire loop, riveted pivot; bought ready and riveted on.",
+  "size": {
+   "how": "assumed",
+   "from": "bought part, size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_handle"
+  ],
+  "name": "handles",
+  "does": "Give two hands a grip on covers that are taken off often.",
+  "without": "The covers would have no handles.",
+  "made": "Round bar bent cold in a jig, feet flattened and drilled.",
+  "size": {
+   "how": "assumed",
+   "from": "hand width, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stub_flange",
+   "stub_flange_weld"
+  ],
+  "name": "inlet flanges of the receiver",
+  "does": "Twenty bolts each: here the bellows from one exhaust valve joins the receiver.",
+  "without": "The bellows of the exhaust valve would have no flange on the receiver.",
+  "made": "Forged ring turned on both faces, drilled in a jig, welded to its branch and faced again after heat treatment.",
+  "size": {
+   "how": "assumed",
+   "from": "bore, pitch circle and count agreed in layout.py with the exhaust valve; assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stub_pipe",
+   "stub_saddle_weld"
+  ],
+  "name": "inlet branches",
+  "does": "Lead the gas of one cylinder slantwise into the drum.",
+  "without": "The gas of the cylinder would have no pipe into the drum.",
+  "made": "Pipe 600 across cut to a saddle curve, set in the shell opening, welded all round from both sides.",
+  "size": {
+   "how": "measured",
+   "from": "slope read from Sulzer RTA96C Marine Installation Manual, page H-16, Fig. H12; bore assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stub_wool_half_*",
+   "stub_cladding_sheet",
+   "stub_lap_strip*",
+   "stub_collar",
+   "stub_collar_packing*",
+   "stub_collar_f*"
+  ],
+  "name": "lagging of the branches",
+  "does": "Closes the insulation round every branch, with a collar lying on the drum to cover the joint.",
+  "without": "The branch would lie bare.",
+  "made": "Wool halves cut to the saddle shape, sheet rolled and trimmed on the drum itself, collar hammered to the curve.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness as on the drum, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_box_[ul]*",
+   "bellows_box_edge_*"
+  ],
+  "name": "covers over the exhaust bellows",
+  "does": "Two halves with latches that box in the bellows between valve and receiver.",
+  "without": "The bellows would have no cover over it.",
+  "made": "Sheet rolled in halves, stiffening beads pressed in, edges folded; hung on by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter follows from the bolt circle under it, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bellows_box_wool_*"
+  ],
+  "name": "wool lining of the bellows covers",
+  "does": "Lines the covers over the bellows.",
+  "without": "The covers over the bellows would have no wool inside.",
+  "made": "Wool cut on a former. What holds it to the sheet is not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "23 mm lining, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "thermowell*",
+   "thermocouple_head",
+   "thermocouple_lid",
+   "thermocouple_lead",
+   "gland_brass"
+  ],
+  "name": "exhaust thermometers of the cylinders",
+  "does": "A sensor in a closed pocket in every branch tells the temperature of the gas of that one cylinder.",
+  "without": "The branch of this cylinder would have no thermometer.",
+  "made": "Pocket drilled from stainless bar; element, head and brass gland are bought and wired.",
+  "size": {
+   "how": "assumed",
+   "from": "pocket 250 mm long as commonly sold, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*"
+  ],
+  "name": "plates of the receiver",
+  "does": "Plates meant for the number of the cylinder or the name of the part. The lettering we drew cannot be read.",
+  "without": "The receiver and its branches would have no plates.",
+  "made": "Sheet printed and riveted at the corners.",
+  "size": {
+   "how": "assumed",
+   "from": "size chosen for reading at two metres, assumed; no readable text on them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "dished_end",
+   "dished_end_weld"
+  ],
+  "name": "ends of the receiver",
+  "does": "Domed plates that close the drum at both ends.",
+  "without": "The drum would be open at both ends.",
+  "made": "Plate pressed hot over a die, edge trimmed and bevelled, welded to the shell.",
+  "size": {
+   "how": "assumed",
+   "from": "dome depth 185 mm assumed; the elevation Fig. H19 shows domed ends without a figure"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "manhole_neck_*",
+   "manhole_cover",
+   "manhole_gasket",
+   "manhole_bolt",
+   "manhole_nut",
+   "manhole_cover_f*"
+  ],
+  "name": "manholes",
+  "does": "Let a person into the receiver to look at grids, branches and welds.",
+  "without": "The drum would have no manhole.",
+  "made": "Neck rolled from plate, flanges turned and drilled with 24 holes, gasket cut from sheet with graphite.",
+  "size": {
+   "how": "assumed",
+   "from": "612 mm clear opening, enough for a person; assumed. The maker's outline shows none; it lies under the sheets of the dished ends"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "manhole_cover_wool",
+   "manhole_shield_*",
+   "end_hub_*"
+  ],
+  "name": "heat shield and cap of the manholes",
+  "does": "Wool behind and before the cover and a cap where the wedges of the end meet.",
+  "without": "The cover of the manhole would have no wool and no cap.",
+  "made": "Discs of wool cut on a table, sheet discs spun on a lathe, screwed on last.",
+  "size": {
+   "how": "assumed",
+   "from": "fills the space between cover and cladding, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "end_wedge_sheet_*",
+   "end_wool_*",
+   "soot_nozzle_collar"
+  ],
+  "name": "lagging of the two ends",
+  "does": "Twelve bulged wedges of sheet over fitted wool make a dish over each end of the drum.",
+  "without": "The two ends of the drum would lie bare.",
+  "made": "Wedges cut from a paper pattern, beaten hollow, one edge beaded, screwed together on the engine.",
+  "size": {
+   "how": "assumed",
+   "from": "outermost points at Y -1440 and 24171, dish about 390 deep: scaled +-15 on the maker's outline of this engine, 14RT-flex96C-B, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27; the washing cocks stand out further and are ours, as are the twelve wedges"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "expansion_bellows_ply_*"
+  ],
+  "name": "expansion bellows of the receiver",
+  "does": "Three thin steel walls folded in waves take up the growth of the hot drum between its fixed feet.",
+  "without": "A drum 24 m long grows about 11 cm when it is 360 degrees hotter than the room; without a soft place it would push at its feet.",
+  "made": "Three stainless tubes slid into one another and pressed into waves together by water in a die.",
+  "size": {
+   "how": "assumed",
+   "from": "three plies of 1.5 mm, five waves, assumed; a bellows maker would compute them"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: 24 m times 360 degrees times 13 millionths is 11 cm"
+ },
+ {
+  "kinds": [
+   "length_flange*",
+   "bellows_ring_flange",
+   "length_gasket",
+   "length_bolt",
+   "length_nut"
+  ],
+  "name": "joint of the two lengths",
+  "does": "Flanges with 48 bolts each hold bellows and drum together and let one length be lifted out.",
+  "without": "The two lengths of the drum would have nothing to join them.",
+  "made": "Rings rolled from bar, welded, turned flat, drilled in a jig; bolts of heat-resisting steel are bought.",
+  "size": {
+   "how": "measured",
+   "from": "one joint at 11 830 from the free end, scaled 11 833 +-10 on the maker's outline of this engine, 14RT-flex96C-B, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27; an earlier state had three joints at places of our own, cured; the maker draws a joint pipe of about 1050 across, ours has the full bore. Bolt count assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_guide_sleeve"
+  ],
+  "name": "sleeves inside the bellows",
+  "does": "A smooth inner tube, fixed at one end, leads the gas past the waves of the bellows.",
+  "without": "There would be no inner tube between the gas and the waves of the bellows.",
+  "made": "Plate rolled and welded, one end turned to a rim; the free end is left with room to grow.",
+  "size": {
+   "how": "assumed",
+   "from": "6 mm wall, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "joint_box_quarter*",
+   "cladding_closing_ring"
+  ],
+  "name": "covers over the receiver joint",
+  "does": "Four latched quarters over the one bellows of the drum, standing proud of the cladding, and the rings against which they close.",
+  "without": "The joint of the drum would lie bare.",
+  "made": "Sheet rolled with stepped beads, edges folded; rings cut from plate.",
+  "size": {
+   "how": "assumed",
+   "from": "67 mm proud of the cladding to clear the flanges, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "lifting_lug",
+   "lug_collar",
+   "shackle_*"
+  ],
+  "name": "lifting lugs and shackles",
+  "does": "Take the hooks when a length of the receiver is lifted; four shackles are left on.",
+  "without": "The receiver would have no eyes for a hook.",
+  "made": "Plate cut by flame, bored, with a foot welded to the shell; shackles forged and bought.",
+  "size": {
+   "how": "assumed",
+   "from": "eye 62 mm, chosen by eye and not calculated; one length weighs about 9 t in our solids, without its cladding; assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "saddle_*",
+   "foot_head_block"
+  ],
+  "name": "saddles under the receiver",
+  "does": "A curved pad with webs passes the weight of the drum into a flat plate and so into the foot.",
+  "without": "The drum would have no pads between it and its feet.",
+  "made": "Pad rolled to the drum, webs and ribs cut by plasma, all welded, underside milled flat.",
+  "size": {
+   "how": "assumed",
+   "from": "feet stand midway between branches; plate sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "leaf_plate",
+   "leaf_clamp_strip"
+  ],
+  "name": "leaf plates",
+  "does": "Thin upright plates between the drum and its foot beams.",
+  "without": "The drum would lack these plates under it.",
+  "made": "Rolled plate cut, edges ground free of notches, drilled; clamped between strips.",
+  "size": {
+   "how": "assumed",
+   "from": "14 mm thick and about 2 m high, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "base_beam*",
+   "foot_shim",
+   "foot_chock"
+  ],
+  "name": "foot beams and their shims",
+  "does": "Spread the load of a foot on the air receiver; shims bring all feet to one height.",
+  "without": "The feet would have no beams and shims under them.",
+  "made": "Welded box of plates, milled underneath; shims cut from sheet with slots so that they slide under loosened bolts.",
+  "size": {
+   "how": "assumed",
+   "from": "width set by the top of the air receiver, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fixed_column*",
+   "foot_brace*",
+   "brace_gusset*"
+  ],
+  "name": "fixed feet",
+  "does": "One braced pair of columns in each length holds the drum lengthwise.",
+  "without": "The drum would have no feet that hold it lengthwise.",
+  "made": "Plates welded to I-columns, end plates milled parallel, braces of angle steel bolted on.",
+  "size": {
+   "how": "assumed",
+   "from": "one fixed foot to each length, where the maker's outline of this engine, 14RT-flex96C-B, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27 shows a broad pedestal (middles 5880 and 18 550, scaled +-10; ours 6120 and 18 550, the first stands aside for a blower); sections assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "roller_*",
+   "foot_roller"
+  ],
+  "name": "roller feet at the ends",
+  "does": "Steel rollers between hard plates under the feet at the two ends.",
+  "without": "The feet at the ends would have no rollers.",
+  "made": "Rollers turned and ground from bar, plates milled, keepers drilled and bolted on.",
+  "size": {
+   "how": "assumed",
+   "from": "roller 60 mm across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m*"
+  ],
+  "name": "bolts and nuts",
+  "does": "Hold flanges, feet and brackets; every one stands in a drilled hole with room for a spanner.",
+  "without": "Flanges and feet would have nothing to hold them together.",
+  "made": "Forged from bar, thread rolled, heat-treated, zinc-plated or blackened; bought to standard.",
+  "size": {
+   "how": "assumed",
+   "from": "metric standard sizes, choice of size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "block_bracket*",
+   "leg_nut_m20",
+   "shield_arm*"
+  ],
+  "name": "brackets on the cylinder block",
+  "does": "Portals over the tie rods that carry heat shields and stays; their two legs leave room for the jack that stretches the rods, and the one towards the free end unbolts to let it out sideways.",
+  "without": "The heat shields and the stays of the receiver would have nothing to be fixed to.",
+  "made": "Plates cut by plasma, welded in a jig, foot milled, drilled for M20; the fork is bent plate, zinc-dipped.",
+  "size": {
+   "how": "assumed",
+   "from": "514 mm clear round the axis of the rod, for the jack 94180, 500 mm across (printed; page and reader in dense/order/ASKS.md), up to Z 8290; the rest assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stay_*"
+  ],
+  "name": "stays between block and receiver",
+  "does": "Adjustable rods between the cylinder block and the tall feet of the receiver.",
+  "without": "There would be no rods between block and receiver.",
+  "made": "Rods with left and right thread, turnbuckle bored and tapped, eyes and forks welded, pins turned.",
+  "size": {
+   "how": "assumed",
+   "from": "thread M36, drawn at its true size: rod and turnbuckle share the threads; size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "water_main_heat_shield_*"
+  ],
+  "name": "heat shields over the hot water main",
+  "does": "Bright sheets between the receiver and the water pipe under it.",
+  "without": "There would be no sheet between the hot receiver and the water pipe.",
+  "made": "Zinc-coated sheet bent on a press brake in one pass, ends cut back 72 mm from each flange pair.",
+  "size": {
+   "how": "assumed",
+   "from": "length from the spacing of the brackets, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outlet_stub",
+   "outlet_saddle_weld"
+  ],
+  "name": "outlets to the turbochargers",
+  "does": "Four openings low on the side of the drum, one for each turbine.",
+  "without": "The drum would have no openings to the turbines.",
+  "made": "Pipe 620 across cut to the curve of the drum and welded in.",
+  "size": {
+   "how": "measured",
+   "from": "1194.5 behind the middle of each cooler, printed on the maker's outline of the 12RT-flex96C-B with TPL85-B turbochargers, drawing 107.405.834, RT-flex96C-B Marine Installation Manual page 18-19; bore 600 assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_elbow",
+   "gas_pipe_flange_weld"
+  ],
+  "name": "gas pipes to the turbines",
+  "does": "A straight pipe and one bend lead the gas from the receiver down into the turbine.",
+  "without": "The gas would have no pipe from the receiver to the turbine.",
+  "made": "Bend pressed in halves from heat-resisting plate, welded lengthwise and to its flanges, stress-relieved.",
+  "size": {
+   "how": "measured",
+   "from": "leans 25 degrees from the upright in one line; the maker's outline of the 12RT-flex96C-B with TPL85-B turbochargers, drawing 107.405.834, RT-flex96C-B Marine Installation Manual page 18-19, end view, scales to about 30 at the drum and 15 at the bellows. An earlier state had two bends, 1255 too far aft, cured. Bend radius 440 assumed; the maker's is wider (about 770) because his turbine flange stands further forward"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "gas_bellows_ply_*",
+   "gas_bellows_sleeve"
+  ],
+  "name": "bellows of the gas pipes",
+  "does": "A bellows in the hot pipe before the turbocharger, with a sleeve inside.",
+  "without": "The gas pipe would be stiff from the receiver to the turbocharger.",
+  "made": "Two thin stainless tubes pressed into waves together, welded to collars; sleeve rolled from sheet.",
+  "size": {
+   "how": "assumed",
+   "from": "six waves in 424 mm, assumed; a bellows maker would settle them from the growth"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flange_620_790*",
+   "gasket_620_790"
+  ],
+  "name": "flanges of the gas pipes",
+  "does": "Join receiver, bends, bellows and turbine with twenty bolts each.",
+  "without": "Receiver, bends, bellows and turbine would have no flanges to join them.",
+  "made": "Forged rings turned and drilled in a jig; gaskets of graphite sheet on steel cut by a knife plotter.",
+  "size": {
+   "how": "assumed",
+   "from": "790 outside, 20 holes on 725, agreed in layout.py; assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outlet_box_*",
+   "outlet_collar*",
+   "outlet_wool*"
+  ],
+  "name": "lagging of the outlets",
+  "does": "Wool and a latched box over the first flange of each gas pipe.",
+  "without": "The first flange of the gas pipe would lie bare.",
+  "made": "Box rolled in two halves, trimmed to the curve of the drum, held by latches; wool cut to fit.",
+  "size": {
+   "how": "assumed",
+   "from": "432 mm radius clears the flange, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_bellows_blanket",
+   "lower_bend_blanket",
+   "flange_blanket",
+   "blanket_*"
+  ],
+  "name": "soft blankets on the lower bends",
+  "does": "Stitched cushions tied with wire round the lower bends.",
+  "without": "The lower bends would lie bare.",
+  "made": "Glass cloth sewn round wool on a machine, hooks set in the seam, laced on with stainless wire.",
+  "size": {
+   "how": "assumed",
+   "from": "about 75 mm thick, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "grid_*"
+  ],
+  "name": "protection grids",
+  "does": "Bars before each outlet catch broken pieces of valves and rings.",
+  "without": "A broken piece of a ring could fly into the turbine.",
+  "made": "Bars of heat-resisting steel cut, set in drilled rings and welded; the root ring is welded into the outlet pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "gap of about 50 mm between bars, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 15.01: \"protective grating\" before the turbocharger; what a piece would do is not tested"
+ },
+ {
+  "kinds": [
+   "line_bracket",
+   "thermocouple_conduit*",
+   "spare_conduit*",
+   "conduit_*",
+   "coupler_12",
+   "tee_box_lid",
+   "gland_steel",
+   "line_bracket_f*"
+  ],
+  "name": "cable conduits on the receiver",
+  "does": "Tubes on brackets lead the wires of the thermometers along the drum.",
+  "without": "The wires of the thermometers would have no tubes.",
+  "made": "Zinc-coated tube cut and threaded, joined by couplers, brackets bent from strip.",
+  "size": {
+   "how": "assumed",
+   "from": "tubes of 34 and 22 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pressure_gauge_pipe*",
+   "gauge_*",
+   "dial_pocket"
+  ],
+  "name": "gauges on the receiver",
+  "does": "Dials show the pressure in the drum and the temperature at four places to anyone who walks past.",
+  "without": "The receiver would have no dials to read beside it.",
+  "made": "Bourdon and gas-filled instruments bought; pocket drilled from bar; copper tube bent by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "dials 130 and 160 mm across, standard sizes, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "warning_*"
+  ],
+  "name": "warning plates for heat",
+  "does": "A yellow triangle with three waves warns of a hot surface.",
+  "without": "There would be no warning of the hot surface.",
+  "made": "Sheet cut to a triangle, lacquered, sign printed on, riveted at the corners.",
+  "size": {
+   "how": "assumed",
+   "from": "large enough to be seen from the gallery, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "inspection_box"
+  ],
+  "name": "inspection covers in the cladding",
+  "does": "Four raised doors give a way to the shell without undressing it.",
+  "without": "The sheets of the receiver would have no doors in them.",
+  "made": "Sheet folded to a tray with rim, latches riveted on.",
+  "size": {
+   "how": "assumed",
+   "from": "560 by 640 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_*",
+   "flange_60_174",
+   "gasket_60_174",
+   "valve_*_60",
+   "handwheel_60",
+   "clamp_foot_*"
+  ],
+  "name": "drains of the receiver",
+  "does": "Four pipes with valves at the lowest line let out washing water and soot.",
+  "without": "The lowest line of the drum would have no drains.",
+  "made": "Tube cut and threaded or flanged, valves cast and bought, clamps bent from flat bar.",
+  "size": {
+   "how": "assumed",
+   "from": "60 mm bore class, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "soot_drain_collector*",
+   "valve_*_76",
+   "handwheel_76",
+   "clamp_half_76",
+   "flange_76_190",
+   "gasket_76_190",
+   "collector_end_cap"
+  ],
+  "name": "collecting pipe of the drains",
+  "does": "Gathers the four drains into one pipe that slopes to a valve at the driving end.",
+  "without": "The four drains would have no common pipe.",
+  "made": "Steel tube 76 mm with holes cut for the branches, welded.",
+  "size": {
+   "how": "assumed",
+   "from": "slope 40 mm over the length, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "soot_nozzle",
+   "flange_114_228",
+   "gasket_114_228",
+   "soot_blind_flange*",
+   "washing_cock"
+  ],
+  "name": "washing openings in the ends",
+  "does": "A cock in a blind flange lets a water lance into the drum.",
+  "without": "The ends of the drum would have no opening for a water lance.",
+  "made": "Tube 114 mm welded in, flange turned, cock of brass bought and screwed in.",
+  "size": {
+   "how": "assumed",
+   "from": "size of a common fire hose fitting, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bypass_stub",
+   "bypass_bellows",
+   "bypass_blank_flange",
+   "bypass_*_weld",
+   "flange_406_577",
+   "gasket_406_577"
+  ],
+  "name": "exhaust gas bypass",
+  "does": "A pipe with a valve that can lead gas past the turbines. Here it ends in a blank flange: this is the limit of our delivery, the pipe beyond it belongs to the ship.",
+  "without": "At high load no gas could be led past the turbines. The maker uses that to keep turbocharger and engine from overload.",
+  "made": "Pipe 406 across, bellows pressed, flanges turned; all in heat-resisting steel.",
+  "size": {
+   "how": "measured",
+   "from": "place 18 188 from the free end, flange 1120 out and 1600 up from the axis, leaning 55 degrees: printed on the maker's outline of this engine, 14RT-flex96C-B, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27 (40 to 70 degrees allowed). An earlier state ran a pipe of our own to the last uptake, cured. Bore assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, pdf p. 22: a waste gate opens at high load \"to protect the turbocharger and the engine from overload\""
+ },
+ {
+  "kinds": [
+   "butterfly_*"
+  ],
+  "name": "butterfly valve of the bypass",
+  "does": "A disc on a shaft that opens or shuts the bypass.",
+  "without": "The bypass would have no disc to shut it.",
+  "made": "Cast body bored, disc turned to a slant on its edge, shaft ground, gland packed with graphite.",
+  "size": {
+   "how": "assumed",
+   "from": "bore 390 mm to fit the pipe, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "actuator_*"
+  ],
+  "name": "drive of the bypass valve",
+  "does": "Two air pistons turn the valve; a box on top reports where it stands.",
+  "without": "The bypass valve would have nothing to turn it.",
+  "made": "Bought drive with cast housing and toothed piston rods, set on a welded bracket.",
+  "size": {
+   "how": "assumed",
+   "from": "catalogue size class for a 400 mm valve, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bypass_stub_wool",
+   "bypass_stub_sheet",
+   "bypass_collar",
+   "bypass_bellows_wool_*",
+   "bypass_bellows_sheet_*",
+   "bypass_band"
+  ],
+  "name": "lagging of the bypass",
+  "does": "Wool and sheet round the bypass pipe.",
+  "without": "The bypass pipe would lie bare.",
+  "made": "Wool halves wired on, sheet rolled and beaded.",
+  "size": {
+   "how": "assumed",
+   "from": "51 mm of wool, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

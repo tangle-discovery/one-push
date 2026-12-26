@@ -1,0 +1,885 @@
+[
+ {
+  "kinds": [
+   "rotor_shaft"
+  ],
+  "name": "rotor shaft",
+  "does": "Carries turbine and compressor wheel on one axis; nothing else links the two.",
+  "without": "Turbine and compressor wheel would have nothing between them.",
+  "made": "Forged alloy steel, turned, bearing seats hardened and ground, balanced with its wheels.",
+  "size": {
+   "how": "measured",
+   "from": "shaft axis 8184 up and 4020 out by dimension in the Sulzer RTA96C Marine Installation Manual, page H-16, Fig. H12, and on the maker's outline of this engine, 14RT-flex96C-B, drawing DAAD021978, RT-flex96C-B Marine Installation Manual page 18-27; ours the same; 1677 long, bearings 883 apart: they follow from the outline of the whole charger (maker's outline of the 12RT-flex96C-B with TPL85-B turbochargers, drawing 107.405.834, RT-flex96C-B Marine Installation Manual page 18-19: silencer end 2323 before and gas inlet pipe 1194.5 behind the middle of the cooler, both printed). An earlier state of this shaft was 663 longer and the gas outlet stood 850 too far aft; cured. Diameters and the two bearing places assumed; rotor with wheels 810 kg from the volumes, no published weight opened"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "compressor_wheel*",
+   "nose_nut_lock_plug"
+  ],
+  "name": "compressor wheel",
+  "does": "Throws the air outward so fast that it packs itself together in the casing behind.",
+  "without": "Nothing would press air into the engine. By our model a cylinder would keep a fifth of its air.",
+  "made": "Milled from one forging on a five-axis machine.",
+  "size": {
+   "how": "assumed",
+   "from": "wheel size assumed for a charger of the TPL85 class"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"turbo_rotor\": with a fan's pressure only, a fifth of the air stays in the cylinder, in our model"
+ },
+ {
+  "kinds": [
+   "turbine_disc",
+   "turbine_disc_bolt",
+   "disc_balancing_weight"
+  ],
+  "name": "turbine disc",
+  "does": "Holds the ring of blades and passes their pull to the shaft.",
+  "without": "The turbine blades would have nothing to sit in.",
+  "made": "Forged from heat-resisting steel, turned, blade grooves broached, bolted to the shaft and balanced.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter fits the gas outlet of 900 mm; assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbine_blade",
+   "blade_locking_strip"
+  ],
+  "name": "turbine blades",
+  "does": "Bend the stream of gas and are pushed round by it.",
+  "without": "The turbine would have nothing for the gas to push on.",
+  "made": "Forged or cast in a nickel alloy, roots ground to a fir-tree shape, locked by a bent strip.",
+  "size": {
+   "how": "assumed",
+   "from": "count and height assumed from the passage area"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbine_blade_damping_wire"
+  ],
+  "name": "damping wire",
+  "does": "A wire threaded through all blades rubs away their trembling.",
+  "without": "The blades would have nothing between them to rub their shaking away. That there is such a wire here is our guess.",
+  "made": "Drawn from heat-resisting wire, threaded through drilled blades, ends left free.",
+  "size": {
+   "how": "assumed",
+   "from": "wire size assumed"
+  },
+  "ours": true,
+  "why_kind": "written after the part was drawn, not tested",
+  "why_ref": "that friction dampers protect turbine blades is in Wikipedia, Turbine blade; that these blades have a wire is our guess"
+ },
+ {
+  "kinds": [
+   "compressor_volute_casing*",
+   "compressor_insert_wall",
+   "air_outlet_flange_nut",
+   "air_outlet_gasket"
+  ],
+  "name": "compressor casing",
+  "does": "A snail shell that gathers the air round the wheel and leads it down to the cooler.",
+  "without": "The air would have no casing to gather it round the wheel.",
+  "made": "Cast in one piece, flanges milled, bore turned.",
+  "size": {
+   "how": "assumed",
+   "from": "outside and walls assumed; to be compared with the end elevation H12"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "diffuser_vane",
+   "diffuser_back_ring",
+   "compressor_back_wall",
+   "wheel_back_labyrinth"
+  ],
+  "name": "diffuser",
+  "does": "Widening gaps between fixed vanes behind the compressor wheel.",
+  "without": "There would be no vanes behind the compressor wheel.",
+  "made": "Vanes milled together with their ring, rear wall turned, sealing teeth cut on a lathe. Which metal the maker takes we have not looked up; our list says steel.",
+  "size": {
+   "how": "assumed",
+   "from": "vane count assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "volute_inspection_cover",
+   "volute_inspection_gasket",
+   "volute_drain_plug",
+   "volute_blank_plug"
+  ],
+  "name": "openings of the compressor casing",
+  "does": "A cover and plugs through which the casing can be opened and drained.",
+  "without": "The casing would have no cover and no plugs to open.",
+  "made": "Covers turned from plate, plugs turned from hexagon bar, casing tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "plug threads of common size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "silencer_disc_*",
+   "silencer_felt_segment*",
+   "silencer_spoke",
+   "felt_retaining_mesh"
+  ],
+  "name": "silencer discs",
+  "does": "Rings lined with felt; the air passes between them.",
+  "without": "The inlet would have no felt rings for the air to pass between.",
+  "made": "Sheet rings cut and pressed, felt cut to segments, mesh spot-welded over it.",
+  "size": {
+   "how": "assumed",
+   "from": "ten rings 66 mm apart, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "silencer_rear_wall*",
+   "silencer_front_spacer",
+   "silencer_end_spacer",
+   "silencer_tie_rod",
+   "silencer_end_cover",
+   "silencer_end_cover_felt",
+   "silencer_centre_cap*",
+   "silencer_inlet_bullet",
+   "silencer_rim_ring*"
+  ],
+  "name": "frame of the silencer",
+  "does": "Tie rods and walls hold the discs as one drum that comes off with four hooks.",
+  "without": "The discs would not hang together and could not be lifted off as one drum.",
+  "made": "Plate spun and drilled, rods threaded at both ends, all stacked in a jig.",
+  "size": {
+   "how": "assumed",
+   "from": "outside diameter assumed from the platform space"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "silencer_grille_*"
+  ],
+  "name": "grille round the silencer",
+  "does": "A grille round the inlet of the silencer.",
+  "without": "The inlet would have no grille.",
+  "made": "Perforated sheet rolled, frames bent from flat bar, screwed on.",
+  "size": {
+   "how": "assumed",
+   "from": "hole pattern assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "*screw*"
+  ],
+  "name": "small screws of sheets and grilles",
+  "does": "Hold thin panels that can be taken off.",
+  "without": "The thin panels would have nothing to hold them.",
+  "made": "Cold-headed and thread-rolled wire, bought in boxes.",
+  "size": {
+   "how": "assumed",
+   "from": "M8 and sheet screws, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m*",
+   "washer_m*",
+   "cap_m*"
+  ],
+  "name": "bolts, nuts and washers",
+  "does": "Clamp casings, feet and flanges, each in a drilled hole.",
+  "without": "Casings and feet would have nothing to press them together.",
+  "made": "Forged, thread-rolled, hardened and tempered, bought to standard and tightened by torque.",
+  "size": {
+   "how": "assumed",
+   "from": "metric standard sizes, choice assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_casing*",
+   "bearing_hand_hole_cover",
+   "hand_hole_gasket",
+   "shaft_guard_*"
+  ],
+  "name": "bearing casing",
+  "does": "The backbone of the charger: it holds both bearings, stands on the feet and carries the two casings.",
+  "without": "The bearings would have nothing to sit in, and the two casings nothing between them.",
+  "made": "Cast iron, bored in one setting for both bearings, feet milled, washed and painted inside.",
+  "size": {
+   "how": "assumed",
+   "from": "length between the casings follows from the maker's outline of the 12RT-flex96C-B with TPL85-B turbochargers, drawing 107.405.834, RT-flex96C-B Marine Installation Manual page 18-19, gas outlet over the middle of the cooler scaled +-10. The whole charger without uptake weighs 9.6 t from the volumes; the maker gives 10.52 t. Walls assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "foot_*"
+  ],
+  "name": "feet, dowels and chocks",
+  "does": "Fitted steel pieces that hold the charger on its seat.",
+  "without": "The charger would have nothing to fix it on its seat.",
+  "made": "Chocks ground to measured thickness, dowel holes reamed with the charger in place.",
+  "size": {
+   "how": "assumed",
+   "from": "dowel 26 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "*_side_bearing_*"
+  ],
+  "name": "plain bearings",
+  "does": "Two bushes lined with white metal in which the shaft floats on oil.",
+  "without": "The shaft would have no bushes to turn in.",
+  "made": "Bronze or steel bush lined by casting, bored to a hundredth, oil grooves milled.",
+  "size": {
+   "how": "assumed",
+   "from": "diameters follow the shaft, 160 and 170; play 0.30 mm on the diameter, 1.8 thousandths; all assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_*",
+   "oil_slinger"
+  ],
+  "name": "thrust bearing",
+  "does": "Takes the push of air and gas along the shaft and holds the wheels in their place.",
+  "without": "The rotor would have no bearing to take the push along the shaft.",
+  "made": "Collar ground flat, tilting pads lined and lapped, ring fitted with shims.",
+  "size": {
+   "how": "assumed",
+   "from": "pad count assumed; play along the shaft 0.5 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbine_side_labyrinth",
+   "gas_side_sealing_plate",
+   "bearing_heat_*"
+  ],
+  "name": "seals and shield on the hot side",
+  "does": "Teeth, a plate and a blanket between the hot gas side and the bearing.",
+  "without": "There would be no teeth, no plate and no blanket between the hot side and the bearing.",
+  "made": "Labyrinth turned from bronze with sharp teeth, shield spun from sheet, blanket sewn.",
+  "size": {
+   "how": "assumed",
+   "from": "teeth stand 0.4 to 0.45 mm from the shaft; gap and teeth assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_oil_feed_pipe",
+   "turbine_bearing_oil_pipe",
+   "run_down_oil_*",
+   "oil_baffle_*"
+  ],
+  "name": "oil pipes to the bearings",
+  "does": "Lead oil to both bearings; a second pair of nozzles is fed from the tank on top when the pump stops.",
+  "without": "No oil would be led to the two bearings.",
+  "made": "Steel tube bent and brazed to nozzles, flushed clean.",
+  "size": {
+   "how": "assumed",
+   "from": "tube sizes assumed from the flange sizes in layout.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "emergency_oil*",
+   "tank_*",
+   "vent_flame_gauze"
+  ],
+  "name": "emergency oil tank",
+  "does": "A tank above the bearings from which oil runs down by its own weight.",
+  "without": "There would be no tank above the bearings.",
+  "made": "Part of the casing with a cover, neck and gauze of bronze wire.",
+  "size": {
+   "how": "assumed",
+   "from": "56 litres, narrow because the flange of the uptake stands beside it; volume and shape assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "level_glass*",
+   "dip_stick*",
+   "sump_*"
+  ],
+  "name": "oil sights",
+  "does": "Show how much oil stands in the tank and in the sump, and its colour.",
+  "without": "There would be no glass to see the oil in tank and sump.",
+  "made": "Glass discs and strips clamped between soft rings, rod filed with two marks.",
+  "size": {
+   "how": "assumed",
+   "from": "sizes of bought sight glasses, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_cock_lever",
+   "oil_inlet_*",
+   "oil_outlet_*"
+  ],
+  "name": "oil inlet and outlet",
+  "does": "Flanged connections to the oil pipes of the engine.",
+  "without": "The oil pipes of the engine would have nothing to be joined to.",
+  "made": "Flanges turned and drilled, short pipes bent, collars fitted.",
+  "size": {
+   "how": "assumed",
+   "from": "60 and 76 mm pipe agreed in layout.py, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_*",
+   "*_gauge_tube",
+   "tube_saddle*",
+   "saddle_standoff",
+   "pipe_union_10"
+  ],
+  "name": "gauge board",
+  "does": "Shows air, oil and sealing pressure beside the machine itself.",
+  "without": "There would be no gauges on the machine.",
+  "made": "Instruments bought, board cut from plate, copper tubes bent by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "100 mm dials, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_*"
+  ],
+  "name": "thermometers",
+  "does": "Glass thermometers in pockets, readable without current.",
+  "without": "The machine would have no glass thermometers.",
+  "made": "Pocket drilled from bar, brass case and glass bought.",
+  "size": {
+   "how": "assumed",
+   "from": "180 mm long, a trade size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pressure_transmitter*",
+   "*_cable",
+   "cable_clip_11",
+   "cable_gland",
+   "junction_box*",
+   "sensor_*"
+  ],
+  "name": "sensors and their wiring",
+  "does": "Speed, vibration, pressure and temperature go by wire to the control system.",
+  "without": "Speed, vibration, pressure and temperature would not go out by wire.",
+  "made": "Bought sensors screwed into drilled bosses, cables clipped at short steps to a sealed box.",
+  "size": {
+   "how": "assumed",
+   "from": "11 mm cable, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "maker_plate",
+   "rivet_5"
+  ],
+  "name": "plates",
+  "does": "Plates meant for the name, the limits of speed and temperature, and directions for the crew. The lettering we drew cannot be read.",
+  "without": "The machine would have no plates.",
+  "made": "Etched metal sheet, riveted at the corners.",
+  "size": {
+   "how": "assumed",
+   "from": "size assumed; our plates carry no maker's data"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "rotation_arrow"
+  ],
+  "name": "arrow of rotation",
+  "does": "Shows which way the rotor turns.",
+  "without": "The casing would carry no arrow.",
+  "made": "Cut from sheet, 2 thick, and laid on the casing; how it is fixed is not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "size assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "turbocharger_number_*"
+  ],
+  "name": "turbocharger number",
+  "does": "Large stencilled figure on the casing.",
+  "without": "The casing would carry no number.",
+  "made": "Cut from black foil and stuck on, or painted through a stencil.",
+  "size": {
+   "how": "assumed",
+   "from": "height to be read from the platform, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "washing_water_vessel*",
+   "washing_vessel_*",
+   "small_handwheel",
+   "compressor_washing_tube",
+   "pipe_union_16",
+   "clamp_half_16*",
+   "clamp_foot_16_16*",
+   "wash_tube_stand",
+   "washing_nozzle"
+  ],
+  "name": "washing of the compressor",
+  "does": "A small bottle from which water is blown into the compressor to wash the wheel.",
+  "without": "The compressor would have no bottle for its washing water.",
+  "made": "Welded steel bottle, valve and tube of bought parts.",
+  "size": {
+   "how": "assumed",
+   "from": "bottle size assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that a dirty wheel gives less air: the maker's washing rules, K98ME-C7 guide, section 15.01"
+ },
+ {
+  "kinds": [
+   "sealing_air_tube",
+   "pipe_union_28",
+   "clamp_half_28*"
+  ],
+  "name": "sealing air",
+  "does": "Brings a little air from the compressor to the seal behind the turbine.",
+  "without": "The seal behind the turbine would get no air.",
+  "made": "Steel tube 28 mm bent cold, joined with cutting-ring unions.",
+  "size": {
+   "how": "assumed",
+   "from": "28 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "noise_lagging_mat*",
+   "mat_strap",
+   "mat_buckle"
+  ],
+  "name": "noise mats",
+  "does": "Heavy mats strapped round the compressor casing.",
+  "without": "The compressor casing would lie bare.",
+  "made": "Glass cloth sewn over wool and a heavy foil, held by straps.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_inlet_casing",
+   "gas_inlet_bullet",
+   "turbine_lifting_lug"
+  ],
+  "name": "gas inlet casing",
+  "does": "Turns the pipe into a ring-shaped passage in front of the blades.",
+  "without": "The gas would not be led on to the ring of blades.",
+  "made": "Cast in heat-resisting iron, flange faced and drilled.",
+  "size": {
+   "how": "assumed",
+   "from": "flange 790/600 agreed with the gas pipe in layout.py, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "nozzle_*"
+  ],
+  "name": "nozzle ring",
+  "does": "Fixed vanes in front of the moving blades, which turn the gas.",
+  "without": "The gas would meet the moving blades without going through fixed vanes.",
+  "made": "Vanes cast, set between two rings, throat measured and filed to the wanted area.",
+  "size": {
+   "how": "assumed",
+   "from": "vane count and area assumed; the maker matches them to each engine"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbine_shroud_ring*",
+   "exhaust_diffuser_*"
+  ],
+  "name": "shroud and diffuser",
+  "does": "A close ring round the blade tips and a widening passage behind them.",
+  "without": "There would be no ring round the blade tips and no passage behind them.",
+  "made": "Rings turned from heat-resisting castings, diffuser rolled and welded.",
+  "size": {
+   "how": "assumed",
+   "from": "clearance of the tips assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_outlet_casing"
+  ],
+  "name": "gas outlet casing",
+  "does": "Collects the gas behind the turbine and sends it upward.",
+  "without": "The gas behind the turbine would have no casing to gather it.",
+  "made": "Cast in halves, bolted, outlet flange milled.",
+  "size": {
+   "how": "assumed",
+   "from": "outlet upright over the middle of the cooler, as on the maker's outline of the 12RT-flex96C-B with TPL85-B turbochargers, drawing 107.405.834, RT-flex96C-B Marine Installation Manual page 18-19 (scaled +-10); flange height 9180 and size assumed. The RTA manual, table H4, gives 4506 out for an outlet that leans outward, so ours differs from that one"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gas_casing_drain_*",
+   "drain_flange",
+   "*_48"
+  ],
+  "name": "drain of the turbine casing",
+  "does": "A valve at the lowest point lets washing water run out.",
+  "without": "The turbine casing would have no valve at its lowest point.",
+  "made": "Boss welded on, pipe screwed in, cast valve bought.",
+  "size": {
+   "how": "assumed",
+   "from": "48 mm pipe, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "washing_lance",
+   "washing_ring_main",
+   "washing_tee*",
+   "washing_supply_pipe",
+   "washing_flange",
+   "washing_hose_coupling",
+   "valve_*_34",
+   "handwheel_34*",
+   "clamp_half_34*",
+   "clamp_foot_34*"
+  ],
+  "name": "washing of the turbine",
+  "does": "Lances spray water before the nozzle ring at low load to loosen soot.",
+  "without": "Soot would stay in the narrow gaps until the casing is opened.",
+  "made": "Stainless tube, holes drilled in the tips, pipe ring bent and brazed.",
+  "size": {
+   "how": "assumed",
+   "from": "34 mm supply, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "K98ME-C7 project guide, section 15.01: turbines are cleaned while running"
+ },
+ {
+  "kinds": [
+   "casing_lagging_*",
+   "front_end_lagging_*",
+   "rear_end_lagging_*",
+   "neck_lagging_*"
+  ],
+  "name": "lagging of the turbine casing",
+  "does": "Wool between the hot casing and its sheet.",
+  "without": "The casing would lie bare, hotter than anybody may touch.",
+  "made": "Mats of mineral wool cut to a pattern and wired on in layers.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness chosen to fill the space under the sheet, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "encyclopedia, pdf p. 319: surfaces people may touch not above 71 degrees, or \"insulated or shielded\""
+ },
+ {
+  "kinds": [
+   "casing_sheet_*",
+   "front_end_sheet_*",
+   "rear_end_sheet_*",
+   "neck_sheet_*",
+   "neck_band",
+   "*_corner_trim*",
+   "casing_seam_band_*"
+  ],
+  "name": "cladding of the turbine casing",
+  "does": "Eight-sided sheet coat over the wool.",
+  "without": "There would be no sheet over the wool.",
+  "made": "Sheet cut and folded on a brake, seams covered by bands, screwed.",
+  "size": {
+   "how": "assumed",
+   "from": "sheet thickness assumed as for common insulation work"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "latch_*",
+   "cladding_door*"
+  ],
+  "name": "doors in the cladding",
+  "does": "Latched flaps over the places which are opened often.",
+  "without": "The cladding would have no doors in it.",
+  "made": "Sheet folded to a tray, latches riveted.",
+  "size": {
+   "how": "assumed",
+   "from": "hand size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "inlet_mattress_*",
+   "inlet_jacket_*"
+  ],
+  "name": "cover of the inlet flange",
+  "does": "Six cushions and sheets round the flange at the gas inlet.",
+  "without": "The flange at the gas inlet would lie bare.",
+  "made": "Cushions sewn, sheets rolled, screwed in six parts.",
+  "size": {
+   "how": "assumed",
+   "from": "six parts so that one hand can hold one, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "warning_*"
+  ],
+  "name": "warning plates",
+  "does": "A sign for hot parts beside the walkway.",
+  "without": "There would be no sign for the hot parts.",
+  "made": "Aluminium sheet lacquered yellow, sign printed, riveted at the corners.",
+  "size": {
+   "how": "assumed",
+   "from": "size of common signs, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_flange",
+   "uptake_gasket",
+   "uptake_loose_flange",
+   "uptake_top_flange"
+  ],
+  "name": "flanges of the uptake",
+  "does": "Rings with 28 bolts; the topmost at Z 12600 is where the engine ends and the ship's pipe begins.",
+  "without": "The lengths of the uptake would have no flanges to join them.",
+  "made": "Plate rings cut, turned, drilled in one stack so that all fit all.",
+  "size": {
+   "how": "assumed",
+   "from": "28 holes on 1040, agreed with the ship's side in layout.py; assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_bellows*",
+   "bellows_*"
+  ],
+  "name": "bellows of the uptake",
+  "does": "Five waves of thin steel in the pipe above the turbine.",
+  "without": "The pipe would be stiff down to the turbine.",
+  "made": "Stainless tube pressed into waves, welded to flanges, tie rods set to the free length.",
+  "size": {
+   "how": "assumed",
+   "from": "five waves in 430 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_duct_*"
+  ],
+  "name": "uptake pipe",
+  "does": "Two lengths of wide pipe lead the gas up beside the receiver.",
+  "without": "The gas would have no path up and out of the engine room.",
+  "made": "8 mm plate rolled and welded, edges turned square.",
+  "size": {
+   "how": "assumed",
+   "from": "914 inside, to follow the 900 mm outlet of the turbine; assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_lagging_*",
+   "uptake_sheet_*",
+   "uptake_seam_band*",
+   "uptake_end_cap_half"
+  ],
+  "name": "lagging of the uptake",
+  "does": "Wool and sheet round the pipe.",
+  "without": "The pipe of the uptake would lie bare.",
+  "made": "Half shells of wool, three sheets to a course, seams under a band.",
+  "size": {
+   "how": "assumed",
+   "from": "76 mm of wool, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_carrying_arm*",
+   "spring_support_*"
+  ],
+  "name": "spring supports of the uptake",
+  "does": "Two arms on springs carry the pipe, warm or cold.",
+  "without": "The uptake would have no springs under its arms.",
+  "made": "Arms welded from plate, cans from tube, springs coiled.",
+  "size": {
+   "how": "assumed",
+   "from": "spring wire 16 mm, assumed; the beams under the cans are the ship's: the maker's outline shows no steel over the chargers"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "eye_bolt_m20"
+  ],
+  "name": "lifting eyes",
+  "does": "Threaded rings for hooks on parts too heavy for hands.",
+  "without": "Heavy parts would lack these rings for a hook.",
+  "made": "Drop-forged, thread cut, stamped with the load.",
+  "size": {
+   "how": "assumed",
+   "from": "M20, standard size, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lug_closing_collar*",
+   "collar_rivet*"
+  ],
+  "name": "collars round the lifting lugs",
+  "does": "Closes the gap in the sheet where a lifting lug of the turbine casing comes through.",
+  "without": "There would be a gap in the sheet round each lifting lug.",
+  "made": "Cut from the same sheet as the cladding, slotted, rolled to its curve and held by four blind rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "246 by 96 mm, to lap the opening all round, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

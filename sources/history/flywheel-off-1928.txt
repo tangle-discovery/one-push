@@ -1,0 +1,11 @@
+The Engineer, 2 February 1951, p.163, lecture on thirty years of an opposed-piston engine. https://archive.org/details/sim_engineer_1951-02-02_191
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In 1928-29 we ran up against some severe torsional vibration trouble. On the fourcylinder engines we had a very heavy flywheel at the aft end. It was made to give a certain coefficient of fluctuation of speed. We did not make the elaborate calculations on torsion vibration which we make now. Unfortunately, owing to the crank sequence having been altered from 1, 3, 2, 4, to 1, 3, 4, 2, we got into difficulties. The cure was to take off the flywheel and substitute a lighter wheel, raising the twonode frequency and running at 98 r.p.m. between the ninth and tenth order
+
+---
+
+The Engineer, 28 October 1955, p.610, a presidential address, on a different ship of about 1925. https://archive.org/details/sim_engineer_1955-10-28_200_5205
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The crankshafts of both four-cylinder engines in a twin-screw motorship failed owing to the fact that the seventh harmonic of the engine revolutions per minute was in near synchronism with the second degree natural torsional vibration frequency of the system. I might say that it was at that time a great surprise to the designers of this engine that such a fact could have serious effects on a four-cylinder machine

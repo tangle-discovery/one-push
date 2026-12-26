@@ -1,0 +1,15 @@
+# Source: "Analysis of Two Stroke Marine Diesel Engine Operation Including Turbocharger Cut-Out by Using a Zero-Dimensional Model", Energies 2015, 8, 5738, doi 10.3390/en8065738, sections 3.1 and 3.2, Tables 1 and 2 (page opened as archived text)
+# https://web.archive.org/web/2024/https://www.mdpi.com/1996-1073/8/6/5738
+# Engine: MAN B&W 7K98MC, 980 x 2660 mm, 7 cylinders, 40100 kW at 94 rpm, bmep 18.2 bar, 3 turbochargers. Nearest published relative of the 96C.
+# The measured shop-trial values are plotted in Figures 3 and 6, whose images could not be fetched. So this file holds only what the text and tables say.
+# model_error_pct_* = that paper's model against its shop trial (Table 2). Use it as a yardstick for how close a good model of this kind gets.
+quantity,load_100,load_75,load_50,load_25
+model_error_pct_brake_power,-1.02,-1.01,-0.99,-0.92
+model_error_pct_bsfc,0.16,0.55,-0.08,0.18
+model_error_pct_pmax,0.71,0.07,-1.46,-0.59
+model_error_pct_pcomp,0.81,-0.23,-0.86,-1.16
+model_error_pct_turbocharger_speed,0.03,-0.41,-1.47,-4.52
+model_error_pct_scavenge_pressure,1.39,0.40,-0.89,-0.54
+model_error_pct_exhaust_receiver_temperature,0.46,0.48,1.08,-0.37
+# Text: auxiliary blowers start below 1.55 bar scavenge pressure and stop above 1.7 bar; in normal running they are on below 40 % load.
+# Text: with 1 of 3 turbochargers cut out, scavenge, compression and peak pressures rise, fuel consumption falls, and exhaust receiver temperature falls from 40 to 50 % load.

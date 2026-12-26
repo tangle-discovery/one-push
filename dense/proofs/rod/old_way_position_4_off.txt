@@ -1,0 +1,18 @@
+files {'frame': '829756b61d14', 'bedplate': '21a3e40bf77f', 'shaft': '793ef501d117', 'fuel': 'c00e573c8274', 'gallery': '14f465b1dc54', 'running': 'e24107b11900', 'block': '059e390e2a83'}
+taken away before: {'piston with rod and gland': 425, 'caps, studs, trays, oil arm, return box, standpipe, sensors of this cylinder': 484, 'door on the fuel side with clamps and gasket': 128, 'grating in the crankcase': 15} | everything else stands; the rod with 37 pieces
+farthest point of the rod from the crank pin 3255 triangles 46640
+crank pin stands at [[-1011.0, 5040.0, 735.0]] expected -1011 735
+  stand near the way: 127 {np.str_('bedplate'): 50, np.str_('frame'): 17, np.str_('shaft'): 10, np.str_('running'): 20, np.str_('pipes'): 28, np.str_('wiring'): 2} | not closed solids, not measured: {}
+first leg 300 direction [-0.8192  0.5736] along the rod -0.8192 0.5736
+crank pin on the first leg, exact sweep: FREE
+    off the pin, through the door, to the lying place part 0 of 50 poses 8 smallest so far 48.0 shaft.crank_web_4 14 s
+    off the pin, through the door, to the lying place part 12 of 50 poses 36 smallest so far 48.0 shaft.crank_web_4 45 s
+    off the pin, through the door, to the lying place part 24 of 50 poses 64 smallest so far 48.0 shaft.crank_web_4 68 s
+    off the pin, through the door, to the lying place part 36 of 50 poses 88 smallest so far 48.0 shaft.crank_web_4 79 s
+    off the pin, through the door, to the lying place part 48 of 50 poses 140 smallest so far 40.8 frame.wall_inner_plate_fuel_side 83 s
+PROVEN off the pin, through the door, to the lying place : 142 poses, no gap between them; smallest room in the plane 40.8 (60 = as much or more) at [-1755.8, 1262.0, -65.0, -1755.8, 1262.0, -65.0] to frame.wall_inner_plate_fuel_side piece at [-1565, 0, 2595]
+   nearest frame.wall_inner_plate_fuel_side 40.8 at [-1755.8, 1262.0, -65.0, -1755.8, 1262.0, -65.0]
+   nearest frame.wall_panel_fuel_side 47.2 at [-1795.8, 1262.0, -65.0, -1795.8, 1262.0, -65.0]
+   nearest bedplate.column_bolt 47.9 at [-2246.0, 1262.0, -90.0, -2246.0, 1262.0, -90.0]
+   nearest shaft.crank_web_4 48.0 at [-1126.6, 815.5, -55.0, -1126.6, 815.5, -55.0]
+WHOLE PART PROVEN

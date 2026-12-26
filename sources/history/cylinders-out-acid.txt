@@ -1,0 +1,4 @@
+DTU thesis S185, 2015, PDF p.15. https://backend.orbit.dtu.dk/ws/files/118855740/S185_Rasmus_Faurskov_Cordtz.pdf
+This supports the method of our calculation, not the claim. The claim is computed by us; see analysis/edge/result.md.
+
+By implementing theory that couples heat and diffusive mass transfer the multizone model will be used to predict the rate of sulfuric acid condensation on the cylinder of a marine engine in multiple operating conditions. Condensation takes place if the liner temperature is less than the sulfuric acid dew point that is determined by implementing H2O-H2SO4 VLE.

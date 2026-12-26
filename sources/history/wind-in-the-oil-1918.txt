@@ -1,0 +1,6 @@
+Motorship, New York, August 1918, p.9, Lubrication of Marine Heavy-Oil Engines. https://archive.org/details/motorship_1918-08
+Page number and words checked against the page image; copied from it.
+
+On the other hand, an open engine with gravity lubrication to the main bearings has shown to be far from completely satisfactory for merchant motorship work. It is different with a steamship where it always is hot in the engine-room due to the heat from the stokehold and boilers. The engine-room of a motorship comparatively is cool, and its temperature changes with the outside atmospheric temperature, be the changes ever so slight.
+
+Consequently, if sight-feed gravity lubrication is fitted to a Diesel engine a change in wind often will stop the flow of oil that only a couple of hours before was set to run at the desired amount. Or the reverse to this may happen, and valuable oil will be wasted over the engine-room floor. This means careful watching and constant adjusting by the engineers, who feel the reverse to blessing and praising the gravity feed because of the work involved.

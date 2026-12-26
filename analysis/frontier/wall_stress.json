@@ -1,0 +1,19 @@
+{
+ "four_stroke_liner_MPa": 84,
+ "two_stroke_liner_MPa": 145,
+ "liner_wall_40mm_assumed": {
+  "flux_kW_m2": 222,
+  "drop_through_ring_K": 86,
+  "ring_stress_MPa": 152
+ },
+ "liner_wall_50mm_assumed": {
+  "flux_kW_m2": 178,
+  "drop_through_ring_K": 69,
+  "ring_stress_MPa": 122
+ },
+ "liner_wall_60mm_assumed": {
+  "flux_kW_m2": 148,
+  "drop_through_ring_K": 57,
+  "ring_stress_MPa": 102
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "exhaust_valve": {
+  "what": "gas under the valve when it has to open; the opening angle is assumed",
+  "opens_deg": 120,
+  "gas_bar": 9.15,
+  "force_kN": 124,
+  "tonnes": 12.6
+ },
+ "turbo_rotor": {
+  "what": "air left in a cylinder with 1.04 bar instead of the turbochargers' pressure; some push is needed or none goes in at all",
+  "with_kg": 5.01,
+  "without_kg": 1.09,
+  "share": 0.217,
+  "with_bar": 3.65
+ },
+ "receivers": {
+  "what": "swing of the pressure in the two big pipes, and with a tenth of their room; the rooms are our estimate",
+  "as_drawn": {
+   "exhaust_m3": 14,
+   "air_m3": 45,
+   "exhaust_swing_bar": 0.0443,
+   "air_swing_bar": 0.00561
+  },
+  "exhaust_pipe_a_tenth": {
+   "exhaust_swing_bar": 0.119,
+   "air_swing_bar": 0.00674
+  },
+  "air_pipe_a_tenth": {
+   "exhaust_swing_bar": 0.0459,
+   "air_swing_bar": 0.559
+  }
+ },
+ "valve_seat": {
+  "what": "valve temperature, and with a contact that lets a quarter of the heat through; how well the seat takes heat is assumed",
+  "with_C": 466,
+  "poor_contact_C": 642
+ },
+ "acid": {
+  "what": "how far the liner wall is above the point where acid settles, from the top down (less than nothing: acid settles), at full load, and with the cooling water 50 degrees colder",
+  "heights": [
+   0.0781,
+   0.234,
+   0.391,
+   0.547,
+   0.703,
+   0.859,
+   1.02,
+   1.17,
+   1.33,
+   1.48,
+   1.64,
+   1.8,
+   1.95,
+   2.11,
+   2.27,
+   2.42
+  ],
+  "normal": {
+   "wall_top_C": 243,
+   "margin_to_acid_K": [
+    14.3,
+    -38.3,
+    -59.9,
+    -62.8,
+    -61.4,
+    -60.2,
+    -60,
+    -59.9,
+    -61.3,
+    -66.5,
+    -71.2,
+    -76.2,
+    -81.1,
+    -86.7,
+    -88.8,
+    -82.5
+   ],
+   "margin_to_water_K": [
+    71.2,
+    28.5,
+    16.9,
+    20,
+    25.4,
+    29.8,
+    32.2,
+    34.4,
+    34.2,
+    30.2,
+    26.7,
+    22.5,
+    18.4,
+    13.5,
+    13.1,
+    21.8
+   ]
+  },
+  "colder_water": {
+   "wall_top_C": 204,
+   "margin_to_acid_K": [
+    -24.5,
+    -79.8,
+    -103,
+    -106,
+    -104,
+    -103,
+    -102,
+    -102,
+    -103,
+    -109,
+    -115,
+    -120,
+    -126,
+    -132,
+    -135,
+    -131
+   ],
+   "margin_to_water_K": [
+    32.4,
+    -12.9,
+    -25.9,
+    -22.8,
+    -17,
+    -12.5,
+    -9.94,
+    -7.63,
+    -7.88,
+    -12.5,
+    -16.7,
+    -21.6,
+    -26.5,
+    -32.2,
+    -33.5,
+    -26.2
+   ]
+  }
+ },
+ "flywheel": {
+  "what": "own swinging speeds of the shaft, a minute, with this wheel, none, and one eight times as heavy; and how unevenly the engine would push without it",
+  "as_is": [
+   139.3,
+   595.3,
+   1073,
+   1292
+  ],
+  "none": [
+   140.3,
+   615.3,
+   1081,
+   1320
+  ],
+  "eight_times": [
+   132.9,
+   495,
+   1016,
+   1184
+  ]
+ },
+ "counterweight": {
+  "what": "end-over-end pull of the whole engine once a turn",
+  "fields": [
+   "heat_balance_12cyl_R1",
+   "heat_balance_14cyl_R1",
+   "m_unbalance_r"
+  ],
+  "external": [
+   "M1v",
+   "M1h",
+   "M2v",
+   "M4v",
+   "F1v",
+   "F2v"
+  ],
+  "as_is": {
+   "M1v_MNm": 0.0442,
+   "M1h_MNm": 0.0451,
+   "F1v_kN": 15.2
+  }
+ },
+ "starting": {
+  "what": "power to bring her to 15 turns in 5 seconds, against the 22 kW of the turning motor; friction at that speed is the load-independent part",
+  "energy_kJ": 1800,
+  "mean_power_kW": 448,
+  "friction_at_15_rpm_kW": 177
+ },
+ "water": {
+  "what": "room left over the piston at the top, and how fast water could leave through a relief valve of 50 mm (our size) at 200 bar against how fast the piston comes, 20 degrees before the top",
+  "room_litres": 104,
+  "piston_pushes_litres_per_s": 4660,
+  "valve_lets_out_litres_per_s": 275
+ },
+ "long_bolts": {
+  "what": "pull left when the joint settles by a tenth of a millimetre: the stud as long as it is, and one a tenth as long; 250 MPa of pull is ours",
+  "cover_stud": {
+   "length_mm": 2773,
+   "stretched_mm": 3.37,
+   "left_after_settling": 0.97
+  },
+  "short": {
+   "length_mm": 277,
+   "stretched_mm": 0.336,
+   "left_after_settling": 0.703
+  },
+  "main_stud": {
+   "length_mm": 771,
+   "stretched_mm": 0.936,
+   "left_after_settling": 0.893
+  },
+  "main_stud_short": {
+   "length_mm": 154,
+   "stretched_mm": 0.187,
+   "left_after_settling": 0.465
+  }
+ },
+ "skins": {
+  "what": "stiffness in bending goes with the third power of the thickness, strength against pressure with the first",
+  "three_thin_against_one_thick": 0.111
+ }
+}

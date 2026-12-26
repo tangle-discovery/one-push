@@ -1,0 +1,2360 @@
+[
+ {
+  "kinds": [
+   "weldneck_flange_*",
+   "flange_weld_*",
+   "cooler_bend_flange_weld_*",
+   "oil_pipe_flange_weld_*"
+  ],
+  "name": "welding-neck flange with its weld",
+  "does": "Turns the end of a pipe into a flat ring that can be bolted to the next one and taken apart again.",
+  "without": "The pipe would have no flange to be bolted by.",
+  "made": "Forged ring with a tapered neck, turned and drilled, butt welded to the pipe; the bead is dressed.",
+  "size": {
+   "how": "assumed",
+   "from": "outside and bolt circle after common marine PN 10 and PN 16 tables, neck length by rule"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "blank_flange_*"
+  ],
+  "name": "blank flange",
+  "does": "Closes the end of a main with a solid disc on a flange.",
+  "without": "The main would be open at its end.",
+  "made": "Cut from plate, face turned, drilled to the same bolt circle as the flange it closes.",
+  "size": {
+   "how": "assumed",
+   "from": "same outside and holes as the welding-neck flange of that bore"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flange_gasket_*",
+   "wafer_gasket_*",
+   "jacket_valve_gasket",
+   "jacket_flange_gasket",
+   "cooler_valve_gasket",
+   "cooler_flange_gasket",
+   "filter_cover_gasket"
+  ],
+  "name": "flat gaskets",
+  "does": "Lies between two bolted faces and fills the gap.",
+  "without": "Nothing would lie between the two faces of the joint.",
+  "made": "Punched from fibre sheet two or three millimetres thick; a new one at every opening.",
+  "size": {
+   "how": "assumed",
+   "from": "inside the bolt holes, thickness of ordinary sheet"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bolt_m*"
+  ],
+  "name": "hexagon bolts with washer",
+  "does": "Presses two flanges or a bracket and its seat together, and can be undone with an ordinary spanner.",
+  "without": "The two flanges would have nothing to press them together.",
+  "made": "Cold headed, thread rolled, zinc plated; bought by the box in strength class 8.8.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter from the flange tables, length from what each one has to clamp"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "nut_m*",
+   "lever_nut",
+   "wheel_nut_*"
+  ],
+  "name": "nuts",
+  "does": "Closes a bolt or a spindle from the far side and holds it by the friction in its thread.",
+  "without": "The bolt or spindle would have nothing on its far side.",
+  "made": "Hexagon bar, forged, tapped and plated; each one stands on a washer.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary sizes to the bolt they belong to"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stud_m*[0-9]"
+  ],
+  "name": "studs and floor anchors",
+  "does": "Stands in a tapped hole, or through two flanges, and takes one nut on a foot plate or cover.",
+  "without": "Feet and covers would lack these studs.",
+  "made": "Threaded bar, screwed at least one diameter deep into tapped metal, with washer and nut put on afterwards.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter by the load of a filled pipe; length is the plate it holds, the nut and 20 in the thread"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stud_m*_welded"
+  ],
+  "name": "studs welded to a steel wall, beam or floor",
+  "does": "Holds the foot of a pipe bracket, hanger or post on the crankcase wall, under a platform beam, on the bedplate or on the tank top.",
+  "without": "The foot would have no stud on the wall, beam or floor.",
+  "made": "Short threaded bar, arc welded with one end on the face of the steel. It stays there; only its nut is unscrewed to take the bracket off. The weld is not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "M16 and M12 chosen for a filled pipe, no strength reckoned; length is the foot plate plus the nut"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_coupling_*",
+   "straight_union_*"
+  ],
+  "name": "screwed couplings between two pipes",
+  "does": "Joins two small pipes end to end so that one length can be taken away by turning a nut.",
+  "without": "The two small pipes would have nothing to join them.",
+  "made": "Turned from hexagon steel bar, two nuts with cutting rings over a common body.",
+  "size": {
+   "how": "assumed",
+   "from": "length and hexagon about two and a half pipe diameters"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tube_union_*"
+  ],
+  "name": "screwed ends for tubes",
+  "does": "Fastens a tube to a port or a tapping with a nut that one hand can reach.",
+  "without": "The tube would have nothing to join it to its port.",
+  "made": "Turned from brass or steel hexagon bar with a cone inside that bites on the tube.",
+  "size": {
+   "how": "assumed",
+   "from": "hexagon taken from ordinary compression fittings of that tube"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "compression_tee_*"
+  ],
+  "name": "tee pieces on the tubes",
+  "does": "Lets one sampling or feed tube join a longer one without weld or solder.",
+  "without": "The branching tube would have no piece to join it.",
+  "made": "Drawn brass body with three nuts and rings, bought ready made.",
+  "size": {
+   "how": "assumed",
+   "from": "length four tube diameters, as such fittings are"
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "tube_blind_nut_*",
+   "cock_end_plug*"
+  ],
+  "name": "plugs on ends that nobody uses today",
+  "does": "Closes a tube or a cock that is not used today.",
+  "without": "The unused end would stand open.",
+  "made": "Brass hexagon bar, turned and threaded; the plug is chained or simply screwed home.",
+  "size": {
+   "how": "assumed",
+   "from": "to the thread of the part they close"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "weld_boss*"
+  ],
+  "name": "welded bosses",
+  "does": "Gives a thin pipe wall enough metal to hold the thread of a thermometer or a cock.",
+  "without": "There would be only the thin wall of the pipe to cut a thread in.",
+  "made": "Turned from round bar, set on the pipe and welded all round, then tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "44 across, for half-inch threads"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tap_nipple"
+  ],
+  "name": "tapping nipple",
+  "does": "Carries the small stop cock at a hand's breadth from the hot pipe it measures.",
+  "without": "The stop cock would have no nipple to sit on.",
+  "made": "Turned from brass hexagon with a taper thread at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "length so that a cock lever clears the flange"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ball_cock_*",
+   "cock_lever_*"
+  ],
+  "name": "small ball cocks with lever",
+  "does": "Shuts a tapping, a drain or a hose point with a quarter turn; the lever shows whether it is open.",
+  "without": "This tapping, drain or hose point could not be shut here.",
+  "made": "Brass body, chromed ball in soft seats, pressed steel lever; bought complete.",
+  "size": {
+   "how": "assumed",
+   "from": "length three bores and a bit, as catalogue cocks have"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_weld_*",
+   "pad_weld_*",
+   "ht_branch_weld"
+  ],
+  "name": "weld beads at branches and pads",
+  "does": "Joins a branch or a pad to the pipe and seals it for good.",
+  "without": "The branch would stand on the main with nothing to hold it or to keep it tight.",
+  "made": "Run by hand in two or three passes, ground at the toes.",
+  "size": {
+   "how": "assumed",
+   "from": "leg equal to the wall of the thinner pipe"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_sleeve_*",
+   "hole_bush_*"
+  ],
+  "name": "sleeves where a pipe passes a hole or meets a stub",
+  "does": "A ring between the pipe and the edge of the opening.",
+  "without": "There would be nothing between the pipe and the edge of the hole.",
+  "made": "Short length of tube or moulded rubber ring, slit where it has to go over the pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "a few tenths wider than the pipe"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "globe_valve_body_*"
+  ],
+  "name": "globe valve bodies",
+  "does": "Leads the flow up through a seat and out again, so that a plug can close it finely.",
+  "without": "This branch would have no valve to shut it.",
+  "made": "Cast iron or steel, flanges and seat machined in one clamping.",
+  "size": {
+   "how": "assumed",
+   "from": "face to face 2.1 bores plus 80, near the usual series"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_plug_*",
+   "valve_stem_*"
+  ],
+  "name": "plug and spindle",
+  "does": "Carries the turn of the wheel into the body and presses the plug on its seat.",
+  "without": "The wheel would turn and nothing inside would move.",
+  "made": "Stainless bar, trapezoidal thread cut in the lathe, plug face ground.",
+  "size": {
+   "how": "assumed",
+   "from": "about a sixth of the bore plus five"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_yoke_*"
+  ],
+  "name": "valve bonnet with yoke",
+  "does": "Closes the body from above and holds the spindle nut clear of the hot packing.",
+  "without": "The valve body would be open at the top, and the spindle would have no nut.",
+  "made": "Cast in one piece with two legs, bored for the spindle, bolted to the body.",
+  "size": {
+   "how": "assumed",
+   "from": "proportions of common marine valves"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_gland_*",
+   "gland_stud_*"
+  ],
+  "name": "packing gland",
+  "does": "Presses soft packing round the turning spindle and can be tightened while the valve works.",
+  "without": "There would be nothing in the gap round the spindle.",
+  "made": "Bronze casting, bored and faced, on two swing bolts or studs.",
+  "size": {
+   "how": "assumed",
+   "from": "from the spindle diameter"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_drain_plug_*"
+  ],
+  "name": "drain plug under the valve",
+  "does": "Lets the last cupful out of the body before it is taken off.",
+  "without": "The last of the liquid could not be let out below.",
+  "made": "Hexagon steel plug with a copper ring, screwed into a tapped boss.",
+  "size": {
+   "how": "assumed",
+   "from": "about a quarter of the bore"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "handwheel_*"
+  ],
+  "name": "handwheels",
+  "does": "A wheel on the spindle by which a hand turns the valve.",
+  "without": "The spindle would have no wheel to turn it by.",
+  "made": "Cast iron rim with spokes, bored square, painted red so that it is found in smoke.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter rises with the bore, 110 to 480"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "butterfly_body_*",
+   "butterfly_seat_*",
+   "butterfly_disc_*"
+  ],
+  "name": "butterfly valves",
+  "does": "Shuts a water or oil branch with a disc that turns across the pipe and takes little length.",
+  "without": "This branch could not be shut by a disc here.",
+  "made": "Cast ring with a vulcanised rubber seat; the disc is stainless and turned to fit.",
+  "size": {
+   "how": "assumed",
+   "from": "length an eighth of the bore plus 30"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "butterfly_lever_*",
+   "lever_grip",
+   "notch_plate_*",
+   "jacket_valve_lever"
+  ],
+  "name": "levers with notched plate",
+  "does": "Turns the disc by a quarter and stays in the notch where it is left.",
+  "without": "The disc would have no lever and no notch.",
+  "made": "Flat steel bent and welded, notches milled in a galvanised plate, plastic grip pushed on.",
+  "size": {
+   "how": "assumed",
+   "from": "length grows with the bore, 250 to 270"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gearbox_*",
+   "gear_shaft_*",
+   "position_pointer_*"
+  ],
+  "name": "worm gear with pointer",
+  "does": "Lets one person turn a large disc slowly, and shows from afar how far it is open.",
+  "without": "The large disc would have no gear to turn it.",
+  "made": "Cast box with bronze worm wheel and hardened worm, filled with grease for life.",
+  "size": {
+   "how": "assumed",
+   "from": "housing about a third of the bore plus 60"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "jacket_valve_body",
+   "jacket_valve_disc"
+  ],
+  "name": "built-on valve of the jacket inlet",
+  "does": "Shuts the cooling water to one cylinder at the foot of its jacket.",
+  "without": "The water to this one jacket could not be shut at its foot.",
+  "made": "Wafer casting machined on both faces, stainless disc on a through shaft.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of the neighbour's inlet flange, 106"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "pipe_saddle_*"
+  ],
+  "name": "pipe saddles",
+  "does": "Holds a pipe in a half shell with two lugs, through which the U-bolt goes.",
+  "without": "The pipe would have no saddle between it and its bracket.",
+  "made": "Bent from plate, welded to the bracket or stool; lugs drilled for the U-bolt.",
+  "size": {
+   "how": "computed",
+   "from": "seat distance, lug height and width follow from pipe, bolt and spanner by one rule in the program"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "u_bolt_*"
+  ],
+  "name": "U-bolts with nuts",
+  "does": "Straps a pipe down on its saddle and lets it out upwards when two nuts are off.",
+  "without": "The pipe would only lie on its saddle.",
+  "made": "Round bar bent hot over a former, threads rolled at both legs, plated.",
+  "size": {
+   "how": "assumed",
+   "from": "10 to 20 thick, rising with the pipe"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "block_clamp_*"
+  ],
+  "name": "split block clamps",
+  "does": "Grips an upright or small pipe between two halves.",
+  "without": "The upright pipes would be held only at their ends.",
+  "made": "Two halves from plastic or steel block with a cover strip, on two bolts.",
+  "size": {
+   "how": "assumed",
+   "from": "height of each half is the pipe radius plus 6 or 10"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "multi_clamp_*"
+  ],
+  "name": "clamps for three tubes side by side",
+  "does": "Holds the three thin tubes of an exhaust valve at equal distance on one bar.",
+  "without": "The three tubes would have no holder between them.",
+  "made": "Plastic comb in two halves, galvanised strip on top, flat steel bar below.",
+  "size": {
+   "how": "computed",
+   "from": "pitch 32 for tubes of 22, so that every union can be turned"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tube_comb_*"
+  ],
+  "name": "combs for ranks of tubes",
+  "does": "Holds the tubes of a rank side by side.",
+  "without": "The tubes of the rank would have nothing between them.",
+  "made": "Plastic halves drilled together, strip and bar of galvanised steel, two small bolts.",
+  "size": {
+   "how": "computed",
+   "from": "from the offsets of the tubes in the rank"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wall_bracket_*"
+  ],
+  "name": "brackets on the cylinder block",
+  "does": "Reaches out over the doors and carries two drain mains side by side.",
+  "without": "The two drain mains would have no brackets here.",
+  "made": "Plate, web and foot welded together, foot bolted to the block with four bolts.",
+  "size": {
+   "how": "computed",
+   "from": "reach from wall to the outer main; depth from the bending of filled pipes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sloped_bracket_*"
+  ],
+  "name": "brackets on the leaning crankcase wall",
+  "does": "Carries the oil mains level although the wall behind them leans.",
+  "without": "The oil mains would have no brackets on this wall.",
+  "made": "Foot plate, arm and gusset cut to the slope of the wall and welded; held on welded studs.",
+  "size": {
+   "how": "computed",
+   "from": "slope 11.3 degrees from the crankcase drawing in layout.py, reach to the main"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_post_*"
+  ],
+  "name": "floor posts",
+  "does": "Carries a main from the floor or from a platform, straight below it.",
+  "without": "The main would have no post below it here.",
+  "made": "H-section from three plates with base, top plate and gussets, painted before it is set.",
+  "size": {
+   "how": "computed",
+   "from": "height is the main less its saddle; section 120 and 150 assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ht_out_stand"
+  ],
+  "name": "stands of the hot water main",
+  "does": "Lifts the outlet main 1.7 m above the scavenge receiver, to the level of the covers.",
+  "without": "The outlet main would have no stands under it.",
+  "made": "H-section with a side arm and gussets, bolted to pads on the receiver.",
+  "size": {
+   "how": "computed",
+   "from": "receiver top 6970 to main 8930, less the saddle"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ht_in_foot"
+  ],
+  "name": "feet of the jacket inlet main",
+  "does": "Carries the inlet main low above the receiver between two cylinders.",
+  "without": "The inlet main would have no feet under it.",
+  "made": "Two plates on a foot and a head plate, welded.",
+  "size": {
+   "how": "computed",
+   "from": "height left between receiver and saddle"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "vent_main_pad"
+  ],
+  "name": "pads of the vent main",
+  "does": "Sets the small vent main on the prongs of the receiver's heat shield.",
+  "without": "The saddles of the vent main would have no pads.",
+  "made": "Sawn from flat bar and welded to the prong.",
+  "size": {
+   "how": "computed",
+   "from": "26 high, what is left between shield and saddle"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_oil_clamp_bar_*"
+  ],
+  "name": "clamp bars of the turbocharger oil pipes",
+  "does": "Holds oil inlet and outlet of one turbocharger to the side of the receiver, clear of its doors.",
+  "without": "The upright pipes of the turbocharger would be held only at their ends.",
+  "made": "Bar, web and foot welded; foot on four studs of the receiver wall.",
+  "size": {
+   "how": "computed",
+   "from": "length from the receiver wall to the pipes, which differs with height"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_tube_bar",
+   "valve_tube_bar_b",
+   "valve_tube_side_bracket",
+   "valve_tube_stand",
+   "valve_tube_upright"
+  ],
+  "name": "bars for the three tubes of the exhaust valve",
+  "does": "Hold the three thin tubes on their way over the cover.",
+  "without": "The three tubes would have no bars to lie on.",
+  "made": "Flat bars with welded feet, screwed to cover and block between the studs.",
+  "size": {
+   "how": "computed",
+   "from": "route laid round studs, jacks and the starting-air main; heights from the levels of cover and block"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "twin_tube_plate",
+   "cladding_tube_clip",
+   "conduit_tube_clip",
+   "trunking_tube_clip_*"
+  ],
+  "name": "clips and guide plates of single tubes",
+  "does": "Fixes a thin tube to whatever runs beside it: cladding, conduit, trunking or grating.",
+  "without": "A thin tube would be held only at its two unions.",
+  "made": "Bent strip with a rolled eye, riveted or screwed; the plate has two drilled holes.",
+  "size": {
+   "how": "assumed",
+   "from": "eye a few tenths wider than the tube"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "deck_collar_*",
+   "riser_collar_*"
+  ],
+  "name": "collars in the gratings",
+  "does": "Closes the hole in a platform round a pipe.",
+  "without": "The hole round the pipe would be open.",
+  "made": "Short tube with a ring welded on, laid into the grating and screwed.",
+  "size": {
+   "how": "assumed",
+   "from": "12 wider than the pipe"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "colour_band_*",
+   "flow_arrow_*"
+  ],
+  "name": "colour bands and flow arrows",
+  "does": "Tells which medium runs in the pipe and which way.",
+  "without": "The pipe would carry no colour and no arrow.",
+  "made": "Painted or printed on foil and stuck round the pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "90 or 50 wide, the arrow by the pipe"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_*"
+  ],
+  "name": "data plates",
+  "does": "Plates meant for the names of pipe and valve. The lettering we drew cannot be read.",
+  "without": "Pipe and valve would have no plates on them.",
+  "made": "Engraved from two-layer plastic or etched steel, held with four rivets or bands.",
+  "size": {
+   "how": "assumed",
+   "from": "45 to 200 wide, assumed; no readable text on them"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_pocket_*",
+   "thermo_case_*",
+   "thermo_glass_*"
+  ],
+  "name": "thermometers in pockets",
+  "does": "Shows the temperature of oil or water at each branch without opening the pipe.",
+  "without": "This branch would have no thermometer.",
+  "made": "Brass pocket and case, glass column, bought complete and screwed into a boss.",
+  "size": {
+   "how": "assumed",
+   "from": "stem 120 to 160 long"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_case_*",
+   "gauge_dial_*",
+   "gauge_needle_*",
+   "gauge_glass_*"
+  ],
+  "name": "pressure gauges at the pipes",
+  "does": "Shows the pressure where the valve stands that changes it.",
+  "without": "There would be no gauge at this place.",
+  "made": "Bourdon tube in a pressed steel case, bought complete.",
+  "size": {
+   "how": "assumed",
+   "from": "100 and 200 across"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_stem_*",
+   "gauge_siphon*"
+  ],
+  "name": "gauge stem and siphon",
+  "does": "Puts a loop of water or oil between the pipe and the gauge.",
+  "without": "There would be a straight way from the pipe to the gauge.",
+  "made": "Copper tube bent to a pig's tail, brass stem with a hexagon.",
+  "size": {
+   "how": "assumed",
+   "from": "loop 60 across from tube 12"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "receiver_gauge_tube"
+  ],
+  "name": "tube of the exhaust pressure gauge",
+  "does": "Leads the pressure of the exhaust receiver down to a gauge at eye level.",
+  "without": "The pressure of the exhaust receiver would not reach this gauge.",
+  "made": "Copper tube bent round the receiver's end and clipped to its cladding.",
+  "size": {
+   "how": "computed",
+   "from": "radius 56 outside the cladding"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bypass_air_tube"
+  ],
+  "name": "air tube of the exhaust gas bypass",
+  "does": "Brings control air to the actuator that opens the bypass over the exhaust receiver.",
+  "without": "This tube would not bring air to the bypass.",
+  "made": "Copper tube 10, one piece from the end of the control-air main, clipped to the actuator's conduit.",
+  "size": {
+   "how": "computed",
+   "from": "route under the end platform and up beside the conduit, found by measuring the free space"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_mist_tube_*",
+   "oil_mist_sample_*",
+   "mist_socket"
+  ],
+  "name": "sampling tubes for oil mist",
+  "does": "Draws a little air from every crank space to the detector, which smells an overheated bearing.",
+  "without": "No air from the crankcases would reach the instrument that looks for fog.",
+  "made": "Copper tubes 12 in a rank of seven, each serving two cylinders, with a brass socket in the wall.",
+  "size": {
+   "how": "assumed",
+   "from": "seven tubes for fourteen cylinders; the detector is the electricians'"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952, p. 597: the fog is thick long before it can explode"
+ },
+ {
+  "kinds": [
+   "lube_oil_main_*",
+   "lube_main_start"
+  ],
+  "name": "system oil main",
+  "does": "Feeds the main bearings and the crosshead branches from one end of the engine to the other.",
+  "without": "The main bearings would get no oil from the ship's pumps.",
+  "made": "Seamless steel pipe in lengths of about 3 to 5 m with flanges, pickled and oiled inside.",
+  "size": {
+   "how": "assumed",
+   "from": "356 outside, bore as printed for the oil inlet (DN350, RT-flex96C-B installation manual, part 1, p. 16-141); 1157 m3/h at full power (p. 7-3). The route along the fuel side is wrong: the maker brings the oil in at the free end, on the exhaust side. To be moved"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "riser_saddle",
+   "lube_riser*",
+   "lube_frame_pad"
+  ],
+  "name": "risers into the columns",
+  "does": "Takes oil from the main through a valve up into each column of the crankcase.",
+  "without": "This way from the main into the columns would be missing.",
+  "made": "Pipe 89 with one bend and a flange pair, saddle and pad fitted to pipe and leaning wall.",
+  "size": {
+   "how": "assumed",
+   "from": "89 outside, one per column"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_oil_nozzle",
+   "bearing_1_oil_pipe",
+   "bearing_oil_nozzle_o[0-9]*"
+  ],
+  "name": "nozzles to the main bearings",
+  "does": "Leads oil from the underside of the main into the bedplate at every main bearing.",
+  "without": "The main and the bedplate would lack this pipe at each main bearing.",
+  "made": "Short pipe cut to the curve of the main, welded in, flange below.",
+  "size": {
+   "how": "assumed",
+   "from": "114 outside, height from the bedplate's flange"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_oil_main_*",
+   "crosshead_oil_drop_*"
+  ],
+  "name": "crosshead oil main",
+  "does": "Supplies the oil that goes over the knee pipes to crossheads and into the pistons.",
+  "without": "No oil would come to the crossheads, nor through them to the pistons.",
+  "made": "Steel pipe 219 with flanges, led down outside the platforms to the oil filter.",
+  "size": {
+   "how": "assumed",
+   "from": "219 outside, too wide: the maker prints DN150 with an inlet of its own at the free end (RT-flex96C-B installation manual, part 1, p. 16-141) and 154 m3/h (p. 7-4). To be changed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_oil_pipe_*"
+  ],
+  "name": "oil pipes of the thrust bearing",
+  "does": "Lead oil from the main to the thrust bearing.",
+  "without": "The thrust bearing would lack its pipes from the main.",
+  "made": "Pipe 76, bent and flanged, in three pieces.",
+  "size": {
+   "how": "assumed",
+   "from": "76 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "gland_drain_main_*",
+   "gland_drain_gear_bay",
+   "gland_drain_drop",
+   "gland_drain_socket",
+   "gland_drain_tube",
+   "drain_dish_neck",
+   "tun_dish_*"
+  ],
+  "name": "drains of the piston rod glands",
+  "does": "Collects the dirty oil that the glands scrape off and shows it falling into open dishes.",
+  "without": "The dirty oil of the glands would have no pipe of its own.",
+  "made": "Main 89 with a funnel per cylinder, drains 34 from sockets in the block.",
+  "size": {
+   "how": "assumed",
+   "from": "89 main, 34 branches; the maker prints one outlet DN50 at each end (RT-flex96C-B installation manual, part 1, p. 16-139, 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "leak_drain_main_*",
+   "leak_drain_drop",
+   "rail_leak_pipe*",
+   "injector_leak_pipe"
+  ],
+  "name": "leak oil pipes",
+  "does": "Collects what leaks from the rail unit and from the fuel injectors of every cylinder.",
+  "without": "Leaking fuel could drip on hot parts.",
+  "made": "Main 89 on wall brackets, branches 26 and 40 with screwed unions.",
+  "size": {
+   "how": "assumed",
+   "from": "89 main; the maker has two pipes DN80, dirty and clean, both ending at the free end (RT-flex96C-B installation manual, part 1, p. 16-140, 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "NTSB, Alliance St. Louis: fuel on a hot exhaust pipe took fire"
+ },
+ {
+  "kinds": [
+   "servo_oil_main_*",
+   "servo_oil_drop",
+   "servo_oil_end_bend"
+  ],
+  "name": "servo oil supply main",
+  "does": "Brings filtered oil from the free end to the servo pumps in the middle of the engine.",
+  "without": "The servo pumps would have no pipe to bring them filtered oil.",
+  "made": "Steel pipe 114 with flanges, on the brackets of the upper platform.",
+  "size": {
+   "how": "assumed",
+   "from": "114 outside, as the layout sets it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_spring_air_*",
+   "valve_actuator_oil_*",
+   "valve_leak_oil_*"
+  ],
+  "name": "three tubes to every exhaust valve",
+  "does": "Brings air for the valve's air spring and oil for its actuator, and takes leak oil away.",
+  "without": "The valve would have neither air to shut it nor oil at its drive.",
+  "made": "Tubes 22, copper for air and steel for oil, with a union at the cover's edge.",
+  "size": {
+   "how": "computed",
+   "from": "route round studs, jacks and the starting-air main"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "*_cladding_*",
+   "cladding_lap_*",
+   "cladding_end_*",
+   "cladding_screw*",
+   "lagging_core_*"
+  ],
+  "name": "lagging of the fuel pipes",
+  "does": "Keeps the fuel at 130 to 150 degrees and hands and spilled oil off the hot pipe.",
+  "without": "The fuel would lose its heat on the way, and the hot pipe would lie bare.",
+  "made": "Mineral wool shells under thin sheet, laps screwed, end rings closed.",
+  "size": {
+   "how": "assumed",
+   "from": "20 of wool all round"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 10-2: the fuel must be heated to be thin enough"
+ },
+ {
+  "kinds": [
+   "rail_heating_*"
+  ],
+  "name": "heating tubes of the rail unit",
+  "does": "Leads steam to the rails to warm them before start and takes the condensate back.",
+  "without": "The rails could not be warmed before the start.",
+  "made": "Steel tubes 18 with unions, down through the platform.",
+  "size": {
+   "how": "assumed",
+   "from": "18 outside, from the neighbour's ports"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 10-2: fuel is warmed to make it thin"
+ },
+ {
+  "kinds": [
+   "fresh_water_line_*",
+   "service_air_line_*",
+   "cylinder_oil_line_[0-9a-d]*",
+   "steam_line_*",
+   "condensate_return_*",
+   "*_line_drop"
+  ],
+  "name": "service lines along the engine",
+  "does": "Has washing water, working air, cylinder oil and heating steam within reach along the engine.",
+  "without": "Washing water, working air, cylinder oil and steam would have no lines along the engine.",
+  "made": "Pipes 48 in rows under and on the platform brackets, down at the free end.",
+  "size": {
+   "how": "assumed",
+   "from": "48 outside for all of them; the maker prints DN32 for cylinder oil, DN40 for heating, DN20 for washing water and air (RT-flex96C-B installation manual, part 1, p. 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "control_air_main_*",
+   "control_air_drop",
+   "start_pilot_air",
+   "start_pilot_air_*"
+  ],
+  "name": "control air",
+  "does": "Carries clean dry air of about 7 bar to the starting valves, the valve springs and the bypass.",
+  "without": "Valves, springs and controls would get no air.",
+  "made": "Pipe 48 along the platform brackets, branch 34 with its own valve.",
+  "size": {
+   "how": "assumed",
+   "from": "48 main, 34 branch; the maker's inlet is a tube 15 x 1.5 for 8 bar at the free end (RT-flex96C-B installation manual, part 1, p. 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ht_in_main_*",
+   "jacket_water_inlet_drop_*"
+  ],
+  "name": "jacket water inlet main",
+  "does": "Brings warm water to the foot of all cylinder jackets.",
+  "without": "No cooling water would come to the cylinders.",
+  "made": "Pipe 273 between cast tees, down at the free end to a gate valve.",
+  "size": {
+   "how": "assumed",
+   "from": "273 outside, too narrow: the maker prints DN300, joined in the middle of the engine (RT-flex96C-B installation manual, part 1, p. 16-138, 16-141), for 655 m3/h (p. 7-2). To be changed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "jacket_inlet_tee",
+   "jacket_inlet_tee_o[0-9]*"
+  ],
+  "name": "cast tee with valve seat",
+  "does": "Joins two lengths of main and carries the valve of one cylinder on its flat top.",
+  "without": "The lengths of the main would have no piece between them, and the valve no seat.",
+  "made": "Cast iron, both flanges and the top faced in one clamping, holes drilled and tapped.",
+  "size": {
+   "how": "computed",
+   "from": "height from main to the block's flange less the valve"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ht_out_main_*",
+   "jacket_water_outlet_drop_*",
+   "ht_outlet_stub",
+   "ht_outlet_stub_o[0-9]*"
+  ],
+  "name": "jacket water outlet main",
+  "does": "Collects the hot water from every cover and valve cage and leads it to the heat exchanger.",
+  "without": "The hot water of covers and valve cages would have no common pipe.",
+  "made": "Pipe 273 at the highest level, two stubs 89 per cylinder.",
+  "size": {
+   "how": "assumed",
+   "from": "273 outside, stubs 89; the maker prints DN300, joined in the middle of the engine (RT-flex96C-B installation manual, part 1, p. 16-138, 16-141), for 655 m3/h (p. 7-2). To be changed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ht_vent_*"
+  ],
+  "name": "vent main of the jacket water",
+  "does": "Lets air and steam bubbles rise from every cover to the expansion tank.",
+  "without": "The covers would have no vent pipe to the expansion tank.",
+  "made": "Pipe 48 along the top, lengths joined with screwed couplings.",
+  "size": {
+   "how": "assumed",
+   "from": "48 outside; the maker prints DN32, over the exhaust receiver at cylinder 10 (RT-flex96C-B installation manual, part 1, p. 16-138, 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lt_in_main_*",
+   "lt_out_main_*",
+   "lt_in_drop_*",
+   "lt_out_drop_*"
+  ],
+  "name": "cooler water mains",
+  "does": "Brings cold water to the four air coolers and leads it off again.",
+  "without": "The coolers would have no water, and the air would go hot into the cylinders.",
+  "made": "Pipe 324 with flanges, two lines under the coolers.",
+  "size": {
+   "how": "assumed",
+   "from": "324 outside, too narrow for 1016 m3/h (p. 7-2): the maker prints DN450, joined in the middle of the engine (RT-flex96C-B installation manual, part 1, p. 16-138, 16-141). To be changed"
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/first20.json: a third less air stays in the cylinder without the coolers, in our model"
+ },
+ {
+  "kinds": [
+   "drain_plug_m*"
+  ],
+  "name": "drain plugs of the tees",
+  "does": "Empties the jacket main at its lowest points.",
+  "without": "The jacket main would have no plugs at its lowest points.",
+  "made": "Hexagon plug with washer, screwed into the cast tee.",
+  "size": {
+   "how": "assumed",
+   "from": "M30, assumed for the wall of the tee"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sight_glass_*"
+  ],
+  "name": "sight glasses in the oil drain",
+  "does": "Shows with one look whether oil runs from the turbocharger.",
+  "without": "There would be no glass in the oil drain of the turbocharger.",
+  "made": "Cast body with two round panes under brass rings, six screws each.",
+  "size": {
+   "how": "assumed",
+   "from": "pane 75 across"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "condensate_main_*",
+   "condensate_drain_*",
+   "condensate_drop"
+  ],
+  "name": "condensate drains of the air coolers",
+  "does": "Leads away the water that the cooled air drops, tonnes in a damp day.",
+  "without": "The water from the air would have no way out below the coolers.",
+  "made": "Pipe 89 hung under the receiver, branches 60 with a cock behind every trap.",
+  "size": {
+   "how": "assumed",
+   "from": "89 main and 60 branches; the maker prints DN125, ending at the driving end (RT-flex96C-B installation manual, part 1, p. 16-138, 16-141). To be changed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 18: \"effective water drainage arrangements\" are essential"
+ },
+ {
+  "kinds": [
+   "crankcase_vent_*"
+  ],
+  "name": "crankcase vent",
+  "does": "Leads the oil mist of the crankcase up at the free end to a flange for the ship's pipe.",
+  "without": "The mist would have no pipe away from the crankcase.",
+  "made": "Pipe 114, bent, with a flange at each end.",
+  "size": {
+   "how": "assumed",
+   "from": "114 outside, for the DN100 the maker prints at the free end (RT-flex96C-B installation manual, part 1, p. 16-141); route ours"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "connection_flange_*",
+   "connection_gasket_*",
+   "connection_blank_*"
+  ],
+  "name": "flanges at the edge of the engine",
+  "does": "Ends each line where the maker ends it, with the flange the ship's pipe is bolted to; a blank closes it until then.",
+  "without": "The lines would have no flange at the edge of the engine.",
+  "made": "Flanges turned from forged rings and welded on, blanks cut from plate, gaskets punched from fibre sheet.",
+  "size": {
+   "how": "published",
+   "from": "bores, outsides and places from the maker's table and drawing of pipe connections (params in maker.json)"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "connection_tube_*"
+  ],
+  "name": "plain tube ends at the edge of the engine",
+  "does": "Ends small lines with a bare tube for a screwed coupling, as the maker lists them.",
+  "without": "The small lines would have no end at the edge of the engine.",
+  "made": "Cut square from steel tube, deburred, capped for transport.",
+  "size": {
+   "how": "published",
+   "from": "tube diameters from the maker's table of pipe connections"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "branch_weld_*"
+  ],
+  "name": "welds of branches on mains",
+  "does": "Joins a branch to the side of its main with a saddle-shaped bead.",
+  "without": "Nothing would join the branch to the side of its main.",
+  "made": "Branch end cut to the curve of the main, tacked, then welded round in two runs.",
+  "size": {
+   "how": "assumed",
+   "from": "bead height about the wall of the thinner pipe"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "compression_joint_*",
+   "tube_cap_*",
+   "hose_cap_*"
+  ],
+  "name": "joints and caps of small lines",
+  "does": "Joins small tubes or closes a dead end so that it can be opened with a spanner for flushing.",
+  "without": "The small lines would have no joints and no caps.",
+  "made": "Turned from hexagon bar in brass or steel, thread cut on the lathe.",
+  "size": {
+   "how": "assumed",
+   "from": "hexagon about one and a third of the tube"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "end_valve_*",
+   "hose_nozzle_*"
+  ],
+  "name": "small end valves and hose nozzles",
+  "does": "Lets a hand empty a line at its low end or fit a wash hose to it.",
+  "without": "The line would have no valve at its low end.",
+  "made": "Ball valves of brass, bought complete; nozzles turned from hexagon bar with three ridges.",
+  "size": {
+   "how": "assumed",
+   "from": "bore equal to the line on which they stand"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_bend_flange_[0-9]*",
+   "cooler_bend_gasket_*"
+  ],
+  "name": "flanges of the loose cooler bends",
+  "does": "Lets the bend at a cooler part from the cooler, so that the insert can be drawn out.",
+  "without": "The bend at the cooler would have no flanges to part it by.",
+  "made": "Forged ring turned slimmer than its fellows, welded to the bend, faced afterwards.",
+  "size": {
+   "how": "assumed",
+   "from": "outside held small so that two bends pass side by side; holes as on the cooler nozzle"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_pipe_flange_[0-9]*",
+   "oil_pipe_gasket_*"
+  ],
+  "name": "flanges of the turbocharger oil pipes",
+  "does": "Lets the oil pipe of one turbocharger come off before its cartridge is drawn.",
+  "without": "The oil pipe of the turbocharger would have no flanges to part it by.",
+  "made": "Turned from forged ring, welded to the tube, faced afterwards.",
+  "size": {
+   "how": "assumed",
+   "from": "same bolt circle as the port in the bearing casing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_leakage_stub*",
+   "servo_leakage_pipe*"
+  ],
+  "name": "leakage of the servo pumps",
+  "does": "Leads the oil that leaks at the servo pumps out to the ship, clean and dirty apart.",
+  "without": "The oil that leaks at the servo pumps would have no pipe out.",
+  "made": "Drawn steel tube, a stub welded under the casing, the rest flanged to it.",
+  "size": {
+   "how": "published",
+   "from": "connections 37a and 37b in the maker's table; outlet and route are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_1_oil_stub",
+   "thrust_oil_stub"
+  ],
+  "name": "short stubs on the oil main",
+  "does": "Short stubs that end in a flange for the pipes over the thrust bearing.",
+  "without": "The oil main would have no flanges for the pipes over the thrust bearing.",
+  "made": "Short lengths of tube, one end cut to the main and welded, a flange on the other.",
+  "size": {
+   "how": "assumed",
+   "from": "just long enough for the bolts to be drawn"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_hanger_*",
+   "extinguishing_hanger",
+   "fuel_pipe_hanger"
+  ],
+  "name": "hangers under the platforms",
+  "does": "Holds a pipe below a platform beam and still lets it be taken down after two nuts.",
+  "without": "The pipe would lack this hold under the platform.",
+  "made": "Bent from flat bar, drilled, welded to a foot plate and painted.",
+  "size": {
+   "how": "assumed",
+   "from": "height from the beam above to the pipe's slope, bar by the filled weight"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outrigger_hanger_*",
+   "pipe_strap_*"
+  ],
+  "name": "outriggers and straps",
+  "does": "Holds a pipe that runs beside a beam and not under one.",
+  "without": "The pipe beside the beam would have no hold here.",
+  "made": "Plate cut and welded, U-shaped strap bent from round bar.",
+  "size": {
+   "how": "assumed",
+   "from": "arm as long as the way from pipe to beam"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_stool_*"
+  ],
+  "name": "stools under low pipes",
+  "does": "Carries the oil and water lines at the engine's foot on the frame or on the floor.",
+  "without": "The low pipes would have no stools under them.",
+  "made": "Short plate columns welded to a foot, seat milled to height.",
+  "size": {
+   "how": "assumed",
+   "from": "height worked out from the pipe's slope at each place"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lt_twin_frame"
+  ],
+  "name": "frames of the cooler water mains",
+  "does": "Carries the two cooler water mains one above the other on one post.",
+  "without": "The two cooler water mains would have no frames.",
+  "made": "Plates welded to a box frame, seats machined together.",
+  "size": {
+   "how": "assumed",
+   "from": "width and heights from the two mains it carries"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drip_pipe_bracket*"
+  ],
+  "name": "bracket of the drip pipe",
+  "does": "Holds the drip pipe on the edge of the flange that joins the halves of the bedplate.",
+  "without": "The drip pipe would have no bracket here.",
+  "made": "Two plates with two webs, welded, bolted by two studs.",
+  "size": {
+   "how": "assumed",
+   "from": "plate thickness fills the way from flange to clamp"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "drain_cross_arm",
+   "receiver_drain_foot",
+   "receiver_drain_shim*"
+  ],
+  "name": "feet and shims of the receiver drain",
+  "does": "Holds the drain line at the slope that lets the water run by itself.",
+  "without": "The drain line would have no feet to set its slope.",
+  "made": "Plates cut and welded; each shim milled to the height its place asks for.",
+  "size": {
+   "how": "assumed",
+   "from": "shim height worked out at every foot from the slope"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_vent_foot",
+   "turbo_vent_shim*"
+  ],
+  "name": "feet and shims of the vent main",
+  "does": "Carries the vent main on the air receiver, one shim per foot for its slope.",
+  "without": "The vent main would have no feet to set its slope.",
+  "made": "Bent and welded plate with ribs; shims milled to height.",
+  "size": {
+   "how": "assumed",
+   "from": "shim height worked out at every foot from the slope"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_wash_shim*"
+  ],
+  "name": "shims of the washing drain",
+  "does": "Holds the washing drain at its slope under the brackets of the platform.",
+  "without": "The washing drain would have no shims to set its slope.",
+  "made": "Flat blocks milled to height, welded to the saddle.",
+  "size": {
+   "how": "assumed",
+   "from": "height worked out at every bracket from the slope"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_oil_clamp_bar"
+  ],
+  "name": "bars under the turbocharger oil pipes",
+  "does": "Holds supply and return of one turbocharger side by side on the receiver's wall.",
+  "without": "Supply and return of the turbocharger would lack this hold on the receiver.",
+  "made": "Plates welded to an arm, foot drilled for four studs.",
+  "size": {
+   "how": "assumed",
+   "from": "length from the wall of the receiver to the pipes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_return_pad",
+   "mist_tube_pad",
+   "crosshead_frame_pad"
+  ],
+  "name": "pads where a pipe enters the crankcase",
+  "does": "Thickens the wall round the hole and gives the pipe a square face to be welded to.",
+  "without": "There would be no pad between the pipe and the wall.",
+  "made": "Turned from bar, cut to the slope of the wall, welded all round.",
+  "size": {
+   "how": "assumed",
+   "from": "pipe bore plus a wall for the weld, slope of the frame's wall"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tube_foot_*",
+   "valve_tube_side_foot*",
+   "vent_pipe_support*"
+  ],
+  "name": "feet of tubes on the cylinder block",
+  "does": "Holds tubes at the wall of the cylinder block with two or four studs.",
+  "without": "The long tubes would be held only at their ends.",
+  "made": "Plates cut and welded, drilled for the studs, with threads for the bolts of the clamp.",
+  "size": {
+   "how": "assumed",
+   "from": "distance from wall to tube less half a clamp"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "screw_m*"
+  ],
+  "name": "small socket screws",
+  "does": "Holds pointers and small plates.",
+  "without": "Pointers and small plates would have nothing to hold them.",
+  "made": "Cold headed, thread rolled, hexagon broached; bought by the box.",
+  "size": {
+   "how": "assumed",
+   "from": "smallest size that a hand key still turns safely"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "system_oil_inlet",
+   "system_oil_inlet_o[0-9]*"
+  ],
+  "name": "inlet of the system oil",
+  "does": "Takes the oil of the ship's pumps into the main.",
+  "without": "The main would have no inlet for the oil of the ship's pumps.",
+  "made": "Welded steel pipe with bends, pickled and flushed.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "guide_oil_pipe",
+   "guide_oil_pipe_*"
+  ],
+  "name": "oil pipes to the main bearings and guides",
+  "does": "Leads oil from the main to the nozzle at each main bearing.",
+  "without": "This main bearing would lack its pipe from the main.",
+  "made": "Drawn steel tube, bent cold, flanged so that one length comes off alone.",
+  "size": {
+   "how": "assumed",
+   "from": "bore by about two metres a second in the branch"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_1_oil_pipe_low"
+  ],
+  "name": "low oil pipe of the first bearing",
+  "does": "Leads oil round the thrust end to the last bearing.",
+  "without": "The bearing next to the thrust end would lack its pipe.",
+  "made": "Drawn steel tube, bent, flanged at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "same bore as the other bearing branches"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_oil_inlet",
+   "crosshead_oil_crossing",
+   "crosshead_oil_rise",
+   "crosshead_oil_branch",
+   "crosshead_oil_branch_low",
+   "crosshead_oil_branch_o[0-9]*",
+   "crosshead_oil_rise_o[0-9]*"
+  ],
+  "name": "crosshead oil from the ship and to the frames",
+  "does": "Brings the oil of higher pressure to its main and from there through each frame wall.",
+  "without": "The main for the crossheads would have no pipe to fill it.",
+  "made": "Seamless steel pipe with bends, welded branches and flanges at the frame.",
+  "size": {
+   "how": "assumed",
+   "from": "inlet from the maker's table; branches by speed of flow, routes ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "servo_oil_take_off",
+   "servo_oil_crossing",
+   "servo_oil_riser"
+  ],
+  "name": "servo oil from the main to the filter",
+  "does": "Takes oil out of the main and lifts it to the filter of the supply unit.",
+  "without": "The filter would have no pipe from the main.",
+  "made": "Drawn steel pipe with three bends, welded to the main.",
+  "size": {
+   "how": "assumed",
+   "from": "by the flow of the servo pumps at two metres a second"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_main_drain_tube",
+   "drip_drain_pipe",
+   "drip_oil_*"
+  ],
+  "name": "drips of the oil main",
+  "does": "Lets the main be emptied before a flange is opened, into the drip connection of the maker.",
+  "without": "The main would have no drip pipes to empty it.",
+  "made": "Drawn tube, bent, ends over an open funnel so that a leak is seen.",
+  "size": {
+   "how": "assumed",
+   "from": "connection from the maker's table, small tube by hand rule"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "filter_flushing_pipe"
+  ],
+  "name": "flushing pipe of the automatic filter",
+  "does": "Leads away the dirty oil with which the filter washes itself.",
+  "without": "The dirty oil of the filter would have no pipe away.",
+  "made": "Drawn steel tube with a union at the filter.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gland_drain_outlet*",
+   "gland_drain_branch*",
+   "drain_socket_*"
+  ],
+  "name": "branches and outlet of the gland drain",
+  "does": "Leads the dirty oil of each piston rod gland to its main and out to the ship.",
+  "without": "The dirty oil of the glands would have no pipe to its main.",
+  "made": "Drawn steel tube with a screwed socket at the block.",
+  "size": {
+   "how": "assumed",
+   "from": "bores from the maker's table and the socket in the block"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "under_piston_drain_branch*",
+   "under_piston_drain_main_*",
+   "under_piston_drain_outlet"
+  ],
+  "name": "drains of the spaces under the pistons",
+  "does": "Leads oil sludge from below each piston down to the ship's sludge tank.",
+  "without": "Sludge would stay under the pistons. The maker calls blocked drains there a great risk of fire.",
+  "made": "Drawn steel tube laid with a fall, flanges for cleaning.",
+  "size": {
+   "how": "assumed",
+   "from": "connections from the maker's table, branches of 34 with a steady fall"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf pp. 97 and 127: a blocked drain is a \"major fire risk\""
+ },
+ {
+  "kinds": [
+   "scavenge_drain_main_*",
+   "scavenge_drain_drop*",
+   "scavenge_drain_saddle"
+  ],
+  "name": "drain mains of the scavenge space",
+  "does": "Leads what the fourteen drain cocks of the scavenge space let out into the receiver's oily water main and so to the ship.",
+  "without": "The open cocks would drip on the engine.",
+  "made": "Steel tube, welded to the tails of the cocks, which carry it.",
+  "size": {
+   "how": "assumed",
+   "from": "our choice: 76 for the two mains, which lie level, 60 for the two drops"
+  },
+  "ours": true
+ },
+ {
+  "kinds": [
+   "leak_clean_main_*",
+   "leak_clean_drop*",
+   "leak_dirty_main_*",
+   "leak_dirty_drop*"
+  ],
+  "name": "leak lines, clean and dirty",
+  "does": "Lead clean leaked fuel and dirty oil away in lines of their own.",
+  "without": "Clean fuel and dirty oil would have no lines of their own.",
+  "made": "Drawn steel tube with a fall towards the free end, flanged.",
+  "size": {
+   "how": "assumed",
+   "from": "connections from the maker's table; the fall is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tank_leak_pipe",
+   "tank_leak_pipe_*"
+  ],
+  "name": "leak pipes of the rail box",
+  "does": "Leads leaks from the trays of the rail box to the leak main.",
+  "without": "The trays of the rail box would have no drain.",
+  "made": "Drawn steel tube bent cold, a union with cutting ring at the tray.",
+  "size": {
+   "how": "assumed",
+   "from": "by the thread in the tray that it leaves"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_mist_sample",
+   "oil_mist_tube"
+  ],
+  "name": "sampling tubes for oil mist",
+  "does": "Leads a little air of each crankcase to the detector of oil mist.",
+  "without": "No air from this crankcase would be led to the detector.",
+  "made": "Copper tube, bent by hand, laid with a fall back to the crankcase.",
+  "size": {
+   "how": "assumed",
+   "from": "tube of the usual detectors; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_supply_pipe",
+   "fuel_return_pipe"
+  ],
+  "name": "fuel in and out",
+  "does": "Circulates hot fuel past the pumps, so that it never cools and thickens.",
+  "without": "The fuel would stand still in the pipes and grow cold and thick.",
+  "made": "Drawn steel pipe, welded, with heating tube under one lagging.",
+  "size": {
+   "how": "published",
+   "from": "connections in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 10-2: the fuel is heated to be thin enough"
+ },
+ {
+  "kinds": [
+   "fuel_relief_pipe",
+   "fuel_relief_pipe_*"
+  ],
+  "name": "relief pipe of the fuel rail",
+  "does": "Leads what the relief valve lets go back to the leak line.",
+  "without": "The relief valve would have no pipe behind it.",
+  "made": "Drawn steel tube, bent, welded to the leak main.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of the valve's own outlet"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_heating_tube",
+   "fuel_heating_drop"
+  ],
+  "name": "heating tubes of the fuel lines",
+  "does": "Thin heating tubes beside the fuel pipe.",
+  "without": "The fuel line would have no heating tubes beside it.",
+  "made": "Copper or steel tube tied to the pipe under the lagging.",
+  "size": {
+   "how": "assumed",
+   "from": "one small tube beside each fuel pipe"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_pipe_lagging",
+   "fuel_pipe_lagging_*"
+  ],
+  "name": "lagging of the fuel lines",
+  "does": "Wool round the fuel lines.",
+  "without": "The fuel line would lie bare.",
+  "made": "Half shells of mineral wool tied with wire.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness for a surface below about 60 degrees"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_pipe_cladding"
+  ],
+  "name": "sheet over the lagging",
+  "does": "Sheet over the wool of the lagging.",
+  "without": "The wool of the lagging would have no sheet over it.",
+  "made": "Aluminium sheet rolled, seams overlapped and screwed.",
+  "size": {
+   "how": "assumed",
+   "from": "sheet of one millimetre over the wool"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "heating_supply_*",
+   "heating_return_*"
+  ],
+  "name": "heating lines of the rail unit",
+  "does": "Brings steam or thermal oil to the heating of the rail and leads it back.",
+  "without": "The rail would have no steam or thermal oil for its heating.",
+  "made": "Drawn steel tube with screwed couplings.",
+  "size": {
+   "how": "published",
+   "from": "connections in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "control_air_main",
+   "control_air_inlet_*",
+   "control_air_rise",
+   "control_air_link",
+   "control_air_plate",
+   "control_air_link_[a-z]",
+   "control_air_plate_o[0-9]*",
+   "control_air_rise_o[0-9]*"
+  ],
+  "name": "control air lines",
+  "does": "Carries clean dry air of about 7 bar to the valve springs, starting valves and bypass.",
+  "without": "The springs and valves that work with control air would have none.",
+  "made": "Drawn tube with couplings; plate carries the reducing valves.",
+  "size": {
+   "how": "assumed",
+   "from": "connection from the maker's table, bore by the springs' use of air"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "air_reducing_valve",
+   "reducing_valve_block"
+  ],
+  "name": "reducing valves of the control air",
+  "does": "One takes the control air from the ship's 8 bar line, the other, in reserve, from the 30 bar starting air; both lower it to what the controls need.",
+  "without": "The control air would come in at the ship's pressure, 8 or 30 bar.",
+  "made": "Bought valves, each screwed to a drilled block of its own.",
+  "size": {
+   "how": "assumed",
+   "from": "usual valve of one inch for about 7 bar"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "starting_air_drain_tube"
+  ],
+  "name": "drain of the starting air main",
+  "does": "Lets water out of the starting air main.",
+  "without": "The starting air main would have no drain.",
+  "made": "Copper tube bent by hand, a brass union at the main's cock.",
+  "size": {
+   "how": "assumed",
+   "from": "by the cock on the main"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bypass_air_tube_far"
+  ],
+  "name": "rest of the bypass air tube",
+  "does": "Leads control air on to the drive of the exhaust gas bypass.",
+  "without": "No air would reach the drive of the bypass.",
+  "made": "Copper tube drawn soft, bent by hand and clipped to the receiver.",
+  "size": {
+   "how": "assumed",
+   "from": "ten millimetre tube like the near half"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "extinguishing_main",
+   "extinguishing_main_*",
+   "extinguishing_branch",
+   "extinguishing_inlet"
+  ],
+  "name": "extinguishing line of the piston undersides",
+  "does": "Leads carbon dioxide or steam into the space under each piston when sludge burns there.",
+  "without": "Nothing could be let in on a fire under a piston with the doors shut.",
+  "made": "Drawn steel tube with a branch per cylinder.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. H-98: carbon dioxide or steam for such a fire"
+ },
+ {
+  "kinds": [
+   "ht_in_branch_*",
+   "ht_in_tee",
+   "ht_out_branch_*",
+   "ht_out_tee"
+  ],
+  "name": "jacket water between ship and mains",
+  "does": "Leads 655 cubic metres an hour from the ship's pump to the middle of the inlet main and back from the outlet main.",
+  "without": "The two mains would have no pipes to the ship.",
+  "made": "Welded steel pipe in flanged lengths, tees rolled and welded.",
+  "size": {
+   "how": "published",
+   "from": "flow and flanges from the maker's tables; the route through the bay of the gear train is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "jacket_drain_pipe",
+   "jacket_drain_pipe_low",
+   "drain_water_main_*",
+   "drain_water_end",
+   "cooler_drain_cross",
+   "drain_water_end_o[0-9]*"
+  ],
+  "name": "emptying lines for water",
+  "does": "Empties jackets and coolers before an overhaul.",
+  "without": "Jackets and coolers would have no line to empty them by.",
+  "made": "Painted steel pipe with flanges and a cock at each low point.",
+  "size": {
+   "how": "assumed",
+   "from": "connection from the maker's table, bore to empty in about an hour"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lt_in_branch",
+   "lt_in_branch_*",
+   "lt_out_branch",
+   "lt_out_branch_*",
+   "lt_tee"
+  ],
+  "name": "branches of the cooler water mains",
+  "does": "Leads 1016 cubic metres an hour to four coolers and back, with a valve at each.",
+  "without": "The four coolers would have no pipes from the water mains.",
+  "made": "Welded steel pipe with bends, branches cut to the main.",
+  "size": {
+   "how": "published",
+   "from": "flow from the maker's table shared by four coolers; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lt_in_bend_upper",
+   "lt_in_bend_upper_*",
+   "lt_out_bend_upper",
+   "lt_out_bend_upper_*"
+  ],
+  "name": "loose bends at the coolers",
+  "does": "Joins branch and cooler and comes off when the cooler's insert is pulled.",
+  "without": "Branch and cooler would have no bend between them.",
+  "made": "Welded steel bend with a flange at each end.",
+  "size": {
+   "how": "assumed",
+   "from": "from the cooler's nozzle to the valve on the branch"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_wash_pipe",
+   "cooler_wash_pipe_*",
+   "cooler_wash_main_*",
+   "cooler_wash_end"
+  ],
+  "name": "washing lines of the air coolers",
+  "does": "Leads washing water away from the air side of the coolers.",
+  "without": "The washing water of the coolers would have no pipe away.",
+  "made": "Painted steel pipe laid with a fall, flanged.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "washing_water_line*",
+   "washing_water_inlet",
+   "washing_air_line*",
+   "washing_air_inlet"
+  ],
+  "name": "washing water and working air",
+  "does": "Brings water and air to hoses at every turbocharger and cooler.",
+  "without": "There would be no water and air for hoses at the turbochargers and coolers.",
+  "made": "Painted tube with screwed couplings and a cock at each place.",
+  "size": {
+   "how": "published",
+   "from": "connections in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_oil_take_off",
+   "turbo_oil_riser",
+   "turbo_oil_inlet",
+   "turbo_oil_inlet_o[0-9]*"
+  ],
+  "name": "oil supply of the turbochargers",
+  "does": "Takes oil from the main and feeds the bearings of each turbocharger.",
+  "without": "No oil would come to the bearings of the turbochargers.",
+  "made": "Drawn steel pipe with bends, flanged at the casing and at the riser so that it comes off alone.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of the port in the bearing casing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_oil_outlet",
+   "turbo_oil_return",
+   "turbo_oil_return_low*",
+   "turbo_oil_return_o[0-9]*"
+  ],
+  "name": "oil return of the turbochargers",
+  "does": "Lets the oil of the bearings fall back into the crankcase.",
+  "without": "The oil of the bearings would have no way back to the crankcase.",
+  "made": "Drawn steel pipe, never level, flanged at the casing.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of the port in the casing, with a steady fall"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_vent_main_*",
+   "turbo_vent_pipe",
+   "turbo_vent_pipe_*",
+   "turbo_vent_end"
+  ],
+  "name": "vent of the turbocharger oil",
+  "does": "Lets the air that comes down with the oil out to the ship.",
+  "without": "The oil return would have no vent.",
+  "made": "Drawn steel pipe in flanged lengths. In our solids it falls gently to the free end and goes down there to its outlet.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "turbo_wash_main_*",
+   "turbo_wash_end",
+   "turbo_casing_drain",
+   "turbo_casing_drain_*",
+   "soot_drain_nipple"
+  ],
+  "name": "drains of the turbine washing",
+  "does": "Leads away the washing water of the turbines.",
+  "without": "The washing water would have no way out of the turbine casing.",
+  "made": "Drawn steel pipe with a fall, flanged at each casing.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "receiver_drain_main_*",
+   "receiver_drain_pipe",
+   "receiver_drain_pipe_*",
+   "receiver_drain_end",
+   "condensate_end"
+  ],
+  "name": "drains of the air receiver and coolers",
+  "does": "Lets the water that settles in the air receiver run off by itself.",
+  "without": "The air receiver and the coolers would have no drains.",
+  "made": "Painted steel pipe with a fall, flanged for cleaning.",
+  "size": {
+   "how": "published",
+   "from": "connections in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cylinder_oil_inlet",
+   "cylinder_oil_line",
+   "cylinder_oil_line_end",
+   "cylinder_oil_crossing",
+   "cylinder_oil_feed"
+  ],
+  "name": "cylinder oil lines",
+  "does": "Brings cylinder oil from the ship's tank to the lubricator of every cylinder.",
+  "without": "No cylinder oil would come from the ship's tank to the lubricators.",
+  "made": "Drawn tube with unions, flushed before use.",
+  "size": {
+   "how": "published",
+   "from": "connection in the maker's table; the route is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tundish_drain_main_*",
+   "tundish_drain_drop_*",
+   "tundish_drain_branch",
+   "tundish_drain_branch_*",
+   "tundish_drain_pipe",
+   "tundish_drain_pipe_*"
+  ],
+  "name": "drip lines of the cylinder tops",
+  "does": "Takes the drips caught in the funnel box beside every cover down into the drain main of the piston rod glands.",
+  "without": "The drips caught beside the covers would have no pipe down.",
+  "made": "Painted steel pipe laid with a fall, flanged; the maker's table names no connection for these drips.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of the funnel's outlet; route and fall by us"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "drip_sleeve_48",
+   "drip_sleeve_band_48",
+   "drip_sleeve_short_48"
+  ],
+  "name": "loose sleeves of the drip lines",
+  "does": "Joins two pipe ends so that the length over the deck comes off by hand.",
+  "without": "The two pipe ends would have nothing to join them.",
+  "made": "Oil-proof rubber hose cut to length, held by two steel bands.",
+  "size": {
+   "how": "assumed",
+   "from": "outside of the pipe; length by rule"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "restriction_disc_114"
+  ],
+  "name": "restriction in the crosshead oil branch",
+  "does": "Narrows the branch; the maker's flow switch compares the pressure before and behind it.",
+  "without": "The branch would have the same width before and behind the switch.",
+  "made": "Steel ring turned and welded into the pipe.",
+  "size": {
+   "how": "assumed",
+   "from": "bore of 60 chosen by us, not calculated"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pipe_end_plate_48"
+  ],
+  "name": "end plate of the control air pipe",
+  "does": "Closes the end of the wider pipe round the thin tube that enters it.",
+  "without": "The gap round the thin tube would be open.",
+  "made": "Disc turned, bored for the tube and welded on.",
+  "size": {
+   "how": "assumed",
+   "from": "outside of the pipe"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gear_spray_oil_tap",
+   "gear_spray_oil_upper",
+   "gear_spray_oil_slope",
+   "gear_spray_oil_foot",
+   "gear_spray_oil_elbow",
+   "gear_spray_oil_sleeve",
+   "gear_spray_oil_arm*"
+  ],
+  "name": "oil branch to the gear sprays",
+  "does": "Takes oil from the crosshead oil main to the sprays on the meshes of the camshaft drive gears.",
+  "without": "The sprays on the gears would have no pipe from the main.",
+  "made": "Drawn steel pipe with a stop cock and three screwed unions, clamped to arms on the crankcase wall. No orifice is fitted; only the cock can throttle the oil.",
+  "size": {
+   "how": "assumed",
+   "from": "outside of the spray pipe it feeds; pressure and flow at the sprays are not calculated"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_vent_pad*",
+   "turbo_oil_clamp_pad*"
+  ],
+  "name": "pads on the round of the air receiver",
+  "does": "Gives the feet of vent main and oil clamps a flat face with threads on the round receiver.",
+  "without": "The feet would have no flat face to stand on.",
+  "made": "Plates cut to the shape of the shell and welded to it; outer face milled flat, tapped M16 or M12.",
+  "size": {
+   "how": "computed",
+   "from": "outer face by the foot it carries, inner face cut from the shell of the receiver as drawn"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "screwed_boss"
+  ],
+  "name": "screwed bosses on castings",
+  "does": "Holds the thermometer pocket in the cast inlet piece of the cooling water.",
+  "without": "The thermometer pocket would have no boss to sit in.",
+  "made": "Turned from brass bar, its shank screwed into the casting, bored through for the pocket.",
+  "size": {
+   "how": "assumed",
+   "from": "44 across, shank 24, for half-inch threads"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that such a weld would crack: not tested"
+ }
+]

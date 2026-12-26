@@ -1,0 +1,5 @@
+// 1918: "a change in wind often will stop the flow of oil that only a couple of hours before was set to run at the desired amount". Oil fell by gravity through a small open valve to the bearings of a motor ship, whose engine room was no warmer than the weather.
+// Slow flow through a small hole goes as one over the viscosity. How much does an ordinary engine oil thicken when the room cools? Assumed: 140 mm2/s at 40 C and 14.5 at 100 C (a common grade today, not the oil of 1918), Walther's formula between them.
+// Run: node analysis/frontier/wind_in_the_oil_1918.mjs
+const L = v => Math.log10(Math.log10(v + .7)), T = c => Math.log10(c + 273.15), B = (L(140) - L(14.5)) / (T(100) - T(40)), A = L(140) + B * T(40), v = c => 10 ** 10 ** (A - B * T(c)) - .7;
+const r = x => +x.toFixed(2); console.log(JSON.stringify({ viscosity_mm2_s: Object.fromEntries([5, 15, 20, 25, 30, 45].map(c => [c + ' C', Math.round(v(c))])), flow_left: { '25 to 20 C': r(v(25) / v(20)), '25 to 15 C': r(v(25) / v(15)), '30 to 15 C': r(v(30) / v(15)), '25 to 5 C': r(v(25) / v(5)) }, flow_when_it_warms: { '15 to 25 C': r(v(15) / v(25)) } }, null, 1));

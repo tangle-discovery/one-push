@@ -1,0 +1,22 @@
+[
+ {
+  "load": 1,
+  "crown_heat_kW": 226,
+  "gas_side_now_C": 310,
+  "mean_metal_now_C": 183,
+  "uncooled_it_would_settle_at_C": 739,
+  "first_minute_K": 19,
+  "minutes_until_mean_metal_is_300C": 6.8,
+  "minutes_until_mean_metal_is_450C": 18.7
+ },
+ {
+  "load": 0.5,
+  "crown_heat_kW": 217,
+  "gas_side_now_C": 300,
+  "mean_metal_now_C": 178,
+  "uncooled_it_would_settle_at_C": 936,
+  "first_minute_K": 18,
+  "minutes_until_mean_metal_is_300C": 7.1,
+  "minutes_until_mean_metal_is_450C": 18
+ }
+]

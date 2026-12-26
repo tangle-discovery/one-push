@@ -1,0 +1,15 @@
+Lubrication, New York, September-October 1931, pp.82-83, Causes and Treatment of Hot Bearings. https://archive.org/details/sim_lubrication_september-october-1931_17_7
+Page numbers and words checked against the page images; copied from them.
+
+The danger of a hot bearing is that the bearing metal or brasses may expand until they grip the journal, thus causing a constant increase in friction and heat. When the temperature reaches the melting point of the metal the latter will run.
+
+[...] The condition of bearings can be determined to a large extent by sound and feel. In the ordinary course of machinery operation, there is a regular sequence to the various sounds, deviation from which is quickly noted by the trained ear. One of the most alarming indications is the sudden cessation of noise which almost invariably accompanies the heating of a large bearing, it is soon followed by the smell of hot oil.
+
+Pounding in a crank pin or main bearing causes a dull, heavy thump, which occurs just after the crank passes the center. A main bearing pound gives a duller and more severe knock than a crank pin and it can easily be located by feeling to see if the shaft jumps in the bearing. A crosshead knock is sharper and is not heard at much distance. If a knock is difficult to locate, the suspected bearings should be flooded with oil in succession. When the loose bearing is reached, the knock is deadened and is thus located.
+
+---
+
+International Marine Engineering, New York, July 1917, p.318, a letter from a marine engineer, Care of Bearings. https://archive.org/details/marine-engineering_1917-07
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The easiest means of detecting the location of a knock is by flooding the suspected bearing with heavy oil and noting the change in sound. If the oil is consumed readily and cushions the journal, the sound is greatly softened and often stopped until the supply of oil has worked its way through, when, of course, the pounds will resume. Very few slack bearings can be detected by the handfeel method. This is true of large and small bearings alike.

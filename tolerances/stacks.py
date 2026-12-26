@@ -1,0 +1,69 @@
+"""Does it go together? Five chains of sizes, each with its tolerances added up twice: worst case (all at their ends together) and root of the sum of squares (as they fall by chance).
+    . ~/shop/env.sh; python tolerances/stacks.py      -> stacks.json, stacks.md      Sizes and air are measured on the solids; every tolerance on a length is assumed: 0.05 mm + 0.1 mm per metre, unless said."""
+import json, math, os, sys
+sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.abspath(__file__))+'/../dense', os.path.dirname(os.path.abspath(__file__))+'/../analysis/clearance']
+_a = sys.argv; sys.argv = sys.argv[:1]
+import numpy as np
+import fits as F, layout as L
+from fits import S, HERE, ROOT, X92, FX, RTA
+import clearance
+clearance.npz = lambda n: f'{S.out}/{n}.npz'                    # the same solids as everything else here
+sys.argv = _a
+POS = 4; OUT = []
+def tol(l): return .05+.1*abs(l)/1000
+def top(s, k): return float(S.world(s, k, 0, POS)[0][:, 2].max())
+def low(s, k): return float(S.world(s, k, 0, POS)[0][:, 2].min())
+def air(a, b, d=(0, 0, -1), lim=8):
+    r = S.gap(a, b, d, limit=lim)
+    if not r: raise SystemExit(f'stacks: no faces between {a} and {b}')
+    m = max(q[4] for q in r); return min(round(q[3], 2) for q in r if q[4] > .4*m)
+def stack(id, name, unit, start, moves, terms, lo, hi, origin, says, limit_is):
+    """start: drawn value; moves: [(why, shift, origin)] known shifts; terms: [(what, plus/minus, origin)]; lo, hi: what is allowed"""
+    mid = start+sum(m[1] for m in moves); w = sum(t[1] for t in terms); r = math.sqrt(sum(t[1]**2 for t in terms)); ok = lambda e: (lo is None or mid-e >= lo) and (hi is None or mid+e <= hi)
+    OUT.append(dict(id=id, name=name, unit=unit, drawn=round(start, 3), known_shifts=[dict(why=a, by=round(b, 3), origin=c) for a, b, c in moves], middle=round(mid, 3), tolerances=[dict(of=a, plus_minus=round(b, 4), origin=c) for a, b, c in terms], worst_case=[round(mid-w, 3), round(mid+w, 3)], root_of_squares=[round(mid-r, 3), round(mid+r, 3)], allowed=[lo, hi], limit_is=limit_is, limit_origin=origin, closes_worst_case=ok(w), closes_root_of_squares=ok(r), closes_as_drawn=ok(0), meaning=says))
+def build():
+    OUT.clear(); as_ = 'assumed'; m = 'measured'
+    # A: compression height
+    fall = [('girder and column foot', air(('frame', ['column_foot_machined_strip']), ('bedplate', ['girder_top_pad']))), ('column and block', air(('block', 'cylinder_block'), ('frame', ['column_top_machined_strip']))), ('block and support ring', air(('block', 'liner_support_ring'), ('block', 'cylinder_block'))), ('support ring and liner', air(('block', 'cylinder_liner'), ('block', 'liner_support_ring'))), ('liner and joint ring', air(('cover', 'cover_joint_ring'), ('block', 'cylinder_liner'))), ('joint ring and cover', air(('cover', 'cover_joint_ring'), ('cover', 'cylinder_cover'), (0, 0, 1)))]
+    sink = [('rod foot and shims', air(('piston', 'piston_rod'), ('piston', 'compression_shim_2'))+air(('piston', 'compression_shim_5'), ('piston', 'compression_shim_2'), (0, 0, 1))+air(('piston', 'compression_shim_5'), ('running', 'crosshead_pin'))), ('crown and rod', air(('piston', 'piston_rod'), ('piston', 'crown_forging'), (0, 0, 1)))]
+    f = {q['id']: q for q in F.F}; half = [(f'half the play of the {n}', f[i]['drawn'][0]/2) for n, i in (('main bearing', 'main_bearing'), ('bottom end', 'crankpin_vertical'))]+[('play under the crosshead pin', f['crosshead_side_lower']['drawn'][0]/2)]
+    bed, col, blk, cov = low('frame', 'column_foot_machined_strip') if S.at('frame', 'column_foot_machined_strip', POS).shape[0] else 1450., low('block', 'cylinder_block'), low('block', 'cylinder_liner'), low('cover', 'cylinder_cover')
+    heights = [('bearing line to the top of the girder', bed), ('column', col-bed), ('block and support ring', top('block', 'liner_support_ring')-col), ('liner, collar to top', top('block', 'cylinder_liner')-top('block', 'liner_support_ring')), ('joint ring', top('cover', 'cover_joint_ring')-low('cover', 'cover_joint_ring')), ('hollow of the cover', 100.), ('crank radius', L.R), ('connecting rod between centres', L.ROD), ('crosshead pin, half', 450.), ('piston rod', top('piston', 'piston_rod')-low('piston', 'piston_rod')), ('piston crown', top('piston', 'crown_forging')-low('piston', 'crown_forging'))]
+    up = (L.R+L.ROD+top('piston', 'crown_forging')-(low('running', 'crosshead_pin')+450))
+    grow = -up*F.A['steel']*(55-20)+cov*F.A['cast']*(45-20)
+    gap = clearance.crown(); vs = math.pi/4*.96**2*2*L.R/1000; eng = json.load(open(ROOT+'/params/engine.json')); ar = math.pi/4*960**2/1e6
+    stack('crown', 'piston crown under the cover at top dead centre', 'mm', gap, [(f'air at {a} closes when the tie rods and cover studs are drawn tight', -b, m) for a, b in fall]+[(f'air at {a} closes', b, m) for a, b in sink]+[(a+', the running gear hangs low under load', b, m) for a, b in half]+[('cold to warm: running gear 55 C, frame and block 45 C', grow, 'computed on assumed temperatures')],
+          [(a, tol(b), as_) for a, b in heights], 20, None, 'assumed: 20 mm keeps crown and cover apart when the engine races; no printed figure found', 'If this chain runs short the piston strikes the cover; if it runs long the engine compresses too little. The shims under the piston rod (5 and 2 mm) are there to take up what is left.', 'contact')
+    q = OUT[-1]; v0 = eng['compression_ratio_geom']['value']; vc = vs*1000/(v0-1); rr = lambda h: 1+vs*1000/(vc+ar*(h-gap))
+    q['compression_ratio'] = dict(drawn=round(rr(gap), 2), middle=round(rr(q['middle']), 2), worst_case=[round(rr(x), 2) for x in q['worst_case'][::-1]], root_of_squares=[round(rr(x), 2) for x in q['root_of_squares'][::-1]], allowed=[15, 22], origin='computed; allowed band: what the published pressures permit (params/engine.json)'); q['shim_steps_mm'] = [5, 2]
+    # B: main bearings in line
+    b = S.at('shaft', 'deflection_gauge_button'); c = S.at('shaft', 'crankpin'); ax = np.array([0, 0]); h = min(float(np.hypot(*(t[[0, 2], 3]))) for t in b) if len(b) else 1250.; pitch = float(np.diff(L.CYL).min()); k = h/(2*pitch)
+    each = [('bore of the girder off the common line', .05, as_), ('thickness of the lower shell', .01, as_), ('journal out of round and out of line', .02, as_)]; e = sum(x[1] for x in each); s = math.sqrt(sum(x[1]**2 for x in each))
+    stack('line', 'main bearings in line, read as the opening of a crank web during a turn', 'mm', 0, [], [(f'{a}, bearing {n}', x*k, o) for n in ('two before', 'one before', 'one behind', 'two behind') for a, x, o in each], -.17, .17, f'published: {RTA}, table L6, p. L-11: +/-0.17 for the inner cranks, up and down, when the engine is aligned; {X92}, table 8-2 allows 0.76 before a repair', f'Four neighbouring bearings decide how far one crank opens. The gauge stands {h:.0f} from the shaft line, the bearings {pitch:.0f} apart. A bearing may lie {.17/(4*k):.2f} off its line at worst, {.17/(2*k):.2f} by chance. The bend is taken as that of a jointed bar: the shaft is stiffer, so this is the unkind side. The table of planned sag (same manual, table L4) stops at 12 cylinders: for 14 nothing is printed.', 'web opening')
+    # C: crosshead in its guides
+    g = f['guide_play']; stack('guide', 'guide shoe between its rails, whole play', 'mm', g['drawn'][0], [('rails and shoe warm up together with the frame at 45 C, shoe at 55 C, width 700 (assumed)', -700*12e-6*10, 'computed on assumed temperatures')], [('distance of the two rails, over their length', .30, as_), ('rail liners, thickness, two', .06, as_), ('shoe with its white metal, thickness', .10, as_), ('columns out of square after tightening the tie rods', .15, as_), ('shims, one step', .05, as_)], .20, 1.35, f'published: {X92}, table 3-5 key 003, p. 69, tie rods tight', 'Below the range the shoe seizes, above it the crosshead slaps.', 'play')
+    s_ = f['guide_side_play']; stack('guide_side', 'guide shoes along the shaft, both ends together', 'mm', s_['drawn'][0], [], [('distance of the rails', .30, as_), ('strips and shims', .10, as_), ('length of the crosshead pin and shoes', .15, as_)], .6, 2.0, f'published: {X92}, table 3-5 key 005, p. 69', 'The shims under the side strips set this play. As drawn it is too wide before any tolerance is counted.', 'play')
+    # D: gears
+    G = json.load(open(ROOT+'/analysis/engine/gears.json')); sag = f['main_bearing']['drawn'][0]/2; ix, iz, ir = L.GEARS['idler']; sx, sz, sr = L.GEARS['supply']; d1 = math.hypot(ix, iz); d2 = math.hypot(sx-ix, sz-iz); t = 2*math.tan(math.radians(20))
+    bl = lambda i: G['pairs'][i]['backlash'] if i < len(G['pairs']) else None
+    p1 = next(q for q in G['pairs'] if q['name'].startswith('crankshaft wheel and')); p2 = next(q for q in G['pairs'] if q['name'].startswith('intermediate wheel and')); mean = lambda q: sum(q['backlash'])/len(q['backlash'])
+    drop = sag*iz/d1; warm = lambda d: d*(F.A['cast']*(45-20)-F.A['steel']*(55-20))*t
+    com = lambda d: [('tooth thickness of both wheels', .06, as_), ('wheels out of true', .05, as_), ('centres of the two shafts, bored in place', tol(d)*t, as_)]
+    stack('gear_crank', 'play of the teeth, crankshaft wheel and intermediate wheel', 'mm', mean(p1), [('the crankshaft lies on the bottom of its bearing, '+f'{sag:.2f} low', drop*t, m), ('wheels at 55 C, frame at 45 C', warm(d1), 'computed on assumed temperatures')], com(d1)+[('half the play of the wheel on its axle', .144*t, 'published range, X92DF table 3-11')], .38, .61, f'published: {X92}, table 3-11, p. 77', f'Every 0.1 mm of centre distance is worth {.1*t:.3f} of play. The crank sinks by about the size of the whole printed range, so wheel and axle must be set with the shaft lying in its bearings. No tolerance on drawings closes this chain: the centre is found at assembly, with a feeler between the teeth, and only then is the axle fixed.', 'play')
+    stack('gear_supply', 'play of the teeth, intermediate wheel and wheel of the supply unit', 'mm', mean(p2), [('wheels at 55 C, frame at 45 C', warm(d2), 'computed on assumed temperatures')], com(d2)+[('half the play of the wheel on its axle', .144*t, 'published range, X92DF table 3-11')], .28, .47, f'published: {X92}, table 3-11, p. 77', 'The supply unit stands on the outside of the frame; its shims set this play at assembly, for the tolerances alone do not.', 'play')
+    # E: valve drive
+    r = S.gap(('valve', 'actuator_piston'), ('valve', 'valve_spindle'), (0, 0, -1), limit=20); w = S.gap(('valve', 'actuator_piston'), ('valve', 'actuator_cover'), (0, 0, 1), limit=20); a = min(q[3] for q in r); b_ = min(q[3] for q in w); sp = S.box('valve', 'valve_spindle'); l = float(sp[1][2]-sp[0][2]); hs = top('valve', 'actuator_piston')-low('valve', 'seat_ring'); gs = 1700*F.A['nimonic']*(140-20)+(l-1700)*F.A['nimonic']*(500-20); gb = hs*F.A['cast']*(80-20)
+    stack('valve_drive', 'free way of the oil piston above the closed exhaust valve', 'mm', a+b_, [('the hot spindle grows: stem at 140 C, head at 500 C', -gs, 'computed on assumed temperatures'), ('cage and actuator grow at 80 C', gb, 'computed on assumed temperatures')], [('length of the spindle', tol(l), as_), ('seat, cage, actuator, stacked height', tol(hs)+.1, as_), ('two joints pressed by their studs', .1, as_), ('oil piston and its cover', .1, as_), ('regrinding of the seats, set by new shims', 1.0, as_)], .5, None, 'assumed: half a millimetre must stay free. No printed figure is used', 'If no way were left the oil piston would hold the hot valve off its seat; the gas would cut the seat within hours.', 'free way')
+def write():
+    json.dump(dict(made_by='tolerances/stacks.py', solids=S.stamps(), stacks=OUT), open(HERE+'/stacks.json', 'w'), indent=1, ensure_ascii=False)
+    word = lambda q: 'closes' if q['closes_worst_case'] else 'closes by chance only, not at worst' if q['closes_root_of_squares'] else '**does not close**'; al = lambda q: (f"{q['allowed'][0]:g}" if q['allowed'][0] is not None else 'any')+' to '+(f"{q['allowed'][1]:g}" if q['allowed'][1] is not None else 'any')
+    M = ['# Does it go together?', '', 'Five chains of sizes, made by `python tolerances/stacks.py`. The drawn value and the air in the joints are measured on the solids. **All tolerances on lengths are assumed** (0.05 mm + 0.1 mm per metre, a good large machine tool); only the limits marked so are printed by the maker. "Worst case" adds everything at its bad end; "by chance" is the root of the sum of the squares.', '', '| chain | drawn | middle, in use | worst case | by chance | allowed | verdict |', '|---|---:|---:|---:|---:|---:|---|']
+    M += [f"| {q['name']} | {q['drawn']:.2f} | {q['middle']:.2f} | {q['worst_case'][0]:.2f} to {q['worst_case'][1]:.2f} | {q['root_of_squares'][0]:.2f} to {q['root_of_squares'][1]:.2f} | {al(q)} | {word(q)} |" for q in OUT]
+    for q in OUT:
+        M += ['', '## '+q['name'][0].upper()+q['name'][1:], '', q['meaning'], '', f"Limit: {q['limit_origin']}.", '']+[f"- {k['why']}: {k['by']:+.2f} ({k['origin']})" for k in q['known_shifts']]
+        t = {}; [t.setdefault((k['of'].split(', bearing ')[0], k['plus_minus'], k['origin']), []).append(1) for k in q['tolerances']]; M += [f"- {a}: +/- {b:.3f}{f', {len(n)} times' if len(n) > 1 else ''} ({c})" for (a, b, c), n in t.items()]
+        if 'compression_ratio' in q: c = q['compression_ratio']; M += ['', f"Compression ratio: {c['drawn']} drawn, {c['worst_case'][0]} to {c['worst_case'][1]} at worst, allowed {c['allowed'][0]} to {c['allowed'][1]} ({c['origin']})."]
+    open(HERE+'/stacks.md', 'w').write('\n'.join(M)+'\n')
+if __name__ == '__main__':
+    F.build(); build(); write(); S.keep()
+    for q in OUT: print(f"{q['id']:12s} drawn {q['drawn']:7.2f} middle {q['middle']:7.2f} worst {q['worst_case']} chance {q['root_of_squares']} allowed {q['allowed']} worst {q['closes_worst_case']} chance {q['closes_root_of_squares']}")

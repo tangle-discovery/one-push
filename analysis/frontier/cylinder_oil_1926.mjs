@@ -1,0 +1,6 @@
+// 1926: two sister ships on the same run, one with Sulzer two-strokes, one with four-strokes. The first used 18 gallons of cylinder oil a day, after 12 on her first trips; the second 3. What is that per kilowatt-hour, and what does the maker of our engine ask for?
+// Power from the propeller law: 2 x 2000 metric horse-power at 100 turns, run at 90; the other 125 turns, run at 120. Assumed: American gallons, as the journal is American (British ones hold a fifth more), oil of 0.9 kg a litre, tons of 1016 kg.
+// Maker's guide for our engine: 0.9 to 1.3 g/kWh (RTA96C Marine Installation Manual, PDF p. 25), 171 g/kWh of fuel. Run: node analysis/frontier/cylinder_oil_1926.mjs
+const r = (x, n = 2) => +x.toFixed(n), kWh = (n, rated) => 4000 * .7355 * (n / rated) ** 3 * 24, g = (gal, e, l = 3.785) => r(gal * l * 900 / e), a = kWh(90, 100), b = kWh(120, 125);
+console.log(JSON.stringify({ two_stroke_1926: { power_kW: Math.round(a / 24), first_trips_g_per_kWh: g(12, a), later_g_per_kWh: g(18, a), later_if_british_gallons: g(18, a, 4.546), fuel_g_per_kWh: Math.round(13 * 1.016e6 / a), oil_as_percent_of_fuel: r(18 * 3.785 * .9 / 13 / 1016 * 100) },
+  four_stroke_1926: { power_kW: Math.round(b / 24), g_per_kWh: g(3, b) }, our_engine: { maker_g_per_kWh: [.9, 1.3], percent_of_fuel: [r(.9 / 1.71), r(1.3 / 1.71)] } }, null, 1));

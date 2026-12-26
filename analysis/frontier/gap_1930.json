@@ -1,0 +1,32 @@
+{
+ "our_free_force_tonnes": 287,
+ "times_his": 14.3,
+ "our_bridge_mm_s": {
+  "low_ships": [
+   4.5,
+   5.6
+  ],
+  "middle_ships": [
+   13,
+   15
+  ],
+  "high_ships": [
+   32,
+   39
+  ]
+ },
+ "same_ships_with_his_20_tonnes_mm_s": {
+  "low": 0.3,
+  "middle": 1,
+  "high": 2.7
+ },
+ "whole_engine_bridge_mm_s": [
+  0.17,
+  0.29,
+  0.6
+ ],
+ "same_gap_worst_speed_over_quietest_78_to_98_rpm": [
+  4.6,
+  5.2
+ ]
+}

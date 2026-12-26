@@ -1,0 +1,16 @@
+Service Letter SL2018-659, March 2018, p.2. https://www.man-es.com/docs/default-source/service-letters/sl2018-659.pdf
+
+Under normal conditions, when operating on fuel containing sulphur, the sulphuric acid formed during the combustion process is condensed on the liner surface, which will ensure a controlled amount of corrosion. This causes the liner surface to sustain an adequate level of wear that ensures a high number of open graphite lamellas in the cast iron matrix. When operating on low-sulphur fuel, the level of corrosion is very low and the liner wear is negligible in most cases. Over time, this will lead to polishing of the running surface. When the liner surface is smeared, the open graphite lamellas are closed making it difficult to sustain a proper oil film.
+
+---
+
+Service Letter SL2014-587, March 2014, p.3. https://www.man-es.com/docs/default-source/service-letters/sl2014-587.pdf
+Fig. 2 on the same page, read as a picture: iron in the drained oil against alkali left in it. The green "Safe area" runs from about 15 to 46 mg KOH/g with iron below 200 mg/kg. A mark "Liner polish" sits near 60 with little iron.
+
+keeping the BN above 10-25 mg KOH/g and the iron (Fe) content below 200 mg/kg in the drain oil
+
+---
+
+Service Letter SL2018-659, p.1.
+
+Prolonged operation on these fuels may lead to bore polished liner surfaces with a subsequent risk of liner scuffing as the consequence.

@@ -1,0 +1,641 @@
+[
+ {
+  "kinds": [
+   "column_leg_plate*",
+   "column_web_panel"
+  ],
+  "name": "plates of the double column",
+  "does": "Two A-shaped walls side by side stand over each main bearing. They carry the cylinders and hold the guide rails upright.",
+  "without": "The cylinder block would have nothing to stand on, and the guide rails nothing to be bolted to.",
+  "made": "Steel plate cut by torch with all its holes, edges ground, set up in a jig and welded with the ribs between the two walls, then annealed.",
+  "size": {
+   "how": "measured",
+   "from": "params/engine.json: heights 424 and 4770 read off Fig. B1 of the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1; that columns are welded, A-shaped and double-walled is published (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 13); plate thicknesses are ours. With tubes, doors and guide rails the halves weigh 98 and 99 t for 106 and 105 printed (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3). One more cylinder adds 12.1 to 12.5 t in that table and 12.7 t in ours, so our plates are not too thin by it; the last cylinder there adds 20 t, and nothing we found says why"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_bearing_arch"
+  ],
+  "name": "arch over the main bearing",
+  "does": "A bent plate closes the space between the two walls above the bearing.",
+  "without": "The space between the two walls would be open below.",
+  "made": "Flat bar bent in a press over a former in five straight runs, welded between the walls on both edges.",
+  "size": {
+   "how": "computed",
+   "from": "dense/subs/frame.py: underside 1745, so that the cap of the params/engine.json, from the K-4 rises 980 and clears a level crank web"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_manhole_collar_*",
+   "column_lightening_collar_*",
+   "column_web_hole_collar_*"
+  ],
+  "name": "collars in the column openings",
+  "does": "Rings round the edges of the holes through which a person, a lamp or an arm goes from bay to bay.",
+  "without": "The openings would have bare cut edges.",
+  "made": "Flat bar rolled to an oval, joined by one butt weld, pushed through both plates and welded round.",
+  "size": {
+   "how": "assumed",
+   "from": "width sized for a person to pass at the lowest one; her drawings would settle the others"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that cracks start here without them: not tested"
+ },
+ {
+  "kinds": [
+   "column_diaphragm_*",
+   "column_leg_rib_*",
+   "column_web_stiffener"
+  ],
+  "name": "inner ribs of the column",
+  "does": "Plates inside the column that join its two walls to each other.",
+  "without": "The hollow column would have no plates across its inside.",
+  "made": "Cut from plate with a round opening for the tie-rod tube, slipped between the walls and welded by a person inside.",
+  "size": {
+   "how": "assumed",
+   "from": "spacing about once per wall width, our drawing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_cap_lifting_lug",
+   "bearing_cap_shackle_*"
+  ],
+  "name": "lifting points over the bearing cap",
+  "does": "Two eyes with shackles under the arch take the chain hoists that raise the main bearing cap.",
+  "without": "The bearing cap would lack these eyes above it.",
+  "made": "Eyes cut from plate and bored, welded under the arch and load-tested, shackles forged and stamped with their load.",
+  "size": {
+   "how": "assumed",
+   "from": "each eye sized for the whole published cap of 1001 kg"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_foot_flange*",
+   "column_foot_machined_strip",
+   "column_foot_strip_*",
+   "column_top_flange",
+   "column_top_machined_strip"
+  ],
+  "name": "foot and top flange of the column",
+  "does": "Thick machined faces with which the column stands on the bedplate and carries the cylinder block.",
+  "without": "The column would have no faces to stand on and to carry the block.",
+  "made": "Heavy flat bar welded on, whole column annealed, then both faces milled parallel in one setting to the same height for every column.",
+  "size": {
+   "how": "measured",
+   "from": "params/engine.json: the two joint heights are read off Fig. B1 of the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1; flange thickness assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_edge_flange*"
+  ],
+  "name": "outer edge plates of the column",
+  "does": "Close the hollow column on the outside. The brackets of receiver, coolers and platforms are screwed into them.",
+  "without": "The hollow column would be open on the outside.",
+  "made": "Thick plate welded over the ends of both walls, pads faced, holes drilled and tapped from templates of the parts they carry.",
+  "size": {
+   "how": "assumed",
+   "from": "as wide as the double column; hole patterns taken from the neighbouring parts of this model"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "weld_leg_*",
+   "weld_web_*",
+   "weld_wall_*",
+   "weld_edge_*",
+   "weld_bearing_cap_lug",
+   "weld_inside_rung_*"
+  ],
+  "name": "weld seams of the frame",
+  "does": "Hold plates, flanges, collars and rungs together; the ripple of the passes is drawn.",
+  "without": "Nothing would join plates, flanges and collars to each other.",
+  "made": "Welded by machine where the seam is straight and by hand inside, slag cleaned off, ends ground, tested by dye and ultrasound at the foot.",
+  "size": {
+   "how": "assumed",
+   "from": "leg by the thickness of the thinner plate; no weld plan was available"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "guide_rail_bracket*",
+   "guide_rail_liner",
+   "guide_liner_screw"
+  ],
+  "name": "guide rails",
+  "does": "Smooth upright tracks on which the crosshead shoes slide and give off the sideways force of the slanting rod.",
+  "without": "Nothing would take the sideways push of the slanting rod, and the piston rod would be bent by it.",
+  "made": "Rail bodies welded to the columns, liner plates of cast iron planed, ground and screwed on with sunk heads, then aligned by a stretched wire and a level.",
+  "size": {
+   "how": "computed",
+   "from": "force 1.02 MN, 104 tonnes, at 103 degrees after the top: model/dynamics.js at 102 rpm; rail width follows our shoe, the separate liner is assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Wikipedia, Crosshead: guided \"to eliminate sideways force on the piston\""
+ },
+ {
+  "kinds": [
+   "guide_rail_bolt",
+   "guide_bolt_locking_wire"
+  ],
+  "name": "bolts of the guide rails with locking wire",
+  "does": "Hold the rails to the columns; a wire runs through each pair of heads.",
+  "without": "The bolts would have no wire through their heads.",
+  "made": "Bolts of tempered steel with cross-drilled heads, tightened by torque, soft stainless wire threaded and twisted by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary practice inside engines; pitch is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_foot_bolt",
+   "column_top_bolt"
+  ],
+  "name": "bolts at foot and top of the column",
+  "does": "Bolts at the foot and the top of the column, beside the tie rods.",
+  "without": "Column, bedplate and block would lack these bolts.",
+  "made": "Tempered bar with rolled thread, tightened crosswise in two rounds, checked again after the tie rods are pulled.",
+  "size": {
+   "how": "assumed",
+   "from": "size matched to the drawn flange"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wall_panel*",
+   "wall_inner_plate*",
+   "wall_gear_bay_panel",
+   "wall_gear_bay_inner_plate",
+   "wall_gear_bay_ledge*",
+   "wall_gear_bay_sill",
+   "wall_gear_bay_lower_panel",
+   "wall_gear_bay_upper_panel"
+  ],
+  "name": "side walls of the crankcase",
+  "does": "Outer and inner sheet between two columns close the crankcase. Oil pipes run in the space between them.",
+  "without": "The crankcase would be open between the columns.",
+  "made": "Sheets cut by torch, door openings included, stiffened on the bench, welded to the columns and tried for leaks.",
+  "size": {
+   "how": "assumed",
+   "from": "fills the published cylinder distance of 1680 and the gear bay of 910 between columns"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that oil mist can burn: The Engineer, 1 April 1949, p. 368"
+ },
+ {
+  "kinds": [
+   "wall_rib_*",
+   "wall_foot_gusset",
+   "wall_top_rail*",
+   "wall_lifting_lug"
+  ],
+  "name": "ribs, rails and lugs of the crankcase wall",
+  "does": "Ribs, rails and lugs on the large sheets of the wall.",
+  "without": "The large sheets would have no ribs behind them.",
+  "made": "Flat bar and small triangles sheared to size, corners cut back for the seams, welded in short steps to avoid warping.",
+  "size": {
+   "how": "assumed",
+   "from": "drawn after photographs of such walls; pitch ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_leaf_*",
+   "door_inner_skin_*",
+   "door_skin_distance_piece",
+   "wall_door_frame",
+   "door_gasket"
+  ],
+  "name": "crankcase doors",
+  "does": "One door a cylinder on each side lets people in to the crank and the crosshead. It has an inner skin on distance pieces.",
+  "without": "The crankcase would have no doors.",
+  "made": "Sheet pressed to a shallow dish, inner skin on tube pieces, frame welded into the wall and faced, cord of oil-proof rubber glued in its groove.",
+  "size": {
+   "how": "measured",
+   "from": "outline and number scaled from the side view in the Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, and from part 1, p. 16-139, numbers in dense/maker.json; what is inside the door is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_gear_*"
+  ],
+  "name": "panels over the gear bay",
+  "does": "Bolted panels with a small cover in the middle close the bay of the gear wheels on both sides. Through the one on the exhaust side the intermediate wheel is lifted out.",
+  "without": "The bay of the gear wheels would stand open.",
+  "made": "Plate cut to size, holes drilled together with the wall, gasket laid in, small cover screwed on top.",
+  "size": {
+   "how": "measured",
+   "from": "outline scaled from the Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, and from part 1, p. 16-139, numbers in dense/maker.json; bolts and thickness ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_thrust_*"
+  ],
+  "name": "doors at the thrust bearing",
+  "does": "A bolted door on each side opens the hood over the thrust collar, so that pads and collar can be looked at.",
+  "without": "The hood over the thrust collar would have no doors here.",
+  "made": "Plate cut with round corners, two handles welded on, gasket cut from sheet, bolts tightened crosswise.",
+  "size": {
+   "how": "measured",
+   "from": "outline scaled from the Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, and from part 1, p. 16-139, numbers in dense/maker.json; bolts and thickness ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wall_door_drip_roof"
+  ],
+  "name": "drip roofs over the doors",
+  "does": "A bent strip over each door.",
+  "without": "The doors would have no strip over them.",
+  "made": "Sheet folded and welded to the wall with a slope to both ends.",
+  "size": {
+   "how": "measured",
+   "from": "one over each door on the exhaust side is drawn in the Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, numbers in dense/maker.json; the fold is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_dog_*",
+   "door_hinge_*",
+   "door_grab_handle",
+   "door_hex_m*",
+   "door_cap_m10_24"
+  ],
+  "name": "clamps, hinges and handles of the doors",
+  "does": "Many small clamps press the door on its seal. The hinge carries its weight.",
+  "without": "The door would have nothing to hold it on its seal.",
+  "made": "Clamps forged, studs welded to the frame, wing nuts cast; hinge ears bored together with the strap on them.",
+  "size": {
+   "how": "assumed",
+   "from": "clamp spacing about 300, chosen for even pressure on the cord"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "door_sight_glass_*"
+  ],
+  "name": "sight glasses in the doors",
+  "does": "A small window with a lamp behind it lets the watch see whether oil runs from the bearings.",
+  "without": "The doors would have no windows.",
+  "made": "Toughened glass between two fibre rings, clamped by a turned ring, tested with pressure from inside.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary pattern, 120 class"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_stencil_digit_*",
+   "door_number_plate",
+   "door_data_plate_120x60",
+   "door_rivet_5"
+  ],
+  "name": "cylinder numbers and plates on the doors",
+  "does": "Tell which cylinder is behind the door, in the maker's count from the driving end.",
+  "without": "The doors would carry no number.",
+  "made": "Figures sprayed through a cut stencil, plates printed and riveted.",
+  "size": {
+   "how": "assumed",
+   "from": "large enough to be read from the platform above"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "relief_*"
+  ],
+  "name": "crankcase relief valves",
+  "does": "A light disc on a spring opens at a small overpressure, lets an explosion out through a pack of thin plates that cools the flame, and shuts at once so that no air is sucked in.",
+  "without": "The pressure of an explosion could leave only by breaking something. And a lid that stayed open would let fresh air back in.",
+  "made": "Seat cast and turned, disc spun from light alloy, plates stamped with waves and stacked, spring wound and set, each valve tried on a test rig with real gas.",
+  "size": {
+   "how": "measured",
+   "from": "one in every door of the exhaust side, middle at Z 1313, radius 580: scaled from the Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, numbers in dense/maker.json; spring and plates inside are ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952: over fifty explosions, \"slow rate of pressure drop below zero\""
+ },
+ {
+  "kinds": [
+   "tie_rod"
+  ],
+  "name": "tie rods",
+  "does": "Thirty-two rods run from the cylinder block to the underside of the bedplate. Stretched like springs, they keep all joints of the engine closed against the firing force.",
+  "without": "The pull of the lid at each firing, more than a thousand tonnes, would have to go through the smaller bolts of the frame.",
+  "made": "Forged round bar, straightened, turned, thread rolled at both ends, tested by ultrasound; pulled by two hydraulic jacks at once while the main bearing caps are still loose.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json: 9550 long, 1220 kg (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3); the thickness, 144 from end to end, follows from that mass; the younger sister X92DF has M150 (its Maintenance Manual, tightening instructions, position 35); our thread and its pitch are assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 13: columns and blocks are \"all secured by pre-tensioned vertical tie rods\""
+ },
+ {
+  "kinds": [
+   "tie_rod_nut",
+   "tie_rod_washer",
+   "tie_rod_cap"
+  ],
+  "name": "nuts, washers and caps of the tie rods",
+  "does": "The nut holds the stretched rod, the washer lies under it, the cap covers the upper thread.",
+  "without": "The stretched rod would have nothing to hold it.",
+  "made": "Nut and washer turned from tempered forging, faces ground square to the thread; cap drawn from sheet and greased inside.",
+  "size": {
+   "how": "assumed",
+   "from": "sized to the rod for the assumed pull of 660 tonnes (params/structure.json)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tie_rod_tube",
+   "tie_rod_centring_ring"
+  ],
+  "name": "tubes and centring rings of the tie rods",
+  "does": "A tube goes round the rod inside the crankcase; bronze rings stand between rod and tube.",
+  "without": "The rod would stand bare in the crankcase.",
+  "made": "Drawn tube welded into the column ribs, rings cast in two halves and pinned round the rod before it is lowered.",
+  "size": {
+   "how": "assumed",
+   "from": "where and how the rods are steadied is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "inside_rung_*"
+  ],
+  "name": "rungs inside the frame",
+  "does": "Steps from the lower door up to the crosshead and the gland.",
+  "without": "There would be no steps between the lower door and the gland.",
+  "made": "Round bar bent to a stirrup, both feet welded to the column wall, tried with a hammer.",
+  "size": {
+   "how": "assumed",
+   "from": "length follows the leg of the column at each height"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "guide_oil_*"
+  ],
+  "name": "oil pipes and nozzles of the guides",
+  "does": "Bring oil through the wall and spray it on the tracks, six jets to each pipe.",
+  "without": "The rails would have no nozzles over their tracks.",
+  "made": "Steel tube bent and drilled in a jig, brass nozzles screwed in, clipped to the column and blown through before the first start.",
+  "size": {
+   "how": "assumed",
+   "from": "route and jet count are our drawing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "inside_lamp_*",
+   "inside_cable_gland"
+  ],
+  "name": "lamps in the crankcase",
+  "does": "Light the crosshead through the sight glass and for people at work inside.",
+  "without": "The crankcase would have no lamps of its own.",
+  "made": "Cast body with a thick glass on a flat seal, wire guard, cable through a gland; gas-tight type tested by its maker.",
+  "size": {
+   "how": "assumed",
+   "from": "size of a common bulkhead lamp"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "probe_wall_gland*",
+   "crosshead_temperature_probe*",
+   "frame_cable_clip"
+  ],
+  "name": "temperature probes near the crosshead",
+  "does": "Feel the oil thrown off by the crosshead bearing on each side; clips lead the cables along the column.",
+  "without": "Nobody would be told when a crosshead bearing gets warm.",
+  "made": "Sealed stainless probe on a bent bracket, cable clipped every few hundred millimetres and led out by a gland.",
+  "size": {
+   "how": "assumed",
+   "from": "place is ours: near the falling oil and clear of the shoes"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "that the crosshead bearing needs help with its oil: Technology Review p. 14"
+ },
+ {
+  "kinds": [
+   "crosshead_oil_wall_sleeve"
+  ],
+  "name": "wall sleeve of the crosshead oil pipe",
+  "does": "A short tube through both sheets of the wall, for the pipe that feeds the swinging oil arm.",
+  "without": "The pipe would have to go through a bare hole in the sheet.",
+  "made": "Cut from thick tube, ends faced, welded to both sheets and left with an even gap for the pipe.",
+  "size": {
+   "how": "computed",
+   "from": "dense/subs/frame.py: length is the thickness of our double wall; bore follows the oil pipe of this model"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_mist_*"
+  ],
+  "name": "intake of the oil mist detector",
+  "does": "A funnel under a splash shield draws air from each crank space to an instrument that looks for smoke.",
+  "without": "The fog that comes from a hot bearing would not be noticed early.",
+  "made": "Funnel spun from stainless sheet on a threaded tube, shield folded and welded above it so that drops run past.",
+  "size": {
+   "how": "assumed",
+   "from": "a sampling head at each cylinder is our drawing; alarm and slow-down are published (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11)"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952, p. 597: the fog is thick long before it can explode"
+ },
+ {
+  "kinds": [
+   "thrust_bearing_cover",
+   "thrust_bearing_cover_gasket"
+  ],
+  "name": "inspection cover of the thrust bearing",
+  "does": "A bolted panel in the end wall, above the collar. Behind it stand the fore thrust pads and main bearing 2.",
+  "without": "The end wall would have no opening above the collar.",
+  "made": "Plate cut to the arch of the hood, ring segment and ribs welded on, holes drilled through into the wall, laid on a flat gasket.",
+  "size": {
+   "how": "assumed",
+   "from": "the manual names an inspection cover of the thrust bearing in main bearing girder 2 (Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 9-34); its shape is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "free_end_wall_*",
+   "driving_end_wall_plate",
+   "free_end_opening_gasket",
+   "end_wall_rib_*",
+   "end_wall_bracket",
+   "end_wall_hand_hole_cover",
+   "hand_hole_cover_handle",
+   "driving_end_hood_collar"
+  ],
+  "name": "end walls of the frame",
+  "does": "Close the crankcase at the two ends and stiffen the last columns lengthwise.",
+  "without": "The crankcase would be open at both ends.",
+  "made": "One sheet per end, flame-cut, ribs welded on the outside, screwed to the last column over a seal.",
+  "size": {
+   "how": "assumed",
+   "from": "spans the drawn columns; ribs placed round the brackets of the platforms"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "engine_name_board*",
+   "name_board_distance_piece",
+   "data_plate_*",
+   "rivet_5"
+  ],
+  "name": "name board and data plates",
+  "does": "Say what engine this is and carry the numbers an inspector asks for.",
+  "without": "The engine would carry no board with her name.",
+  "made": "Board cut from sheet and painted, letters cut out and stuck on, plates etched and riveted.",
+  "size": {
+   "how": "assumed",
+   "from": "our own board and text"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crankcase_vent_*",
+   "flange_114_vent",
+   "gasket_114_vent",
+   "clamp_half_114",
+   "clamp_foot_114_*"
+  ],
+  "name": "vent of the crankcase",
+  "does": "A pipe from the end wall leads warm mist up to open deck.",
+  "without": "The crankcase would have no vent pipe here.",
+  "made": "Steel tube bent hot, flange welded on and screwed to a faced pad, clamped to the end wall so that it cannot shake.",
+  "size": {
+   "how": "published",
+   "from": "100 bore: list of pipe connections of the maker, number 30c, in dense/maker.json; its way along the end wall is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wall_gear_case_*",
+   "gear_case_spray_pipe_cover"
+  ],
+  "name": "case of the intermediate gear",
+  "does": "A box outside the wall of the gear bay encloses the wheel that reaches beyond it; the hood of the supply unit stands on its top flange.",
+  "without": "The part of the wheel that reaches beyond the wall would turn in the open.",
+  "made": "Side sheets and a folded skin welded up, top flange faced and drilled from the template of the hood, small cover over the spray pipe.",
+  "size": {
+   "how": "computed",
+   "from": "dense/subs/frame.py: drawn 45 outside the tooth tips of the wheel in dense/layout.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m*"
+  ],
+  "name": "screws and nuts of the frame",
+  "does": "Fasten covers, handles, plates and the end walls so that a person can open them with ordinary spanners.",
+  "without": "Covers, handles and plates of the frame would have nothing to hold them.",
+  "made": "Standard bolts: headed cold, threads rolled, galvanised; tapped holes blown clean before they go in.",
+  "size": {
+   "how": "assumed",
+   "from": "metric sizes picked by the thickness of what they hold"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

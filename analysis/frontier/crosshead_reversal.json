@@ -1,0 +1,185 @@
+{
+ "mass_on_pin_kg": 12984,
+ "all_four": [
+  {
+   "rpm": 102,
+   "load_pct": 100,
+   "pscav_bar": 3.65,
+   "min_kN": -313,
+   "at": 316,
+   "deg_lifted": 26,
+   "max_MN": 7.92
+  },
+  {
+   "rpm": 92.7,
+   "load_pct": 75,
+   "pscav_bar": 2.73,
+   "min_kN": -278,
+   "at": 316,
+   "deg_lifted": 27,
+   "max_MN": 8.33
+  },
+  {
+   "rpm": 85,
+   "load_pct": 58,
+   "pscav_bar": 2.09,
+   "min_kN": -246,
+   "at": 317,
+   "deg_lifted": 28,
+   "max_MN": 7.63
+  },
+  {
+   "rpm": 80,
+   "load_pct": 48,
+   "pscav_bar": 1.74,
+   "min_kN": -214,
+   "at": 317,
+   "deg_lifted": 28,
+   "max_MN": 7.27
+  },
+  {
+   "rpm": 75,
+   "load_pct": 40,
+   "pscav_bar": 1.49,
+   "min_kN": -173,
+   "at": 317,
+   "deg_lifted": 26,
+   "max_MN": 6.9
+  },
+  {
+   "rpm": 70,
+   "load_pct": 32,
+   "pscav_bar": 1.36,
+   "min_kN": -108,
+   "at": 317,
+   "deg_lifted": 22,
+   "max_MN": 6.67
+  },
+  {
+   "rpm": 65,
+   "load_pct": 26,
+   "pscav_bar": 1.24,
+   "min_kN": -47,
+   "at": 316,
+   "deg_lifted": 15,
+   "max_MN": 6.38
+  },
+  {
+   "rpm": 60,
+   "load_pct": 20,
+   "pscav_bar": 1.17,
+   "min_kN": 13,
+   "at": 314,
+   "deg_lifted": 0,
+   "max_MN": 6.14
+  },
+  {
+   "rpm": 55,
+   "load_pct": 16,
+   "pscav_bar": 1.12,
+   "min_kN": 69,
+   "at": 312,
+   "deg_lifted": 0,
+   "max_MN": 5.85
+  },
+  {
+   "rpm": 50,
+   "load_pct": 12,
+   "pscav_bar": 1.09,
+   "min_kN": 117,
+   "at": 310,
+   "deg_lifted": 0,
+   "max_MN": 5.53
+  }
+ ],
+ "one_of_four_cut_out": [
+  {
+   "rpm": 85,
+   "load_pct": 58,
+   "pscav_bar": 2.71,
+   "min_kN": -28,
+   "at": 313,
+   "deg_lifted": 10,
+   "max_MN": 9.23
+  },
+  {
+   "rpm": 80,
+   "load_pct": 48,
+   "pscav_bar": 2.29,
+   "min_kN": -32,
+   "at": 313,
+   "deg_lifted": 11,
+   "max_MN": 8.67
+  },
+  {
+   "rpm": 75,
+   "load_pct": 40,
+   "pscav_bar": 1.92,
+   "min_kN": -37,
+   "at": 314,
+   "deg_lifted": 12,
+   "max_MN": 8.02
+  },
+  {
+   "rpm": 70,
+   "load_pct": 32,
+   "pscav_bar": 1.67,
+   "min_kN": -16,
+   "at": 314,
+   "deg_lifted": 9,
+   "max_MN": 7.5
+  },
+  {
+   "rpm": 65,
+   "load_pct": 26,
+   "pscav_bar": 1.44,
+   "min_kN": 10,
+   "at": 314,
+   "deg_lifted": 0,
+   "max_MN": 6.95
+  },
+  {
+   "rpm": 60,
+   "load_pct": 20,
+   "pscav_bar": 1.29,
+   "min_kN": 47,
+   "at": 313,
+   "deg_lifted": 0,
+   "max_MN": 6.5
+  },
+  {
+   "rpm": 55,
+   "load_pct": 16,
+   "pscav_bar": 1.2,
+   "min_kN": 88,
+   "at": 311,
+   "deg_lifted": 0,
+   "max_MN": 6.07
+  },
+  {
+   "rpm": 50,
+   "load_pct": 12,
+   "pscav_bar": 1.14,
+   "min_kN": 128,
+   "at": 309,
+   "deg_lifted": 0,
+   "max_MN": 5.67
+  }
+ ],
+ "lift_starts_at_rpm": {
+  "all_four": 61.2,
+  "one_cut_out": 66.8,
+  "step_half_degree": [
+   61.2,
+   66.8
+  ],
+  "mass_minus_10pct": [
+   64.6,
+   100.2
+  ],
+  "mass_plus_10pct": [
+   58.5,
+   61.7
+  ]
+ }
+}

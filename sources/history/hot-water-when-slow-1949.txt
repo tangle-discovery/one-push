@@ -1,0 +1,10 @@
+The Engineer, 22 April 1949, p.453, on a Dutch engine run on boiler oil. https://archive.org/details/sim_engineer_1949-01-28_187_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+When running on boiler fuel it is imperative for perfect combustion that high cooling water temperatures in cylinder jackets and covers be maintained, and this not only on full load, but especially when running at lower speeds. High cooling water temperatures have an important improving effect on the wear of liners and piston rings. It may, therefore, be expected that good 453 results can be obtained if the quantity of cooling water can be automatically regulated in accordance with the heat to be transferred to the cooling water at different loads. In order to get the same cooling water inlet and outlet temperatures under these load conditions, the amount of cooling water must be almost proportional to the quantity of fuel injected. Such a regulating device has been developed on the new engine, embodying a regulating valve in the cooling water circuit, coupled to the fuelcontrol lever. By this method the engineer is freed from the necessity of effecting this regulation
+
+---
+
+MAN Energy Solutions Service Letter SL2019-687, p.2. https://www.man-es.com/docs/default-source/service-letters/sl2019-687.pdf?sfvrsn=4fba319_6
+
+In Service Letter SL2019-671 it is stated for the JBB and the load dependent cylinder liner (LDCL) cooling water system that closing down the LDCL system and deactivating any JBB system is recommended when using up to 0.50% S VLSFO.

@@ -1,0 +1,678 @@
+[
+ {
+  "kinds": [
+   "connecting_rod"
+  ],
+  "name": "Connecting rod",
+  "does": "Joins the crosshead, which goes up and down, to the crank, which goes round.",
+  "without": "Crosshead and crank would have nothing between them.",
+  "made": "Forged in one piece. Shank, joint faces, bores and nut seats machined; between the shank and the two ends the skin of the forge stays. Oil hole drilled through its length, tested with ultrasound.",
+  "size": {
+   "how": "published",
+   "from": "4170 long over all, 7900 kg with its bearings: Sulzer RTA96C Marine Installation Manual, issue V.04, page H-4. Between centres 2900 is computed from the maker's table of forces, 10 mm either way; the shank, 360 across and parallel over its middle, is scaled from his removal sheet, 10 mm either way; that it is round is ours, the sheet shows one view. With our loads it is pressed with 84 MPa and bent with up to 26 more, 3.6 times below an assumed yield of 400; full pressure of a standing engine is 3.6 times below its buckling load (dense/proofs/rod/shank.py)"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bottom_end_cap"
+  ],
+  "name": "Bottom end cover",
+  "does": "The lower half of the bearing round the crank pin. It carries the running gear when the rod is pulled upward.",
+  "without": "The rod would lift off the crank wherever the moving weights pull upward.",
+  "made": "Forged steel, joint face milled, bored together with the rod, marked as its pair.",
+  "size": {
+   "how": "published",
+   "from": "1410 by 675 by 370: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14"
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/crosshead_reversal.mjs: near the top the pull changes sides when little gas presses"
+ },
+ {
+  "kinds": [
+   "bottom_end_shell_*",
+   "bottom_end_white_metal_*"
+  ],
+  "name": "Bottom end shells",
+  "does": "Thin steel half rings lined with white metal, a soft alloy of tin that takes in dirt before it can scratch the pin.",
+  "without": "Steel would run on steel, with nothing soft to take in a grain of grit.",
+  "made": "Steel plate rolled to a half ring, white metal cast on and bonded, bored thin, checked with ultrasound for loose spots.",
+  "size": {
+   "how": "published",
+   "from": "Shell 1030 outside, 370 long, 91 kg: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14. Metal 5 thick is assumed; the free space of 0.7 mm lies within the 0.65 to 0.95 of the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), table 3-9, a younger engine of the family. The sheet shows the shell plain, so the half that the rod presses on the pin has no groove; that the oil comes round behind it and in at the two horns is ours"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Principles of Naval Engineering, 1970, pdf p. 109: fine particles \"can become embedded in the bearing metal\""
+ },
+ {
+  "kinds": [
+   "bottom_end_shim_*",
+   "crosshead_shim_*"
+  ],
+  "name": "Bearing shims",
+  "does": "Thin plates in the joint of a bearing. Taking one out closes the bearing after wear.",
+  "without": "The joint of the bearing would have no plates to take out.",
+  "made": "Punched from rolled steel sheet of exact thickness, thickness etched on the tongue.",
+  "size": {
+   "how": "assumed",
+   "from": "1.2 to 2 mm thick, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bottom_end_stud",
+   "bottom_end_seat_washer",
+   "bottom_end_hydraulic_nut",
+   "stud_thread_cap"
+  ],
+  "name": "Bottom end studs",
+  "does": "Two long studs hold the lower cover. An oil jack stretches them, the round nut is turned down by hand and keeps the stretch.",
+  "without": "A stud that is only finger-tight would feel the whole pull come and go at each turn.",
+  "made": "Forged alloy bar, waist turned and polished, thread M110 rolled, searched for cracks with magnetic powder.",
+  "size": {
+   "how": "published",
+   "from": "Two of M110 by 6, 1145 long: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14; hydraulic tightening: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 21. Nut and washer assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "NASA Fastener Design Manual, 1990, pdf p. 17: the alternating load on a stretched bolt is only the \"portion above\" its stretch"
+ },
+ {
+  "kinds": [
+   "bottom_end_nut_lock",
+   "nut_lock_bolt_m12",
+   "nut_lock_tab_washer",
+   "stud_cap_set_screw"
+  ],
+  "name": "Locks of the bottom end nuts",
+  "does": "A toothed piece bolted against the round nut, as its lock.",
+  "without": "The nut would have no lock.",
+  "made": "Cut from plate, teeth milled to fit the holes of the nut, screw secured with a bent washer.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that shaking loosens nuts: NASA Fastener Design Manual, 1990, pp. 10 to 12"
+ },
+ {
+  "kinds": [
+   "bottom_end_dowel",
+   "crosshead_cap_dowel"
+  ],
+  "name": "Dowels of the bearing covers",
+  "does": "Bring each cover back to the place where it stood when the bearing was bored.",
+  "without": "The cover would have no dowels to set its place.",
+  "made": "Pins hardened and ground, holes reamed through both parts together.",
+  "size": {
+   "how": "assumed",
+   "from": "Diameter and place assumed after the space beside the studs"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lifting_hole_plug_m48",
+   "cap_drain_plug",
+   "cap_lifting_plug_m30"
+  ],
+  "name": "plugs of the lifting and drain holes",
+  "does": "Most close threads that are used when cover or rod is hung on a chain. The four brass ones of each cylinder close drain holes in the bottom end cap.",
+  "without": "The threads for lifting and the drain holes would stand open.",
+  "made": "Turned from bar, thread cut, hexagon hole broached, set in with paste.",
+  "size": {
+   "how": "assumed",
+   "from": "Threads chosen for the weights"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "return_box_drain_plug"
+  ],
+  "name": "Drain plug of the oil box",
+  "does": "Empties the last oil from the box under the standpipe.",
+  "without": "The oil box would have no hole at the bottom to empty it.",
+  "made": "Turned from hexagon bar, thread cut, sealed with a copper ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Common pipe plug, thread assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_bearing_cap"
+  ],
+  "name": "Crosshead bearing cover",
+  "does": "One piece that bridges the pin on both sides, with a window in the middle through which the piston rod stands on the pin. It holds the rod to the crosshead.",
+  "without": "Nothing would hold the connecting rod to the crosshead pin from above.",
+  "made": "Forged, milled, bored together with the head of the rod.",
+  "size": {
+   "how": "published",
+   "from": "1250 by 615 by 880: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14, one piece of 854 kg as drawn there, ours 860 kg. Radii, ribs and the outline of the window are assumed"
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "crosshead_shell_*",
+   "crosshead_white_metal_*"
+  ],
+  "name": "Crosshead shells",
+  "does": "The bearing that carries most and moves least. The lower shell runs the full width of the pin, with grooves that spread oil under it.",
+  "without": "The pin only swings and moves slowly, so it drags in little oil. That is why it is also given oil at higher pressure.",
+  "made": "Thin steel half ring, white metal cast on, bored to a mirror, oil grooves milled.",
+  "size": {
+   "how": "published",
+   "from": "Full-width lower half and oil of its own at higher pressure: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 14; shell 940 outside: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14. Grooves assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 14: the separate oil supply \"lifts the crosshead pin off the shell during every revolution\""
+ },
+ {
+  "kinds": [
+   "crosshead_stud_m80",
+   "crosshead_nut_m80",
+   "crosshead_stud_washer"
+  ],
+  "name": "Crosshead bearing studs",
+  "does": "Four studs clamp the cover over the pin.",
+  "without": "The cover would have nothing to hold it over the pin.",
+  "made": "Alloy bar, waisted, thread rolled, nuts turned, tightened by oil pressure.",
+  "size": {
+   "how": "published",
+   "from": "Four of M80 by 6, 813 long: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14; nuts assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_nut_lock_plate",
+   "lock_plate_screw_m12",
+   "lock_plate_tab_washer_m12",
+   "crosshead_nut_witness_mark"
+  ],
+  "name": "Locks of the crosshead nuts",
+  "does": "A plate stops the nut; a line of paint across nut and cover shows at a glance if it has moved.",
+  "without": "The nuts would have no lock and no line of paint.",
+  "made": "Plate cut and drilled, screw locked by a bent washer, line painted after tightening.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "crosshead_pin"
+  ],
+  "name": "Crosshead pin",
+  "does": "A round block of steel as thick as a barrel. Piston rod on top, connecting rod below, a shoe round each end.",
+  "without": "Piston rod and connecting rod would have no joint between them.",
+  "made": "Forged, turned to one thickness, bored for oil and hollowed at the ends, flat milled for the rod, surface ground and then polished with emery cloth.",
+  "size": {
+   "how": "computed",
+   "from": "900 thick, worked out from the size of its shell on page K-14 of Sulzer RTA96C Marine Installation Manual, issue V.04, 15 mm either way. One thickness from end to end after figures 8-51 and 8-52 of the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), where it is 920. Length 1364 is assumed, and so are the bores: the one along the pin, 442 wide, was chosen so that the weight comes out right; with its shoes the maker's weighs 7460 kg (page H-4), ours 7466 kg"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pin_bore_plug"
+  ],
+  "name": "Plugs of the pin",
+  "does": "Close both ends of the long oil bore in the pin.",
+  "without": "The oil bore in the pin would be open at both ends.",
+  "made": "Turned from bar, thread cut, hexagon hole broached, sealed with a ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Diameter 110, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "shoe_holding_plate",
+   "shoe_plate_bolt_m16",
+   "shoe_plate_tab_washer"
+  ],
+  "name": "Holding plates of the shoe",
+  "does": "Two flat bars on each shoe lie in a slot of the pin and hold pin and shoe together.",
+  "without": "Pin and shoe would have no bars to hold them together.",
+  "made": "Cut from flat bar, drilled, bolts locked with bent washers.",
+  "size": {
+   "how": "assumed",
+   "from": "That there are two, held by bolts and tab washers: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), section 8.6.2, step 44; size assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "guide_shoe",
+   "guide_shoe_bush"
+  ],
+  "name": "Guide shoe",
+  "does": "Slides up and down on a rail in the column and keeps the crosshead on its straight way.",
+  "without": "The sideways push of the slanting rod, about 100 tonnes, would go into the piston rod.",
+  "made": "Cast in steel, ribs cleaned, sliding faces milled, bore for the pin fitted with a bronze bush.",
+  "size": {
+   "how": "assumed",
+   "from": "Height and width follow the rails, which are scaled from the section; that shoe, pin and shoe come apart in this order and leave by the door of the crankcase: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), section 8.6.2"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Wikipedia, Crosshead: used \"to eliminate sideways force on the piston\""
+ },
+ {
+  "kinds": [
+   "guide_shoe_white_metal*",
+   "guide_side_strip*"
+  ],
+  "name": "Sliding faces of the shoe",
+  "does": "White metal on the wide faces, bronze strips along the edges with shims behind them.",
+  "without": "The shoe would have no white metal and no bronze on its faces.",
+  "made": "White metal cast on and planed, strips milled and screwed on over shims until the play is right.",
+  "size": {
+   "how": "assumed",
+   "from": "Three short oil slots with a hole in the middle on each face, after the photograph of crossheads on page 15 of Wartsila RT-flex96C and RTA96C Technology Review, 01.2007; how many, and their distance of 290, are scaled there and rough. Lateral play 0.2 to 0.6 mm in all on the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), table 3-5, ours follows it; thickness assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "side_strip_screw_m16"
+  ],
+  "name": "Screws of the side strips",
+  "does": "Hold the bronze strips, sunk below the sliding face.",
+  "without": "The strips would have nothing to hold them to the shoe.",
+  "made": "Countersunk heads, thread rolled, each secured by a punch mark in the bronze.",
+  "size": {
+   "how": "assumed",
+   "from": "M16, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "shoe_wiper*",
+   "wiper_screw_m8"
+  ],
+  "name": "Wipers of the shoe",
+  "does": "A felt or rubber lip at the end of the shoe, on the rail.",
+  "without": "The end of the shoe would have no lip.",
+  "made": "Lip cut from sheet, steel keeper bent, screwed on.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "plate_rivet",
+   "*number_plate_*",
+   "fuel_side_mark_plate",
+   "exhaust_side_mark_plate"
+  ],
+  "name": "Marks on rod and cover",
+  "does": "Number of the cylinder and the side that faces the fuel pumps.",
+  "without": "Rod and cover would carry no number and no sign for their side.",
+  "made": "Thin steel stamped with letters, riveted on.",
+  "size": {
+   "how": "published",
+   "from": "Way of counting from the propeller end: Sulzer RTA96C Marine Installation Manual, issue V.04, page B-4; the plates are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "toggle_link_*",
+   "toggle_joint_bush",
+   "toggle_weld_*"
+  ],
+  "name": "Swinging oil pipes",
+  "does": "Two hinged arms, each with two pipes. They follow the crosshead up and down and bring it oil. Both pipes take it from the same hollow hinge pin; it passes from pipe to pin through windows in the bronze bushes.",
+  "without": "A hose in its place would be bent more than a hundred times a minute.",
+  "made": "Steel tubes welded to bored eyes, stress relieved, bushes pressed in, bored on a jig so that the hinges are parallel.",
+  "size": {
+   "how": "published",
+   "from": "980 and 590 between the hinges: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-16. There the upper arm is a fork with one tube on either side of the lower one; ours hang side by side. The place of the fixed hinge was searched over a whole turn: the elbow stays 45 clear of the wall. Oil at 10 to 12 bar for the crosshead: Sulzer RTA96C Marine Installation Manual, issue V.04, page C-10"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "our sum: 102 bends a minute, day and night"
+ },
+ {
+  "kinds": [
+   "toggle_pipe_yoke_*",
+   "yoke_bolt_m10",
+   "yoke_nut_m10"
+  ],
+  "name": "Yokes of the swinging pipes",
+  "does": "Tie the two pipes of an arm to each other halfway.",
+  "without": "The two pipes of an arm would be tied together only at their ends.",
+  "made": "Halves pressed from strip, drilled, bolted.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "swivel_*",
+   "seal_drain_hose",
+   "hose_ferrule"
+  ],
+  "name": "Hinges of the swinging pipes",
+  "does": "Hollow pins on which the arms swing while the oil passes through them. A hose leads away what the seals let by.",
+  "without": "The arms of the swinging pipes would have no pins to turn on.",
+  "made": "Pins turned, bored and ground, bushes of bronze, rubber seals in a turned carrier, cover screwed on.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore 80 chosen for the flow of 154 cubic metres an hour for fourteen crossheads, which is published in the RT-flex96C-B Marine Installation Manual, part 1. Oil windows and grooves leave 34 of 66 mm of running length in the short bushes and 202 of 250 in the long one; the load on that area is not calculated"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_oil_arm",
+   "oil_arm_bolt_m24",
+   "oil_arm_lockwire"
+  ],
+  "name": "Oil arm on the pin",
+  "does": "Bolted to the pin; the last hinge sits on it, and oil passes through it into the bores of the pin.",
+  "without": "The last hinge of the swinging pipes would have nothing to sit on at the pin.",
+  "made": "Forged or cast, saddle bored to the pin, oilways drilled and plugged, bolts wired together.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "toggle_wall_bearing",
+   "wall_bearing_bolt_m24",
+   "wall_bearing_tab_washer"
+  ],
+  "name": "Wall bearing of the pipes",
+  "does": "The fixed end on the crankcase wall from which the first arm swings.",
+  "without": "The first arm of the swinging pipes would have no fixed end.",
+  "made": "Welded from plate, bored in one setting, bolted to a pad on the wall.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crosshead_oil_feed_pipe",
+   "feed_flange",
+   "feed_flange_gasket",
+   "feed_flange_stud",
+   "feed_flange_nut",
+   "feed_foot_weld",
+   "feed_pipe_weld",
+   "flange_76.1_190",
+   "gasket_76.1_190"
+  ],
+  "name": "Oil feed on the wall",
+  "does": "Leads oil from the main outside the engine to the first hinge.",
+  "without": "No oil would come to the first hinge of the crosshead's pipes.",
+  "made": "Steel tube bent, flanges welded, pickled, flushed until a filter cloth stays clean.",
+  "size": {
+   "how": "assumed",
+   "from": "Bore from the flow; route ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "clamp_half_*",
+   "clamp_foot_*"
+  ],
+  "name": "Pipe clamps",
+  "does": "Hold the feed pipes to the wall of the crankcase.",
+  "without": "The pipe would be held only at its two ends.",
+  "made": "Pressed from strip, feet cut from flat bar and welded to the wall.",
+  "size": {
+   "how": "assumed",
+   "from": "For tubes of 88.9 and 20 mm"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "piston_oil_return_cup",
+   "return_cup_bolt_m16",
+   "return_nozzle_pipe",
+   "return_pipe_strut",
+   "strut_bolt_m10",
+   "strut_u_bolt",
+   "u_bolt_nut_m9"
+  ],
+  "name": "Oil cup and nozzle",
+  "does": "The cup rides on the crosshead, catches the warm oil of the piston and sends it through a pipe that dips in a slotted tube.",
+  "without": "The warm oil of the piston would not be caught at the crosshead.",
+  "made": "Cup cast or welded, faced, pipe bent and welded, strut screwed on against shaking.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design in the manner of older engines, where the outlet runs into an open funnel (Motorship, July 1919)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "slotted_standpipe",
+   "standpipe_slot_edge*",
+   "standpipe_cap",
+   "standpipe_square_flange",
+   "standpipe_weld"
+  ],
+  "name": "Slotted standpipe",
+  "does": "A tall fixed tube with a slot in its side. The nozzle runs up and down in the slot and pours the oil in.",
+  "without": "The nozzle at the crosshead would have no tube to pour into.",
+  "made": "Tube slotted on a milling machine, edges stiffened with bars, flange and cap welded.",
+  "size": {
+   "how": "computed",
+   "from": "Slot as long as the stroke of 2500 and the nozzle need (dense/subs/running.py); tube assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "return_oil_box",
+   "return_box_gasket",
+   "return_box_bolt_m12",
+   "return_box_nut_m12",
+   "return_box_drain_pipe"
+  ],
+  "name": "Oil box under the standpipe",
+  "does": "Collects the oil and leads it past the feelers to the sump.",
+  "without": "The oil from the standpipe would have no box to run into.",
+  "made": "Welded from plate, faced for its gasket, tested with oil and chalk.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flow_sensor_*",
+   "temperature_sensor_*"
+  ],
+  "name": "Flow and temperature feelers",
+  "does": "Tell the control system when the oil of a piston stops or runs too hot.",
+  "without": "A crown without oil would be 300 degrees hotter after seven minutes, by our model, and nobody would be told.",
+  "made": "Bought instruments in stainless pockets, cables screened.",
+  "size": {
+   "how": "published",
+   "from": "No flow stops the engine after 15 seconds, 80 degrees gives the alarm: RT-flex96C-B Marine Installation Manual, part 2, page 17-11. The instruments themselves are assumed"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/cold_pipe.mjs: 300 degrees hotter after 6.8 minutes, the crown taken as one lump"
+ },
+ {
+  "kinds": [
+   "drain_pipe_hanger",
+   "hanger_bolt_m10",
+   "hanger_nut_m10",
+   "standpipe_bracket_*",
+   "standpipe_clamp_half",
+   "wall_foot_bolt_m16",
+   "clamp_bolt_m12",
+   "clamp_nut_m12"
+  ],
+  "name": "Brackets of the standpipe",
+  "does": "Hold the tall tube upright and exactly in the way of the nozzle.",
+  "without": "The tall tube would have no hold on its way up.",
+  "made": "Plates cut, welded, drilled with long holes, set by shims, then bolted hard.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design, reaching the wall where it is"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sensor_cable_*",
+   "sensor_box*",
+   "wear_sensor_box_plate",
+   "wear_sensor_cable*",
+   "sensor_wall_gland*"
+  ],
+  "name": "Cables and boxes of the feelers",
+  "does": "Bring the signals out of the oil spray to a dry box on the wall.",
+  "without": "The signals of the feelers would not come out of the crankcase.",
+  "made": "Oil-proof cable, brass glands, cast aluminium box with a screwed lid; a gland per cable, screwed through the wall and potted.",
+  "size": {
+   "how": "assumed",
+   "from": "Bought parts and our own routes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "shoe_oil_tray",
+   "tray_stud_m16",
+   "tray_nut_m16",
+   "tray_strainer"
+  ],
+  "name": "Oil tray of the shoe",
+  "does": "A shallow tray on top of the shoe. It catches falling oil and lets it run on the rail through a strainer.",
+  "without": "The falling oil would not be caught on top of the shoe.",
+  "made": "Bent from sheet, welded at the corners, set on studs.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wear_target_plate",
+   "target_screw_m8",
+   "wear_sensor",
+   "wear_sensor_nose",
+   "wear_sensor_nut",
+   "wear_sensor_bracket",
+   "sensor_bracket_stud",
+   "sensor_bracket_nut",
+   "sensor_foot_weld"
+  ],
+  "name": "Bearing wear watch",
+  "does": "A feeler on the column measures how low the shoe comes at the bottom of its stroke. If a bearing wears, it comes lower.",
+  "without": "How low the shoe comes would not be measured here.",
+  "made": "Bought feeler set with a gauge in its bracket, target plate ground flat.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design in the manner of wear alarms on such engines; gap assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m16",
+   "nut_m12",
+   "nut_m8"
+  ],
+  "name": "Screws of the running gear",
+  "does": "Small bolts for clamps, flanges and brackets in the crankcase.",
+  "without": "Clamps, flanges and brackets would have nothing to hold them to the running gear.",
+  "made": "Cold headed, thread rolled, tempered; nuts pressed and tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "M8 to M16, lengths from the parts they hold"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

@@ -1,0 +1,672 @@
+[
+ {
+  "kinds": [
+   "crank_web*"
+  ],
+  "name": "crank webs",
+  "does": "Two thick arms swing each crankpin 1250 out from the shaft axis. Pin and arms of a throw are one forging; the journals are shrunk into their holes.",
+  "without": "Crankpin and journals would have no arms between them.",
+  "made": "Forged under a press from one ingot with the pin, rough-turned, hardened and tempered, tips and pads machined, bore ground; heated until the journal slides in with a millimetre to spare.",
+  "size": {
+   "how": "measured",
+   "from": "web outline read from the section in the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1; semi-built with pin and web in one is published (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 14); the milled slope and the cones follow the photograph on p. 14 of the same review, their depth is chosen for the published 414.6 t, so that weight proves nothing about them; the driving-end half is 3.5 t lighter than the 214.6 t printed (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3), cause open; drawn as three pieces that meet at the machined shoulder"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crankpin"
+  ],
+  "name": "crankpins",
+  "does": "The polished surface on which the big end of the connecting rod turns.",
+  "without": "The big end of the connecting rod would have nothing to turn on.",
+  "made": "Turned with the webs in place on a lathe that swings round the pin, fillets rolled in, ground and polished with a belt.",
+  "size": {
+   "how": "published",
+   "from": "990 by 380: worked out from the spare shell in the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-14; it has no oil hole because oil comes down the rod; the fillets, radius 50 and let 40 deep into the webs, are assumed; pin and webs are one forging, not a joint, and are drawn as separate pieces only so that each can be shown"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_journal*"
+  ],
+  "name": "main journals",
+  "does": "The shaft runs in its bearings on these. Each is a separate hollow piece gripped by the webs on both sides.",
+  "without": "The throws would have nothing between them, and the main bearings nothing to carry.",
+  "made": "Forged, bored hollow, ground; cooled or its web heated, set to the exact crank angle and held until the shrink grips.",
+  "size": {
+   "how": "published",
+   "from": "990 from the bearing shells in the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-4; interference of 1/560 of the diameter, 1.77, is assumed and drawn: the bore of the web is that much smaller than the journal, so are the relief grooves 8 deep under the edges of the shrink fit"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "journal_with_coupling_flange*",
+   "coupling_spigot"
+  ],
+  "name": "flanged journals in the middle",
+  "does": "The shaft is made in two halves; flanges in the gear bay join them, a spigot centres them.",
+  "without": "The two halves of the shaft, 200 and 215 tonnes, could not be joined here.",
+  "made": "Forged with the flange on, faces turned dead square to the journal, bolt holes bored with both halves bolted together.",
+  "size": {
+   "how": "published",
+   "from": "two parts of 214.6 and 200.0 tonnes: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3; flange 1660 across and 140 thick are assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "a rival prints that such a shaft comes in two parts from nine cylinders on (K98ME-C7 guide, section 1.06); nobody says why"
+ },
+ {
+  "kinds": [
+   "coupling_bolt",
+   "coupling_nut",
+   "coupling_split_pin"
+  ],
+  "name": "bolts of the middle coupling",
+  "does": "Sixteen fitted bolts pass half the engine's power from one half shaft to the other; pins lock their castle nuts.",
+  "without": "The two half shafts would have no bolts between them.",
+  "made": "Ground to a fit of hundredths for its own hole and numbered with it, nut slotted, pin hole drilled when the nut is tight.",
+  "size": {
+   "how": "assumed",
+   "from": "count and size are ours; checked against half of 80080 kW at 102 turns (page/app/notes/lower.json)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "journal_end_cover"
+  ],
+  "name": "covers of the bores in the journals",
+  "does": "Discs close the hole that runs through each journal.",
+  "without": "The holes through the journals would be open.",
+  "made": "Turned from plate, holes drilled to a template, sunk below the end of the journal so that nothing stands into the way of the rod.",
+  "size": {
+   "how": "assumed",
+   "from": "our drawing; the bore of the crankpin has none: it is open in the photograph of the shaft (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 14)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "web_lifting_plug"
+  ],
+  "name": "plugs in the lifting holes",
+  "does": "Close the threads that were needed to lift the shaft.",
+  "without": "The threads used to lift the shaft would stand open.",
+  "made": "Turned from round bar with a socket in the head, screwed in below the surface and locked with a centre punch.",
+  "size": {
+   "how": "assumed",
+   "from": "thread chosen for the weight of one throw; the lifting plan would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "deflection_gauge_button"
+  ],
+  "name": "buttons for the web deflection gauge",
+  "does": "Two centres between the webs hold a dial gauge that shows how far a crank opens and closes in one slow turn.",
+  "without": "A bearing that has sunk could not be found by turning the shaft slowly and reading a gauge.",
+  "made": "Turned in brass, pressed into a drilled hole on both webs exactly opposite each other.",
+  "size": {
+   "how": "assumed",
+   "from": "the measurement and its limits are published (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-52); a brass button is our drawing"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 154: deflections are measured between the webs"
+ },
+ {
+  "kinds": [
+   "shrink_fit_witness_line"
+  ],
+  "name": "witness lines over the shrink fits",
+  "does": "A scribed and painted mark crosses the joint between journal and web. If the two halves no longer meet, the web has slipped.",
+  "without": "After a blow, say from water in a cylinder, nobody could see that the shaft is twisted in its joint.",
+  "made": "Scribed with a square after the last check of the crank angles, then painted white across.",
+  "size": {
+   "how": "published",
+   "from": "such marks and their use are in the RT-flex50-D Operation Manual of a smaller sister engine; length of the line is ours"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "sister engine's manual, pdf p. 171: \"If the marks are not in line, the crank has turned\""
+ },
+ {
+  "kinds": [
+   "counterweight_[0-9]*",
+   "counterweight_screw"
+  ],
+  "name": "counterweights",
+  "does": "Four throws near the ends of the shaft carry two steel segments each, opposite the crank. They take away part of the pull that the cranks leave over once a turn.",
+  "without": "The engine would rock harder from end to end, once in every turn.",
+  "made": "Sawn from plate, turned to the cone on the back of the web, bored for sunk screws.",
+  "size": {
+   "how": "computed",
+   "from": "fitted to the ends of the shaft is published (Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. D-2); the masses are the lightest that bring our own cranks near table 5.1; the seat is assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-2: counterweights at the ends \"reduce the first order mass moments\""
+ },
+ {
+  "kinds": [
+   "numeral_*_110_paint_white"
+  ],
+  "name": "painted crank numbers",
+  "does": "Large white figures on each web name the crank from inside the crankcase.",
+  "without": "The webs would carry no numbers.",
+  "made": "Milled 2.5 deep into the slope of both webs, then filled with paint.",
+  "size": {
+   "how": "assumed",
+   "from": "that the webs carry their number is ours; height chosen to be read from the door"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "free_end_shaft"
+  ],
+  "name": "free-end journal with detuner piston",
+  "does": "The first journal ends in a disc that works as the piston of the axial detuner, and behind it carries the damper. Two holes lead oil to the damper.",
+  "without": "Neither detuner nor damper would have a place on the shaft.",
+  "made": "Forged in one with its disc, turned, ring grooves cut, face drilled and tapped in a jig that fits the damper.",
+  "size": {
+   "how": "assumed",
+   "from": "diameter of the journal is published, and so is the length of this half of the shaft, 12.95 m (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3), which the end that centres the damper fills; disc, holes and the 400 across of that end are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "detuner_housing_*",
+   "detuner_cover_half",
+   "detuner_bracket"
+  ],
+  "name": "housing of the axial detuner",
+  "does": "A cylinder split at the axis, with oil on both sides of the disc. It stands on a bracket on the bedplate.",
+  "without": "The shaft would be free to shake lengthwise. The maker writes that this can strain it too much.",
+  "made": "Cast in halves, joint planed, bolted and bored as one, spot-faced under each nut, pressure-tested with oil.",
+  "size": {
+   "how": "assumed",
+   "from": "that an axial detuner sits at the free end is published (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 19); its inside is our drawing"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-8: axial vibration can bring \"excessive stresses in the crankshaft if no countermeasures are taken\""
+ },
+ {
+  "kinds": [
+   "detuner_piston_ring",
+   "shaft_seal_ring",
+   "seal_garter_spring"
+  ],
+  "name": "rings of the detuner",
+  "does": "Bronze rings round the disc and the shaft, in the gap to the casing.",
+  "without": "The disc and the shaft would have no rings round them.",
+  "made": "Cast in bronze, turned, split at an angle; coil springs hold the shaft rings together.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary section for these diameters"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "detuner_rear_*",
+   "detuner_front_*",
+   "throttle_block_*",
+   "throttle_spindle",
+   "throttle_oil_union",
+   "flange_38_92",
+   "gasket_38_92"
+  ],
+  "name": "pipes and throttle of the detuner",
+  "does": "Oil pushed out on one side flows through a narrow, adjustable gap to the other; there the motion turns to heat.",
+  "without": "The two sides of the detuner would have no pipe between them.",
+  "made": "Steel tubes with flanges, a drilled block with a needle spindle, all flushed; the spindle is set by hand.",
+  "size": {
+   "how": "assumed",
+   "from": "sizes are ours; pressure alarm at 1.7 bar is published (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-12)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "throttle_wall_plate",
+   "plate on four distance pieces*"
+  ],
+  "name": "wall plate of the throttle block",
+  "does": "Carries the throttle block of the detuner. Four distance pieces hold it clear of the leg of the first column, and four screws M16 go through them into the leg.",
+  "without": "The throttle block would have nothing to be screwed to at the column.",
+  "made": "Steel plate with four round distance pieces welded on, drilled through for the four screws into the column and tapped for the four that hold the block.",
+  "size": {
+   "how": "assumed",
+   "from": "plate 184 x 220, 20 thick, on distance pieces of 36 diameter: chosen by us so that the block stands clear of the column"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gauge_*"
+  ],
+  "name": "pressure gauges of the detuner",
+  "does": "Show the oil pressure on both sides of the disc.",
+  "without": "The detuner would have no gauges.",
+  "made": "Bronze tube bent to a hook, geared to a needle, calibrated against a dead weight.",
+  "size": {
+   "how": "assumed",
+   "from": "an ordinary dial of 90"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "damper_inner_star",
+   "damper_hub_bolt",
+   "damper_side_plate_*",
+   "damper_clamping_ring",
+   "damper_intermediate_piece",
+   "damper_spring_leaf_*"
+  ],
+  "name": "torsional vibration damper",
+  "does": "A heavy ring hangs on packs of steel leaves on the end of the shaft. When the shaft twists to and fro the ring lags, bends the leaves and squeezes oil.",
+  "without": "Nothing at this end would take energy out of the twisting. The shaft would swing further to and fro.",
+  "made": "Star and plates turned and bored, leaves cut from rolled spring steel, hardened and ground, packs wedged between the pieces, ring shrunk over them.",
+  "size": {
+   "how": "assumed",
+   "from": "that spring dampers are offered is published (Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. D-8); this one is our design and not a maker's"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-8: dampers take up part of the energy of the twisting"
+ },
+ {
+  "kinds": [
+   "free_end_casing_*",
+   "casing_*",
+   "free_end_stub_lid"
+  ],
+  "name": "casing of the free end",
+  "does": "A still drum four metres across over detuner and damper catches their oil. A manhole above and a round cover below let one look in; the top half lifts off.",
+  "without": "The oil of detuner and damper, some 10 to 20 cubic metres an hour, would run out at the free end.",
+  "made": "Rolled and welded from plate with ribs in front, flanges turned, parted 400 above the shaft, bolted to frame and bedplate.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, scaled, numbers in dense/maker.json: radius 1920, flange 2000, Y -1880 to -1018, ribs, manhole and lower cover. Plate thicknesses and bolts are ours; oil flow of 10 to 20 cubic metres an hour is published (Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. D-8)"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual p. D-8 prints 10 to 20 cubic metres of oil an hour"
+ },
+ {
+  "kinds": [
+   "sensor_drive_stub",
+   "sensor_house",
+   "sensor_house_lid",
+   "sensor_shaft_seal",
+   "sensor_toothed_disc",
+   "sensor_disc_nut",
+   "crank_angle_pickup"
+  ],
+  "name": "crank angle sensors",
+  "does": "A toothed disc turns with the shaft past six pickups in two separate systems. From them the engine knows when to inject.",
+  "without": "The engine has no camshaft to time the injection. Without these the computer would not know where the pistons are.",
+  "made": "Disc hobbed and balanced, housing cast and bored true to the shaft, pickups screwed in and set with a feeler.",
+  "size": {
+   "how": "assumed",
+   "from": "two independent sensors are published (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 8); disc and number of pickups are ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: the crank-angle sensors are doubled; injection and valves are timed by them"
+ },
+ {
+  "kinds": [
+   "crank_angle_cable_*",
+   "sensor_junction_box*",
+   "sensor_box_stay",
+   "box_cable_gland",
+   "cable_clip_12"
+  ],
+  "name": "cables of the crank angle sensors",
+  "does": "Lead the signals of the two systems on separate sides to separate boxes.",
+  "without": "The signals of the sensors would not reach their boxes.",
+  "made": "Screened cable cut to length, ends crimped and numbered, boxes on folded stays, glands tightened on the sheath.",
+  "size": {
+   "how": "assumed",
+   "from": "our own routing along the damper casing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crank_gear_wheel_half*",
+   "wheel_joint_dowel",
+   "gear_wheel_clamp_ring_half",
+   "clamp_screw_m*"
+  ],
+  "name": "gear wheel on the crankshaft",
+  "does": "A toothed rim in two halves is clamped round the middle coupling and drives the supply unit.",
+  "without": "The supply unit would have no wheel on the crankshaft to drive it.",
+  "made": "Halves of forged steel bolted and doweled, teeth hobbed as one wheel, hardened and ground; clamped by rings screwed through the coupling flange.",
+  "size": {
+   "how": "computed",
+   "from": "gear drive in the middle is published (Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 13); 183 teeth of module 20 are chosen so that the wheel meets an intermediate wheel that reaches the axis of the supply unit scaled from the outline drawing, dense/layout.py GEARS. Play of the teeth from the WinGD X92DF Maintenance Manual, table 3-11, a younger engine with the same train: 0.38 to 0.61 between this wheel and the next"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "intermediate_gear_wheel",
+   "axle_bush",
+   "axle_thrust_washer",
+   "intermediate_axle",
+   "axle_end_plate"
+  ],
+  "name": "intermediate gear wheel",
+  "does": "Bridges the distance from the crankshaft to the supply unit; it runs on a still axle in a lined bush.",
+  "without": "There would be no wheel between the crankshaft and the supply unit.",
+  "made": "Forged blank, hobbed and ground, bush pressed in and bored, axle ground and drilled for oil.",
+  "size": {
+   "how": "computed",
+   "from": "99 teeth of module 20 fit the size of the wheel scaled from the outline drawing, numbers in dense/maker.json; the place follows from mesh with both neighbours, dense/layout.py GEARS. Play of the teeth from the WinGD X92DF Maintenance Manual, table 3-11, a younger engine with the same train: 0.38 to 0.61 towards the shaft, 0.28 to 0.47 towards the supply unit"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "intermediate_axle_carrier*",
+   "carrier_distance_sleeve"
+  ],
+  "name": "carrier of the intermediate wheel",
+  "does": "Two plates bolted to the double column hold the still axle at both ends.",
+  "without": "The axle of the intermediate wheel would have nothing to sit in.",
+  "made": "Flame-cut from thick plate, both bored together with the axle hole, set on turned sleeves, bolts tightened after the tooth contact is blued.",
+  "size": {
+   "how": "assumed",
+   "from": "bolt places are tapped in our columns, dense/subs/frame.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "supply_gear_wheel",
+   "supply_wheel_key",
+   "supply_wheel_shaft"
+  ],
+  "name": "driving wheel of the supply unit",
+  "does": "The last wheel turns the camshaft of the fuel pumps 2.65 times as fast as the engine turns.",
+  "without": "The camshaft of the fuel pumps would have no wheel to turn it.",
+  "made": "Forged, hobbed, case-hardened and ground, keyed to a shaft whose ends are ground for the bushes and drilled for the camshafts.",
+  "size": {
+   "how": "measured",
+   "from": "axis at X -2400, Z 3750 and tip radius 711 scaled from the outline drawing, numbers in dense/maker.json; 69 teeth of module 20 fit them, module and number of teeth are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_spray_nozzle",
+   "gear_spray_*",
+   "spray_*"
+  ],
+  "name": "oil jets on the gear teeth",
+  "does": "Four jets at each mesh spray oil on the teeth where they meet.",
+  "without": "The meshes of the gears would have no jets.",
+  "made": "Tube drilled in a row, brass jets screwed in and aimed with a rod, stays screwed on from outside the carrier.",
+  "size": {
+   "how": "assumed",
+   "from": "jet count and place are our drawing"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that dry teeth seize: not tested"
+ },
+ {
+  "kinds": [
+   "crank_wheel_oil_shield_*",
+   "oil_shield_bracket"
+  ],
+  "name": "oil shield under the gear wheel",
+  "does": "A bent sheet between the big wheel and the oil in the pan.",
+  "without": "There would be no sheet between the big wheel and the oil in the pan.",
+  "made": "Three sheets rolled to one radius, joined at folded lugs, hung on brackets on the cross plates of the neighbouring girders.",
+  "size": {
+   "how": "computed",
+   "from": "dense/subs/shaft.py: radius is the wheel tip plus 18 of air"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_shaft"
+  ],
+  "name": "thrust shaft",
+  "does": "The last crank journal, the thrust collar, the journal of main bearing 1 and the coupling flange in one piece. The collar pushes on the pads and so on the ship.",
+  "without": "The push of the propeller would have no collar to act on.",
+  "made": "One forging, turned, both faces of the collar ground and lapped flat, bolt holes bored together with the flange of the ship's shaft.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-21, table 4.1 (places) and p. 18-115 (flange 1458 by 210, 24 holes of 95 on 1300); collar radius 1000 follows from the published pads, its thickness 148 is assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flywheel",
+   "flywheel_ring"
+  ],
+  "name": "flywheel",
+  "does": "Shifts the speed at which the shaft likes to swing to and fro. A toothed ring round its rim lets the turning gear take hold.",
+  "without": "The turning motor would have no teeth to push, and the shaft would swing at a slightly higher speed of its own.",
+  "made": "Turned from a forged or cast disc, bored to fit over the coupling flange, ring of teeth let in and bolted, balanced on rollers; it comes off aft when the propeller shaft is away.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27, scaled: rim 1979 and pitch circle 2000, Y 25155 to 25365. Table on p. 18-3 prints 4.17 m across for the family and masses of 6.45 to 7.80 t for other cylinder numbers, none for 14. 222 teeth of module 18 are ours"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"flywheel\": a heavier wheel lowers the shaft's own swinging speeds"
+ },
+ {
+  "kinds": [
+   "degree_ring",
+   "dead_centre_plate",
+   "numeral_*_34_plastic_black",
+   "numeral_*_44_plastic_black"
+  ],
+  "name": "degree ring",
+  "does": "A brass band with a line for each degree and a plate for each cylinder's dead centre.",
+  "without": "There would be no scale on which to read where the shaft stands.",
+  "made": "Band engraved on a dividing head, figures stamped and filled black, pinned on with the first crank exactly on top.",
+  "size": {
+   "how": "assumed",
+   "from": "one line per degree, width ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "degree_pointer",
+   "pointer_window_frame",
+   "pointer_window_pane"
+  ],
+  "name": "pointer and window",
+  "does": "A fixed pointer over the degree ring, read through a small window in the guard.",
+  "without": "The degree ring would have no pointer.",
+  "made": "Pointer cut from brass and filed to a point, set by a dial gauge on piston 1; pane held in a riveted frame.",
+  "size": {
+   "how": "assumed",
+   "from": "our own fitting"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flywheel_coupling_bolt",
+   "flywheel_coupling_nut*",
+   "flywheel_coupling_pin*"
+  ],
+  "name": "coupling bolts",
+  "does": "Twenty-four fitted bolts join the crankshaft to the shaft of the propeller and pass the whole power.",
+  "without": "Crankshaft and propeller shaft would have no bolts between them.",
+  "made": "Forged, ground to fit, threads cut; the castle nuts are turned on by an angle of 55 degrees and locked with pins.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-115: 95 thick, M85x4, nut 110 across and 88 high, 24 for 14 cylinders"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "flywheel_bolt",
+   "flywheel_nut"
+  ],
+  "name": "bolts of the flywheel",
+  "does": "Hold the wheel on the shoulder of the coupling flange.",
+  "without": "The flywheel would have no bolts of its own.",
+  "made": "Turned to a close fit, nuts tightened crosswise.",
+  "size": {
+   "how": "assumed",
+   "from": "the way they sit is read from the drawing on the same page; number and size are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "intermediate_shaft"
+  ],
+  "name": "first piece of the ship's shaft",
+  "does": "Takes the turning over from the engine to the long shaft of the propeller.",
+  "without": "Behind the coupling flange of the engine there would be nothing to turn.",
+  "made": "Forged with its flange on, turned over its whole length, aligned by the gap and sag of the flange before it is bolted.",
+  "size": {
+   "how": "assumed",
+   "from": "flange 1460 across is published; radius 430 is ours; the ship's shaft calculation would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "guard_*"
+  ],
+  "name": "guard round the flywheel",
+  "does": "Wire panels and sheets round the wheel, through which it can be seen.",
+  "without": "The flywheel would turn without a guard.",
+  "made": "Flat bar frames welded, wire mesh laid in, sheets folded, all painted yellow and screwed to posts.",
+  "size": {
+   "how": "assumed",
+   "from": "our own design with a hand's breadth of air to the wheel"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "speed_pickup",
+   "speed_pickup_block",
+   "speed_pickup_cable_*",
+   "speed_junction_box",
+   "cable_clip_10"
+  ],
+  "name": "speed pickups at the flywheel",
+  "does": "Four sensors count the passing teeth for the governor and the overspeed trip.",
+  "without": "These pickups would send no speed to the governor and the overspeed trip.",
+  "made": "Bought magnetic pickups, screwed through a milled block on the guard, gap set with a feeler, cables clipped down to a box.",
+  "size": {
+   "how": "assumed",
+   "from": "two pairs in two places is our choice"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_5"
+  ],
+  "name": "plates on the shaft guards",
+  "does": "Warn of turning parts and name the devices they are riveted to.",
+  "without": "The guards would carry no warning.",
+  "made": "Etched in stainless steel, corners rounded, fixed by drive rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "common plate sizes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "nut_m*",
+   "clamp_half_28",
+   "clamp_foot_28_34"
+  ],
+  "name": "screws, nuts and clamps at the shaft",
+  "does": "Fasten covers, casings, guards and small pipes beside the shaft; those that turn with it are locked.",
+  "without": "Covers, casings and guards beside the shaft would have nothing to hold them.",
+  "made": "Bought to standard, those on the shaft of higher strength and secured by glue or wire, clamps pressed from strip.",
+  "size": {
+   "how": "assumed",
+   "from": "metric sizes chosen by what they clamp"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

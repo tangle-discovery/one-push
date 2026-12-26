@@ -1,0 +1,44 @@
+[
+ {
+  "load": 0.25,
+  "sulphur": 0.027,
+  "BN": 70,
+  "corrosion_max": 0.292,
+  "rubbing_top": 0.0146
+ },
+ {
+  "load": 0.25,
+  "sulphur": 0.005,
+  "BN": 40,
+  "corrosion_max": 0.0104,
+  "rubbing_top": 0.0146
+ },
+ {
+  "load": 0.25,
+  "sulphur": 0.001,
+  "BN": 25,
+  "corrosion_max": 0.00000685,
+  "rubbing_top": 0.0146
+ },
+ {
+  "load": 0.85,
+  "sulphur": 0.027,
+  "BN": 70,
+  "corrosion_max": 0.0134,
+  "rubbing_top": 0.028
+ },
+ {
+  "load": 0.85,
+  "sulphur": 0.005,
+  "BN": 40,
+  "corrosion_max": 0.00000689,
+  "rubbing_top": 0.028
+ },
+ {
+  "load": 0.85,
+  "sulphur": 0.001,
+  "BN": 25,
+  "corrosion_max": 1.6e-12,
+  "rubbing_top": 0.028
+ }
+]

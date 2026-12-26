@@ -1,0 +1,17 @@
+{
+ "rim_tdc_mm": -36.9,
+ "port_z_mm": [
+  -2305.9,
+  -2098.9
+ ],
+ "port_width_mm_ASSUMED": 32.5,
+ "port_angle_deg": 20.0,
+ "lift_max_mm": 65.0,
+ "valve_disc_radius_mm": 142.7,
+ "throat_radius_mm": 102.3,
+ "stem_radius_mm": 17.6,
+ "clearance_m3": 0.0225,
+ "port_area_m2": 0.2148,
+ "outlet_area_m2": 0.0679,
+ "source": "figures 1 and 6 of Nemati et al. 2020; table 1 there and in Nemati et al. 2022 (Applied Thermal Engineering 216, 119037)"
+}

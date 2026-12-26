@@ -1,0 +1,5 @@
+// The whole 14-cylinder column from our own cycle + dynamics against the maker's Table 5.1. Angles were fitted to this column's phase sums; magnitudes, ripple and harmonics were not.
+import {readFileSync} from 'node:fs'; import {P, cycle} from '../../analysis/torsion/load.mjs'; import {engine, mag} from '../../model/dynamics.js';
+const T = {}; readFileSync(new URL('../data/rtflex96c_external_moments.csv', import.meta.url), 'utf8').split('\n').filter(l => l && l[0] !== '#').slice(1).forEach(l => { const a = l.split(','); T[a[0]] = +a.at(-1); });
+const E = engine(P, cycle({load: 1})), e = E.external, k = 1e3, rows = [['F1V', e.F1v / k], ['F2V', e.F2v / k], ['M1V', e.M1v / k], ['M1H', e.M1h / k], ['M2V', e.M2v / k], ['M4V', e.M4v / k], ...[3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(i => ['MLH' + i, mag(E.harm.H[i]) / k]), ...[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(i => ['MLX' + i, mag(E.harm.X[i]) / k]), ['torque_variation', (Math.max(...E.torque) - Math.min(...E.torque)) / 2 / k]];
+for (const [n, v] of rows) console.log(n.padEnd(17), String(T[n]).padStart(6), v.toFixed(0).padStart(6));

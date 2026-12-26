@@ -1,0 +1,2 @@
+{'piston with rod and gland': 425, 'small parts of the running gear': 402, 'holding plates of the shoes': 20, 'door on the fuel side': 128, 'grating in the crankcase': 15, 'gallery before the door': 1, 'mains before the wall (pipes, wiring, fuel, hall not rebuilt yet)': 2450, 'cover, rod, shoes': 223} 3 pieces
+EXACT pin | from the middle of the bay to outside | 263 legs and turns, 6.0 mm of room at turns | FREE

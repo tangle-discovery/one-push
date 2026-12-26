@@ -1,0 +1,2001 @@
+[
+ {
+  "kinds": [
+   "cable_tray_*"
+  ],
+  "name": "cable tray",
+  "does": "Slotted trough that carries the long cables along the engine, in lanes, tied down.",
+  "without": "The long cables would have no trough to lie in.",
+  "made": "Sheet punched with slots, long edges folded up and lipped by rolls, lengths under three metres, hot-dip galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "widths 172, 200 and 300; 55 deep and 1.8 thick assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tray_splice_plate*"
+  ],
+  "name": "splice of a tray",
+  "does": "Flat bar that joins two lengths of tray at each side wall.",
+  "without": "The two lengths of tray would not be joined.",
+  "made": "Cut from strip, four holes punched, galvanised, bolted on with its heads outward.",
+  "size": {
+   "how": "assumed",
+   "from": "four M8 at 45 and 50 pitch, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "tray_cover_*00*",
+   "tray_cover_172"
+  ],
+  "name": "cover of a tray",
+  "does": "Short lid over the tray where no cable leaves it.",
+  "without": "The tray would be open at the top here.",
+  "made": "Sheet with both edges folded down and two stiffening strips, galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "six wider than the tray, 520 long so that one hand lifts it, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tray_cover_clip*"
+  ],
+  "name": "clip of a tray cover",
+  "does": "Spring that hooks under the lip of the tray and holds the lid down.",
+  "without": "The lid would only lie on its tray.",
+  "made": "Spring sheet, blanked and bent three times, no loose screw to lose.",
+  "size": {
+   "how": "assumed",
+   "from": "bent to the 55 wall of the tray, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tray_saddle_*"
+  ],
+  "name": "saddle of a tray",
+  "does": "Seat between a beam of the platform or the receiver and the tray; it is clamped, so the beam gets no hole.",
+  "without": "The tray would have no seat on the beam.",
+  "made": "Plate parts cut, welded square, painted; the clip holes are tapped in its side.",
+  "size": {
+   "how": "assumed",
+   "from": "position follows from the neighbours' parts; height is what is left between beam and tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "beam_clamp_jaw_*"
+  ],
+  "name": "jaw of a beam clamp",
+  "does": "Grips the edge of a beam flange from below when its bolt is pulled up.",
+  "without": "The saddle would only lie on the beam.",
+  "made": "Cast or forged hook with one hole and one tooth, galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "the number in the name is the flange thickness it was drawn for"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tray_edge_clip*"
+  ],
+  "name": "edge clip of a tray",
+  "does": "Hook over the edge of the tray that holds it on its saddle.",
+  "without": "Nothing would hook the tray to its saddle.",
+  "made": "Strip 40 wide, sheared, bent over at the top, one hole.",
+  "size": {
+   "how": "assumed",
+   "from": "height from the 55 wall of the tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "grating_bar_clamp"
+  ],
+  "name": "clamp under the grating",
+  "does": "Flat bar below the grating bars; a bolt that goes down between them pulls it up.",
+  "without": "The clamp would have no bar below the grating to pull against.",
+  "made": "Flat bar sawn to 70, one hole, galvanised.",
+  "size": {
+   "how": "computed",
+   "from": "longer than twice the pitch of the bars found in the gallery file"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "end_box_carrier_*"
+  ],
+  "name": "carrier of an end box",
+  "does": "Plate on the end of a tray on which the terminal box hangs, with an opening for the cables.",
+  "without": "The box would have no plate to hang on.",
+  "made": "Laser-cut plate with two arms bent or welded on, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "outline is that of the box less ten at each side"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "sealing_blocks_*"
+  ],
+  "name": "sealing blocks",
+  "does": "Rubber blocks bored for each cable of the tray, squeezed in a frame, where they enter the end box.",
+  "without": "The opening round the cables would not be closed.",
+  "made": "Moulded in halves with peel-off layers to suit each cable, pressed together by the frame. Drawn as one block.",
+  "size": {
+   "how": "assumed",
+   "from": "bores 1.4 over each cable; layers and wedge left out"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "transit_frame_*"
+  ],
+  "name": "frame of the sealing blocks",
+  "does": "Frame that holds the rubber blocks and presses them round the cables.",
+  "without": "The rubber blocks would have nothing to hold and press them.",
+  "made": "Steel section welded to a rectangle, machined inside, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "inside size from the tray it closes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_body_*"
+  ],
+  "name": "junction box, body",
+  "does": "Closed sheet box in which the cables of one cylinder or one machine end on terminals.",
+  "without": "The cables would have no box in which to end.",
+  "made": "Sheet folded and welded, rim turned in, gland holes punched in the foot, powder-coated.",
+  "size": {
+   "how": "assumed",
+   "from": "width x height _ number of glands in the name; chosen so that every cable has a gland"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_door_*"
+  ],
+  "name": "junction box, door",
+  "does": "Door on two hinges with folded rim that shuts on the rubber.",
+  "without": "The box would be open at the front.",
+  "made": "Sheet folded on four sides, stiffeners spot-welded inside, powder-coated.",
+  "size": {
+   "how": "assumed",
+   "from": "five wider than the body at each side, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "box_seal_*"
+  ],
+  "name": "junction box, seal",
+  "does": "Rubber frame between door and rim.",
+  "without": "There would be a gap between door and rim.",
+  "made": "Closed-cell strip, foamed on or glued in, one joint at the foot.",
+  "size": {
+   "how": "assumed",
+   "from": "ten wide and five thick, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_back_plate_*"
+  ],
+  "name": "junction box, mounting plate",
+  "does": "Plate inside the box to which rails and terminals are screwed before the box is hung.",
+  "without": "Rails and terminals would have no plate to be screwed to.",
+  "made": "Galvanised sheet on four spacers, taken out for wiring at the bench.",
+  "size": {
+   "how": "assumed",
+   "from": "25 smaller than the box at each side, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_wire_*"
+  ],
+  "name": "cores in the open box",
+  "does": "Single wires that fan out from the glands to the terminals, seen in the one box shown open.",
+  "without": "The terminals would connect nothing. In the shut boxes they are left out of the model.",
+  "made": "Stranded copper in plastic, ends crimped in sleeves, numbered at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "1.9 over the insulation, assumed; ten wires stand for more"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_packing_weld",
+   "trunking_packing_weld"
+  ],
+  "name": "packing strips on the bedplate",
+  "does": "Strips that fill the few millimetres between the bedplate and the box or trunking and are welded to both.",
+  "without": "There would be a gap of a few millimetres behind the box or trunking.",
+  "made": "Flat bar cut to length and tacked on before painting.",
+  "size": {
+   "how": "computed",
+   "from": "thickness is the gap measured in the model"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_post*"
+  ],
+  "name": "post of a box",
+  "does": "Stand that brings the box of a cylinder, or the control panel, to the height of the hands.",
+  "without": "The box or the panel would have nothing to stand on.",
+  "made": "Square tube on a base plate with two webs, welded, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "800 high so that the door is reached upright, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "box_earth_top_*"
+  ],
+  "name": "earth braid of a box",
+  "does": "Bare copper strap from the box to its earth bolt.",
+  "without": "The box would have no strap to its earth bolt.",
+  "made": "Tinned copper strands braided flat or round, lug pressed on.",
+  "size": {
+   "how": "assumed",
+   "from": "6 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "earth_stud_m8*"
+  ],
+  "name": "earth stud",
+  "does": "Brass bolt through the side of each box for the earth wire.",
+  "without": "The box would have no bolt for its earth wire.",
+  "made": "Turned brass with two nuts and washers, paint scraped away under it.",
+  "size": {
+   "how": "assumed",
+   "from": "thread M8, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "earth_lug"
+  ],
+  "name": "cable lug",
+  "does": "Ring with a sleeve that ties the earth wire to its stud.",
+  "without": "The earth wire would have no ring at its end.",
+  "made": "Copper tube pressed flat, punched, tinned, crimped on the wire.",
+  "size": {
+   "how": "assumed",
+   "from": "ring for M8, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hinge",
+   "hinge_*"
+  ],
+  "name": "hinge",
+  "does": "Turns the door and lets it be lifted off.",
+  "without": "The door would have nothing to turn on.",
+  "made": "Stamped stainless leaves round a pin, one leaf on a spacer.",
+  "size": {
+   "how": "assumed",
+   "from": "46 high, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "latch_quarter_turn"
+  ],
+  "name": "quarter-turn latch",
+  "does": "Shuts a door with a quarter turn of a key.",
+  "without": "The door would have nothing to hold it shut.",
+  "made": "Zinc die casting with steel tongue, rubber ring under the head.",
+  "size": {
+   "how": "assumed",
+   "from": "24 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "din_rail_*",
+   "terminal_block_row",
+   "terminal_bridge"
+  ],
+  "name": "rail and terminals",
+  "does": "Row of twenty clamps on a rail where each core from the engine meets its core to the control room.",
+  "without": "The cores would have no terminals to end on.",
+  "made": "Rail rolled from strip; clamps moulded in plastic with brass screws, snapped on; bridge plugged over them.",
+  "size": {
+   "how": "assumed",
+   "from": "pitch 7.5, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "relay_module",
+   "relay_lamp"
+  ],
+  "name": "relay with lamp",
+  "does": "Passes a signal to the alarm system without joining the two circuits.",
+  "without": "The signal would have no relay between the two circuits.",
+  "made": "Bought unit in a moulded case, clipped on the rail.",
+  "size": {
+   "how": "assumed",
+   "from": "24 wide, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "warning_*"
+  ],
+  "name": "warning of voltage",
+  "does": "Yellow triangle with a flash on each box with voltage inside.",
+  "without": "The box would not warn of its voltage.",
+  "made": "Aluminium sheet, printed and lacquered, glued on.",
+  "size": {
+   "how": "assumed",
+   "from": "90 on a side, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "number_plate",
+   "number_[0-9]*"
+  ],
+  "name": "cylinder number on the boxes",
+  "does": "Plate that says to which cylinder a box belongs, counted from the driving end as the crew counts.",
+  "without": "The box would not say to which cylinder it belongs.",
+  "made": "Two-layer plastic, engraved through the white, four small screws.",
+  "size": {
+   "how": "assumed",
+   "from": "110 by 80, readable from the far rail, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "plate_screw_m4"
+  ],
+  "name": "screw of a number plate",
+  "does": "Holds the plate so that it can be changed with a box.",
+  "without": "The plate would have nothing to hold it.",
+  "made": "Cold-headed from stainless wire, thread rolled, bought.",
+  "size": {
+   "how": "assumed",
+   "from": "thread M4, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "data_plate_*",
+   "rivet_*"
+  ],
+  "name": "name plate",
+  "does": "Plate meant for what is in the box and which drawing shows it. The lettering we drew cannot be read.",
+  "without": "The box would have no name plate on it.",
+  "made": "Etched sheet, held by four blind rivets.",
+  "size": {
+   "how": "assumed",
+   "from": "sizes assumed; the text on it is not made up"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_gland_blind"
+  ],
+  "name": "closed gland",
+  "does": "Plug in a gland place with no cable: a spare, or a cable that is not drawn.",
+  "without": "The unused gland place would be open.",
+  "made": "Brass gland with a brass disc in place of the rubber.",
+  "size": {
+   "how": "assumed",
+   "from": "M20 like its neighbours, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_gland_[0-9]*"
+  ],
+  "name": "cable gland",
+  "does": "Grips the sheath of one cable and seals it where it enters a box.",
+  "without": "Nothing would grip the cable where it enters the box.",
+  "made": "Brass turned from hexagon, rubber ring, cap nut that squeezes it.",
+  "size": {
+   "how": "assumed",
+   "from": "M20; the number in the name is the diameter of its cable"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gland_locknut"
+  ],
+  "name": "lock nut of a gland",
+  "does": "Holds the gland from inside the box.",
+  "without": "The gland would have nothing to hold it from inside.",
+  "made": "Sliced from brass hexagon bar, bored and tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "for M20, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_entry_ring*"
+  ],
+  "name": "screwed ring at the fire sensor",
+  "does": "Small gland through which the cable leaves the sensor in the receiver.",
+  "without": "The cable would leave the sensor through an open hole.",
+  "made": "Turned from brass hexagon bar, bored for the cable.",
+  "size": {
+   "how": "assumed",
+   "from": "15 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "grommet",
+   "grommet_14"
+  ],
+  "name": "grommet",
+  "does": "Rubber ring in the hole of a trunking where a cable goes in.",
+  "without": "The cable would lie on the bare edge of the sheet.",
+  "made": "Moulded rubber with a groove, buttoned into the hole.",
+  "size": {
+   "how": "assumed",
+   "from": "for cables of 7, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "trunking"
+  ],
+  "name": "trunking at the block",
+  "does": "Closed channel that gathers eight cables of one cylinder and brings them under its box.",
+  "without": "The cables of the cylinder would have no channel to run in.",
+  "made": "Sheet folded to a square, holes punched in the top for the cables; a lid is not drawn apart.",
+  "size": {
+   "how": "assumed",
+   "from": "60 square; length keeps it between box and rack"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "trunking_lid_joint*"
+  ],
+  "name": "sleeve over a trunking joint",
+  "does": "Sleeves round the trunking. The fifteen at the bedplate close the gap between two lengths; those at the block sit on a channel drawn in one piece.",
+  "without": "The fifteen joints at the bedplate would be open.",
+  "made": "Strip bent round the channel and screwed from below; screws not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "26 wide, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "trunking_bracket*"
+  ],
+  "name": "bracket of the trunking",
+  "does": "Arms on the wall of the block that hold the trunking off the hot wall.",
+  "without": "The trunking would have nothing to hold it off the wall.",
+  "made": "Plate and two arms, two webs each, welded, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "two M8 into the block, wanted from its owner through a port"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bedplate_trunking_*"
+  ],
+  "name": "trunking along the bedplate",
+  "does": "Channel for the cables of the main-bearing thermometers, along the foot of the engine to the free end. The cables inside are not drawn.",
+  "without": "The cables of the main-bearing thermometers would have no channel.",
+  "made": "Folded sheet, one length to each bearing, sleeves over the joints.",
+  "size": {
+   "how": "assumed",
+   "from": "60 square, lengths from the pitch of the main bearings"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "strut_channel_*",
+   "strut_foot_weld*"
+  ],
+  "name": "mounting channel",
+  "does": "C-rail on the wall or the receiver to which plates and boxes are bolted at any place along it.",
+  "without": "The plates and boxes would have no rail to be bolted to.",
+  "made": "Rolled from slotted strip, sawn, ends painted.",
+  "size": {
+   "how": "assumed",
+   "from": "41 square with slots every 50, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "rack_plate",
+   "valve_plate*"
+  ],
+  "name": "plates for instruments and valves",
+  "does": "Carry transmitters or solenoid valves, so that the group is bolted on as one.",
+  "without": "The instruments or valves would have no common plate.",
+  "made": "Laser-cut, painted, bolted to the channels with four screws.",
+  "size": {
+   "how": "assumed",
+   "from": "outline from the instruments on it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hose_plate*"
+  ],
+  "name": "bulkhead plate for the air hoses",
+  "does": "Plate with one screwed union for each small air line, where the hoses of the valves end. The lines beyond it are not drawn.",
+  "without": "The hoses would have no plate to end on.",
+  "made": "Angle cut and bent from plate, seven holes, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "pitch 21 so that a spanner turns, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_fitting",
+   "conduit_fitting_12",
+   "conduit_fitting_34*"
+  ],
+  "name": "fitting of a conduit",
+  "does": "Screws the end of a conduit to a box or a head.",
+  "without": "The end of the conduit would not be joined to its box or head.",
+  "made": "Steel body with hexagon and cap nut, zinc-plated.",
+  "size": {
+   "how": "assumed",
+   "from": "the number is the outside of its conduit; none means 20"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_coupling_34"
+  ],
+  "name": "coupling of a rigid conduit",
+  "does": "Joins two ends of a rigid conduit.",
+  "without": "There would be a gap between the two ends of the conduit.",
+  "made": "Turned sleeve with two threads and a hexagon.",
+  "size": {
+   "how": "assumed",
+   "from": "for 34, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_bush_34"
+  ],
+  "name": "bush at the mouth of a conduit",
+  "does": "Smooth ring where a loose cable goes into a pipe.",
+  "without": "The cable would lie on the bare cut edge of the pipe.",
+  "made": "Turned steel or moulded plastic, pushed on.",
+  "size": {
+   "how": "assumed",
+   "from": "for 34, bore 24 for two cables"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cover_sensor_conduit"
+  ],
+  "name": "conduit of the cover sensors",
+  "does": "Brings the cables that come out of the duct of the cylinder covers to the block-side box of the first cylinder.",
+  "without": "The cables of the cover sensors would have no tube to their box.",
+  "made": "Galvanised tube with four bends, screwed joint at the top.",
+  "size": {
+   "how": "assumed",
+   "from": "starts at the port `sensor_duct` of the covers"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "exhaust_thermocouple_conduit"
+  ],
+  "name": "conduit of the exhaust thermometers",
+  "does": "Leads the thermometer cables from the top of the exhaust receiver round its end down to the box of the first cylinder.",
+  "without": "The cables of the exhaust thermometers would have no tube to their box.",
+  "made": "Galvanised tube bent on a large radius round the cladding.",
+  "size": {
+   "how": "assumed",
+   "from": "starts at the port of the exhaust receiver, keeps its distance from the cladding"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_past_blower_*"
+  ],
+  "name": "conduits past a blower",
+  "does": "Three tubes that carry the cables of the exhaust tray round an auxiliary blower, from end box to end box.",
+  "without": "The cables of the exhaust tray would have no way round the blower.",
+  "made": "Galvanised tube 34, two bends each, screwed into the boxes.",
+  "size": {
+   "how": "computed",
+   "from": "length from the gap that the blower leaves in the tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bypass_actuator_conduit"
+  ],
+  "name": "conduit of the by-pass actuator",
+  "does": "Brings the signal of the exhaust by-pass valve down from the turbocharger platform.",
+  "without": "The cable of the by-pass valve would have no tube down from the platform.",
+  "made": "Galvanised tube 34 with three bends, screwed into the end box.",
+  "size": {
+   "how": "assumed",
+   "from": "from the port of the exhaust to the end box at the driving end"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_scavenge_temperature_*"
+  ],
+  "name": "conduits of the scavenge thermometers",
+  "does": "Armoured hoses from the two temperature heads to the box, or down into the trunking.",
+  "without": "The cables of the two temperature heads would have no hose round them.",
+  "made": "Steel strip wound to a flexible hose with plastic skin.",
+  "size": {
+   "how": "assumed",
+   "from": "20 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_turbocharger_*"
+  ],
+  "name": "conduits of the turbochargers",
+  "does": "Bring speed, vibration and bearing temperature of one turbocharger over the cooler to the nearest box on the receiver.",
+  "without": "The sensor cables of the turbocharger would have no tube to their box.",
+  "made": "Wound steel hose 20 with plastic skin, held by saddles on the roof.",
+  "size": {
+   "how": "assumed",
+   "from": "cross the tray beside the columns of the receiver"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_tie_*",
+   "cable_strap_three"
+  ],
+  "name": "cable ties",
+  "does": "Straps that keep a bundle in its lane and layers.",
+  "without": "The cables would lie loose in the tray.",
+  "made": "Moulded plastic strip with a toothed lock, cut off short.",
+  "size": {
+   "how": "assumed",
+   "from": "length is the outline of the bundle; one about every 430"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_saddle_9*",
+   "cable_saddle_7*",
+   "cable_holder_weld*",
+   "roof_saddle_20*"
+  ],
+  "name": "cable and conduit saddles",
+  "does": "Hold a single cable or hose on a wall or roof.",
+  "without": "The cable or hose would have no hold here.",
+  "made": "Strip pressed over a mandrel, two screws; the screws are not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "for 9 and 20, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "clamp_half_*",
+   "clamp_foot_*"
+  ],
+  "name": "pipe clamps of the rigid conduits",
+  "does": "Two halves round the conduit on a foot.",
+  "without": "The long tube would be held only at its ends.",
+  "made": "Pressed from strip, galvanised, pulled together by two bolts.",
+  "size": {
+   "how": "assumed",
+   "from": "drawn by the common clamp of the kit from the diameter"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cable_plug",
+   "cable_plug_slim"
+  ],
+  "name": "plugs",
+  "does": "Lets a sensor or motor be parted from its cable by hand.",
+  "without": "Cable and sensor or motor would have nothing to join them.",
+  "made": "Moulded round the cable, cap nut pulls it home.",
+  "size": {
+   "how": "assumed",
+   "from": "22 and 16 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "edge_connector",
+   "edge_connector_bracket*"
+  ],
+  "name": "connector at the edge of the cover",
+  "does": "Place where the cables of cover and valve are unplugged before lifting.",
+  "without": "The cables would have no plug at the edge of the cover.",
+  "made": "Stainless round connector in a bent angle on two bolts.",
+  "size": {
+   "how": "assumed",
+   "from": "between the arm of the fuel pipes and the free cylinder of the stud jack"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "head_*",
+   "thermowell_boss"
+  ],
+  "name": "temperature sensor of the scavenge space",
+  "does": "Thermometer in a pocket with a round head for its terminals; warns of fire under the piston.",
+  "without": "This place would have no thermometer.",
+  "made": "Head cast in aluminium with screwed lid on a chain, stainless neck, boss welded or screwed to the block.",
+  "size": {
+   "how": "assumed",
+   "from": "head 90 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "slim_sensor"
+  ],
+  "name": "slim sensor of the block",
+  "does": "Screwed-in sensor with plug for the lower cylinder part.",
+  "without": "The boss would have no sensor in it.",
+  "made": "Turned stainless body, probe potted in it.",
+  "size": {
+   "how": "assumed",
+   "from": "thread to suit the boss of the block"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "manifold_*",
+   "transmitter_*",
+   "impulse_pipe_*",
+   "tag_plate"
+  ],
+  "name": "pressure transmitters",
+  "does": "Three instruments with shut-off valves that turn the pressures of cooling water, scavenge space and oil at one cylinder into signals.",
+  "without": "These three pressures would not be turned into signals.",
+  "made": "Cell welded in stainless, housing die-cast, valve block drilled from bar, 8 mm pipe bent cold.",
+  "size": {
+   "how": "assumed",
+   "from": "a common shape of such instruments, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "compression_union",
+   "bulkhead_union*"
+  ],
+  "name": "small pipe unions",
+  "does": "Join 8 mm pipe and hose without solder.",
+  "without": "Pipe and hose would have nothing to join them.",
+  "made": "Turned from hexagon bar, cutting ring inside.",
+  "size": {
+   "how": "assumed",
+   "from": "for 8 mm, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "solenoid_*",
+   "push_in_fitting",
+   "silencer",
+   "air_manifold"
+  ],
+  "name": "air valves",
+  "does": "Six magnetic valves on one block that send control air to the devices of one cylinder.",
+  "without": "The devices of the cylinder would have no valves for their control air.",
+  "made": "Bodies machined and coils moulded, bought complete; block drilled from bar.",
+  "size": {
+   "how": "assumed",
+   "from": "six stations at pitch 40, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "valve_terminal_box*"
+  ],
+  "name": "terminal box of the air valves",
+  "does": "Gathers the six coil cables into one that goes to the block-side box.",
+  "without": "The six coil cables would have no box to end in.",
+  "made": "Folded sheet box with a screwed lid and six holes on top.",
+  "size": {
+   "how": "assumed",
+   "from": "as long as the row of valves"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "air_supply_tube*"
+  ],
+  "name": "air to the valves",
+  "does": "Copper pipe that brings control air from the bulkhead plate to the block of valves.",
+  "without": "The valves would have no pipe to bring them air.",
+  "made": "Drawn copper tube, bent by hand over a former.",
+  "size": {
+   "how": "assumed",
+   "from": "8 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hose_air_valve_*"
+  ],
+  "name": "control-air hoses",
+  "does": "Six hoses side by side from the valves up to the bulkhead plate, ordered so that none crosses.",
+  "without": "The valves would have no hoses to the bulkhead plate.",
+  "made": "Extruded nylon, cut square, pushed into its fittings.",
+  "size": {
+   "how": "assumed",
+   "from": "4 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cable_power_*_end_to_end_*",
+   "cable_control_*_end_to_end_*",
+   "cable_signal_*_end_to_end_*"
+  ],
+  "name": "cables that run the whole length",
+  "does": "Through cables of a tray, from the end box at the free end to the one at the driving end: thick ones for power, middle ones for control, thin ones for signals.",
+  "without": "The end boxes of the tray would not be joined.",
+  "made": "Copper cores, filler, sheath without halogens; pulled in one length and tied.",
+  "size": {
+   "how": "assumed",
+   "from": "diameters are a guess at a common mix; number fills half of the tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_injection_control_*"
+  ],
+  "name": "bus cables of the injection control",
+  "does": "Join the control boxes of the rail side in a chain through the tray under them.",
+  "without": "The control boxes would not be joined to each other.",
+  "made": "Shielded cable, cut to the pitch, one gland at each box.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside; enter the glands that the fuel part declares"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_block_sensors_*"
+  ],
+  "name": "bus cables of the block side",
+  "does": "Join the block-side boxes through the tray under the second platform.",
+  "without": "The block-side boxes would not be joined to each other.",
+  "made": "Shielded cable between two glands, laid over the edge of the tray.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside, two side by side"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_scavenge_fire_*"
+  ],
+  "name": "bus cables of the exhaust side",
+  "does": "Join the boxes on the scavenge receiver, with fire sensors and exhaust thermometers, through the exhaust tray.",
+  "without": "What the fire sensors and exhaust thermometers feel would stay in their boxes.",
+  "made": "Fire-resistant sheath, glands at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "11 outside, three side by side"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_fire_sensor_*"
+  ],
+  "name": "cables of the fire sensors",
+  "does": "From the sensor in the scavenge receiver to the box of that cylinder or, at a blower, to the end box of the tray.",
+  "without": "The fire sensor would not be joined to its box.",
+  "made": "Heat-resistant cable with a screwed ring at the sensor.",
+  "size": {
+   "how": "assumed",
+   "from": "7 to 9 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_scavenge_sensor_*",
+   "cable_scavenge_temperature_*",
+   "cable_liner_temperature_*"
+  ],
+  "name": "sensor cables at the block",
+  "does": "From each sensor of the cylinder block to its gland in the block-side box, the left-hand ones through the trunking.",
+  "without": "The readings would stop at the sensor.",
+  "made": "Two or four thin cores, shield, plastic sheath.",
+  "size": {
+   "how": "assumed",
+   "from": "7 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_lubricator_valve_*"
+  ],
+  "name": "cables of the lubricator valves",
+  "does": "Switch the two magnetic valves of the cylinder oil.",
+  "without": "The two valves of the cylinder oil would get no order.",
+  "made": "Two cores and earth, moulded plug at the valve.",
+  "size": {
+   "how": "assumed",
+   "from": "6.5 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_pressure_transmitter_*"
+  ],
+  "name": "cables of the pressure transmitters",
+  "does": "From the gland on top of each instrument into the trunking and to the box.",
+  "without": "The transmitters would not be joined to their box.",
+  "made": "Two shielded cores, sheath, gland at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "7 outside, enough bend to unscrew the lid"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_air_valve_to_valve_box",
+   "cable_air_valves_to_block_box"
+  ],
+  "name": "cables of the air valves",
+  "does": "Short tails from each coil to the terminal box below, and one cable home.",
+  "without": "The coils of the valves would get no current.",
+  "made": "Moulded plug on the short ones, glands on the long one.",
+  "size": {
+   "how": "assumed",
+   "from": "5.5 and 7 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_needle_lift_to_cover_edge",
+   "cable_valve_stroke_to_cover_edge"
+  ],
+  "name": "cables on the cover",
+  "does": "From injector and exhaust valve to the connector at the edge of the cover; they lift with the cover.",
+  "without": "Injector and exhaust valve would have no cable to the edge of the cover.",
+  "made": "Oil- and heat-proof sheath; the one of the valve in a steel hose.",
+  "size": {
+   "how": "assumed",
+   "from": "8 and 11 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_cover_temperature_to_top_box*"
+  ],
+  "name": "cable of the cover temperature",
+  "does": "From the terminal box on the cover to the box on the cylinder top.",
+  "without": "The reading of the cover temperature would not leave the cover.",
+  "made": "Shielded cable, gland at both ends, passes between the posts.",
+  "size": {
+   "how": "assumed",
+   "from": "10 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_oil_mist_detector_to_block_tray"
+  ],
+  "name": "cable of the oil-mist detector",
+  "does": "Alarm and supply of the detector, up to the end box of the block tray.",
+  "without": "The oil-mist detector would have neither supply nor a wire for its alarm.",
+  "made": "Shielded cable, cut on site, gland at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_fuel_shutdown_valve_*"
+  ],
+  "name": "cable of the emergency stop",
+  "does": "Joins the solenoid of the stop valve on the fuel rail to the free-end box.",
+  "without": "The stop valve on the fuel rail would not be joined to the free-end box.",
+  "made": "Control cable with numbered cores, a gland at the valve, sealing blocks in a frame at the box, tied along its way.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside; port from the fuel part"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cable_servo_oil_pump_*",
+   "cable_supply_box_to_free_end_box"
+  ],
+  "name": "cables of the servo-oil pumps",
+  "does": "From the box on each of the six pumps to a common box, and one from there to the end of the block tray.",
+  "without": "The six pumps would not be joined to the control system.",
+  "made": "Control cable with numbered cores, gland at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside; ports from the fuel part"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_blower_motor_*"
+  ],
+  "name": "cables of the blower motors",
+  "does": "Signal and heater of the motor of an auxiliary blower, to the end box beside it. The thick supply is not drawn.",
+  "without": "The blower would send no signal, and its heater would get no current.",
+  "made": "Cable with rubber sheath, plug at the motor.",
+  "size": {
+   "how": "assumed",
+   "from": "14 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_cooler_[0-9]*"
+  ],
+  "name": "cables of the cooler alarms",
+  "does": "Leak and condensate alarm of each air cooler, through their conduit into the cooler tray and to the free end.",
+  "without": "The alarms of the coolers would not be passed on.",
+  "made": "Thin two-core cable, plug at the instrument.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside and 7.5 in the tray, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_bypass_actuator_to_conduit"
+  ],
+  "name": "cable of the by-pass actuator",
+  "does": "Tells the actuator of the exhaust by-pass where to stand.",
+  "without": "The actuator of the bypass would not be joined to the control system.",
+  "made": "Shielded cable, plug moulded on at the actuator.",
+  "size": {
+   "how": "assumed",
+   "from": "9 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_turbocharger_*"
+  ],
+  "name": "cables of the turbocharger sensors",
+  "does": "Three cables from the plugs of a turbocharger to a box beside it.",
+  "without": "Speed, vibration and bearing temperature would not reach the box.",
+  "made": "Heat-resistant cable, plug moulded on at the turbocharger.",
+  "size": {
+   "how": "assumed",
+   "from": "8 outside, side by side at pitch 12"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "panel_*"
+  ],
+  "name": "round instruments",
+  "does": "Dials for pressures, speed and load.",
+  "without": "The panel would have no round dials.",
+  "made": "Printed dial, needle, glass and ring, set into a hole of the panel. The scales carry no made-up figures.",
+  "size": {
+   "how": "assumed",
+   "from": "96 and 160 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_window*"
+  ],
+  "name": "alarm window",
+  "does": "Thirty-six small windows, one for each alarm, lit from behind.",
+  "without": "The alarms would have no windows here.",
+  "made": "Moulded frame, panes engraved and snapped in, lamps behind.",
+  "size": {
+   "how": "assumed",
+   "from": "pitch 64 by 48, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "push_button",
+   "button_cap_*",
+   "selector_switch",
+   "key_switch"
+  ],
+  "name": "buttons and switches",
+  "does": "Start, stop, reset, choose who is in command.",
+  "without": "The panel would have no buttons and switches.",
+  "made": "Bought elements in round holes, held by a nut from behind.",
+  "size": {
+   "how": "assumed",
+   "from": "head 30, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "emergency_*",
+   "seal_wire_loop"
+  ],
+  "name": "emergency stop",
+  "does": "Large red button under a sealed glass lid that cuts the fuel.",
+  "without": "The panel would have no emergency stop button.",
+  "made": "Bought button, lid moulded, thin wire that has to be broken.",
+  "size": {
+   "how": "assumed",
+   "from": "head 68, assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "tag_strip"
+  ],
+  "name": "label strips",
+  "does": "Name what is above or below them.",
+  "without": "The buttons and lamps would carry no name.",
+  "made": "Two-layer plastic, engraved, sawn to strips and glued.",
+  "size": {
+   "how": "assumed",
+   "from": "80 by 16, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "mist_*"
+  ],
+  "name": "oil-mist detector",
+  "does": "Draws air from each crankcase through thin tubes and measures the mist in it.",
+  "without": "Fog from a hot bearing would not be seen in time.",
+  "made": "Sheet box on two posts, measuring head bought, copper tubes bent in a row.",
+  "size": {
+   "how": "assumed",
+   "from": "seven tubes at pitch 22; box 320 by 640 assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "The Engineer, 2 May 1952, p. 597: the fog is thick long before it can explode"
+ },
+ {
+  "kinds": [
+   "tube_sleeve_12"
+  ],
+  "name": "sleeve on a sampling tube",
+  "does": "Joins two ends of a sampling tube.",
+  "without": "The two ends of the sampling tube would not be joined.",
+  "made": "Brass tube, bored to fit and soldered over both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "for 12 outside"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hex_m*"
+  ],
+  "name": "hexagon bolts",
+  "does": "Hold brackets, trays, splices and plates.",
+  "without": "Brackets, trays, splices and plates would have nothing to hold them.",
+  "made": "Forged and rolled, zinc-plated, washer under the head.",
+  "size": {
+   "how": "assumed",
+   "from": "thread and length in the name; heads by the common proportions in kit.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cap_m*"
+  ],
+  "name": "socket screws",
+  "does": "Hold the air manifold on its plate.",
+  "without": "The air manifold would have nothing to hold it on its plate.",
+  "made": "Cold-headed from wire, thread rolled, zinc-plated, bought.",
+  "size": {
+   "how": "assumed",
+   "from": "thread and length in the name"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "nut_m*"
+  ],
+  "name": "nuts",
+  "does": "Stand behind every bolt that goes through plates: under beams and gratings, behind clips, splices and box sides.",
+  "without": "The bolts that go through plates would hold nothing.",
+  "made": "Cold-forged hexagon, tapped and then zinc-plated.",
+  "size": {
+   "how": "assumed",
+   "from": "size in the name, height 0.85 of the thread as in kit.py"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_valve_stroke_to_top_box*"
+  ],
+  "name": "conduit to the edge of the cover",
+  "does": "Leads the signal of the valve lift from the box to a plug at the edge of the cover.",
+  "without": "The signal of the valve lift would have no tube to the edge of the cover.",
+  "made": "Corrugated steel strip with a sleeve, cut and screwed into two fittings.",
+  "size": {
+   "how": "assumed",
+   "from": "20 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "display_*"
+  ],
+  "name": "display of the panel",
+  "does": "Small screen that shows speed, load and alarms at the engine.",
+  "without": "The panel would have no screen.",
+  "made": "Bought panel, glass set into a plastic case, mounted on the face of the door.",
+  "size": {
+   "how": "assumed",
+   "from": "form seen on a photograph in the Technology Review 2007, p. 9; size assumed"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "gauge_board"
+  ],
+  "name": "gauge board",
+  "does": "Dark sheet with eight dials: the main pressures and the speed, seen at one glance.",
+  "without": "The panel would have no board of dials.",
+  "made": "Sheet folded on four sides, holes cut by laser, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "two rows of four dials as on a photograph in the Technology Review 2007, p. 9; sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "block_tray_arm",
+   "block_tray_arm_weld"
+  ],
+  "name": "arm of the middle tray",
+  "does": "Square tube welded to the top rail of the crankcase wall; it holds the tray over the oil main behind the fuel pumps.",
+  "without": "The middle tray would have no arms to lie on.",
+  "made": "Tube sawn to length, a folded channel welded on its end, both welded to the wall before painting.",
+  "size": {
+   "how": "assumed",
+   "from": "position follows from the neighbours' parts; length is the gap between wall and tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooler_tray_hanger",
+   "cooler_tray_hanger_flat*"
+  ],
+  "name": "hanger of the outer tray",
+  "does": "Frame clamped under a beam of the lower platform; the tray lies on its cross-piece, clear of the cooling-water flanges.",
+  "without": "The outer tray would have no frame to lie on.",
+  "made": "Strips and a channel welded, painted, held by two beam clamps.",
+  "size": {
+   "how": "assumed",
+   "from": "position follows from the neighbours' parts; height is what is left between the beam and the water main"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turbo_box_weld"
+  ],
+  "name": "welds of a turbocharger's box",
+  "does": "Hold the ears of the box on the casing.",
+  "without": "The ears of the box would not hold to the casing.",
+  "made": "Short fillet beads, laid after the ears are clamped in place.",
+  "size": {
+   "how": "assumed",
+   "from": "leg 4, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_top_box_to_block_box*"
+  ],
+  "name": "cable from the cylinder top to the block",
+  "does": "One cable carries all signals of a cylinder top down the wall, through a hole in the platform.",
+  "without": "The signals of the cylinder top would not come down to the block.",
+  "made": "Bought cable with many cores and a screen, cut to length.",
+  "size": {
+   "how": "assumed",
+   "from": "7 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_control_panel_to_driving_end_box_*",
+   "cable_fuel_quantity_actuator_*"
+  ],
+  "name": "cables of the control panel",
+  "does": "Join the panel to the racks of the fuel pumps and to the box at the driving end.",
+  "without": "The panel would not be joined to the racks of the fuel pumps.",
+  "made": "Bought screened cable, ends stripped, sleeved and numbered.",
+  "size": {
+   "how": "assumed",
+   "from": "9 and 12 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_servo_oil_filter_motor_to_free_end_box",
+   "cable_control_oil_pump_motor_*"
+  ],
+  "name": "supply of filter and control-oil pumps",
+  "does": "Bring current to the motor of the filter and the two pumps that start the engine's hydraulics.",
+  "without": "Filter motor and control-oil pumps would get no current.",
+  "made": "Bought power cable with four cores, plug crimped and moulded.",
+  "size": {
+   "how": "assumed",
+   "from": "14 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_main_bearing_*",
+   "cable_turning_gear_*"
+  ],
+  "name": "cables along the bedplate",
+  "does": "From the bearing thermometers and the turning gear to a box at the free end, in a closed trunking.",
+  "without": "The bearing thermometers and the turning gear would not be joined to their box.",
+  "made": "Bought cable cut to length; thin ones for thermometers, a thick one for the motor.",
+  "size": {
+   "how": "assumed",
+   "from": "3.6, 9 and 14 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "floor_conduit_*"
+  ],
+  "name": "conduit under the floor plates",
+  "does": "Short pipe that stands on the tank top and takes the cables of the shaft sensors down to the ship's cable ways.",
+  "without": "The cables of the shaft sensors would have no pipe down here.",
+  "made": "Galvanised tube on a square foot, one weld at each side.",
+  "size": {
+   "how": "assumed",
+   "from": "34 outside; where the ship takes over is our own choice"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_crank_angle_*",
+   "cable_speed_*"
+  ],
+  "name": "cables of the shaft sensors",
+  "does": "Carry crank angle and speed to the engine control, the two systems on two sides.",
+  "without": "The computer would not be told where the crank stands.",
+  "made": "Bought screened cable, cut to length, moulded plugs.",
+  "size": {
+   "how": "assumed",
+   "from": "9 across, assumed"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 8: injection is timed by the computer; crank-angle sensors are doubled"
+ },
+ {
+  "kinds": [
+   "alarm_boss_gas*",
+   "alarm_boss_pressure*",
+   "alarm_boss_temperature*",
+   "alarm_boss_weld_*",
+   "alarm_level_boss*"
+  ],
+  "name": "bosses of the alarm sensors",
+  "does": "Short threaded sockets welded over a hole in the pipe or tank; a sensor screws into each.",
+  "without": "The sensor would have no socket to screw into.",
+  "made": "Turned from round bar, bored and tapped, welded on, then the thread is run through again.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_pressure_transmitter*"
+  ],
+  "name": "pressure transmitter of the alarm system",
+  "does": "Turns the pressure of oil, water, air or fuel in one main into a signal.",
+  "without": "The pressure in this main would not be turned into a signal.",
+  "made": "Bought unit: stainless body with a thin welded membrane.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_difference_switch*"
+  ],
+  "name": "difference-pressure switch",
+  "does": "Compares the oil pressure on both sides of an orifice in the piston cooling of one cylinder and opens a contact when the difference is lost.",
+  "without": "Nobody would be told that a piston gets no oil. By our model its crown is 300 degrees hotter after seven minutes.",
+  "made": "Bought unit: two chambers with a membrane between, screwed together.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "analysis/frontier/cold_pipe.mjs: 300 degrees hotter after 6.8 minutes, the crown taken as one lump"
+ },
+ {
+  "kinds": [
+   "impulse_tube_*"
+  ],
+  "name": "impulse tube",
+  "does": "Thin tube that brings the pressure behind the orifice to the second chamber of the switch.",
+  "without": "The second chamber of the switch would have no pressure to compare.",
+  "made": "Drawn stainless tube, bent cold, cutting-ring union at each end.",
+  "size": {
+   "how": "assumed",
+   "from": "6 outside, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_resistance_thermometer*"
+  ],
+  "name": "resistance thermometer",
+  "does": "Thin rod in a closed pocket in the pipe; its resistance rises with the temperature. The pocket stays when the rod is drawn.",
+  "without": "There would be no thermometer rod in this pocket.",
+  "made": "Wire-wound platinum tip potted in a stainless tube, head screwed on, bought.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_level_switch*"
+  ],
+  "name": "level switch",
+  "does": "Float or fork in a drain line or tank that switches when liquid stands there.",
+  "without": "Liquid standing here would switch nothing.",
+  "made": "Bought unit, stainless, screwed in from the side.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_gas_thermocouple*"
+  ],
+  "name": "thermocouple of the exhaust gas",
+  "does": "Two welded wires in a closed tube that reaches into the gas before and after a turbocharger.",
+  "without": "The gas would have no thermocouple here.",
+  "made": "Drawn heat-resistant tube, tip welded shut, wires packed in ceramic powder.",
+  "size": {
+   "how": "assumed",
+   "from": "the place and the task follow the maker's list of alarms and sensors; the shape is ours, sizes assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "alarm_gas_cover_plate*"
+  ],
+  "name": "cover plate at the exhaust blanket",
+  "does": "Closes the hole in the insulation round the boss.",
+  "without": "The hole in the insulation would stand open.",
+  "made": "Stainless sheet cut round, bent to the blanket.",
+  "size": {
+   "how": "assumed",
+   "from": "a few millimetres wider than the hole in the blanket, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crank_oil_catching_cup*",
+   "crank_oil_temperature_*"
+  ],
+  "name": "thermometer of the crank-bearing oil",
+  "does": "A cup on a stem through the crankcase wall catches oil that leaves the crank bearing and holds it against a thermometer.",
+  "without": "The oil that leaves this crank bearing would not be measured.",
+  "made": "Cup deep-drawn, welded to a stainless tube, gland in the wall with a nut outside.",
+  "size": {
+   "how": "assumed",
+   "from": "the maker asks for this temperature; this way of taking it is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fuel_contact_thermometer*"
+  ],
+  "name": "contact thermometer of the fuel pipe",
+  "does": "Flat probe held on the delivery pipe of a pump by a band; it feels the fuel through the steel.",
+  "without": "The delivery pipe of this pump would have no thermometer.",
+  "made": "Probe in a copper shoe, two half bands bent from strip and screwed together.",
+  "size": {
+   "how": "assumed",
+   "from": "the maker asks for this temperature; the band is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_pad_probe*"
+  ],
+  "name": "thermometer of a thrust pad",
+  "does": "Thin probe in a bore of one thrust pad behind the white metal, with its cable led out through the frame.",
+  "without": "This thrust pad would have no thermometer.",
+  "made": "Platinum tip in a thin tube, bonded into the bore, cable tied to the pad carrier.",
+  "size": {
+   "how": "assumed",
+   "from": "place from the hole in the pad, which is the neighbour's; length assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "conduit_crankcase_boxes_*",
+   "crankcase_conduit_saddle_*"
+  ],
+  "name": "conduits along the crankcase",
+  "does": "Wound steel hoses that join the boxes on the crankcase wall in a chain, over the doors, with their saddles.",
+  "without": "The boxes on the crankcase wall would have no hoses between them.",
+  "made": "Steel strip wound with a plastic skin, cut to length; saddles cut from flat bar and tube, welded.",
+  "size": {
+   "how": "assumed",
+   "from": "20 outside; path ours, over the doors and clear of the way of the connecting rod"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "cable_crosshead_probe_*",
+   "cable_wear_sensor_*",
+   "cable_crank_oil_temperature_*",
+   "cable_flow_sensor_*",
+   "cable_temperature_sensor_*",
+   "cable_crankcase_box_*"
+  ],
+  "name": "cables on the crankcase wall",
+  "does": "From each gland in the wall to the nearest box: crosshead bearings, wear of the bearings, oil of the crank bearing, flow and temperature of the piston oil. The name says which box.",
+  "without": "What the sensors inside the crankcase feel would stay in the crankcase.",
+  "made": "Shielded cable, 7 across, cut on site, laid in one lane each and held in saddles.",
+  "size": {
+   "how": "assumed",
+   "from": "path ours, on the frame between the doors"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_P[TS][0-9]*",
+   "cable_T[ETS][0-9]*",
+   "cable_LS[0-9]*",
+   "cable_cylinder_water_temperature_*",
+   "cable_piston_oil_difference_*"
+  ],
+  "name": "cables of the alarm sensors",
+  "does": "Join one sensor of the maker's list to its box; the number in the name is the maker's number of the sensor.",
+  "without": "The sensor would not be joined to its box.",
+  "made": "Shielded cable, 7 across, plug moulded on at the sensor, gland at the box, held every half metre where something stands near.",
+  "size": {
+   "how": "assumed",
+   "from": "the way was searched by computer through the free space between all parts, clear of doors, lids and the way of the connecting rod"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cable_cool*_sensor_box_*",
+   "cable_*end_sensor_box_*",
+   "cable_fuel_sensor_box_*",
+   "cable_supply_sensor_box_*"
+  ],
+  "name": "cables from the small sensor boxes",
+  "does": "Carry the signals of one box to the next one or through a tray to the end of the engine.",
+  "without": "The small boxes would not be joined to the next one.",
+  "made": "Shielded cable with many thin cores, 9 across, gland at both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "path ours; one lane in the tray"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "strut_nut_m*"
+  ],
+  "name": "channel nut",
+  "does": "Square nut that lies behind the lips of a mounting channel and takes the bolt of a box or plate at any place along it.",
+  "without": "The bolt in the channel would have no nut.",
+  "made": "Bar sawn, drilled, tapped, galvanised; put in turned by a quarter.",
+  "size": {
+   "how": "assumed",
+   "from": "34 by 20 by 9, assumed to suit the channel"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "strut_spacer_m12"
+  ],
+  "name": "spacer of a mounting channel",
+  "does": "Tube between channel and wall where the wall of the cylinder block stands back; the bolt goes through it.",
+  "without": "There would be a gap between channel and wall round the bolt.",
+  "made": "Cut from thick tube, faced on both ends.",
+  "size": {
+   "how": "assumed",
+   "from": "26 long: distance from the channel to the wall, measured on the block"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "strut_tapped_block_weld"
+  ],
+  "name": "tapped block",
+  "does": "Small steel block welded on a mounting channel; the lower screws of the gauge board go into it.",
+  "without": "The lower screws of the gauge board would have nothing to go into.",
+  "made": "Flat bar sawn, drilled, tapped, welded on.",
+  "size": {
+   "how": "assumed",
+   "from": "40 by 24 by 21, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

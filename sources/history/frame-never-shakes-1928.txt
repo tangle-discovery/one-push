@@ -1,0 +1,11 @@
+Motorship, October 1928, p.861. https://archive.org/details/motorship_1928-10
+Read on the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Sulzers are of the opinion that there is in double-acting engines as hitherto constructed, quite, or partly, independent of possible torsional vibrations of the shafting, a dangerous cross-vibration of the engine in the plane at right angles to the shaft. This vibration arises when the reversal in pressure on the crosshead guides synchronizes with the natural period of vibration of the system. In the single-acting two-cycle engine, the frame is rigid enough and the centre of gravity is low enough to keep the natural period of vibration of the system well above the impulse figure, so that this vibration has never yet occurred on any Sulzer-engined ship. The zone of critical vibration lies safely above the maximum working speed; the engine, whether it has four, six, eight or ten cylinders, stands absolutely steady and no loosening of the foundation has ever occurred
+
+---
+
+MAN B&W project guides, section 17.05 Guide Force Moments, document 198 42 23-3.3, p.1 of 3: MC, ME and related engines. Opened again 24 December 2026. https://man-es.com/applications/projectguides/2stroke/content/198422333.pdf
+
+These moments may excite engine vibrations, moving the engine top athwartships and causing a rocking (excited by H-moment) or twisting (excited by X-moment) movement of the engine [...] The guide force moments are harmless except when resonance vibrations occur in the engine/double bottom system. As this system is very difficult to calculate with the necessary accuracy, MAN Diesel strongly recommend, as standard, that top bracing is installed between the engine's upper platform brackets and the casing side.

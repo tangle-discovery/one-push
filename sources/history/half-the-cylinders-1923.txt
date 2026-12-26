@@ -1,0 +1,19 @@
+Motorship, New York, October 1923, p.710, "Interesting Case of Cracked Pistons". https://archive.org/details/motorship_1923-10
+Page number and words checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+As far as Alexandria the Dalgoma had a most successful voyage, but when passing through the Canal, where a speed of about 5 knots is required for six hours on end, the trouble referred to above occurred. To obtain the slow speed on the Dalgoma, her twin four-cylinder engines had to be run at about 30 r.p.m. It is possible to run these engines as low as 25 r.p.m. with all cylinders working, but for smooth running two cylinders in this case on each engine were cut out. The well known piston watercooling system of the Sulzer engine is such that only a small quantity of water is contained in the piston while the engine is running, and the lower the piston speed the less water there is in the piston, cooling being dependent then upon the jet from the telescopic tube. At speeds over 40 r.p.m. on this size of engine, the water contained in the piston is in a state of turbulence, and thereby aids the jet in obtaining the necessary cooling of the crown of the piston. The working conditions at the time of the incident described were such that the crown of the pistons in the two cylinders that were firing on each engine became overheated, and when the six hours slow speed running came to an end the increase of speed of the engine was sufficient to throw the water in the pistons against the crown, thereby causing sudden cooling stresses. The result was a small crack in the center of each piston, immediately below the fuel inlet valve. The mishap was detected by the engineer on watch noticing exhaust gas coming from the piston cooling outlet. In future, the possibility of this trouble occurring will be avoided by running always on four cylinders, even for the lowest speeds which are likely to be required, and by ensuring that the cooling effect when running at these low speeds will be maintained, even if it is necessary to run with two cylinders only. It may be remarked that experiments have been carrid out since the above accident, and it has been found from these experiments and from the reports from the ship that the conditions which brought about the overheating are peculiar to a prolonged running at 40 r.p.m. or less, and that never at any higher speeds can there be any overheating of the piston crowns.
+
+---
+
+The Engineer, London, 4 January 1924, on the same ship. https://archive.org/details/sim_engineer_1924-01-04_137_3549
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+On her maiden voyage, when running |under special conditions through the Suez Canal, owing to the low speed of the engines, which were running with two of the four cylinders cut out, some of the pistons were cracked because there was not sufficient turbulence of the cooling water in the piston crowns. After the peculiar circumstances under which the engines were run were examined, arrangements were made to avoid future trouble from such a cause.
+
+---
+
+The Engineer, 1 June 1923, pp.576-577: the size of the engine. https://archive.org/details/sim_engineer_1923-06-01_135_3518
+The line is broken across two columns in the machine-read text; the numbers are copied from it.
+
+680 mm. (26[...]in.) and a stroke of 1100 mm. (43[...]in.) capable of developing 1600 brake horse-power at a normal speed of 85 revolutions per minute.

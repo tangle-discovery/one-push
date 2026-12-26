@@ -1,0 +1,13 @@
+{
+ "made_by": "analysis/clearance/chamber.py",
+ "kind": "computed",
+ "litres": 104.3,
+ "litres_coarse": 103.9,
+ "ratio_of_the_solids": 18.35,
+ "ratio_asked": 17.4,
+ "leaks": [
+  false,
+  false,
+  false
+ ]
+}

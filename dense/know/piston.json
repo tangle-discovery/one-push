@@ -1,0 +1,507 @@
+[
+ {
+  "kinds": [
+   "crown_forging"
+  ],
+  "name": "Piston crown",
+  "does": "Takes the fire from above, 145 bar and flame, and passes the push to the rod. Bores reach up close behind the hot face, and oil splashes in them.",
+  "without": "The skirt and the rings would be in the fire. The maker drills the bores to keep down heat and strain in the steel.",
+  "made": "Forged from a heat-resisting steel blank, turned, dish milled, cooling bores drilled from below, ring grooves cut, chromium plated and ground, then searched for cracks.",
+  "size": {
+   "how": "published",
+   "from": "430 high and 1420 kg: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-17; ours comes to about 1480 kg. The dish, 60 deep, is measured on Fig. B1 of the same manual, 6 mm either way; bores, and the 5.3 mm between crown and bore, are assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: bore cooling \"to control their temperatures, as well as thermal strains and mechanical stresses\""
+ },
+ {
+  "kinds": [
+   "crown_scorched_skin",
+   "crown_soot_layer"
+  ],
+  "name": "Burnt skin and soot",
+  "does": "What a running piston looks like: a thin layer the fire has eaten into, and carbon over it.",
+  "without": "The model would show the piston as clean as a new one.",
+  "made": "Nobody makes it. It grows in service, and at the overhaul its depth is measured with a template.",
+  "size": {
+   "how": "assumed",
+   "from": "A few tenths of a millimetre, thickness exaggerated enough to be seen"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "a coat of colour, put on so that the piston looks as if it had run"
+ },
+ {
+  "kinds": [
+   "lifting_thread_plug"
+  ],
+  "name": "Plugs of the lifting threads",
+  "does": "Close the threaded holes in the crown into which the lifting tool is screwed.",
+  "without": "The threads for the lifting tool would stand open.",
+  "made": "Turned from heat-resisting bar, threaded, greased with copper paste and screwed flush.",
+  "size": {
+   "how": "assumed",
+   "from": "That the crown is lifted by a tool screwed into it: tool 94341, Sulzer RTA96C Marine Installation Manual, issue V.04, drawing H4; number and thread assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ring_groove_*_hardfacing"
+  ],
+  "name": "Chromium in the ring grooves",
+  "does": "A hard layer on both flanks of every groove, where the ring hammers.",
+  "without": "The ring would work on bare steel. The maker lists the thicker chromium among the things that make pistons run longer.",
+  "made": "Plated electrolytically in a bath, then ground to thickness.",
+  "size": {
+   "how": "published",
+   "from": "That the layer is chromium and thicker than in earlier engines: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 17. Drawn 1.8 mm thick, which is assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17 lists the \"chromium layer in the piston-ring grooves\" among the measures for better running"
+ },
+ {
+  "kinds": [
+   "piston_ring_*"
+  ],
+  "name": "Piston rings",
+  "does": "Four springy rings that hold the gas above the piston. They are cut through once so that they can be opened over the crown.",
+  "without": "The gap between piston and liner would be open to the gas.",
+  "made": "Cast in alloyed iron, turned oval, cut with a stepped gap, coated with chromium and ceramic, ground to the shape that running would give.",
+  "size": {
+   "how": "published",
+   "from": "Section 20 by 30: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-17; coating: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 17. Four of them are drawn on the same page and stand on the photograph on page 18 of the review. The gap of 6 mm is assumed. Opened over the crown the gap grows by some 155 mm"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crown_joint_oring",
+   "crown_joint_outer_oring",
+   "rod_spigot_oring",
+   "tube_seat_oring",
+   "tube_top_oring",
+   "feed_sleeve_oring",
+   "skirt_joint_oring",
+   "skirt_bore_oring",
+   "gland_floor_oring",
+   "gland_lip_oring"
+  ],
+  "name": "Rubber rings of piston and gland",
+  "does": "Rubber rings in the joints of piston and gland.",
+  "without": "The joints of piston and gland would have no rings in them.",
+  "made": "Moulded in heat-proof rubber, inspected for flash, laid in turned grooves with grease.",
+  "size": {
+   "how": "assumed",
+   "from": "Cord 5 to 8 mm, squeezed three to four tenths; the spare parts list would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outer_jet_plate",
+   "inner_jet_plate",
+   "jet_drum_pan"
+  ],
+  "name": "Jet plates",
+  "does": "Discs under the crown that carry the jets and divide the oil going up from the oil coming back.",
+  "without": "Nothing would part the oil going up from the oil coming back.",
+  "made": "Cut from plate, turned, drilled on a dividing table, deburred, washed.",
+  "size": {
+   "how": "assumed",
+   "from": "That the crown is cooled by jets and shaking together is published (Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 17); plates, tubes and jets are drawn in the section on page K-17 of Sulzer RTA96C Marine Installation Manual, issue V.04; the pattern of the holes is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outer_jet",
+   "inner_jet_long",
+   "inner_jet_short"
+  ],
+  "name": "Oil jets",
+  "does": "Small nozzles, each aimed at one bore in the crown.",
+  "without": "The bores of the crown would have no jets under them.",
+  "made": "Turned from bar and drilled, with a hexagon and a thread that screws into the plate.",
+  "size": {
+   "how": "assumed",
+   "from": "Such tubes standing up into the bores are drawn on page K-17 of Sulzer RTA96C Marine Installation Manual, issue V.04; bore and number are ours"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "jet_plate_screw",
+   "inner_jet_plate_screw",
+   "drum_leg_bolt",
+   "spacer_locking_screw"
+  ],
+  "name": "Screws inside the piston",
+  "does": "Hold plates, drum and oil tube inside the piston, where nobody can see them.",
+  "without": "The plates, the drum and the tube would have nothing to hold them.",
+  "made": "Cold headed, threads rolled, tempered; set with locking paste to a measured torque.",
+  "size": {
+   "how": "assumed",
+   "from": "M8 to M16, lengths from the parts they hold"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drum_feed_sleeve"
+  ],
+  "name": "Sleeves to the outer chamber",
+  "does": "Short tubes that carry oil through the inner wall of the crown to the outer jets.",
+  "without": "The outer jets would have no oil led to them.",
+  "made": "Cut from tube, turned at both ends, grooved for a rubber ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Twelve, assumed after the space there is"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cooling_oil_jet_*",
+   "cooling_oil_pool_*"
+  ],
+  "name": "Cooling oil at work",
+  "does": "The oil itself, drawn as it leaves the jets and as it lies in the piston before the next shake.",
+  "without": "The model would show the piston hollow, without the oil that runs in it.",
+  "made": "Ordinary system oil, cleaned, cooled to about 45 degrees and pumped up through the crosshead.",
+  "size": {
+   "how": "assumed",
+   "from": "Oil at 40 to 50 degrees in, 30 warmer at most out: Sulzer RTA96C Marine Installation Manual, issue V.04, page C-10. The shape of jets and pools is drawn, not calculated"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "drawn so that one can see the oil; nothing to try"
+ },
+ {
+  "kinds": [
+   "skirt_casting"
+  ],
+  "name": "Piston skirt",
+  "does": "The short iron drum below the crown.",
+  "without": "The piston would have no guide below its rings.",
+  "made": "Cast in grey iron, turned outside, grooves cut for the bronze bands, bolt holes drilled.",
+  "size": {
+   "how": "published",
+   "from": "308 high and 361 kg: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-17; ours comes to about 319 kg. Walls assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "skirt_rubbing_band"
+  ],
+  "name": "Bronze bands of the skirt",
+  "does": "Two rings of soft bronze that touch the liner first.",
+  "without": "Iron would touch iron first. The maker lists the two bands among the measures that help the piston to run.",
+  "made": "Bronze strip rolled into the groove, ends butted, caulked, then turned with the skirt.",
+  "size": {
+   "how": "published",
+   "from": "Two bands: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 17. Outside 959.3, that is 0.7 mm free in the bore, after 919.3 in 920 on the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), table 3-10. Width assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 17: \"Two bronze rubbing bands on short piston skirt\", listed among measures for better running"
+ },
+ {
+  "kinds": [
+   "skirt_bolt",
+   "skirt_bolt_second",
+   "skirt_bolt_lockwire"
+  ],
+  "name": "Bolts of the skirt",
+  "does": "Hold the skirt to the crown from below; a wire runs through the heads, two and two.",
+  "without": "The skirt would have nothing to hold it to the crown.",
+  "made": "Tempered steel, thread rolled, heads drilled across for the wire, wire twisted with pliers.",
+  "size": {
+   "how": "assumed",
+   "from": "Bolts at this place are drawn in the section on page K-17 of Sulzer RTA96C Marine Installation Manual, issue V.04; 24 of M24 are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "piston_rod"
+  ],
+  "name": "Piston rod",
+  "does": "A steel column that carries the push from crown to crosshead and slides through the floor of the cylinder. Its bore is the oil pipe of the piston.",
+  "without": "The piston would have to hang on the swinging connecting rod, and there could be no tight floor between fire and crankcase.",
+  "made": "Forged in one piece with its foot, turned, bored through its length, skin hardened, ground and polished.",
+  "size": {
+   "how": "measured",
+   "from": "Shank 370 and bore 118 scaled from Fig. B1 of Sulzer RTA96C Marine Installation Manual, issue V.04, 8 mm either way; hardened skin: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 14; foot and head assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "with a floor and a gland no combustion products reach the bearing oil: Journal of the American Society of Naval Engineers, August 1952"
+ },
+ {
+  "kinds": [
+   "compression_shim_*"
+  ],
+  "name": "Shims under the rod foot",
+  "does": "Thin plates that set how high the piston stands on its rod.",
+  "without": "The height of the piston on its rod could not be set here.",
+  "made": "Ground from sheet steel, holes punched, thickness stamped on the tongue.",
+  "size": {
+   "how": "assumed",
+   "from": "5 and 2 mm, assumed. With them the space left at the top holds 106 litres, a ratio of about 18; one millimetre of shim is worth 0.7 litre. The maker does not publish the ratio, and its published pressures are met by any from 15 to 22: validation/cycle/compression.md"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crown_locating_dowel",
+   "foot_dowel"
+  ],
+  "name": "Dowels of the rod",
+  "does": "Let crown and rod, rod and crosshead go together in one position only.",
+  "without": "Nothing would say in which position crown, rod and crosshead go together.",
+  "made": "Pins turned and ground, pressed into holes reamed through both parts together.",
+  "size": {
+   "how": "assumed",
+   "from": "Diameter 40 at the foot, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "foot_stud",
+   "foot_hydraulic_nut",
+   "foot_nut_washer",
+   "foot_stud_cap",
+   "foot_thread_plug"
+  ],
+  "name": "Studs of the rod foot",
+  "does": "Four long studs that hold the piston rod down on the crosshead pin.",
+  "without": "Where no gas presses on the piston, it would lift off its rod's foot near the top.",
+  "made": "Forged bar turned to a slim waist, thread rolled, stretched by an oil jack; caps keep the end clean.",
+  "size": {
+   "how": "assumed",
+   "from": "Four studs are loosened with two jacks at a time, tool 94340: Sulzer RTA96C Marine Installation Manual, issue V.04, page J-21. M68 is assumed, and so is the length: 364 in all, 98 of it in the crosshead pin. That this holds is our own sum, not a check of the joint: at 110 per cent speed the piston pulls 0.31 MN on each stud; tightened to twice that, the thread carries about 63 N/mm2 in shear. The real tightening force was not found"
+  },
+  "ours": true,
+  "why_kind": "tested in the model",
+  "why_ref": "when no gas pushes, the piston has to be pulled back at the top: analysis/frontier/crosshead_reversal.mjs"
+ },
+ {
+  "kinds": [
+   "rod_crown_stud",
+   "rod_crown_nut",
+   "rod_crown_nut_second",
+   "stud_elastic_sleeve",
+   "crown_stud_lockwire"
+  ],
+  "name": "Studs between rod and crown",
+  "does": "Hold the crown on the rod. Long sleeves stand under the nuts.",
+  "without": "The crown would have nothing to hold it on the rod.",
+  "made": "Turned from tempered bar, threads rolled, sleeves bored from tube, nuts drilled for the wire.",
+  "size": {
+   "how": "assumed",
+   "from": "Twelve of M42, assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "that the stud would be overstretched without the sleeve: not tested"
+ },
+ {
+  "kinds": [
+   "oil_tube",
+   "oil_tube_spacer",
+   "oil_tube_seat",
+   "tube_seat_circlip"
+  ],
+  "name": "Oil tube in the rod",
+  "does": "A pipe inside the bore. Fresh oil goes up in the middle, warm oil comes down around it.",
+  "without": "Oil going up and oil coming down would run in the same hole.",
+  "made": "Drawn tube, spacers welded on and turned to fit the bore, seat screwed and held by a spring ring.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside chosen so that both ways have about the same area in the measured bore of 118"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "return_spout_*"
+  ],
+  "name": "Return spout",
+  "does": "Bends out of the foot and pours the warm oil into a cup on the crosshead.",
+  "without": "The warm oil would have no spout to the cup on the crosshead.",
+  "made": "Tube bent, welded to a flange, faced, bolted to the foot over a gasket.",
+  "size": {
+   "how": "assumed",
+   "from": "Our own design; that each outlet is watched is published, RT-flex96C-B Marine Installation Manual, part 2, page 17-11"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_scraper_segment"
+  ],
+  "name": "Oil scraper rings",
+  "does": "Four lower sets of bronze pieces that scrape clean oil off the rising rod and send it back down.",
+  "without": "The rod would carry bearing oil up into the space under the piston at every stroke.",
+  "made": "Cast bronze ring turned, scraping edge cut, sawn into segments, fitted to the rod by hand.",
+  "size": {
+   "how": "published",
+   "from": "Outside 420 for the set: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-15; width and axial play of 0.05 to 0.19 mm follow the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), table 3-7"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 14: the gland keeps \"crankcase oil consumption down to a reasonable level\""
+ },
+ {
+  "kinds": [
+   "seal_ring_lower_segment",
+   "seal_ring_upper_segment",
+   "dirt_scraper_segment"
+  ],
+  "name": "Seal and dirt rings",
+  "does": "The upper sets: some hold back the scavenge air, the top one scrapes soot off the falling rod.",
+  "without": "Dirty oil from under the piston would come down with the rod into the clean oil.",
+  "made": "Segments sawn from a turned ring; those of a pair overlap so that no gap goes straight through.",
+  "size": {
+   "how": "published",
+   "from": "That the top scraper rings are gas-tight: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, page 14. One dirt scraper on top, four pairs of sealing rings and nine scrapers below: section on page K-15 of Sulzer RTA96C Marine Installation Manual, issue V.04; the shape of each ring is ours"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 14: the gland matters for \"maintaining the quality of the system oil\""
+ },
+ {
+  "kinds": [
+   "garter_spring",
+   "seal_segment_locating_pin"
+  ],
+  "name": "Springs and pins of the rings",
+  "does": "A long coil spring round each ring presses its pieces on the rod; pins stand between the pieces.",
+  "without": "The pieces of the rings would have no spring to press them on the rod.",
+  "made": "Spring wire coiled, ends hooked together; pins cut from drill rod.",
+  "size": {
+   "how": "assumed",
+   "from": "Wire and coil assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "rod_number_plate_*"
+  ],
+  "name": "Number of the piston",
+  "does": "Tells which cylinder the piston belongs to, counted from the propeller end.",
+  "without": "The piston would carry no number.",
+  "made": "Stamped in thin steel, held by blind rivets on the foot.",
+  "size": {
+   "how": "published",
+   "from": "Way of counting: Sulzer RTA96C Marine Installation Manual, issue V.04, page B-4; the plate, 150 by 56, is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gland_ring_half_*"
+  ],
+  "name": "Outer ring of the gland",
+  "does": "A split ring bolted to the floor of the cylinder. The gland box hangs from its lip.",
+  "without": "The gland box would have no ring to be bolted to.",
+  "made": "Cast in iron, turned, sawn in two, joints ground, bolted and bored together.",
+  "size": {
+   "how": "measured",
+   "from": "800 across: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-15; the rest is scaled from the section on the same page, which is for the RTA96C, a few millimetres either way"
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "gland_box_half_*"
+  ],
+  "name": "Gland box",
+  "does": "A slim iron box in two halves round the rod. Its grooves hold the scraping and sealing rings. The halves come off sideways while the rod stands on the bench.",
+  "without": "The rod would carry dirty oil down into the crankcase, and air from under the piston would blow after it.",
+  "made": "Cast in iron as one piece, grooves turned, sawn in two, joints ground, bolted and bored together, oil holes drilled.",
+  "size": {
+   "how": "measured",
+   "from": "351 kg for the whole gland and 508 high: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-15; ours follows that section. The 508 count from the top scraper to the tip of a drip nose that the section shows on one side only, 94 below the block; box and rings alone are 371. Our nose is a narrow one on the exhaust side, between the nuts of the rod foot, which comes up beside it. It leaves upward with the rod: WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920), section 8.7.1"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 14, on the gland and the quality of the oil"
+ },
+ {
+  "kinds": [
+   "gland_flange_bolt",
+   "gland_flange_lock_plate",
+   "gland_box_screw"
+  ],
+  "name": "Bolts of the gland",
+  "does": "Four hold the ring down on the floor of the cylinder, six pull the box up against the ring. A plate under each of the four is bent up against its head.",
+  "without": "Ring and box of the gland would have nothing to hold them.",
+  "made": "Tempered bolts, threads rolled; locking plates punched.",
+  "size": {
+   "how": "assumed",
+   "from": "Bolts from above on this radius are drawn on page K-15 of Sulzer RTA96C Marine Installation Manual, issue V.04; number and thread are ours, four as in section 8.7 of the WinGD X92DF Maintenance Manual, issue 002, 2020-10 (same maker, bore 920)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gland_joint_bolt",
+   "gland_joint_nut",
+   "gland_joint_dowel",
+   "gland_ring_joint_bolt",
+   "gland_ring_joint_nut"
+  ],
+  "name": "Joints of the gland halves",
+  "does": "Dowels and bolts in the joints of the two halves.",
+  "without": "The halves of the gland would have nothing to join them.",
+  "made": "Dowels ground, holes reamed with both halves together, bolts of tempered steel.",
+  "size": {
+   "how": "assumed",
+   "from": "Two bolts and a dowel on each side of the box as drawn on page K-15 of Sulzer RTA96C Marine Installation Manual, issue V.04; M24, M20 and pins of 16 are assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

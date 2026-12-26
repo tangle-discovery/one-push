@@ -1,0 +1,22 @@
+# Source: Sulzer RTA96C Marine Installation Manual, Wartsila Switzerland, 25.72.07.40 issue V.04, Fig. L5 "Performance curves", p. L-15 (PDF p.383)
+# https://web.archive.org/web/20130618201312/http://www.wartsila.com/file/Wartsila/en/1278518526267a1267106724867-Wartsila-O-E-RTA96C-MIM.pdf
+# Read from the scanned dotted curves by sources/digitise_mim_perf.py. Estimated reading error: 1 bar, 0.02 bar, 3 degC, 60 rpm, 0.2 g/kWh.
+# CAUTION: the figure is the specimen sheet of the official shop-trial report, curves drawn in but engine number, rating and fuel left blank.
+# 102 rpm is ruled as nominal speed. Its BSFC at 100% is about 3 g/kWh above the guide figure of 171 and its Pmax is below the 145 bar guide figure:
+# treat as one real-looking engine at site conditions, not as the ISO guarantee. Load assumes the propeller law (n/102)^3; the sheet plots speed only.
+# Blank = the drawn curve does not reach that speed. Pressures in cylinder: bar as plotted (gauge or absolute not stated). Scavenge pressure: gauge (0.8 bar at 45% load).
+rpm,load_pct_propeller_law,pmax_bar,pcomp_bar,pscav_barg,t_exh_before_tc_C,t_exh_after_tc_C,tc_speed_rpm,load_indicator,bsfc_g_kWh
+79,46.5,102.36,55.654,0.8748,366.05,303.81,7123.5,6.063,
+80,48.2,104.44,58.013,0.92694,365.49,301.14,7329.8,6.1768,
+82,52.0,108.19,62.373,1.0341,363.74,296.95,7753.5,6.3996,171.46
+84,55.9,112.55,66.721,1.1447,363.67,293.43,8146.7,6.6215,169.88
+86,59.9,117.89,71.429,1.2602,366.94,290.09,8484.4,6.8455,168.54
+88,64.2,123.75,76.691,1.3834,373.96,286.92,8768.3,7.0715,167.56
+90,68.7,129.21,82.553,1.518,384.24,284.29,9018.2,7.2985,167.04
+92,73.4,133.3,88.945,1.6673,396.81,282.83,9263.1,7.526,167.02
+94,78.3,135.36,95.714,1.8334,410.51,283.27,9533.1,7.7553,167.52
+96,83.4,135.43,102.65,2.0164,424.4,286.37,9850.4,7.9918,168.53
+98,88.7,134.6,109.54,2.2131,438.11,292.74,10221,8.246,170.01
+100,94.2,135.45,116.15,2.4169,452.21,302.76,10627,8.5353,171.91
+101,97.1,137.79,119.3,2.5179,459.93,309.16,10828,8.7009,172.99
+101.6,98.8,140.22,,2.5772,,,10943,,173.67

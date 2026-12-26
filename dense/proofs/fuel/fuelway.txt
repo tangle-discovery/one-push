@@ -1,0 +1,45 @@
+fuel md5 9c72ee8d1cd83d7dbc66ab3db254d54d, valve df79172ab111b264360921f19569ea0c, cover a58b69b20b463858adfdce821e3f5369
+The row of the delivery pipe was run a second time alone: in the first run its target point stood in the metal of the pipe's rim.
+
+FUEL
+ok    supply pump, plunger low: feed flange to delivery union | ball 6 | moved {'fuel.fuel_pump_plunger': (0, 0, -57.3)} | pump room REACHED; under the delivery valve REACHED; delivery union REACHED
+ok    supply pump, plunger as it stands | ball 6 | pump room REACHED
+ok    delivery pipe of the first pump to the collector | ball 8 | its end at the pump REACHED
+ok    collector to both rising pipes | ball 10 | rising pipe 1 REACHED; rising pipe 2 REACHED; hole of the first delivery REACHED
+ok    end block of the rail | ball 10 | rail REACHED
+ok    rail, over the joint to cylinder 2 | ball 10 | rail of cylinder 2 REACHED
+ok    injection control unit, control valves shut | ball 4 | gallery REACHED; round the control valve REACHED; metering room 1 not reached; metering room 2 not reached; metering room 3 not reached; outlet to injection pipe 1 not reached; outlet to injection pipe 2 not reached; outlet to injection pipe 3 not reached; bore of the rail valve not reached
+ok    injection control unit, control valves lifted | ball 4 | moved {'fuel.control_valve_needle': (0, 0, 10)} | metering room 1 REACHED; metering room 2 REACHED; metering room 3 REACHED; outlet to injection pipe 1 REACHED; outlet to injection pipe 2 REACHED; outlet to injection pipe 3 REACHED; bore of the rail valve not reached
+ok    injection pipe 1: its lower end on the control unit | ball 8 | pipe REACHED
+ok    injection pipe 1: from end to end | ball 9 | upper end REACHED
+ok    injection pipe 1: its upper end on the injector | ball 8 | bore of the holder REACHED
+ok    injection pipe 2: its lower end on the control unit | ball 8 | pipe REACHED
+ok    injection pipe 2: from end to end | ball 9 | upper end REACHED
+ok    injection pipe 2: its upper end on the injector | ball 8 | bore of the holder REACHED
+ok    injection pipe 3: its lower end on the control unit | ball 8 | pipe REACHED
+ok    injection pipe 3: from end to end | ball 9 | upper end REACHED
+ok    injection pipe 3: its upper end on the injector | ball 8 | bore of the holder REACHED
+ok    injector 1: fuel from the top to the room under the needle | ball 2.4 | side bore REACHED; room under the needle REACHED; spring room not reached; middle bore not reached; leak ring not reached
+ok    injector 1: leak oil from the spring room to the ring and its pipe | ball 2.4 | middle bore REACHED; leak ring REACHED; leak pipe REACHED; fuel, top not reached; side bore not reached; room under the needle not reached
+ok    injector 1: needle on its seat | ball 0.4 | sac not reached; spray hole 1 not reached; spray hole 2 not reached; spray hole 3 not reached; spray hole 4 not reached; spray hole 5 not reached
+ok    injector 1: needle lifted by 1, seat open by 0.59 | ball 0.4 | moved {'fuel.injector_needle': (0, 0, 1)} | sac REACHED; spray hole 1 REACHED; spray hole 2 REACHED; spray hole 3 REACHED; spray hole 4 REACHED; spray hole 5 REACHED
+ok    injector 2: fuel from the top to the room under the needle | ball 2.4 | side bore REACHED; room under the needle REACHED; spring room not reached; middle bore not reached; leak ring not reached
+ok    injector 2: leak oil from the spring room to the ring and its pipe | ball 2.4 | middle bore REACHED; leak ring REACHED; leak pipe REACHED; fuel, top not reached; side bore not reached; room under the needle not reached
+ok    injector 2: needle on its seat | ball 0.4 | sac not reached; spray hole 1 not reached; spray hole 2 not reached; spray hole 3 not reached; spray hole 4 not reached; spray hole 5 not reached
+ok    injector 2: needle lifted by 1, seat open by 0.59 | ball 0.4 | moved {'fuel.injector_needle': (0, 0, 1)} | sac REACHED; spray hole 1 REACHED; spray hole 2 REACHED; spray hole 3 REACHED; spray hole 4 REACHED; spray hole 5 REACHED
+ok    injector 3: fuel from the top to the room under the needle | ball 2.4 | side bore REACHED; room under the needle REACHED; spring room not reached; middle bore not reached; leak ring not reached
+ok    injector 3: leak oil from the spring room to the ring and its pipe | ball 2.4 | middle bore REACHED; leak ring REACHED; leak pipe REACHED; fuel, top not reached; side bore not reached; room under the needle not reached
+ok    injector 3: needle on its seat | ball 0.4 | sac not reached; spray hole 1 not reached; spray hole 2 not reached; spray hole 3 not reached; spray hole 4 not reached; spray hole 5 not reached
+ok    injector 3: needle lifted by 1, seat open by 0.59 | ball 0.4 | moved {'fuel.injector_needle': (0, 0, 1)} | sac REACHED; spray hole 1 REACHED; spray hole 2 REACHED; spray hole 3 REACHED; spray hole 4 REACHED; spray hole 5 REACHED
+
+SERVO OIL
+ok    end block of the servo rail | ball 10 | rail REACHED
+ok    valve control unit, slide in the middle | ball 8 | feed of the slide REACHED; room of the slide REACHED; under the power piston not reached; return not reached
+ok    valve control unit, slide 20 towards the return side | ball 8 | moved {'fuel.valve_control_slide': (0, -20, 0)} | way up under the power piston REACHED; return not reached
+ok    valve control unit, slide 20 the other way | ball 8 | moved {'fuel.valve_control_slide': (0, 20, 0)} | return REACHED; feed of the slide not reached
+ok    arch: over the power piston to the piston of the exhaust valve | ball 20 | port of the drive REACHED
+
+PLANTED: each of these must be found shut
+ok    side bore of the injector plugged | ball 2.4 | room under the needle not reached
+ok    way of the leak oil plugged | ball 2.4 | leak ring not reached
+both planted plugs found

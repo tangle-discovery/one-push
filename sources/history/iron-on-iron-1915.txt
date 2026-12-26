@@ -1,0 +1,15 @@
+International Marine Engineering, New York, September 1915, Economy Talks by "Old Scotch", "Watch Your Pistons!" (page without a number, between 406 and 408). https://archive.org/details/marine-engineering_1915-09
+Words checked against the page image; copied from it.
+
+What had happened, you will naturally ask? The answer is simple. The stuffing box was cast of steel with the cover, and the guide was bored out almost to a fit. Some hard scale from the inside of the casting had worked in between the stuffing box guide and the valve stem, with the result that the wrought steel stem working on the cast steel guide with a few flinty chips or scale for a lubricant had galled. It was easily remedied, of course, by boring out the steel guide and fitting a small neck bushing of brass, so that now we have a new wrought steel valve stem working on the brass bushing, and a child can turn the hand wheel [...]
+
+An old Scotch shipmate of mine used to say:
+"Iron on iron works vera fine,
+But steel on steel works nae so weel,"
+and that brings up a branch of marine economy that I have somehow overlooked, and that is the keeping of pistons tight. Of course steam cylinders always have been and always will be made of cast iron. Pistons nowadays are made generally of cast steel, and, as everyone knows, that material does not work very well on cast iron, so we have to use cast iron packing rings to keep the pistons tight.
+
+---
+
+RT-flex96C and RTA96C Technology Review, Wartsila, 2007, PDF page 18, caption. https://web.archive.org/web/20130618062820/http://www.wartsila.com/file/Wartsila/en/1278528421485a1267106724867-Wartsila-O-E-RT-flex96C-RTA96C-TR.pdf
+
+Piston of an RTA96C engine after testing at 110 per cent load. The piston has chromium ceramic rings in all grooves and two bronze rubbing bands in the short skirt.

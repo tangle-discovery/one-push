@@ -1,0 +1,804 @@
+{
+ "made_by": "drawings/draw.py",
+ "status": "study, not for manufacture, nothing built",
+ "sheets": [
+  {
+   "sheet": "01-crankshaft-throw.svg",
+   "title": "Crankshaft throw, cylinder 11",
+   "scale": "1:15",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "main_journal",
+     "what": "bore",
+     "mm": 120.0
+    },
+    {
+     "key": "B",
+     "part": "crankpin",
+     "what": "outside",
+     "mm": 990.0
+    },
+    {
+     "key": "C",
+     "part": "main_journal",
+     "what": "outside",
+     "mm": 990.0
+    },
+    {
+     "key": "D",
+     "part": "crankpin",
+     "what": "throw: centre of shaft to centre of pin",
+     "mm": 1250.0
+    },
+    {
+     "key": "E",
+     "part": "crank_web_4",
+     "what": "between the webs",
+     "mm": 380.0
+    },
+    {
+     "key": "F",
+     "part": "crank_web_4",
+     "what": "web, thickness",
+     "mm": 430.0
+    },
+    {
+     "key": "G",
+     "part": "crank_web_4",
+     "what": "web to web, middles",
+     "mm": 810.0
+    },
+    {
+     "key": "H",
+     "part": "crank_web_4",
+     "what": "web, height",
+     "mm": 2710.89
+    },
+    {
+     "key": "I",
+     "part": "crank_web_4",
+     "what": "web, width",
+     "mm": 1933.25
+    }
+   ],
+   "parts": [
+    {
+     "part": "shaft.crank_web_4",
+     "material": "forged steel",
+     "mass_kg": 8926.6,
+     "pieces": 2
+    },
+    {
+     "part": "shaft.crankpin",
+     "material": "steel, ground",
+     "mass_kg": 1972.8,
+     "pieces": 14
+    },
+    {
+     "part": "shaft.main_journal",
+     "material": "steel, ground",
+     "mass_kg": 7624.8,
+     "pieces": 12
+    }
+   ],
+   "solids": {
+    "shaft": {
+     "built": "2026-12-24 18:38 UTC",
+     "sha256": "62e2ab9215ed6a10"
+    }
+   }
+  },
+  {
+   "sheet": "02-main-bearing.svg",
+   "title": "Main bearing: shells and cap",
+   "scale": "1:5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "main_bearing_cap",
+     "what": "cap, height",
+     "mm": 924.4
+    },
+    {
+     "key": "B",
+     "part": "white_metal_lower",
+     "what": "outside",
+     "mm": 998.0
+    },
+    {
+     "key": "C",
+     "part": "main_shell_lower",
+     "what": "outside",
+     "mm": 1079.4
+    },
+    {
+     "key": "D",
+     "part": "main_bearing_cap",
+     "what": "cap, width",
+     "mm": 1350.0
+    },
+    {
+     "key": "E",
+     "part": "main_bearing_cap",
+     "what": "cap, length",
+     "mm": 405.0
+    },
+    {
+     "key": "F",
+     "part": "white_metal_lower",
+     "what": "white metal, length",
+     "mm": 419.0
+    },
+    {
+     "key": "G",
+     "part": "main_shell_lower",
+     "what": "shell, length",
+     "mm": 425.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "bedplate.main_shell_lower",
+     "material": "steel",
+     "mass_kg": 205.2,
+     "pieces": 16
+    },
+    {
+     "part": "bedplate.white_metal_lower",
+     "material": "white metal (tin-based bearing alloy)",
+     "mass_kg": 16.6,
+     "pieces": 16
+    },
+    {
+     "part": "bedplate.main_bearing_cap",
+     "material": "steel, painted white",
+     "mass_kg": 1019.7,
+     "pieces": 16
+    },
+    {
+     "part": "bedplate.main_stud",
+     "material": "high-tensile steel, blackened",
+     "mass_kg": 11.6,
+     "pieces": 68
+    }
+   ],
+   "solids": {
+    "bedplate": {
+     "built": "2026-12-24 17:40 UTC",
+     "sha256": "21a3e40bf77fff64"
+    }
+   }
+  },
+  {
+   "sheet": "03-connecting-rod.svg",
+   "title": "Connecting rod with its caps",
+   "scale": "1:12.5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "crosshead_shell_lower",
+     "what": "outside",
+     "mm": 929.6
+    },
+    {
+     "key": "B",
+     "part": "connecting_rod",
+     "what": "rod forging, height",
+     "mm": 2896.0
+    },
+    {
+     "key": "C",
+     "part": "connecting_rod",
+     "what": "between the centres of the two bearings",
+     "mm": 2900.0
+    },
+    {
+     "key": "D",
+     "part": "bottom_end_shell_lower",
+     "what": "outside",
+     "mm": 1049.4
+    },
+    {
+     "key": "E",
+     "part": "connecting_rod",
+     "what": "bottom end, width",
+     "mm": 1410.0
+    },
+    {
+     "key": "F",
+     "part": "bottom_end_cap",
+     "what": "cap, along the shaft",
+     "mm": 368.0
+    },
+    {
+     "key": "G",
+     "part": "connecting_rod",
+     "what": "upper end, along the shaft",
+     "mm": 880.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "running.connecting_rod",
+     "material": "forged steel",
+     "mass_kg": 4931.6,
+     "pieces": 14
+    },
+    {
+     "part": "running.bottom_end_cap",
+     "material": "forged steel",
+     "mass_kg": 1016.3,
+     "pieces": 14
+    },
+    {
+     "part": "running.crosshead_bearing_cap",
+     "material": "forged steel",
+     "mass_kg": 859.9,
+     "pieces": 14
+    },
+    {
+     "part": "running.bottom_end_shell_lower",
+     "material": "steel",
+     "mass_kg": 109.0,
+     "pieces": 14
+    }
+   ],
+   "solids": {
+    "running": {
+     "built": "2026-12-24 18:43 UTC",
+     "sha256": "e7ec270611c1c7cc"
+    }
+   }
+  },
+  {
+   "sheet": "04-crosshead.svg",
+   "title": "Crosshead pin and guide shoes",
+   "scale": "1:7.5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "crosshead_pin",
+     "what": "outside",
+     "mm": 900.0
+    },
+    {
+     "key": "B",
+     "part": "guide_shoe_bush",
+     "what": "bore",
+     "mm": 900.6
+    },
+    {
+     "key": "C",
+     "part": "guide_shoe_bush",
+     "what": "outside",
+     "mm": 926.0
+    },
+    {
+     "key": "D",
+     "part": "guide_shoe",
+     "what": "shoe, along the shaft",
+     "mm": 249.0
+    },
+    {
+     "key": "E",
+     "part": "crosshead_pin",
+     "what": "pin, length",
+     "mm": 1364.0
+    },
+    {
+     "key": "F",
+     "part": "guide_shoe",
+     "what": "shoe, height",
+     "mm": 1208.0
+    },
+    {
+     "key": "G",
+     "part": "guide_shoe",
+     "what": "shoe without its white metal, width",
+     "mm": 1470.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "running.crosshead_pin",
+     "material": "steel, ground",
+     "mass_kg": 5406.0,
+     "pieces": 14
+    },
+    {
+     "part": "running.guide_shoe",
+     "material": "cast iron or cast steel, bare",
+     "mass_kg": 775.4,
+     "pieces": 28
+    },
+    {
+     "part": "running.guide_shoe_bush",
+     "material": "bronze",
+     "mass_kg": 66.1,
+     "pieces": 28
+    },
+    {
+     "part": "running.guide_shoe_white_metal",
+     "material": "white metal (tin-based bearing alloy)",
+     "mass_kg": 26.3,
+     "pieces": 28
+    }
+   ],
+   "solids": {
+    "running": {
+     "built": "2026-12-24 18:43 UTC",
+     "sha256": "e7ec270611c1c7cc"
+    }
+   }
+  },
+  {
+   "sheet": "05-piston.svg",
+   "title": "Piston crown and piston rod",
+   "scale": "1:12.5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "piston_rod",
+     "what": "outside",
+     "mm": 652.8
+    },
+    {
+     "key": "B",
+     "part": "piston_rod",
+     "what": "bore",
+     "mm": 118.0
+    },
+    {
+     "key": "C",
+     "part": "piston_rod",
+     "what": "outside",
+     "mm": 370.0
+    },
+    {
+     "key": "D",
+     "part": "piston_rod",
+     "what": "piston rod, length",
+     "mm": 3740.0
+    },
+    {
+     "key": "E",
+     "part": "crown_forging",
+     "what": "foot of the rod to the top of the crown",
+     "mm": 4136.8
+    },
+    {
+     "key": "F",
+     "part": "crown_forging",
+     "what": "outside",
+     "mm": 894.0
+    },
+    {
+     "key": "G",
+     "part": "crown_forging",
+     "what": "outside",
+     "mm": 949.4
+    },
+    {
+     "key": "H",
+     "part": "crown_forging",
+     "what": "bore",
+     "mm": 468.0
+    },
+    {
+     "key": "I",
+     "part": "skirt_casting",
+     "what": "outside",
+     "mm": 955.4
+    },
+    {
+     "key": "J",
+     "part": "skirt_casting",
+     "what": "bore",
+     "mm": 868.0
+    },
+    {
+     "key": "K",
+     "part": "skirt_casting",
+     "what": "skirt, height",
+     "mm": 317.0
+    },
+    {
+     "key": "L",
+     "part": "crown_forging",
+     "what": "crown, height",
+     "mm": 428.8
+    }
+   ],
+   "parts": [
+    {
+     "part": "piston.crown_forging",
+     "material": "forged steel",
+     "mass_kg": 1479.1,
+     "pieces": 14
+    },
+    {
+     "part": "piston.piston_rod",
+     "material": "steel, ground",
+     "mass_kg": 3093.1,
+     "pieces": 14
+    },
+    {
+     "part": "piston.skirt_casting",
+     "material": "cast iron or cast steel, bare",
+     "mass_kg": 330.9,
+     "pieces": 14
+    }
+   ],
+   "solids": {
+    "piston": {
+     "built": "2026-12-24 17:04 UTC",
+     "sha256": "0a3d529d8587420e"
+    }
+   }
+  },
+  {
+   "sheet": "06-cylinder-liner.svg",
+   "title": "Cylinder liner",
+   "scale": "1:10",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "cylinder_liner",
+     "what": "outside",
+     "mm": 1288.0
+    },
+    {
+     "key": "B",
+     "part": "cylinder_liner",
+     "what": "outside",
+     "mm": 1444.0
+    },
+    {
+     "key": "C",
+     "part": "cylinder_liner",
+     "what": "outside",
+     "mm": 1172.0
+    },
+    {
+     "key": "D",
+     "part": "cylinder_liner",
+     "what": "bore",
+     "mm": 960.0
+    },
+    {
+     "key": "E",
+     "part": "cylinder_liner",
+     "what": "outside",
+     "mm": 1156.0
+    },
+    {
+     "key": "F",
+     "part": "cylinder_liner",
+     "what": "outside",
+     "mm": 1048.0
+    },
+    {
+     "key": "G",
+     "part": "cylinder_liner",
+     "what": "face of ⌀1156, height",
+     "mm": 1383.0
+    },
+    {
+     "key": "H",
+     "part": "cylinder_liner",
+     "what": "face of ⌀1172, height",
+     "mm": 1731.0
+    },
+    {
+     "key": "I",
+     "part": "cylinder_liner",
+     "what": "face of ⌀960, height",
+     "mm": 3120.0
+    },
+    {
+     "key": "J",
+     "part": "cylinder_liner",
+     "what": "height, all",
+     "mm": 3237.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "block.cylinder_liner",
+     "material": "steel, turned",
+     "mass_kg": 9153.1,
+     "pieces": 14
+    }
+   ],
+   "solids": {
+    "block": {
+     "built": "2026-12-24 18:51 UTC",
+     "sha256": "b6fd8e5361d48ceb"
+    }
+   }
+  },
+  {
+   "sheet": "07-cylinder-cover.svg",
+   "title": "Cylinder cover",
+   "scale": "1:7.5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "cylinder_cover",
+     "what": "bore",
+     "mm": 697.2
+    },
+    {
+     "key": "B",
+     "part": "cylinder_cover",
+     "what": "bore",
+     "mm": 634.4
+    },
+    {
+     "key": "C",
+     "part": "cylinder_cover",
+     "what": "bore",
+     "mm": 690.0
+    },
+    {
+     "key": "D",
+     "part": "cylinder_cover",
+     "what": "bore",
+     "mm": 600.0
+    },
+    {
+     "key": "E",
+     "part": "cylinder_cover",
+     "what": "outside",
+     "mm": 1305.0
+    },
+    {
+     "key": "F",
+     "part": "cylinder_cover",
+     "what": "bore",
+     "mm": 970.0
+    },
+    {
+     "key": "G",
+     "part": "cylinder_cover",
+     "what": "face of ⌀1305, height",
+     "mm": 121.1
+    },
+    {
+     "key": "H",
+     "part": "cylinder_cover",
+     "what": "face of ⌀634.4, height",
+     "mm": 155.0
+    },
+    {
+     "key": "I",
+     "part": "cylinder_cover",
+     "what": "face of ⌀697.2, height",
+     "mm": 208.0
+    },
+    {
+     "key": "J",
+     "part": "cylinder_cover",
+     "what": "height, all",
+     "mm": 567.6
+    }
+   ],
+   "parts": [
+    {
+     "part": "cover.cylinder_cover",
+     "material": "forged steel",
+     "mass_kg": 6648.7,
+     "pieces": 14
+    }
+   ],
+   "solids": {
+    "cover": {
+     "built": "2026-12-24 18:50 UTC",
+     "sha256": "323d13f82915df24"
+    }
+   }
+  },
+  {
+   "sheet": "08-exhaust-valve.svg",
+   "title": "Exhaust valve spindle and seat",
+   "scale": "1:5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "valve_spindle",
+     "what": "outside",
+     "mm": 92.0
+    },
+    {
+     "key": "B",
+     "part": "valve_spindle",
+     "what": "outside",
+     "mm": 89.0
+    },
+    {
+     "key": "C",
+     "part": "stem_chrome_layer",
+     "what": "outside",
+     "mm": 92.0
+    },
+    {
+     "key": "D",
+     "part": "valve_spindle",
+     "what": "outside",
+     "mm": 100.0
+    },
+    {
+     "key": "E",
+     "part": "seat_ring",
+     "what": "outside",
+     "mm": 634.0
+    },
+    {
+     "key": "F",
+     "part": "valve_spindle",
+     "what": "outside",
+     "mm": 509.0
+    },
+    {
+     "key": "G",
+     "part": "valve_spindle",
+     "what": "face of ⌀89, height",
+     "mm": 682.0
+    },
+    {
+     "key": "H",
+     "part": "valve_spindle",
+     "what": "face of ⌀92, height",
+     "mm": 1510.0
+    },
+    {
+     "key": "I",
+     "part": "valve_spindle",
+     "what": "height, all",
+     "mm": 1860.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "valve.valve_spindle",
+     "material": "heat-resisting steel",
+     "mass_kg": 226.9,
+     "pieces": 14
+    },
+    {
+     "part": "valve.stem_chrome_layer",
+     "material": "steel, chromium plated",
+     "mass_kg": 2.0,
+     "pieces": 14
+    },
+    {
+     "part": "valve.seat_ring",
+     "material": "heat-resisting steel",
+     "mass_kg": 162.9,
+     "pieces": 14
+    }
+   ],
+   "solids": {
+    "valve": {
+     "built": "2026-12-24 18:53 UTC",
+     "sha256": "c59e357fb3fe7a00"
+    }
+   }
+  },
+  {
+   "sheet": "09-tie-rod.svg",
+   "title": "Tie rod",
+   "scale": "1:7.5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "tie_rod",
+     "what": "length, all",
+     "mm": 9550.0
+    },
+    {
+     "key": "B",
+     "part": "tie_rod",
+     "what": "thread, over its crests",
+     "mm": 140.77
+    },
+    {
+     "key": "C",
+     "part": "tie_rod_nut",
+     "what": "outside",
+     "mm": 270.0
+    },
+    {
+     "key": "D",
+     "part": "tie_rod_nut",
+     "what": "bore",
+     "mm": 144.0
+    },
+    {
+     "key": "E",
+     "part": "tie_rod",
+     "what": "outside",
+     "mm": 144.0
+    },
+    {
+     "key": "F",
+     "part": "tie_rod_nut",
+     "what": "nut, height",
+     "mm": 170.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "frame.tie_rod",
+     "material": "forged steel",
+     "mass_kg": 1197.3,
+     "pieces": 32
+    },
+    {
+     "part": "frame.tie_rod_nut",
+     "material": "forged steel",
+     "mass_kg": 51.5,
+     "pieces": 64
+    },
+    {
+     "part": "frame.tie_rod_washer",
+     "material": "steel, turned",
+     "mass_kg": 20.9,
+     "pieces": 64
+    }
+   ],
+   "solids": {
+    "frame": {
+     "built": "2026-12-24 18:43 UTC",
+     "sha256": "fe759e604d883b28"
+    }
+   }
+  },
+  {
+   "sheet": "10-fuel-cam.svg",
+   "title": "Camshaft of the fuel pumps",
+   "scale": "1:5",
+   "sizes": [
+    {
+     "key": "A",
+     "part": "pump_camshaft",
+     "what": "outside",
+     "mm": 120.0
+    },
+    {
+     "key": "B",
+     "part": "pump_camshaft",
+     "what": "cam, width",
+     "mm": 92.0
+    },
+    {
+     "key": "C",
+     "part": "pump_camshaft",
+     "what": "length, all",
+     "mm": 1826.5
+    },
+    {
+     "key": "D",
+     "part": "pump_camshaft",
+     "what": "this cam, height as it stands",
+     "mm": 325.0
+    }
+   ],
+   "parts": [
+    {
+     "part": "fuel.pump_camshaft",
+     "material": "steel, ground",
+     "mass_kg": 375.0,
+     "pieces": 1
+    }
+   ],
+   "solids": {
+    "fuel": {
+     "built": "2026-12-24 18:55 UTC",
+     "sha256": "47b297394474fe9d"
+    }
+   }
+  }
+ ]
+}

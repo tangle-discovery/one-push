@@ -1,0 +1,1205 @@
+{
+ "seed": 19181931,
+ "seed_written": "Fri Dec 25 00:48:16 UTC 2026, before any row was drawn",
+ "population": 710,
+ "drawn": 60,
+ "how": "files of dense/know sorted by name, gallery.json left out; rows whose why_kind begins 'plain mechanics, read and judged, not tried' in file order; sorted(random.Random(19181931).sample(range(710), 60))",
+ "judge": "one reader who built nothing and wrote none of the texts",
+ "classes": {
+  "false": "contradicted by our solids, our parts list, the file it names or a source",
+  "overstatement": "says more than anything shows, not contradicted"
+ },
+ "rules": [
+  "A test, check or proof that no source names counts as an overstatement.",
+  "A piece named in `made` that is not in the solids counts, unless the row says it is not drawn.",
+  "A wrong number in the line on size counts too.",
+  "Usual workshop steps (stress-relieved, milled, bent cold) were let pass: they are our description, not a claim about the maker."
+ ],
+ "result": {
+  "holds": 24,
+  "false": 26,
+  "overstatement": 10,
+  "false_only_in_the_size_line": [
+   2,
+   19,
+   38,
+   50
+  ],
+  "fell_only_by_the_rule_on_tests": [
+   5
+  ]
+ },
+ "upper_95": {
+  "all_faults": {
+   "share": 0.701,
+   "rows": 498
+  },
+  "false_only": {
+   "share": 0.542,
+   "rows": 385
+  },
+  "how": "one-sided, exact, for a draw of 60 without putting back from 710"
+ },
+ "rows": [
+  {
+   "n": 1,
+   "file": "dense/know/air.json",
+   "index": 8,
+   "name": "flap valves",
+   "kinds": [
+    "flap_grid*",
+    "flap_reed",
+    "flap_stop_plate"
+   ],
+   "verdict": "holds",
+   "reason": "600 tongues on 120 grids on the cylinder side of the wall, as said."
+  },
+  {
+   "n": 2,
+   "file": "dense/know/air.json",
+   "index": 23,
+   "name": "duct from the turbocharger",
+   "kinds": [
+    "diffuser_*",
+    "bellows_flange"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "size",
+   "reason": "The duct is about 930 by 630 where it meets the cooler; the cooler is 2520 long. It does not widen to the length of the cooler.",
+   "change": {
+    "size.from": {
+     "old": "widens from 620 mm round to the length of the cooler, assumed",
+     "new": "620 mm round at the charger, about 930 by 630 at the cooler, assumed"
+    }
+   }
+  },
+  {
+   "n": 3,
+   "file": "dense/know/air.json",
+   "index": 24,
+   "name": "seats of the turbochargers",
+   "kinds": [
+    "turbocharger_seat"
+   ],
+   "verdict": "holds",
+   "reason": "Four welded tables on the cooler roofs, the chargers bolted on them."
+  },
+  {
+   "n": 4,
+   "file": "dense/know/air.json",
+   "index": 34,
+   "name": "gauge boards of the coolers",
+   "kinds": [
+    "gauge_*",
+    "manometer_*",
+    "tapping_boss*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, without",
+   "reason": "All three pipes of each board start side by side on one wall at Z 4300, below the cooling tubes (Z 4461 to 5268), so all on the side where the air has already passed them. No tapping before the tubes, so no loss can be read. The water column has no pipe at all.",
+   "change": {
+    "does": {
+     "old": "Dials and a water column show how much pressure the air loses in the cooler.",
+     "new": "Dials and a water column on a board. In our solids all three pipes start behind the cooling tubes, so they cannot show yet how much pressure the air loses there."
+    },
+    "without": {
+     "old": "The pressure lost in a cooler could not be read at its board.",
+     "new": "The board with its dials would be missing."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "file": "dense/know/air.json",
+   "index": 37,
+   "name": "lifting beams of the coolers",
+   "kinds": [
+    "lifting_*",
+    "beam_trolley",
+    "chain_hoist",
+    "hoist_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made",
+   "reason": "\"load-tested\": a test nobody did and no source names.",
+   "change": {
+    "made": {
+     "old": "Rolled beam with end plate, bolted on and load-tested; hoist bought.",
+     "new": "Rolled beam with end plate, bolted on; hoist bought."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "file": "dense/know/air.json",
+   "index": 38,
+   "name": "lifting eyes of motors and covers",
+   "kinds": [
+    "eye_bolt_m20"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "name, without",
+   "reason": "The solids have three of these eyes, all on the three blower motors, none on a cover.",
+   "change": {
+    "name": {
+     "old": "lifting eyes of motors and covers",
+     "new": "lifting eyes of the blower motors"
+    },
+    "without": {
+     "old": "Motors and covers would lack these eyes for a hook.",
+     "new": "The blower motors would lack these eyes for a hook."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "file": "dense/know/bedplate.json",
+   "index": 23,
+   "name": "resin chocks",
+   "kinds": [
+    "resin_chock_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made, size",
+   "reason": "The manual it cites has the studs in place and tightened by hand before the resin is poured (part 2, fitting instruction, 4.1); test pieces are named nowhere we looked. 25 to 85 is two designs: 25 to 60, and another for 50 to 85.",
+   "change": {
+    "made": {
+     "old": "Two-part epoxy mixed on board, poured into dams of foam strip, left to cure with test pieces beside it, before any bolt is tightened.",
+     "new": "Two-part epoxy poured into the gap when the engine is aligned, and left to cure before the jack tightens the studs."
+    },
+    "size.from": {
+     "old": "cast after alignment, 25 to 85 thick allowed; outline of every chock and 23795 length on a side: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-112. 45 is the value chosen here",
+     "new": "cast after alignment, 25 to 60 thick with the standard studs, 50 to 85 with an alternative design; outline of every chock and 23795 length on a side: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-112. 45 is the value chosen here"
+    }
+   }
+  },
+  {
+   "n": 8,
+   "file": "dense/know/bedplate.json",
+   "index": 50,
+   "name": "shaft voltage meter",
+   "kinds": [
+    "shaft_voltage_meter",
+    "meter_dial"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made",
+   "reason": "\"checked against a hand meter\": a check without source. No wire from the instrument to any brush is in the solids.",
+   "change": {
+    "made": {
+     "old": "Bought panel instrument, connected to a separate measuring brush, checked against a hand meter.",
+     "new": "Bought panel instrument. Its wires to a brush are not drawn."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "file": "dense/know/block.json",
+   "index": 15,
+   "name": "Window in the door",
+   "kinds": [
+    "door_window_glass",
+    "door_window_gasket",
+    "door_window_bezel"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "Each window has one gasket in the solids, on the inner side of the glass, not two.",
+   "change": {
+    "made": {
+     "old": "Toughened glass, cut and ground, set between two gaskets under a screwed ring.",
+     "new": "Toughened glass, cut and ground, set on a gasket under a screwed ring."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "file": "dense/know/block.json",
+   "index": 19,
+   "name": "Lifting eyes",
+   "kinds": [
+    "deck_lifting_eye",
+    "ring_lifting_eye"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, without, made",
+   "reason": "62 of the 90 eyes are screwed into the deck of the cylinder blocks. They cannot lift a cover, which has eyes of its own (cover_lifting_eye). \"Tested with twice their load\" has no source.",
+   "change": {
+    "does": {
+     "old": "Take the hook when a cover or the support ring must be lifted.",
+     "new": "Give a hook a hold on the deck of the block and on the support ring."
+    },
+    "without": {
+     "old": "These hooks for a cover or the ring would be missing.",
+     "new": "The deck of the block and the ring would lack these eyes for a hook."
+    },
+    "made": {
+     "old": "Drop forged in one piece, threaded, tested with twice their load, stamped.",
+     "new": "Drop forged in one piece and threaded."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "file": "dense/know/block.json",
+   "index": 31,
+   "name": "Block over the gear bay",
+   "kinds": [
+    "gear_bay_box",
+    "gear_bay_side_cover",
+    "gear_bay_deck_cover"
+   ],
+   "verdict": "holds",
+   "reason": "As tall as the blocks (Z 4770 to 7020), Y 10920 to 11830 is 910; \"assumed\" is said for the box."
+  },
+  {
+   "n": 12,
+   "file": "dense/know/cover.json",
+   "index": 17,
+   "name": "Funnels",
+   "kinds": [
+    "drain_funnel",
+    "tundish",
+    "tundish_leg",
+    "tundish_drain_pipe"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "Fourteen are cones; the other fourteen (tundish) are square boxes, 120 by 178.",
+   "change": {
+    "made": {
+     "old": "Sheet cut, rolled into a cone and soldered or welded.",
+     "new": "The small funnel is sheet rolled into a cone, the box under it is folded from sheet; soldered or welded."
+    }
+   }
+  },
+  {
+   "n": 13,
+   "file": "dense/know/cover.json",
+   "index": 37,
+   "name": "Flanges of the air main",
+   "kinds": [
+    "flange_216_*"
+   ],
+   "verdict": "holds",
+   "reason": "Twelve holes counted in both flanges."
+  },
+  {
+   "n": 14,
+   "file": "dense/know/cover.json",
+   "index": 44,
+   "name": "Small pipes of the cover",
+   "kinds": [
+    "service_pipe_*",
+    "flank_pipe_arm",
+    "flank_nipple",
+    "edge_union_*",
+    "banjo_union"
+   ],
+   "verdict": "holds",
+   "reason": "Pipes, unions, rail and clips are there."
+  },
+  {
+   "n": 15,
+   "file": "dense/know/exhaust.json",
+   "index": 2,
+   "name": "stiffening rings",
+   "kinds": [
+    "stiffening_ring_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "without, made",
+   "reason": "The drum also has two dished ends, two joint flanges and its feet, so not \"only its own thin wall\". The ring is a T of two bars, not one flat bar on edge.",
+   "change": {
+    "without": {
+     "old": "Only its own thin wall would keep the drum round.",
+     "new": "Only its ends, flanges and feet would help the thin wall to keep the drum round."
+    },
+    "made": {
+     "old": "Flat bar cut in half rings, rolled on edge, fillet-welded to the shell.",
+     "new": "Two flat bars, one on edge and one across its top, bent to half rings and welded to the shell in the shape of a T."
+    }
+   }
+  },
+  {
+   "n": 16,
+   "file": "dense/know/exhaust.json",
+   "index": 15,
+   "name": "wool lining of the bellows covers",
+   "kinds": [
+    "bellows_box_wool_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made",
+   "reason": "No pin, disc or glass cloth of this lining is in the solids, and the row does not say that they are left out.",
+   "change": {
+    "made": {
+     "old": "Wool cut on a former, held by pins and discs, faced with glass cloth.",
+     "new": "Wool cut on a former. What holds it to the sheet is not drawn."
+    }
+   }
+  },
+  {
+   "n": 17,
+   "file": "dense/know/exhaust.json",
+   "index": 21,
+   "name": "lagging of the two ends",
+   "kinds": [
+    "end_wedge_sheet_*",
+    "end_wool_*",
+    "soot_nozzle_collar"
+   ],
+   "verdict": "holds",
+   "reason": "Twelve sheets over wool at each end counted; outermost point Y -1441."
+  },
+  {
+   "n": 18,
+   "file": "dense/know/exhaust.json",
+   "index": 25,
+   "name": "covers over the receiver joints",
+   "kinds": [
+    "joint_box_quarter*",
+    "cladding_closing_ring"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "name, does, without",
+   "reason": "\"over each bellows\", \"the joints\": the drum has one joint with one bellows, at Y 11830, and one set of four quarters.",
+   "change": {
+    "name": {
+     "old": "covers over the receiver joints",
+     "new": "covers over the receiver joint"
+    },
+    "does": {
+     "old": "Four latched quarters over each bellows that stand proud of the cladding, and the rings against which they close.",
+     "new": "Four latched quarters over the one bellows of the drum, standing proud of the cladding, and the rings against which they close."
+    },
+    "without": {
+     "old": "The joints of the drum would lie bare.",
+     "new": "The joint of the drum would lie bare."
+    }
+   }
+  },
+  {
+   "n": 19,
+   "file": "dense/know/exhaust.json",
+   "index": 26,
+   "name": "lifting lugs and shackles",
+   "kinds": [
+    "lifting_lug",
+    "lug_collar",
+    "shackle_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "size, made",
+   "reason": "A length weighs about 9 t in our solids by shell, end, flange and rings alone, not \"some 5 t\". \"load-tested\" has no source.",
+   "change": {
+    "made": {
+     "old": "Plate cut by flame, bored, welded to a pad on the shell and load-tested; shackles forged and bought.",
+     "new": "Plate cut by flame, bored, with a foot welded to the shell; shackles forged and bought."
+    },
+    "size.from": {
+     "old": "eye 62 mm, sized by eye for a length of some 5 t; assumed",
+     "new": "eye 62 mm, chosen by eye and not calculated; one length weighs about 9 t in our solids, without its cladding; assumed"
+    }
+   }
+  },
+  {
+   "n": 20,
+   "file": "dense/know/exhaust.json",
+   "index": 37,
+   "name": "gas pipes to the turbines",
+   "kinds": [
+    "gas_elbow",
+    "gas_pipe_flange_weld"
+   ],
+   "verdict": "holds",
+   "reason": "One bend per charger; leans 25 degrees between its joints, as said."
+  },
+  {
+   "n": 21,
+   "file": "dense/know/exhaust.json",
+   "index": 45,
+   "name": "warning plates for heat",
+   "kinds": [
+    "warning_*"
+   ],
+   "verdict": "holds",
+   "reason": "Triangle, three waves and rivets are there; sits on the hot cladding."
+  },
+  {
+   "n": 22,
+   "file": "dense/know/frame.json",
+   "index": 17,
+   "name": "clamps, hinges and handles of the doors",
+   "kinds": [
+    "door_dog_*",
+    "door_hinge_*",
+    "door_grab_handle",
+    "door_hex_m*",
+    "door_cap_m10_24"
+   ],
+   "verdict": "holds",
+   "reason": "532 clamps with studs and wing nuts, spacing 171 to 341, mostly 288; hinges carry the leaf."
+  },
+  {
+   "n": 23,
+   "file": "dense/know/fuel.json",
+   "index": 24,
+   "name": "Joints of the arch",
+   "kinds": [
+    "arch_coupling",
+    "arch_coupling_h[0-9]*",
+    "arch_coupling_v[0-9]*",
+    "arch_port_coupling",
+    "arch_port_coupling_h[0-9]*",
+    "arch_port_coupling_v[0-9]*",
+    "arch_joint_flange",
+    "arch_joint_flange_h[0-9]*",
+    "arch_joint_flange_v[0-9]*",
+    "arch_crown_coupling_*",
+    "arch_seal",
+    "arch_seal_h[0-9]*",
+    "arch_seal_v[0-9]*",
+    "arch_seat_ring",
+    "arch_seat_ring_h[0-9]*",
+    "arch_seat_ring_v[0-9]*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "Only the lowest of the four joints has a copper ring. The one at the valve has an O-ring; the joint at 8745 and the one at the crown have none.",
+   "change": {
+    "made": {
+     "old": "Forged, bored, faced with a male and a female side, copper ring between.",
+     "new": "Forged, bored and faced. A copper ring in the lowest joint, an O-ring at the valve; in the other two no ring is drawn."
+    }
+   }
+  },
+  {
+   "n": 24,
+   "file": "dense/know/fuel.json",
+   "index": 40,
+   "name": "Fuel pump plunger and barrel",
+   "kinds": [
+    "fuel_pump_plunger",
+    "fuel_pump_plunger_h[0-9]*",
+    "fuel_pump_plunger_v[0-9]*",
+    "fuel_pump_barrel",
+    "fuel_pump_barrel_h[0-9]*",
+    "fuel_pump_barrel_v[0-9]*",
+    "fuel_pump_control_sleeve",
+    "fuel_pump_control_sleeve_h[0-9]*",
+    "fuel_pump_control_sleeve_v[0-9]*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made",
+   "reason": "\"a few thousandths\" of what is not said, and no source. Our solids leave 0.03 mm all round, ten times as much if thousandths of a millimetre are meant.",
+   "change": {
+    "made": {
+     "old": "Hardened, ground and lapped as a pair to a gap of a few thousandths.",
+     "new": "Hardened, ground and lapped as a pair. We have no source for how small the gap is; our solids leave 0.03 mm all round."
+    }
+   }
+  },
+  {
+   "n": 25,
+   "file": "dense/know/fuel.json",
+   "index": 56,
+   "name": "Plates of the rail unit",
+   "kinds": [
+    "data_plate_*",
+    "rivet_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "does, size",
+   "reason": "The plates carry rows of marks that cannot be read, no name and no pressure; so there are no \"texts\" either.",
+   "change": {
+    "does": {
+     "old": "Say what each unit is and what pressure it holds.",
+     "new": "Plates meant for the name of each unit and its pressure. The lettering we drew cannot be read."
+    },
+    "without": {
+     "old": "The units would carry no name and no pressure.",
+     "new": "The units would have no plates."
+    },
+    "size.from": {
+     "old": "Ordinary sizes; texts ours.",
+     "new": "Ordinary sizes; no readable text on them."
+    }
+   }
+  },
+  {
+   "n": 26,
+   "file": "dense/know/hall.json",
+   "index": 4,
+   "name": "Floor plates and tank top",
+   "kinds": [
+    "floor_plate*",
+    "floor_bearer_*",
+    "floor_post",
+    "floor_collar_*",
+    "ship_tank_top_*",
+    "well_ladder"
+   ],
+   "verdict": "holds",
+   "reason": "Plates at height 0, tank top at -1840; \"two metres\" is rounded."
+  },
+  {
+   "n": 27,
+   "file": "dense/know/pipes.json",
+   "index": 9,
+   "name": "tee pieces on the tubes",
+   "kinds": [
+    "compression_tee_*"
+   ],
+   "verdict": "holds",
+   "reason": "One brass body with three hexagons, on the sampling tubes."
+  },
+  {
+   "n": 28,
+   "file": "dense/know/pipes.json",
+   "index": 25,
+   "name": "built-on valve of the jacket inlet",
+   "kinds": [
+    "jacket_valve_body",
+    "jacket_valve_disc"
+   ],
+   "verdict": "holds",
+   "reason": "Body, disc, lever and gaskets there; disc fits a bore of 106."
+  },
+  {
+   "n": 29,
+   "file": "dense/know/pipes.json",
+   "index": 53,
+   "name": "oil pipes of the thrust bearing",
+   "kinds": [
+    "thrust_oil_pipe_*",
+    "thrust_drain_pipe"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made, size, kinds",
+   "reason": "There is no drain pipe 168 (thrust_drain_pipe matches nothing; WRONG.md already says so) and no valve in the feed.",
+   "change": {
+    "made": {
+     "old": "Pipes 76 and 168 bent and flanged, the feed with its own valve.",
+     "new": "Pipe 76, bent and flanged."
+    },
+    "size.from": {
+     "old": "76 in and 168 out",
+     "new": "76 outside, assumed"
+    },
+    "kinds": {
+     "old": [
+      "thrust_oil_pipe_*",
+      "thrust_drain_pipe"
+     ],
+     "new": [
+      "thrust_oil_pipe_*"
+     ]
+    }
+   }
+  },
+  {
+   "n": 30,
+   "file": "dense/know/pipes.json",
+   "index": 70,
+   "name": "crankcase vent",
+   "kinds": [
+    "crankcase_vent_*",
+    "mist_outlet_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, made, size, kinds",
+   "reason": "The pipe is 114, not 219, and ends at a DN100 flange. No screen and no hood are in the solids (mist_outlet_* matches nothing). \"To be changed\" has been done.",
+   "change": {
+    "does": {
+     "old": "Leads the oil mist of the crankcase away from the platforms to the room's side, through a screen under a hood.",
+     "new": "Leads the oil mist of the crankcase up at the free end to a flange for the ship's pipe."
+    },
+    "made": {
+     "old": "Pipe 219 from the frame's end wall, wire screen and sheet hood at its end.",
+     "new": "Pipe 114, bent, with a flange at each end."
+    },
+    "size.from": {
+     "old": "219 outside, from the frame's vent flange; the maker prints DN100 at the free end (RT-flex96C-B installation manual, part 1, p. 16-141). To be changed",
+     "new": "114 outside, for the DN100 the maker prints at the free end (RT-flex96C-B installation manual, part 1, p. 16-141); route ours"
+    },
+    "kinds": {
+     "old": [
+      "crankcase_vent_*",
+      "mist_outlet_*"
+     ],
+     "new": [
+      "crankcase_vent_*"
+     ]
+    }
+   }
+  },
+  {
+   "n": 31,
+   "file": "dense/know/pipes.json",
+   "index": 84,
+   "name": "bracket of the drip pipe",
+   "kinds": [
+    "drip_pipe_bracket*"
+   ],
+   "verdict": "holds",
+   "reason": "Two plates, two webs, two studs, on the flange of the bedplate joint."
+  },
+  {
+   "n": 32,
+   "file": "dense/know/pipes.json",
+   "index": 111,
+   "name": "reducing valves of the control air",
+   "kinds": [
+    "air_reducing_valve",
+    "reducing_valve_block"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, without, made",
+   "reason": "Only one of the two valves takes 30 bar, and that one is the reserve (connection 42). The other takes the 8 bar line (connection 43; dense/connections.json). Each has its own block, and no valve shuts one off so that it could be changed at work.",
+   "change": {
+    "does": {
+     "old": "Lowers the ship's 30 bar to the pressure the controls need.",
+     "new": "One takes the control air from the ship's 8 bar line, the other, in reserve, from the 30 bar starting air; both lower it to what the controls need."
+    },
+    "without": {
+     "old": "The ship's 30 bar would stand in the control air lines.",
+     "new": "The control air would come in at the ship's pressure, 8 or 30 bar."
+    },
+    "made": {
+     "old": "Bought valves, screwed to a drilled block so that one can be changed while the other works.",
+     "new": "Bought valves, each screwed to a drilled block of its own."
+    }
+   }
+  },
+  {
+   "n": 33,
+   "file": "dense/know/pipes.json",
+   "index": 123,
+   "name": "vent of the turbocharger oil",
+   "kinds": [
+    "turbo_vent_main_*",
+    "turbo_vent_pipe",
+    "turbo_vent_pipe_*",
+    "turbo_vent_end"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "It does not rise to its outlet. The main falls 25 mm to the free end (Z 7570 to 7545), and from there the pipe goes down almost a metre to its outlet flange at Z 6567. The high end is blanked.",
+   "change": {
+    "made": {
+     "old": "Drawn steel pipe in flanged lengths, rising evenly to its outlet.",
+     "new": "Drawn steel pipe in flanged lengths. In our solids it falls gently to the free end and goes down there to its outlet."
+    }
+   }
+  },
+  {
+   "n": 34,
+   "file": "dense/know/pipes.json",
+   "index": 127,
+   "name": "drip lines of the cylinder tops",
+   "kinds": [
+    "tundish_drain_main_*",
+    "tundish_drain_drop_*",
+    "tundish_drain_branch",
+    "tundish_drain_branch_*",
+    "tundish_drain_pipe",
+    "tundish_drain_pipe_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "made",
+   "reason": "\"Galvanised\": the solids and our own parts list have steel, painted green.",
+   "change": {
+    "made": {
+     "old": "Galvanised steel pipe laid with a fall, flanged; the maker's table names no connection for these drips.",
+     "new": "Painted steel pipe laid with a fall, flanged; the maker's table names no connection for these drips."
+    }
+   }
+  },
+  {
+   "n": 35,
+   "file": "dense/know/piston.json",
+   "index": 7,
+   "name": "Oil jets",
+   "kinds": [
+    "outer_jet",
+    "inner_jet_long",
+    "inner_jet_short"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "Our jets have a thread and a hexagon and are screwed into the plate, not flared or pressed. \"checked with a wire and against the light\" has no source.",
+   "change": {
+    "made": {
+     "old": "Turned from bar, drilled, flared or pressed into the plate, checked with a wire and against the light.",
+     "new": "Turned from bar and drilled, with a hexagon and a thread that screws into the plate."
+    }
+   }
+  },
+  {
+   "n": 36,
+   "file": "dense/know/piston.json",
+   "index": 25,
+   "name": "Outer ring of the gland",
+   "kinds": [
+    "gland_ring_half_*"
+   ],
+   "verdict": "holds",
+   "reason": "800 across, flange on the floor with its bolts, gland box on the inner lip."
+  },
+  {
+   "n": 37,
+   "file": "dense/know/running.json",
+   "index": 7,
+   "name": "Plugs of the lifting holes",
+   "kinds": [
+    "lifting_hole_plug_m48",
+    "cap_drain_plug",
+    "cap_lifting_plug_m30"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, without",
+   "reason": "56 of the 308 are the brass drain plugs of the bottom end cap (cap_drain_plug). They have nothing to do with lifting.",
+   "change": {
+    "name": {
+     "old": "Plugs of the lifting holes",
+     "new": "plugs of the lifting and drain holes"
+    },
+    "does": {
+     "old": "Close threads that are used when cover or rod is hung on a chain.",
+     "new": "Most close threads that are used when cover or rod is hung on a chain. The four brass ones of each cylinder close drain holes in the bottom end cap."
+    },
+    "without": {
+     "old": "The threads for lifting would stand open.",
+     "new": "The threads for lifting and the drain holes would stand open."
+    }
+   }
+  },
+  {
+   "n": 38,
+   "file": "dense/know/running.json",
+   "index": 9,
+   "name": "Crosshead bearing cover",
+   "kinds": [
+    "crosshead_bearing_cap"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "size",
+   "reason": "Ours weighs 860 kg in the present solids (at 7.85), not 869.",
+   "change": {
+    "size.from": {
+     "old": "1250 by 615 by 880: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14, one piece of 854 kg as drawn there, ours 869 kg. Radii, ribs and the outline of the window are assumed",
+     "new": "1250 by 615 by 880: Sulzer RTA96C Marine Installation Manual, issue V.04, page K-14, one piece of 854 kg as drawn there, ours 860 kg. Radii, ribs and the outline of the window are assumed"
+    }
+   }
+  },
+  {
+   "n": 39,
+   "file": "dense/know/running.json",
+   "index": 12,
+   "name": "Locks of the crosshead nuts",
+   "kinds": [
+    "crosshead_nut_lock_plate",
+    "lock_plate_screw_m12",
+    "lock_plate_tab_washer_m12",
+    "crosshead_nut_witness_mark"
+   ],
+   "verdict": "holds",
+   "reason": "One plate, two screws, two bent washers and one line per nut."
+  },
+  {
+   "n": 40,
+   "file": "dense/know/running.json",
+   "index": 15,
+   "name": "Holding plates of the shoe",
+   "kinds": [
+    "shoe_holding_plate",
+    "shoe_plate_bolt_m16",
+    "shoe_plate_tab_washer"
+   ],
+   "verdict": "holds",
+   "reason": "Two bars on each shoe, in a slot of the pin, two bolts each."
+  },
+  {
+   "n": 41,
+   "file": "dense/know/turbo.json",
+   "index": 6,
+   "name": "diffuser",
+   "kinds": [
+    "diffuser_vane",
+    "diffuser_back_ring",
+    "compressor_back_wall",
+    "wheel_back_labyrinth"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "\"from aluminium\": our own parts list gives steel for vanes and ring (material \"turned\"), and no source is named.",
+   "change": {
+    "made": {
+     "old": "Vanes milled together with their ring from aluminium, rear wall turned, sealing teeth cut on a lathe.",
+     "new": "Vanes milled together with their ring, rear wall turned, sealing teeth cut on a lathe. Which metal the maker takes we have not looked up; our list says steel."
+    }
+   }
+  },
+  {
+   "n": 42,
+   "file": "dense/know/turbo.json",
+   "index": 25,
+   "name": "plates",
+   "kinds": [
+    "data_plate_*",
+    "maker_plate",
+    "rivet_5"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "does, without",
+   "reason": "The plates carry marks that cannot be read: no name, no limit, no direction.",
+   "change": {
+    "does": {
+     "old": "Name, limits of speed and temperature, and directions for the crew.",
+     "new": "Plates meant for the name, the limits of speed and temperature, and directions for the crew. The lettering we drew cannot be read."
+    },
+    "without": {
+     "old": "The machine would carry no plate with its limits.",
+     "new": "The machine would have no plates."
+    }
+   }
+  },
+  {
+   "n": 43,
+   "file": "dense/know/turbo.json",
+   "index": 26,
+   "name": "arrow of rotation",
+   "kinds": [
+    "rotation_arrow"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, made",
+   "reason": "In the solids the arrow is a separate piece of bare metal sheet, 2 thick, laid on the bearing casing. It is not cast on and not red.",
+   "change": {
+    "does": {
+     "old": "Cast on the casing: which way the rotor turns.",
+     "new": "Shows which way the rotor turns."
+    },
+    "made": {
+     "old": "Raised in the casting pattern, painted red.",
+     "new": "Cut from sheet, 2 thick, and laid on the casing; how it is fixed is not drawn."
+    }
+   }
+  },
+  {
+   "n": 44,
+   "file": "dense/know/valve.json",
+   "index": 5,
+   "name": "Round nuts of the cage",
+   "kinds": [
+    "cage_stud_nut"
+   ],
+   "verdict": "holds",
+   "reason": "Four nuts M72 to a cage with holes round the rim; 1500 bar stands in the Technology Review, p. 21."
+  },
+  {
+   "n": 45,
+   "file": "dense/know/valve.json",
+   "index": 22,
+   "name": "Liner of the oil cylinder",
+   "kinds": [
+    "actuator_liner",
+    "liner_clamp_ring",
+    "hex_m12_190"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "without",
+   "reason": "The housing is nowhere near the piston: its narrowest bore there is 196, the piston 160. Without the sleeve the piston would have nothing round it.",
+   "change": {
+    "without": {
+     "old": "The oil piston would run in the housing itself.",
+     "new": "The oil piston would have no wall to run in; the housing round it is much too wide."
+    }
+   }
+  },
+  {
+   "n": 46,
+   "file": "dense/know/valve.json",
+   "index": 42,
+   "name": "Small pipes on the tower",
+   "kinds": [
+    "pipe_nipple_16",
+    "sealing_air_pipe",
+    "guide_oil_pipe",
+    "clamp_half_1?",
+    "clamp_foot_1?_*",
+    "hex_m8_19",
+    "nut_m8"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does",
+   "reason": "\"every hand or two\": each of the two pipes has one clip in the solids, and one of the pipes is half a metre high.",
+   "change": {
+    "does": {
+     "old": "Bring sealing air to the stem and a little oil to the guide, clipped to the wall every hand or two.",
+     "new": "Bring sealing air to the stem and a little oil to the guide, each held to the wall by one clip."
+    }
+   }
+  },
+  {
+   "n": 47,
+   "file": "dense/know/valve.json",
+   "index": 46,
+   "name": "Stand of the water pipe",
+   "kinds": [
+    "water_pipe_stand",
+    "hex_m12_30",
+    "pipe_u_bolt_89",
+    "nut_m10*"
+   ],
+   "verdict": "holds",
+   "reason": "Two M12, one bent clamp round the outlet pipe."
+  },
+  {
+   "n": 48,
+   "file": "dense/know/valve.json",
+   "index": 49,
+   "name": "Type plates",
+   "kinds": [
+    "data_plate_*",
+    "rivet_5"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "does, size",
+   "reason": "The plates carry marks that cannot be read, no name, pressure or number.",
+   "change": {
+    "does": {
+     "old": "Say what the unit is, its pressures and its number.",
+     "new": "Plates meant for what the unit is, its pressures and its number. The lettering we drew cannot be read."
+    },
+    "size.from": {
+     "old": "Ordinary plate sizes; the texts are ours.",
+     "new": "Ordinary plate sizes; no readable text on them."
+    }
+   }
+  },
+  {
+   "n": 49,
+   "file": "dense/know/wiring.json",
+   "index": 1,
+   "name": "splice of a tray",
+   "kinds": [
+    "tray_splice_plate*"
+   ],
+   "verdict": "holds",
+   "reason": "Four M8, pitch 45 and 50, across the joint of two trays."
+  },
+  {
+   "n": 50,
+   "file": "dense/know/wiring.json",
+   "index": 12,
+   "name": "junction box, door",
+   "kinds": [
+    "box_door_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "size",
+   "reason": "The door is 310 wide on a body of 300: five wider at each side. Only its face sheet stands out by three.",
+   "change": {
+    "size.from": {
+     "old": "three wider than the body at each side, assumed",
+     "new": "five wider than the body at each side, assumed"
+    }
+   }
+  },
+  {
+   "n": 51,
+   "file": "dense/know/wiring.json",
+   "index": 21,
+   "name": "hinge",
+   "kinds": [
+    "hinge",
+    "hinge_*"
+   ],
+   "verdict": "holds",
+   "reason": "Two hinges on each of 103 doors."
+  },
+  {
+   "n": 52,
+   "file": "dense/know/wiring.json",
+   "index": 34,
+   "name": "trunking at the block",
+   "kinds": [
+    "trunking"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, made",
+   "reason": "Eight cables run in each trunking, in all fourteen. A lid is not in the solids: the channel is one closed piece.",
+   "change": {
+    "does": {
+     "old": "Closed channel that gathers seven cables of one cylinder and brings them under its box.",
+     "new": "Closed channel that gathers eight cables of one cylinder and brings them under its box."
+    },
+    "made": {
+     "old": "Sheet folded to a square with a lid, holes for grommets punched in the top.",
+     "new": "Sheet folded to a square, holes punched in the top for the cables; a lid is not drawn apart."
+    }
+   }
+  },
+  {
+   "n": 53,
+   "file": "dense/know/wiring.json",
+   "index": 35,
+   "name": "sleeve over a trunking joint",
+   "kinds": [
+    "trunking_lid_joint*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "does, without",
+   "reason": "42 of the 57 sleeves sit on the trunkings at the block, and each of those is one piece 1218 long: no gap under them. Only the fifteen at the bedplate stand where two lengths meet.",
+   "change": {
+    "does": {
+     "old": "Closes the gap between two lengths or lids.",
+     "new": "Sleeves round the trunking. The fifteen at the bedplate close the gap between two lengths; those at the block sit on a channel drawn in one piece."
+    },
+    "without": {
+     "old": "There would be a gap at each joint of the trunking.",
+     "new": "The fifteen joints at the bedplate would be open."
+    }
+   }
+  },
+  {
+   "n": 54,
+   "file": "dense/know/wiring.json",
+   "index": 52,
+   "name": "pipe clamps of the rigid conduits",
+   "kinds": [
+    "clamp_half_*",
+    "clamp_foot_*"
+   ],
+   "verdict": "holds",
+   "reason": "Two halves, foot and two bolts on the thermometer conduits."
+  },
+  {
+   "n": 55,
+   "file": "dense/know/wiring.json",
+   "index": 56,
+   "name": "slim sensor of the block",
+   "kinds": [
+    "slim_sensor"
+   ],
+   "verdict": "holds",
+   "reason": "Two to a cylinder, screwed into the lower block."
+  },
+  {
+   "n": 56,
+   "file": "dense/know/wiring.json",
+   "index": 62,
+   "name": "control-air hoses",
+   "kinds": [
+    "hose_air_valve_*"
+   ],
+   "verdict": "holds",
+   "reason": "Six hoses side by side, from the valves up to the plate, order kept."
+  },
+  {
+   "n": 57,
+   "file": "dense/know/wiring.json",
+   "index": 75,
+   "name": "cable of the emergency stop",
+   "kinds": [
+    "cable_fuel_shutdown_valve_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "Only the end at the valve has a gland. At the free-end box the cable goes through sealing blocks in a frame.",
+   "change": {
+    "made": {
+     "old": "Control cable with numbered cores, gland at both ends, clipped to the rails of the casing.",
+     "new": "Control cable with numbered cores, a gland at the valve, sealing blocks in a frame at the box, tied along its way."
+    }
+   }
+  },
+  {
+   "n": 58,
+   "file": "dense/know/wiring.json",
+   "index": 84,
+   "name": "emergency stop",
+   "kinds": [
+    "emergency_*",
+    "seal_wire_loop"
+   ],
+   "verdict": "holds",
+   "reason": "Button, base, lid with hinge and seal wire there; the cable of the fuel stop valve exists."
+  },
+  {
+   "n": 59,
+   "file": "dense/know/wiring.json",
+   "index": 92,
+   "name": "display of the panel",
+   "kinds": [
+    "display_*"
+   ],
+   "verdict": "falls",
+   "class": "false",
+   "where": "made",
+   "reason": "The case is plastic in our solids, not metal, and it stands on the face of the door. There is no cut-out behind it.",
+   "change": {
+    "made": {
+     "old": "Bought panel, glass bonded into a metal case, set into a cut-out of the door.",
+     "new": "Bought panel, glass set into a plastic case, mounted on the face of the door."
+    }
+   }
+  },
+  {
+   "n": 60,
+   "file": "dense/know/wiring.json",
+   "index": 114,
+   "name": "conduits along the crankcase",
+   "kinds": [
+    "conduit_crankcase_boxes_*",
+    "crankcase_conduit_saddle_*"
+   ],
+   "verdict": "falls",
+   "class": "overstatement",
+   "where": "does",
+   "reason": "On the fuel side the hoses pass less than 100 mm over the doors (Z 2162; the door leaf ends at 2085, its topmost clamp studs at about 2137). Only the exhaust side is high.",
+   "change": {
+    "does": {
+     "old": "Wound steel hoses that join the boxes on the crankcase wall in a chain, high above the doors, with their saddles.",
+     "new": "Wound steel hoses that join the boxes on the crankcase wall in a chain, over the doors, with their saddles."
+    }
+   }
+  }
+ ]
+}

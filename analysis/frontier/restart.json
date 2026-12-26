@@ -1,0 +1,67 @@
+{
+ "stop_positions_with_no_starting_air_percent": {
+  "six cylinders, all": 0,
+  "six, one out": 5.5,
+  "six, two next to each other out": 22.2,
+  "fourteen, one out": 0,
+  "fourteen, three in a row out": 0.8
+ },
+ "compression": [
+  {
+   "rpm": 15,
+   "ring_gap": "sound rings",
+   "air_kept_percent": 100,
+   "top_of_stroke_C": 550,
+   "top_of_stroke_bar": 33
+  },
+  {
+   "rpm": 15,
+   "ring_gap": "1 x our stuck pack",
+   "air_kept_percent": 95,
+   "top_of_stroke_C": 536,
+   "top_of_stroke_bar": 31
+  },
+  {
+   "rpm": 15,
+   "ring_gap": "3 x our stuck pack",
+   "air_kept_percent": 87,
+   "top_of_stroke_C": 509,
+   "top_of_stroke_bar": 27
+  },
+  {
+   "rpm": 15,
+   "ring_gap": "10 x our stuck pack",
+   "air_kept_percent": 64,
+   "top_of_stroke_C": 423,
+   "top_of_stroke_bar": 18
+  },
+  {
+   "rpm": 25,
+   "ring_gap": "sound rings",
+   "air_kept_percent": 100,
+   "top_of_stroke_C": 554,
+   "top_of_stroke_bar": 33
+  },
+  {
+   "rpm": 25,
+   "ring_gap": "1 x our stuck pack",
+   "air_kept_percent": 97,
+   "top_of_stroke_C": 546,
+   "top_of_stroke_bar": 32
+  },
+  {
+   "rpm": 25,
+   "ring_gap": "3 x our stuck pack",
+   "air_kept_percent": 92,
+   "top_of_stroke_C": 529,
+   "top_of_stroke_bar": 30
+  },
+  {
+   "rpm": 25,
+   "ring_gap": "10 x our stuck pack",
+   "air_kept_percent": 76,
+   "top_of_stroke_C": 474,
+   "top_of_stroke_bar": 23
+  }
+ ]
+}

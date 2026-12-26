@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RT-flex96C: a ship's engine you can walk into</title><meta name="description" content="The whole <!--N-->-cylinder RT-flex96C, running: a model, drawn piece by piece. Cut her open, take a cylinder apart step by step, follow what flows, touch any part.">
+<style>/*CSS*/</style></head><body>
+<picture id="poster"><img alt="The top of a <!--N-->-cylinder ship's engine in her engine room: a row of exhaust valves under thick curved oil pipes, the silver exhaust receiver behind them, and the yellow handrails of the upper gallery." src="POSTER_L"></picture>
+<canvas id="gl" tabindex="0" role="application" aria-label="The running engine. Arrow keys walk round her, plus and minus come closer, Enter touches the part in the middle."></canvas>
+<svg id="wires" aria-hidden="true"><polygon id="cutline"></polygon><path id="tie0"></path><path id="tie"></path><circle id="spot" r="5"></circle><g id="aim"><circle r="9"></circle><path d="M-15 0h8M7 0h8M0 -15v8M0 7v8"></path></g></svg>
+<div id="plates" aria-live="off"></div><div id="marks" aria-label="Questions on the machine"></div>
+<header><button id="home">RT-flex96C</button><p id="line"><!--LINE--></p><nav><button id="sound" aria-pressed="false">Sound</button><button id="how">What is this?</button></nav><button id="wrong">What we got wrong and what is not known</button></header>
+<article id="talk" hidden aria-live="polite"><button id="shut" aria-label="Close">Close</button><div id="talkIn"></div><button id="below" tabindex="-1" aria-hidden="true">More below</button></article><i id="touched" hidden aria-hidden="true"></i>
+<p id="hint" role="status"></p><div id="src" role="status" hidden></div>
+<footer id="dock"><div id="strip" hidden>
+<section id="p-run" hidden><div id="ring" tabindex="0" role="slider" aria-label="Crank angle. Drag round to turn her by hand." aria-valuemin="0" aria-valuemax="359"><svg viewBox="-52 -52 104 104"><circle id="rim" r="42"></circle><g id="ticks"></g><line id="arm" y2="-36"></line><circle id="pinDot" cy="-36" r="8"></circle></svg></div>
+<div id="pace"><p id="speed" data-q="calculated"><b>102</b> <span>turns a minute</span> <button class="q" id="speedQ">calculated</button></p><button id="halt">Freeze</button><button id="slow" aria-pressed="false">Slow motion</button><button id="stepper">One step</button></div>
+<p id="dial"></p><label id="fuelRow"><span>Fuel: <b id="fuelSay">full power</b>. With none she runs down.</span><input id="fuel" type="range" min="0" max="110" value="100"></label><button id="dead" hidden></button></section>
+<section id="p-cut" hidden><p id="cutSay"></p><input id="cutAt" type="range" min="0" max="1000" aria-label="Where to cut"><div id="cuts" class="row"><button data-axis="1">Across</button><button data-axis="0">Lengthwise</button><button data-axis="2">Level</button><button id="slice" hidden>Slice what moves, too</button><button id="whole" hidden>Whole again</button></div></section>
+<section id="p-apart" hidden><p id="stepNo"></p><p id="stepDo" aria-live="polite"></p><p id="stepWhy"></p><p id="stepHow" hidden></p><input id="steps" type="range" min="0" value="0" step="1" aria-label="Steps of taking apart"><div class="row"><button id="prev" aria-label="One step back">&#x2039;</button><button id="on" aria-label="Put together, step after step">Put together</button><button id="off" aria-label="Take apart, step after step">Take apart</button><button id="next" aria-label="One step on">&#x203a;</button><button id="more" aria-expanded="false">How and who</button></div></section>
+<section id="p-follow" hidden><p id="wayCyl"></p><div id="ways" class="row"></div><button id="ride" hidden>Travel along with it</button></section>
+</div><nav id="modes" aria-label="What to do with her"><button data-mode="run">Run</button><button data-mode="cut">Cut</button><button data-mode="apart">Take apart</button><button data-mode="follow">Follow</button><button id="house" hidden aria-label="Back to where you started"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12L12 4l9 8M6 10v10h12V10"></path></svg></button></nav></footer>
+<script type="text/plain" id="places">MACHINE_PLACES</script>
+<script>/*JS*/</script>
+<script type="text/plain" id="shapes">MACHINE_SHAPES</script>
+</body></html>

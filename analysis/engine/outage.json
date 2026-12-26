@@ -1,0 +1,119 @@
+{
+ "made_by": "analysis/engine/outage.py",
+ "kind": "computed",
+ "solids": {
+  "shaft": "2026-12-24 23:53:19 3149668ab84f",
+  "running": "2026-12-24 23:44:59 b2393087ab5a",
+  "piston": "2026-12-24 23:37:32 31801c51681f",
+  "bedplate": "2026-12-24 23:53:19 06514cfd69ff"
+ },
+ "grip_mm": 370.0,
+ "pressure_MPa": 135.7,
+ "holds_MNm": 15.5,
+ "holds_range_MNm": [
+  11.6,
+  19.3
+ ],
+ "interference_mm": 1.77,
+ "friction": 0.2,
+ "rows": [
+  {
+   "case": "all firing, full speed",
+   "rpm": 102,
+   "torque_MNm": 10.76,
+   "behind_position": 12,
+   "safety": 1.44,
+   "safety_range": [
+    1.08,
+    1.79
+   ]
+  },
+  {
+   "case": "all firing, worst speed from 60 up",
+   "rpm": 101.0,
+   "torque_MNm": 10.77,
+   "behind_position": 12,
+   "safety": 1.44,
+   "safety_range": [
+    1.08,
+    1.79
+   ]
+  },
+  {
+   "case": "no fuel, worst cylinder (number 9), at the 96 % the maker allows",
+   "rpm": 97.9,
+   "torque_MNm": 12.26,
+   "behind_position": 12,
+   "safety": 1.26,
+   "safety_range": [
+    0.95,
+    1.58
+   ]
+  },
+  {
+   "case": "no fuel, worst cylinder (number 14), worst speed up to 96 %",
+   "rpm": 94.0,
+   "torque_MNm": 12.7,
+   "behind_position": 12,
+   "safety": 1.22,
+   "safety_range": [
+    0.91,
+    1.52
+   ]
+  },
+  {
+   "case": "no fuel, worst cylinder (number 14), full speed, not allowed",
+   "rpm": 102,
+   "torque_MNm": 12.94,
+   "behind_position": 12,
+   "safety": 1.19,
+   "safety_range": [
+    0.9,
+    1.49
+   ]
+  },
+  {
+   "case": "all gear out, worst cylinder (number 14), at the 96 % the maker allows",
+   "rpm": 97.9,
+   "torque_MNm": 16.8,
+   "behind_position": 12,
+   "safety": 0.92,
+   "safety_range": [
+    0.69,
+    1.15
+   ]
+  },
+  {
+   "case": "all gear out, worst cylinder (number 11), full speed, not allowed",
+   "rpm": 102,
+   "torque_MNm": 15.2,
+   "behind_position": 13,
+   "safety": 1.02,
+   "safety_range": [
+    0.76,
+    1.27
+   ]
+  }
+ ],
+ "shaft_line": [
+  {
+   "length_m": 40,
+   "torque_MNm": 12.76,
+   "safety": 1.21
+  },
+  {
+   "length_m": 80,
+   "torque_MNm": 16.8,
+   "safety": 0.92
+  },
+  {
+   "length_m": 120,
+   "torque_MNm": 13.82,
+   "safety": 1.12
+  }
+ ],
+ "second": [
+  10.976966111676457,
+  18.992948749722622
+ ]
+}

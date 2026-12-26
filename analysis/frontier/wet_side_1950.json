@@ -1,0 +1,23 @@
+{
+ "telescopic_water_pipes": {
+  "ships": 7,
+  "mean": 1.35,
+  "least": 1.13
+ },
+ "all_others": {
+  "engines": 5,
+  "mean": 0.89,
+  "most": 1
+ },
+ "chance_of_so_clean_a_split_by_luck": "1 in 792",
+ "our_piston_at_20_deg_list": {
+  "sideways_kN": 18,
+  "bar_on_its_308_mm_skirt": 0.62,
+  "gas_behind_the_top_ring_bar": "50 to 140"
+ },
+ "first_air": {
+  "air_kg": 17.1,
+  "water_g": 15,
+  "cylinder_oil_g_per_turn": 0.67
+ }
+}

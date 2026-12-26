@@ -1,0 +1,30 @@
+CIMAC Congress 2025, paper 189, p.5: a small single-cylinder two-stroke crosshead research engine in Tennessee. https://www.osti.gov/servlets/purl/3002684
+
+exhaust temperatures above 500°C are correlated with hardened top land deposits, while exhaust temperatures below 500°C are correlated with a lack of hard top land deposits and increased gummy deposits on the lower portions of the piston. Note that this effect is a threshold rather than a proportional relationship.
+
+[same page] In this case, it is possible that formation of a layer of hardened deposits on the top land may also impede the transport of hot gases to lower regions of the piston
+
+---
+
+The same, p.6.
+
+excessive top land deposits can cause cylinder bore polishing and accelerate wear
+
+---
+
+CIMAC Congress 2023, paper 564, p.10: the same engine. https://www.osti.gov/servlets/purl/1986226
+
+The liner used in this study did not have a PCR; repeat testing will be necessary when one is introduced to determine whether this protective effect is maintained.
+
+---
+
+The same paper 189, p.5: the authors expect the shield to survive a scraper ring.
+("PCR" is the piston cleaning ring, the scraper.)
+
+the growth of these deposits to the steady state thickness where they would be filling the space between the top land and the PCR is likely to similarly restrict the flow of hot gases to lower regions of the piston
+
+---
+
+The same paper 189: piston or gas.
+
+While piston temperatures certainly have a role to play in deposit formation on surfaces of the ring grooves and lands, the top land deposits, which are directly exposed to combustion gases in the crevice region, are more strongly influenced by the gas

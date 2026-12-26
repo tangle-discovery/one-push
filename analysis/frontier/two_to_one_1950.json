@@ -1,0 +1,37 @@
+{
+ "75 % load": {
+  "plain_mm_per_1000h": 0.043,
+  "times_as_fast": {
+   "wall 10 C colder": 1.92,
+   "wall 10 C hotter": 0.9,
+   "a fifth less oil": 1.58,
+   "a fifth more oil": 0.68,
+   "colder and less oil": 2.72
+  }
+ },
+ "50 % load": {
+  "plain_mm_per_1000h": 0.246,
+  "times_as_fast": {
+   "wall 10 C colder": 1.23,
+   "wall 10 C hotter": 0.54,
+   "a fifth less oil": 1.19,
+   "a fifth more oil": 0.83,
+   "colder and less oil": 1.36
+  }
+ },
+ "liners_1955": {
+  "liners": 68,
+  "mean_life_thousand_h": 10.71,
+  "scatter_percent": 20,
+  "8 drawn blindly, best over worst": {
+   "middle": 1.78,
+   "one in ten above": 2.94,
+   "one in ten below": 1.38
+  },
+  "14 drawn blindly, best over worst": {
+   "middle": 2.25,
+   "one in ten above": 3.33,
+   "one in ten below": 1.58
+  }
+ }
+}

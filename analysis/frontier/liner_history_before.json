@@ -1,0 +1,166 @@
+{
+ "boiler_against_diesel": {
+  "load": 0.85,
+  "diesel": {
+   "max_mm_per_1000h": 0.215,
+   "rubbing_top": 0.0187,
+   "corrosion_max": 0.196
+  },
+  "boiler": {
+   "max_mm_per_1000h": 4.78,
+   "rubbing_top": 0.0187,
+   "corrosion_max": 4.76
+  },
+  "ratio": 22.2,
+  "measured_1955": {
+   "diesel": 0.102,
+   "boiler": 0.356,
+   "ratio": 3.5
+  },
+  "by_BN": [
+   {
+    "BN": 2,
+    "diesel": 0.215,
+    "boiler": 4.78
+   },
+   {
+    "BN": 5,
+    "diesel": 0.0675,
+    "boiler": 2.7
+   },
+   {
+    "BN": 10,
+    "diesel": 0.0288,
+    "boiler": 1.43
+   },
+   {
+    "BN": 20,
+    "diesel": 0.0198,
+    "boiler": 0.583
+   },
+   {
+    "BN": 30,
+    "diesel": 0.0189,
+    "boiler": 0.299
+   }
+  ]
+ },
+ "alkaline_oil": {
+  "load": 0.85,
+  "plain": {
+   "max_mm_per_1000h": 4.78,
+   "rubbing_top": 0.0187,
+   "corrosion_max": 4.76
+  },
+  "alkaline": {
+   "max_mm_per_1000h": 0.0561,
+   "rubbing_top": 0.0187,
+   "corrosion_max": 0.0374
+  },
+  "cut": 0.988,
+  "claimed_1956": 0.7
+ },
+ "so3_and_BN_spread": [
+  {
+   "diesel_sulphur": 0.005,
+   "BN": 1,
+   "ratio": 37
+  },
+  {
+   "diesel_sulphur": 0.005,
+   "BN": 2,
+   "ratio": 58.7
+  },
+  {
+   "diesel_sulphur": 0.005,
+   "BN": 5,
+   "ratio": 92.3
+  },
+  {
+   "diesel_sulphur": 0.005,
+   "BN": 10,
+   "ratio": 71
+  },
+  {
+   "diesel_sulphur": 0.007,
+   "BN": 1,
+   "ratio": 15.3
+  },
+  {
+   "diesel_sulphur": 0.007,
+   "BN": 2,
+   "ratio": 22.2
+  },
+  {
+   "diesel_sulphur": 0.007,
+   "BN": 5,
+   "ratio": 40.1
+  },
+  {
+   "diesel_sulphur": 0.007,
+   "BN": 10,
+   "ratio": 49.5
+  },
+  {
+   "diesel_sulphur": 0.01,
+   "BN": 1,
+   "ratio": 6.89
+  },
+  {
+   "diesel_sulphur": 0.01,
+   "BN": 2,
+   "ratio": 8.86
+  },
+  {
+   "diesel_sulphur": 0.01,
+   "BN": 5,
+   "ratio": 14.1
+  },
+  {
+   "diesel_sulphur": 0.01,
+   "BN": 10,
+   "ratio": 20.7
+  }
+ ],
+ "hot_water_when_slow": {
+  "load": 0.25,
+  "by_liner_shift_K": [
+   {
+    "dTliner": 0,
+    "max_mm_per_1000h": 0.179,
+    "rubbing_top": 0.0097,
+    "corrosion_max": 0.17,
+    "plain_oil": 4.35
+   },
+   {
+    "dTliner": 10,
+    "max_mm_per_1000h": 0.172,
+    "rubbing_top": 0.0097,
+    "corrosion_max": 0.163,
+    "plain_oil": 4.26
+   },
+   {
+    "dTliner": 20,
+    "max_mm_per_1000h": 0.161,
+    "rubbing_top": 0.0097,
+    "corrosion_max": 0.151,
+    "plain_oil": 4.13
+   },
+   {
+    "dTliner": 30,
+    "max_mm_per_1000h": 0.144,
+    "rubbing_top": 0.0097,
+    "corrosion_max": 0.134,
+    "plain_oil": 3.91
+   },
+   {
+    "dTliner": 40,
+    "max_mm_per_1000h": 0.119,
+    "rubbing_top": 0.0097,
+    "corrosion_max": 0.109,
+    "plain_oil": 3.58
+   }
+  ]
+ },
+ "note": "HISTORY, not current. Model as of commit b185f01 (model/wear.js without a corrosion ceiling, wall heat before ab5eea2). Reproduced exactly from an export of that commit."
+}

@@ -1,0 +1,18 @@
+Motorship, September 1923, p.631. https://archive.org/details/motorship_1923-09
+Read on the page image.
+
+The engine under test at the time was a three-cylinder set, the bearings of which showed a tendency towards overheating. The German Navy engineers who had charge of the test met the trouble by using a liquid that was employed on the German destroyers for cooling hot bearings. This liquid contained at least one very inflammable element. The vapor rising from the overheated bearings entered the engine through the scavenge-air system, and it was while the scavenge-air manifold and the chambers contained such a mixture that one of the scavenge valves broke and permitted a flame to escape from the combustion space. This set fire to the inflammable mixture in the scavenge-air system and exploded. The flames lighted the oil-soaked wooden staging and canvas screen around the engine, and some of the men were trapped by the fire. That was the explanation given by a naval inquiry in Germany.
+
+---
+
+Motorship, December 1923, p.849: the builder's version, three months later. https://archive.org/details/motorship_1923-12
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The experimental work was carried on without interruption until January, 1912, when an explosion in the scavenge-air pipe temporarily held up the work. The story of this accident has been related in Mororsuip. Up to this time the maximum load obtained had been 5,300 b.h.p. It will be A i AN recalled that an investigation of this explosion showed that oil which had been accumulating in the scavenge pipe had, by an untoward coincidence, taken fire and had started a destructive conflagration
+
+---
+
+Motorship, July 1920, p.618: an earlier version, from outside. https://archive.org/details/motorship_1920-07
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Inflammable vapor was drawn into the scavenging-air pumps, thence passed to the scavenging-air valves in the cylinder head. On the accidental sticking open of these valves the scavenging-air reservoir was put into communication with the hot contents of the cylinder. Ignition of this inflammable vapor took place and explosion resulted, setting fire to the temporary, wooden scaffolding and screens for secrecy disposed around the engine and saturated with fuel-oil

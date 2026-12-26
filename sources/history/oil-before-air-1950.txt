@@ -1,0 +1,22 @@
+Journal of the American Society of Naval Engineers, February 1951, p.221, reprinting a paper from the Transactions of the Institute of Marine Engineers, London, June 1950. https://archive.org/details/sim_naval-engineers-journal_1951-02_63_1
+Page number and words checked against the page image; copied from it.
+
+When an engine is being started and stopped and operating at various speeds ahead and astern, the cylinder lubricators directly connected to the engine cannot be expected to deliver regularly and consistently. Moreover, moisture laden starting air being constantly admitted to the cylinders is not conducive to the maintenance of the film of oil between the rubbing surfaces. [...] In order that the rubbing surfaces will be left well coated with oil each crank in turn should be placed on bottom center and the respective cylinder lubricator operated by hand after the F.W.E. order has been received. The same procedure should be carried out prior to the engine being again put into operation and the quantity of oil injected reduced to the normal quantity only after the engine has attained normal speed and cylinder temperatures.
+
+---
+
+The same, p.226, checked against the page image.
+
+A possible but not very probable cause of greater wear in one particular cylinder is starting. It occasionally happens when maneuvering that an engine comes to rest with the crankshaft in such a position that one particular cylinder always receives the first charge of starting air
+
+---
+
+RT-flex50-D Operation Manual, Winterthur Gas & Diesel, PDF page 488, chapter 7218-1. https://web.archive.org/web/20261006083137/https://wingd.com/documents/rt-flex50-d/engine-operation/operation-manual-(om)
+
+Pre-lubrication is part of the PLS control system and is executed automatically.
+
+---
+
+The same manual, PDF page 70, preparations before starting.
+
+Check the pressure in the starting air bottles and open their drains until any condensate has been drained.

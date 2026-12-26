@@ -1,0 +1,36 @@
+Motorship, September 1920, p.805, by the chief engineer of a Kiel engine works. https://archive.org/details/motorship_1920-09
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+6. In the two-cycle engine there is no reversal of the connecting-rod pressure, the bearings of the piston-pin, or in large engines of the cross-head receive pressure continually in one direction. Therefore it is very difficult to lubricate these bearings. For lubricating them after the method of Prof. Giimbel, special pumps have to be arranged, supplying lubricating oil under high pressure
+
+---
+
+Motorship, January 1918, p.14, a power-station engineer's letter: the same fact as a virtue. https://archive.org/details/motorship_1918-01
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+A feature in favor of all two-cycle, single-acting engines is that the stresses are always in the same direction, while in the four-cycle engine the suction stroke causes a reversal of stress. In large engines where very heavy pistons are used, this tends to loosen up the bearings and cause them to pound
+
+---
+
+The Engineer, 29 October 1937, p.479, report on the lubrication papers. https://archive.org/details/sim_engineer_1937-09-24_164_supplement
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Load reversal is certainly an advantage with low rubbing speeds, as is shown by the well-known fact that the gudgeon pin of a four-stroke engine will stand far heavier loadings than that of a single-acting twostroke, where there is no reversal
+
+---
+
+MAN Diesel & Turbo Service Letter SL2016-613, March 2016, p.2. https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf
+
+Most of these defects appear in engines equipped with a turbocharger cut out (TCCO) system for fuel saving during slow steaming operation. [...] The crosshead bearing oil film thickness is reduced in engines with an active TCCO system. This is due to an altered balance between up- and downwards forces in the reciprocating system causing the crosshead bearing to always rest in the bottom of the lower shell. In an engine operating at higher speed with all turbo chargers in operation, the forces of inertia move the pin to the upper shell once per revolution.
+
+---
+
+Motorship, September 1920, p.805, the same article, before its list of six difficulties.
+
+It is certainly not right to condemn the two-cycle system wholesale.
+
+---
+
+SL2016-613, p.1 and p.2: which engines, and how many. https://www.man-es.com/docs/default-source/service-letters/sl2016-613.pdf
+
+Type: K98, K90 and L90 ME/ME-C and MC/MC-C Mark 6 and 7. [...] The defects are only seen in a percentage of the bearings. The majority of bearings in engines operating with a TCCO system will not have problems with fatigue cracks.

@@ -1,0 +1,14 @@
+// 1878: oil poured into a knocking bottom end quietened it, and the third engineer who watched went on to patent forced lubrication in 1890: the oil "will immediately fill any spaces".
+// Ask our crosshead. Once a turn the pin is pulled to the other side of its bearing (crosshead_reversal.mjs). With no oil in the gap it crosses freely and strikes. With the gap full, the oil must be squeezed out first.
+// Dry: the pull accelerates what hangs on the pin across the clearance. Full: Reynolds' equation for a plain bearing pushed straight at its shell, solved on a grid, only the side being squeezed holds pressure.
+// Assumed: clearance 0.5 per mille on the diameter (params/structure.json), plain bearing without grooves, oil of 0.05 Pa s (SAE 30 near 50 C), gap full when the pull begins, pull steady at its greatest value. Run: node analysis/frontier/knock_1878.mjs
+import { json } from '../cycle/lib.mjs';
+const e = json('params/engine.json'), rev = json('analysis/frontier/crosshead_reversal.json'), D = e.crosshead_pin_d.value / 1000, R = D / 2, c = 0.5e-3 * D / 2, L = 0.875, mu = 0.05, m = rev.mass_on_pin_kg;
+// force per unit approach speed at eccentricity x (minus 1: at the far shell; plus 1: touching)
+function hold(x) { const n = 60, k = 30, dt = Math.PI / n, dz = L / k, p = Array.from({ length: n + 1 }, () => new Float64Array(k + 1)), h = i => c * (1 - x * Math.cos(-Math.PI / 2 + i * dt)), ax = 1 / (R * dt) ** 2, az = 1 / dz ** 2;
+  for (let s = 0; s < 1500; s++) for (let i = 1; i < n; i++) { const a = ((h(i) + h(i + 1)) / 2) ** 3 * ax, b = ((h(i) + h(i - 1)) / 2) ** 3 * ax, z = h(i) ** 3 * az, q = 12 * mu * Math.cos(-Math.PI / 2 + i * dt); for (let j = 1; j < k; j++) { const v = (a * p[i + 1][j] + b * p[i - 1][j] + z * (p[i][j + 1] + p[i][j - 1]) + q) / (a + b + 2 * z); p[i][j] += 1.8 * (v - p[i][j]); } }
+  let F = 0; for (let i = 1; i < n; i++) for (let j = 1; j < k; j++) F += p[i][j] * Math.cos(-Math.PI / 2 + i * dt) * R * dt * dz; return F; }
+const X = [-.95, -.9, -.8, -.6, -.3, 0, .3, .6, .8, .9], K = X.map(hold), at = x => { let i = 0; while (i < X.length - 2 && x > X[i + 1]) i++; const f = Math.min(1, Math.max(0, (x - X[i]) / (X[i + 1] - X[i]))); return Math.exp(Math.log(K[i]) * (1 - f) + Math.log(K[i + 1]) * f); };
+const out = rev.all_four.filter(r => [102, 80].includes(r.rpm)).map(r => { const F = -r.min_kN * 1000, T = r.deg_lifted / (6 * r.rpm), t = Math.sqrt(2 * 2 * c * m / F); let x = -.95, dt = T / 2000; for (let i = 0; i < 2000; i++) x += F / at(x) / c * dt;
+  return { rpm: r.rpm, pull_kN: F / 1000, pulled_for_ms: +(T * 1e3).toFixed(0), gap_mm: +(2 * c * 1e3).toFixed(2), dry_crosses_in_ms: +(t * 1e3).toFixed(1), dry_strikes_at_mm_per_s: +(F / m * t * 1e3).toFixed(0), full_moves_mm: +((x + .95) * c * 1e3).toFixed(4) }; });
+console.log(JSON.stringify(out, null, 1));

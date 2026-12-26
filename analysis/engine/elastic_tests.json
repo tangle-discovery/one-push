@@ -1,0 +1,175 @@
+{
+ "made_by": "analysis/engine/elastic.py",
+ "ring": [
+  {
+   "wave": 0,
+   "elements": 0.14439461877249796,
+   "formula": 0.14439461883408075
+  },
+  {
+   "wave": 2,
+   "elements": 0.15402452657204374,
+   "formula": 0.15402452671698438
+  },
+  {
+   "wave": 3,
+   "elements": 0.16055866564683072,
+   "formula": 0.1605586666769823
+  },
+  {
+   "wave": 5,
+   "elements": 0.16745043704851867,
+   "formula": 0.16745044532283804
+  },
+  {
+   "wave": 10,
+   "elements": 0.14805441455779647,
+   "formula": 0.14805447477168632
+  }
+ ],
+ "wave_of_size_1_by_equation_5": 0.5,
+ "published_liner": [
+  {
+   "F": 0,
+   "published_peak": [
+    17.25,
+    16.6
+   ],
+   "peak": [
+    18.18,
+    18.02,
+    17.96
+   ],
+   "load": [
+    10.87,
+    10.64,
+    10.46
+   ],
+   "as_printed_every_wave_half": 18.02,
+   "as_printed_double_waves_half": 18.02
+  },
+  {
+   "F": 0.05,
+   "published_peak": [
+    13.5,
+    14.1
+   ],
+   "peak": [
+    11.39,
+    11.35,
+    11.38
+   ],
+   "load": [
+    8.96,
+    8.88,
+    8.83
+   ],
+   "as_printed_every_wave_half": 13.83,
+   "as_printed_double_waves_half": 11.58
+  },
+  {
+   "F": 0.1,
+   "published_peak": [
+    11.5,
+    11.4
+   ],
+   "peak": [
+    8.78,
+    8.78,
+    8.8
+   ],
+   "load": [
+    7.66,
+    7.61,
+    7.59
+   ],
+   "as_printed_every_wave_half": 11.35,
+   "as_printed_double_waves_half": 8.97
+  },
+  {
+   "F": 0.2,
+   "published_peak": [
+    9.0,
+    8.7
+   ],
+   "peak": [
+    6.45,
+    6.45,
+    6.47
+   ],
+   "load": [
+    6.2,
+    6.18,
+    6.18
+   ],
+   "as_printed_every_wave_half": 8.78,
+   "as_printed_double_waves_half": 6.59
+  },
+  {
+   "F": 0.4,
+   "published_peak": [
+    6.25,
+    6.3
+   ],
+   "peak": [
+    4.57,
+    4.57,
+    4.58
+   ],
+   "load": [
+    4.78,
+    4.78,
+    4.8
+   ],
+   "as_printed_every_wave_half": 6.45,
+   "as_printed_double_waves_half": 4.66
+  }
+ ],
+ "ruston_6VEB_big_end": [
+  {
+   "way": "no give",
+   "grid": "48 x 6",
+   "steps_per_degree": 6,
+   "film_um": 3.86,
+   "at": 276.0,
+   "peak_bar": 309,
+   "unsettled": 0
+  },
+  {
+   "way": "no give",
+   "grid": "72 x 8",
+   "steps_per_degree": 6,
+   "film_um": 3.79,
+   "at": 276.0,
+   "peak_bar": 324,
+   "unsettled": 0
+  },
+  {
+   "way": "steel, ring 50 mm",
+   "grid": "48 x 6",
+   "steps_per_degree": 4,
+   "film_um": 4.5,
+   "at": 282.0,
+   "peak_bar": 243,
+   "unsettled": 0
+  },
+  {
+   "way": "steel, ring 50 mm",
+   "grid": "72 x 8",
+   "steps_per_degree": 4,
+   "film_um": 4.64,
+   "at": 279.0,
+   "peak_bar": 250,
+   "unsettled": 0
+  },
+  {
+   "way": "steel, ring 50 mm",
+   "grid": "72 x 8",
+   "steps_per_degree": 8,
+   "film_um": 4.63,
+   "at": 279.0,
+   "peak_bar": 250,
+   "unsettled": 0
+  }
+ ]
+}

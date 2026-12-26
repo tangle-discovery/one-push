@@ -1,0 +1,9 @@
+"""Why does an outsider's heat balance give less air than our cycle model? His own function (validation/recount/recount.py, air_flow) is fed with our inputs, one at a time.
+   . ~/shop/env.sh; python analysis/cycle/air.py      writes validation/cycle/air.json; reads validation/cycle/point_100.json. If all our inputs give back our air, neither sum has a slip in it and only the inputs differ. It does not show whose inputs are right."""
+import json, os
+R = os.path.dirname(os.path.abspath(__file__))+'/../..'; f = os.path.abspath(R+'/validation/recount/recount.py'); s = open(f).read(); G = {'__file__': f, '__name__': 'recount'}
+exec(compile(s[:s.index('air = air_flow()')], f, 'exec'), G); A = G['air_flow']; p = json.load(open(R+'/validation/cycle/point_100.json'))['summary']; b = p['energyBalance']
+fuel = lambda g: g/1e3*G['P_ENG']/3.6e6*G['LHV']; tot = sum(G['HEAT'].values()); T, S, F = p['texh']-273.15, p['Tscav']-273.15, p['bsfc']; loss = (b['wall']+b['friction'])*fuel(F)/tot; r = lambda x: round(float(x), 1)
+o = dict(_doc='Made by analysis/cycle/air.py. kg of air a second at full load. Nothing here was measured.', model=r(p['airflow']), recount_as_it_stands=r(A()), recount_with_our_gas_temperature=r(A(before=T)), recount_with_our_losses=r(A(share=loss)), recount_with_all_our_inputs=r(A(before=T, share=loss, scav=S, sfoc=F)),
+         gas_before_turbine_C=dict(ours=r(T), specimen_sheet=G['SHEET']['before']), lost_to_water_oil_room_percent_of_fuel=dict(ours=r(100*(b['wall']+b['friction'])), printed_most_for_sizing_coolers=r(100*tot/fuel(G['SFOC']))), printed_tropical_design_air=r(G['AIR_MAX']))
+json.dump(o, open(R+'/validation/cycle/air.json', 'w'), indent=1); print(json.dumps(o, indent=1)); assert abs(o['recount_with_all_our_inputs']/o['model']-1) < .02, 'the two sums no longer meet on the same inputs'

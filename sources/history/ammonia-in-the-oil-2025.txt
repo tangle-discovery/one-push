@@ -1,0 +1,21 @@
+CIMAC Congress 2025, paper 189, p.3. https://www.osti.gov/servlets/purl/3002684
+
+it does appear that formulation will influence lubricating oil performance for ammonia-fueled engines, but many details of the fuel-lubricant interactions and resulting lubricant performance remain poorly understood.
+
+---
+
+The same, p.6.
+
+While the top ring remained free, the second ring was fully stuck, and the third and fourth rings were “sticky” and nearing a stuck condition.
+
+---
+
+The same, p.7.
+
+The oil initially had a noticeable ammonia odor [...] However, this odor dissipated with time, as the ammonia apparently came out of solution with the oil. [...] The analysis conducted here does not show whether the ammonia would impact the lubricating performance of the oil while it remained in solution
+
+---
+
+The same, p.7: what the test of the oil found.
+
+no peaks were identified that would indicate significant chemical changes due to the exposure to ammonia.

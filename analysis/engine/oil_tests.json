@@ -1,0 +1,226 @@
+{
+ "made_by": "analysis/engine/oil.py",
+ "measured_steady": [
+  {
+   "length_over_diameter": 0.25,
+   "points": [
+    {
+     "load_number": 18,
+     "measured": 0.7,
+     "solved": 0.63
+    },
+    {
+     "load_number": 30,
+     "measured": 0.745,
+     "solved": 0.711
+    },
+    {
+     "load_number": 38,
+     "measured": 0.81,
+     "solved": 0.744
+    },
+    {
+     "load_number": 46,
+     "measured": 0.84,
+     "solved": 0.767
+    },
+    {
+     "load_number": 56,
+     "measured": 0.84,
+     "solved": 0.789
+    },
+    {
+     "load_number": 63,
+     "measured": 0.87,
+     "solved": 0.802
+    },
+    {
+     "load_number": 76,
+     "measured": 0.905,
+     "solved": 0.819
+    },
+    {
+     "load_number": 84,
+     "measured": 0.9,
+     "solved": 0.829
+    }
+   ],
+   "mean_difference": -0.065
+  },
+  {
+   "length_over_diameter": 0.5,
+   "points": [
+    {
+     "load_number": 10,
+     "measured": 0.62,
+     "solved": 0.549
+    },
+    {
+     "load_number": 20,
+     "measured": 0.775,
+     "solved": 0.684
+    },
+    {
+     "load_number": 28.5,
+     "measured": 0.85,
+     "solved": 0.741
+    },
+    {
+     "load_number": 43,
+     "measured": 0.91,
+     "solved": 0.796
+    },
+    {
+     "load_number": 52,
+     "measured": 0.93,
+     "solved": 0.818
+    },
+    {
+     "load_number": 58,
+     "measured": 0.955,
+     "solved": 0.829
+    },
+    {
+     "load_number": 74,
+     "measured": 0.955,
+     "solved": 0.854
+    }
+   ],
+   "mean_difference": -0.103
+  },
+  {
+   "length_over_diameter": 1.0,
+   "points": [
+    {
+     "load_number": 10,
+     "measured": 0.585,
+     "solved": 0.641
+    },
+    {
+     "load_number": 20,
+     "measured": 0.7,
+     "solved": 0.779
+    },
+    {
+     "load_number": 32,
+     "measured": 0.775,
+     "solved": 0.847
+    },
+    {
+     "load_number": 41,
+     "measured": 0.85,
+     "solved": 0.872
+    },
+    {
+     "load_number": 48,
+     "measured": 0.86,
+     "solved": 0.888
+    },
+    {
+     "load_number": 56,
+     "measured": 0.87,
+     "solved": 0.903
+    },
+    {
+     "load_number": 69,
+     "measured": 0.915,
+     "solved": 0.918
+    },
+    {
+     "load_number": 80,
+     "measured": 0.86,
+     "solved": 0.928
+    }
+   ],
+   "mean_difference": 0.045
+  }
+ ],
+ "table_steady": [
+  {
+   "b_over_d": 0.4,
+   "eccentricity": 0.8,
+   "thesis": 1.24,
+   "solved": 1.293,
+   "off_pct": 4.2
+  },
+  {
+   "b_over_d": 0.4,
+   "eccentricity": 0.9,
+   "thesis": 4.12,
+   "solved": 4.077,
+   "off_pct": -1.1
+  },
+  {
+   "b_over_d": 0.4,
+   "eccentricity": 0.96,
+   "thesis": 15.9,
+   "solved": 15.531,
+   "off_pct": -2.3
+  },
+  {
+   "b_over_d": 0.5,
+   "eccentricity": 0.8,
+   "thesis": 1.61,
+   "solved": 1.757,
+   "off_pct": 9.1
+  },
+  {
+   "b_over_d": 0.5,
+   "eccentricity": 0.9,
+   "thesis": 5.01,
+   "solved": 5.164,
+   "off_pct": 3.1
+  },
+  {
+   "b_over_d": 0.5,
+   "eccentricity": 0.96,
+   "thesis": 18.4,
+   "solved": 18.116,
+   "off_pct": -1.5
+  }
+ ],
+ "ruston_6VEB_big_end": {
+  "source": "University of Leeds thesis of 1992 on friction in engines (etheses.whiterose.ac.uk 35475): appendix A, figures 2.2 and 2.3; two lands of 57.15 mm in 127 mm: the 1990 thesis, chapter 5",
+  "published": {
+   "film_um": 4.91,
+   "at": 277
+  },
+  "load_most_kN": [
+   207,
+   205
+  ],
+  "load_at_360_kN": [
+   131,
+   130
+  ],
+  "runs": [
+   {
+    "way": "short-bearing theory, as the thesis",
+    "film_um": 5.07,
+    "at": 276.0,
+    "farthest_from_figure": 0.044
+   },
+   {
+    "way": "this solver, 48 x 6",
+    "film_um": 3.66,
+    "at": 277.0,
+    "peak_bar": 312,
+    "farthest_from_figure": 0.027
+   },
+   {
+    "way": "this solver, 72 x 8",
+    "film_um": 3.63,
+    "at": 277.0,
+    "peak_bar": 326,
+    "farthest_from_figure": 0.028
+   },
+   {
+    "way": "this solver, 108 x 12",
+    "film_um": 3.62,
+    "at": 274.0,
+    "peak_bar": 333,
+    "farthest_from_figure": 0.029
+   }
+  ]
+ }
+}

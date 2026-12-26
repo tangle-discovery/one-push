@@ -1,0 +1,24 @@
+{
+ "our_engine": {
+  "litres_of_liquid_that_would_stop_the_piston": 110,
+  "air_shut_in_kg": 1.65,
+  "oil_it_can_burn_kg": 0.114,
+  "litres": 0.13,
+  "film_on_the_piston_mm": 0.18,
+  "full_load_one_shot_kg": 0.143,
+  "squeezed_bar": 35,
+  "squeezed_C": 545,
+  "all_burnt_at_top_centre_bar": 138,
+  "flame_C": 2698,
+  "burnt_early_then_squeezed_bar": 148,
+  "full_load_peak_bar": 145
+ },
+ "engine_of_1919": {
+  "squeezed_bar": 34,
+  "squeezed_C": 522,
+  "all_burnt_at_top_centre_bar": 138,
+  "flame_C": 2689,
+  "burnt_early_then_squeezed_bar": 146,
+  "claimed_bar": 103
+ }
+}

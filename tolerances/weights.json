@@ -1,0 +1,1205 @@
+{
+ "made_by": "tolerances/weights.py",
+ "solids": {
+  "bedplate": {
+   "built": "2026-12-24 17:40 UTC",
+   "sha256": "21a3e40bf77fff64"
+  },
+  "block": {
+   "built": "2026-12-24 18:51 UTC",
+   "sha256": "b6fd8e5361d48ceb"
+  },
+  "cover": {
+   "built": "2026-12-24 18:50 UTC",
+   "sha256": "323d13f82915df24"
+  },
+  "frame": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "fe759e604d883b28"
+  },
+  "fuel": {
+   "built": "2026-12-24 18:55 UTC",
+   "sha256": "47b297394474fe9d"
+  },
+  "piston": {
+   "built": "2026-12-24 17:04 UTC",
+   "sha256": "0a3d529d8587420e"
+  },
+  "running": {
+   "built": "2026-12-24 18:43 UTC",
+   "sha256": "e7ec270611c1c7cc"
+  },
+  "shaft": {
+   "built": "2026-12-24 18:38 UTC",
+   "sha256": "62e2ab9215ed6a10"
+  },
+  "valve": {
+   "built": "2026-12-24 18:53 UTC",
+   "sha256": "c59e357fb3fe7a00"
+  }
+ },
+ "limits_percent": {
+  "body": 5.0,
+  "assembly": 10.0,
+  "length": 1.0
+ },
+ "lines": [
+  {
+   "id": "main_nut",
+   "printed": "round nut of the main bearing",
+   "printed_kg": 2.8,
+   "ours_kg": 5.5,
+   "miss_percent": 95.4,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "one piece. The same manual prints it 130 across and 95 high (p. K-4), as ours is drawn: steel of that size cannot weigh 2.8 kg, so its two figures disagree",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2",
+   "heaviest": [
+    [
+     "bedplate.main_stud_nut",
+     5.47
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [
+    "weight +95.4 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "bottom_shell",
+   "printed": "shell of the bottom end",
+   "printed_kg": 91,
+   "ours_kg": 127.8,
+   "miss_percent": 40.5,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "one half with its lining",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-3 and K-14",
+   "heaviest": [
+    [
+     "running.bottom_end_shell_lower",
+     108.97
+    ],
+    [
+     "running.bottom_end_white_metal_lower",
+     18.87
+    ]
+   ],
+   "kinds": 2,
+   "wrong": [
+    "weight +40.5 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "top_end_shell",
+   "printed": "shell of the top-end bearing",
+   "printed_kg": 202,
+   "ours_kg": 135.7,
+   "miss_percent": -32.8,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "the lower half with its lining",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-3 and K-14",
+   "heaviest": [
+    [
+     "running.crosshead_shell_lower",
+     96.08
+    ],
+    [
+     "running.crosshead_white_metal_lower",
+     39.61
+    ]
+   ],
+   "kinds": 2,
+   "wrong": [
+    "weight -32.8 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "bottom_stud",
+   "printed": "elastic stud of the bottom end",
+   "printed_kg": 70,
+   "ours_kg": 50.2,
+   "miss_percent": -28.2,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-3 and K-14",
+   "heaviest": [
+    [
+     "running.bottom_end_stud",
+     50.23
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [
+    "weight -28.2 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "top_stud",
+   "printed": "elastic stud of the top end",
+   "printed_kg": 25.6,
+   "ours_kg": 19.8,
+   "miss_percent": -22.6,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-3",
+   "heaviest": [
+    [
+     "running.crosshead_stud_m80",
+     19.82
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [
+    "weight -22.6 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "cover_stud",
+   "printed": "elastic stud of the cylinder cover",
+   "printed_kg": 166,
+   "ours_kg": 146.3,
+   "miss_percent": -11.9,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "cover",
+   "reason": "the stud alone, the nut has its own line",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-9",
+   "heaviest": [
+    [
+     "cover.cover_stud",
+     146.26
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [
+    "weight -11.9 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "main_shell",
+   "printed": "main bearing shell",
+   "printed_kg": 247,
+   "ours_kg": 221.7,
+   "miss_percent": -10.2,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "one half with its lining: a whole ring of this size would weigh twice as much",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-4",
+   "heaviest": [
+    [
+     "bedplate.main_shell_lower",
+     205.16
+    ],
+    [
+     "bedplate.white_metal_lower",
+     16.56
+    ]
+   ],
+   "kinds": 2,
+   "wrong": [
+    "weight -10.2 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "bottom_cover",
+   "printed": "lower bearing cover of the connecting rod",
+   "printed_kg": 1095,
+   "ours_kg": 1016.3,
+   "miss_percent": -7.2,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-3 and K-14",
+   "heaviest": [
+    [
+     "running.bottom_end_cap",
+     1016.33
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [
+    "weight -7.2 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "thrust_pad",
+   "printed": "thrust pad",
+   "printed_kg": 161,
+   "ours_kg": 150.4,
+   "miss_percent": -6.6,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "the pad with its lining",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-5",
+   "heaviest": [
+    [
+     "bedplate.thrust_pad",
+     145.06
+    ],
+    [
+     "bedplate.thrust_pad_white_metal",
+     5.37
+    ]
+   ],
+   "kinds": 2,
+   "wrong": [
+    "weight -6.6 per cent, limit 5"
+   ],
+   "missing": false
+  },
+  {
+   "id": "frame_free",
+   "printed": "engine frame, complete (one welded block), free-end half",
+   "printed_kg": 106000,
+   "ours_kg": 93206.3,
+   "miss_percent": -12.1,
+   "printed_length_mm": 12390,
+   "ours_length_mm": 12260,
+   "length_ends_at": [
+    "frame.flange_114_vent",
+    "frame.wall_gear_case_top_flange"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "frame",
+   "reason": "as above; length taken over column_*_flange*, over everything that stands out it is 13244",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "frame.column_web_panel",
+     10592.15
+    ],
+    [
+     "frame.column_leg_plate_h3",
+     8942.22
+    ],
+    [
+     "frame.column_leg_plate_h2",
+     8942.22
+    ],
+    [
+     "frame.guide_rail_bracket_mirror",
+     6594.36
+    ],
+    [
+     "frame.guide_rail_bracket",
+     6594.36
+    ],
+    [
+     "frame.wall_panel_fuel_side",
+     3964.92
+    ],
+    [
+     "frame.column_foot_flange",
+     2658.5
+    ],
+    [
+     "frame.guide_rail_liner",
+     1969.06
+    ]
+   ],
+   "kinds": 204,
+   "wrong": [
+    "weight -12.1 per cent, limit 10",
+    "length -1.0 per cent, limit 1"
+   ],
+   "missing": false
+  },
+  {
+   "id": "frame_drive",
+   "printed": "engine frame, complete (one welded block), driving-end half",
+   "printed_kg": 105000,
+   "ours_kg": 93288.2,
+   "miss_percent": -11.2,
+   "printed_length_mm": 12390,
+   "ours_length_mm": 12260,
+   "length_ends_at": [
+    "frame.door_cap_m10_24",
+    "frame.door_thrust_panel_fuel"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "frame",
+   "reason": "columns, walls, rails, doors and relief valves, for it says complete; left out: tie rods, which have their own line, and the lifting gear of the bearing caps; length taken over column_*_flange*, over everything that stands out it is 12964",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "frame.column_web_panel",
+     10592.15
+    ],
+    [
+     "frame.column_leg_plate_h3",
+     8942.22
+    ],
+    [
+     "frame.column_leg_plate_h2",
+     8942.22
+    ],
+    [
+     "frame.guide_rail_bracket_mirror",
+     6594.36
+    ],
+    [
+     "frame.guide_rail_bracket",
+     6594.36
+    ],
+    [
+     "frame.wall_panel_fuel_side",
+     3964.92
+    ],
+    [
+     "frame.column_foot_flange",
+     2326.18
+    ],
+    [
+     "frame.driving_end_wall_plate",
+     2080.23
+    ]
+   ],
+   "kinds": 190,
+   "wrong": [
+    "weight -11.2 per cent, limit 10",
+    "length -1.0 per cent, limit 1"
+   ],
+   "missing": false
+  },
+  {
+   "id": "valve",
+   "printed": "exhaust valve, complete with its drive",
+   "printed_kg": 3050,
+   "ours_kg": 2726.0,
+   "miss_percent": -10.6,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "valve",
+   "reason": "cage, spindle, air spring, drive; left out: the bellows and the exhaust pipe joint behind the valve. The sister's drive is another one, and printed for one classification society only",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-12",
+   "heaviest": [
+    [
+     "valve.valve_cage",
+     1560.69
+    ],
+    [
+     "valve.actuator_cylinder",
+     363.95
+    ],
+    [
+     "valve.valve_spindle",
+     226.89
+    ],
+    [
+     "valve.seat_ring",
+     162.88
+    ],
+    [
+     "valve.air_spring_cylinder",
+     49.05
+    ],
+    [
+     "valve.actuator_liner",
+     41.15
+    ],
+    [
+     "valve.cage_stud",
+     40.9
+    ],
+    [
+     "valve.air_spring_piston",
+     34.69
+    ]
+   ],
+   "kinds": 102,
+   "wrong": [
+    "weight -10.6 per cent, limit 10"
+   ],
+   "missing": false
+  },
+  {
+   "id": "block",
+   "printed": "cylinder block, complete with studs",
+   "printed_kg": 260400,
+   "ours_kg": 233748.1,
+   "miss_percent": -10.2,
+   "printed_length_mm": 24780,
+   "ours_length_mm": 24789,
+   "length_ends_at": [
+    "block.end_closure_cover",
+    "block.end_closure_cover"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "block, cover",
+   "reason": "the iron boxes, what closes them, their bolts and the studs of the covers; left out: liner_support_ring (a loose ring that comes in with the liner), liner, water jackets, lubricators",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "block.cylinder_block",
+     171157.19
+    ],
+    [
+     "cover.cover_stud",
+     16381.64
+    ],
+    [
+     "block.cylinder_block_drive_end",
+     14289.81
+    ],
+    [
+     "block.cylinder_block_free_end",
+     14289.68
+    ],
+    [
+     "block.gear_bay_box",
+     7302.56
+    ],
+    [
+     "block.block_end_closure_drive_end",
+     2561.01
+    ],
+    [
+     "block.block_end_closure",
+     2560.88
+    ],
+    [
+     "block.piston_underside_door_lower",
+     1109.43
+    ]
+   ],
+   "kinds": 34,
+   "wrong": [
+    "weight -10.2 per cent, limit 10"
+   ],
+   "missing": false
+  },
+  {
+   "id": "liner",
+   "printed": "cylinder liner",
+   "printed_kg": 9620,
+   "ours_kg": 9153.1,
+   "miss_percent": -4.9,
+   "printed_length_mm": 3240,
+   "ours_length_mm": 3237,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "block",
+   "reason": "the bare liner",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "block.cylinder_liner",
+     9153.12
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "main_shell_drive",
+   "printed": "main bearing shell, driving end",
+   "printed_kg": 185,
+   "ours_kg": 178.2,
+   "miss_percent": -3.7,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "as above, the short one",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-4",
+   "heaviest": [
+    [
+     "bedplate.main_shell_lower_2",
+     164.97
+    ],
+    [
+     "bedplate.white_metal_lower_2",
+     13.25
+    ]
+   ],
+   "kinds": 2,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "cover_nut",
+   "printed": "nut of the cover stud",
+   "printed_kg": 13.2,
+   "ours_kg": 12.7,
+   "miss_percent": -3.7,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "cover",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2",
+   "heaviest": [
+    [
+     "cover.hydraulic_stud_nut",
+     12.71
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "cover_bare",
+   "printed": "cylinder cover without valves",
+   "printed_kg": 6890,
+   "ours_kg": 6666.2,
+   "miss_percent": -3.2,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "cover",
+   "reason": "the cover with the plugs and bushes that stay in it",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-8",
+   "heaviest": [
+    [
+     "cover.cylinder_cover",
+     6648.72
+    ],
+    [
+     "cover.flank_bore_plug",
+     6.24
+    ],
+    [
+     "cover.injector_bush",
+     5.72
+    ],
+    [
+     "cover.cooling_bore_plug",
+     5.51
+    ],
+    [
+     "cover.injector_bush_ring",
+     0.02
+    ]
+   ],
+   "kinds": 5,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "cover",
+   "printed": "cylinder cover, complete with starting and fuel valve and the upper ring of the water guide",
+   "printed_kg": 10250,
+   "ours_kg": 9718.7,
+   "miss_percent": -5.2,
+   "printed_length_mm": 2660,
+   "ours_length_mm": 2359,
+   "length_ends_at": null,
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "cover, valve, fuel",
+   "reason": "the words name only starting and fuel valve, but 2.66 m of length can only be cover and exhaust valve together, so the valve with its drive is in; left out: studs, insulation, pipes",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "cover.cylinder_cover",
+     6648.72
+    ],
+    [
+     "valve.valve_cage",
+     1560.69
+    ],
+    [
+     "valve.actuator_cylinder",
+     363.95
+    ],
+    [
+     "valve.valve_spindle",
+     226.89
+    ],
+    [
+     "valve.seat_ring",
+     162.88
+    ],
+    [
+     "cover.water_guide_jacket",
+     145.37
+    ],
+    [
+     "fuel.injector_holder",
+     49.93
+    ],
+    [
+     "valve.air_spring_cylinder",
+     49.05
+    ]
+   ],
+   "kinds": 152,
+   "wrong": [
+    "length -11.3 per cent, limit 1"
+   ],
+   "missing": false
+  },
+  {
+   "id": "piston",
+   "printed": "piston, complete with rod",
+   "printed_kg": 5450,
+   "ours_kg": 5209.5,
+   "miss_percent": -4.4,
+   "printed_length_mm": 4120,
+   "ours_length_mm": 4137,
+   "length_ends_at": null,
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "piston",
+   "reason": "everything of the piston that moves, rings too; left out: oil inside, soot, shims, the gland, which stands still. Length from the foot of the rod to the top of the crown; the studs in the foot reach some 136 further down",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "piston.piston_rod",
+     3093.15
+    ],
+    [
+     "piston.crown_forging",
+     1479.06
+    ],
+    [
+     "piston.skirt_casting",
+     330.92
+    ],
+    [
+     "piston.oil_tube",
+     49.66
+    ],
+    [
+     "piston.foot_stud",
+     43.78
+    ],
+    [
+     "piston.rod_crown_stud",
+     25.65
+    ],
+    [
+     "piston.piston_ring_grooved",
+     25.6
+    ],
+    [
+     "piston.foot_hydraulic_nut",
+     20.73
+    ]
+   ],
+   "kinds": 68,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "bedplate_drive",
+   "printed": "bedplate including bearing girders, driving-end half",
+   "printed_kg": 123500,
+   "ours_kg": 118540.9,
+   "miss_percent": -4.0,
+   "printed_length_mm": 13270,
+   "ours_length_mm": 13417,
+   "length_ends_at": [
+    "bedplate.fitted_bolt",
+    "bedplate.thrust_hood_fuel"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "bedplate",
+   "reason": "everything welded or bolted into the bedplate itself; left out: what the ship gives (tank top, chocks, bolts, stoppers), turning gear, thrust pads, shells, caps and studs, which the table of spares lists alone, oil pan, gratings; length taken over thrust_housing_lower and section_joint_flange, over everything that stands out it is 13522",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "bedplate.bearing_girder",
+     32292.44
+    ],
+    [
+     "bedplate.cross_girder_plate",
+     10376.41
+    ],
+    [
+     "bedplate.thrust_housing_lower",
+     9514.1
+    ],
+    [
+     "bedplate.inner_wall_1680_exhaust",
+     5840.08
+    ],
+    [
+     "bedplate.bearing_girder_gear_bay_b",
+     5382.07
+    ],
+    [
+     "bedplate.inner_wall_1680_fuel",
+     5004.21
+    ],
+    [
+     "bedplate.bearing_girder_thrust",
+     4985.43
+    ],
+    [
+     "bedplate.girder_bottom_flange",
+     3698.54
+    ]
+   ],
+   "kinds": 235,
+   "wrong": [
+    "length +1.1 per cent, limit 1"
+   ],
+   "missing": false
+  },
+  {
+   "id": "tie_rod",
+   "printed": "tie rod",
+   "printed_kg": 1220,
+   "ours_kg": 1197.3,
+   "miss_percent": -1.9,
+   "printed_length_mm": 9550,
+   "ours_length_mm": 9550,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "frame",
+   "reason": "the bare rod; the sheet does not say whether the nuts (103 kg for two) are in it",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "frame.tie_rod",
+     1197.31
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "rod",
+   "printed": "connecting rod, complete",
+   "printed_kg": 7900,
+   "ours_kg": 7602.5,
+   "miss_percent": -3.8,
+   "printed_length_mm": 4170,
+   "ours_length_mm": 4190,
+   "length_ends_at": null,
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "running",
+   "reason": "everything that moves with the rod (dense/motion.py, group rod): rod, both caps, shells, studs, nuts",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "running.connecting_rod",
+     4931.61
+    ],
+    [
+     "running.bottom_end_cap",
+     1016.33
+    ],
+    [
+     "running.crosshead_bearing_cap",
+     859.93
+    ],
+    [
+     "running.bottom_end_shell_upper",
+     109.07
+    ],
+    [
+     "running.bottom_end_shell_lower",
+     108.97
+    ],
+    [
+     "running.bottom_end_stud",
+     100.45
+    ],
+    [
+     "running.crosshead_shell_lower",
+     96.08
+    ],
+    [
+     "running.crosshead_stud_m80",
+     79.3
+    ]
+   ],
+   "kinds": 68,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "main_cap",
+   "printed": "main bearing cover",
+   "printed_kg": 1001,
+   "ours_kg": 1019.7,
+   "miss_percent": 1.9,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-4",
+   "heaviest": [
+    [
+     "bedplate.main_bearing_cap",
+     1019.66
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "bedplate_free",
+   "printed": "bedplate including bearing girders, free-end half",
+   "printed_kg": 107500,
+   "ours_kg": 104614.0,
+   "miss_percent": -2.7,
+   "printed_length_mm": 12600,
+   "ours_length_mm": 12647,
+   "length_ends_at": [
+    "bedplate.free_end_wall",
+    "bedplate.fitted_bolt"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "bedplate",
+   "reason": "as above",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "bedplate.bearing_girder",
+     37674.51
+    ],
+    [
+     "bedplate.cross_girder_plate",
+     10376.41
+    ],
+    [
+     "bedplate.inner_wall_1680_exhaust",
+     5840.08
+    ],
+    [
+     "bedplate.inner_wall_1680_fuel",
+     5838.25
+    ],
+    [
+     "bedplate.bearing_girder_gear_bay_a",
+     5382.07
+    ],
+    [
+     "bedplate.girder_bottom_flange",
+     3698.54
+    ],
+    [
+     "bedplate.outer_wall_1680_exhaust",
+     3635.89
+    ],
+    [
+     "bedplate.outer_wall_1680_fuel",
+     3634.06
+    ]
+   ],
+   "kinds": 173,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "main_stud",
+   "printed": "elastic bolt of the main bearing",
+   "printed_kg": 11.7,
+   "ours_kg": 11.6,
+   "miss_percent": -1.0,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2",
+   "heaviest": [
+    [
+     "bedplate.main_stud",
+     11.58
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "main_cap_drive",
+   "printed": "main bearing cover, driving end",
+   "printed_kg": 927,
+   "ours_kg": 934.1,
+   "miss_percent": 0.8,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "bedplate",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-4",
+   "heaviest": [
+    [
+     "bedplate.main_bearing_cap_2",
+     934.09
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "shaft_drive",
+   "printed": "crankshaft, driving-end half",
+   "printed_kg": 214600,
+   "ours_kg": 211628.1,
+   "miss_percent": -1.4,
+   "printed_length_mm": 13990,
+   "ours_length_mm": 13995,
+   "length_ends_at": [
+    "shaft.journal_with_coupling_flange",
+    "shaft.thrust_shaft"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "shaft",
+   "reason": "the forgings and the weights bolted on; left out: gear wheel, flywheel, damper, coupling bolts, which come on later. The webs were drawn to meet the total, so this line shows only how the weight is shared out",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "shaft.main_journal",
+     45748.82
+    ],
+    [
+     "shaft.thrust_shaft",
+     18727.26
+    ],
+    [
+     "shaft.crank_web_14",
+     17853.22
+    ],
+    [
+     "shaft.crank_web_8",
+     17853.2
+    ],
+    [
+     "shaft.crank_web_9",
+     17853.16
+    ],
+    [
+     "shaft.crank_web_11",
+     17853.16
+    ],
+    [
+     "shaft.crank_web_10",
+     17853.15
+    ],
+    [
+     "shaft.crank_web_counterweighted_13",
+     17851.94
+    ]
+   ],
+   "kinds": 14,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "top_end_cap",
+   "printed": "upper half of the top-end bearing of the connecting rod",
+   "printed_kg": 854,
+   "ours_kg": 859.9,
+   "miss_percent": 0.7,
+   "printed_length_mm": null,
+   "ours_length_mm": null,
+   "length_ends_at": null,
+   "limit_percent": 5.0,
+   "kind": "body",
+   "owner": "running",
+   "reason": "one piece",
+   "source": "Sulzer RTA96C Marine Installation Manual, issue V.04, the camshaft sister of this engine, p. K-2 and K-14",
+   "heaviest": [
+    [
+     "running.crosshead_bearing_cap",
+     859.93
+    ]
+   ],
+   "kinds": 1,
+   "wrong": [],
+   "missing": false
+  },
+  {
+   "id": "crosshead",
+   "printed": "crosshead, complete with guide shoes",
+   "printed_kg": 7420,
+   "ours_kg": 7385.4,
+   "miss_percent": -0.5,
+   "printed_length_mm": 1430,
+   "ours_length_mm": 1402,
+   "length_ends_at": null,
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "running",
+   "reason": "everything of the running gear that moves with the crosshead: pin, shoes, strips, oil arm",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "running.crosshead_pin",
+     5405.97
+    ],
+    [
+     "running.guide_shoe",
+     1550.76
+    ],
+    [
+     "running.guide_shoe_bush",
+     132.22
+    ],
+    [
+     "running.guide_shoe_white_metal_l",
+     52.65
+    ],
+    [
+     "running.guide_shoe_white_metal",
+     52.65
+    ],
+    [
+     "running.guide_side_strip_l_d",
+     28.31
+    ],
+    [
+     "running.guide_side_strip_l",
+     28.31
+    ],
+    [
+     "running.guide_side_strip_d",
+     28.31
+    ]
+   ],
+   "kinds": 50,
+   "wrong": [
+    "length -2.0 per cent, limit 1"
+   ],
+   "missing": false
+  },
+  {
+   "id": "shaft_free",
+   "printed": "crankshaft, free-end half",
+   "printed_kg": 200000,
+   "ours_kg": 200478.9,
+   "miss_percent": 0.2,
+   "printed_length_mm": 12950,
+   "ours_length_mm": 12950,
+   "length_ends_at": [
+    "shaft.free_end_shaft",
+    "shaft.journal_with_coupling_flange"
+   ],
+   "limit_percent": 10.0,
+   "kind": "assembly",
+   "owner": "shaft",
+   "reason": "as above",
+   "source": "Wärtsilä RT-flex96C-B Marine Installation Manual, version a2, part 2, p. 18-3, column of 14 cylinders",
+   "heaviest": [
+    [
+     "shaft.main_journal",
+     45748.82
+    ],
+    [
+     "shaft.crank_web_6",
+     17853.16
+    ],
+    [
+     "shaft.crank_web_4",
+     17853.13
+    ],
+    [
+     "shaft.crank_web_7",
+     17853.12
+    ],
+    [
+     "shaft.crank_web_1",
+     17853.07
+    ],
+    [
+     "shaft.crank_web_5",
+     17853.05
+    ],
+    [
+     "shaft.crank_web_counterweighted_2",
+     17851.86
+    ],
+    [
+     "shaft.crank_web_counterweighted_3",
+     17851.85
+    ]
+   ],
+   "kinds": 14,
+   "wrong": [],
+   "missing": false
+  }
+ ],
+ "not_compared": [
+  {
+   "line": "scavenge air receiver",
+   "why": "the table prints none for 14 cylinders (12 cylinders: 21.45 m, 36.15 t); nothing to compare with"
+  },
+  {
+   "line": "flywheel",
+   "why": "prints 4.17 m across for all and no mass for 14 cylinders"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+out/
+out_cut/
+shots/
+__pycache__/
+.check*
+out_final/

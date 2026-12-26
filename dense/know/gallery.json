@@ -1,0 +1,756 @@
+[
+ {
+  "kinds": [
+   "grating_panel*",
+   "step_grating*"
+  ],
+  "name": "Grating panel",
+  "does": "The floor of the platforms: upright flat bars with gaps between them.",
+  "without": "There would be no floor beside the cylinder covers.",
+  "made": "Flat steel bars 30 x 4 set on edge at 34 mm, square rods pressed in across them at 100 mm, a band welded round the edge; cut-outs for pipes sawn and banded, then hot-dip galvanised and tried in place.",
+  "size": {
+   "how": "assumed",
+   "from": "Bar, pitch and panel sizes are ours, common for industrial grating; the maker shows the platforms but not their floor. The two lower floors meet at X 950 in this model; on the maker's sheet (P2 p. 18-27) the fuel side ends at 935 and the exhaust side begins at 1000, so our exhaust floor reaches 50 mm too far in, more than the 30 mm we allow elsewhere. A platform detail drawing would settle it."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "chequer_panel*"
+  ],
+  "name": "Chequer plate",
+  "does": "Solid floor plate with raised lozenges, over the rail unit and over the pedestal at the supply unit.",
+  "without": "There would be no solid floor here.",
+  "made": "6 mm plate rolled with its raised pattern, sheared to size, flat bars welded under the edges to bring it level with the grating, holes drilled, slots for the hook bolts cut, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Thickness and pattern are ours, taken as usual workshop plate; a platform drawing would settle them."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "grating_clip",
+   "grating_clip_short",
+   "grating_clip_flat*",
+   "grating_clip_bolt",
+   "panel_bolt_m8*",
+   "panel_screw_m8*",
+   "floor_plate_washer",
+   "chequer_screw"
+  ],
+  "name": "Grating clip with hook bolt",
+  "does": "A saddle sits over two bars and a bolt goes down between them to a jaw that grips the flange of the beam.",
+  "without": "The panel would only lie on its beams.",
+  "made": "Saddle, flat strap for the floor plates and jaw pressed from strip, punched, zinc coated; the M8 bolt is headed and has its thread rolled.",
+  "size": {
+   "how": "assumed",
+   "from": "M8 and the shape are ours after common fastenings; the count follows from two clips at each supported edge."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "kick_strip*",
+   "toe_board",
+   "toe_board_*"
+  ],
+  "name": "Toe board and edge strip",
+  "does": "An upright strip round the edges and holes of the floor.",
+  "without": "The edges and holes of the floor would have no strip.",
+  "made": "Flat bar cut to length, corners broken, welded to the band of the grating or bolted to small lugs, then painted.",
+  "size": {
+   "how": "assumed",
+   "from": "70 mm above the floor is our figure; the rule of the ship's classification society would settle it."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stanchion",
+   "stanchion_h*",
+   "stanchion_bolt"
+  ],
+  "name": "Rail post",
+  "does": "Holds the hand and knee rails; bolted to the back of the edge channel, outside the floor.",
+  "without": "Hand rail and knee rail would have nothing to stand on.",
+  "made": "Tube cut to length, a ball forged on at the knee, both bored for the rails, a side plate welded to its foot and drilled for two M16, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Height 1090 mm to the top of the rail scaled from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27; posts at most 1.4 m apart are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "guard_post",
+   "guard_post_h*",
+   "guard_bar*"
+  ],
+  "name": "Low guard of the pedestal",
+  "does": "A bar 420 mm above the working pedestal, under the edge girder of the platform above.",
+  "without": "The edge of the pedestal would have no bar.",
+  "made": "Tube cut to length, post welded to a side plate and bolted to the back of the edge channel; painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Height chosen to stay under the girder; the maker's sheet shows the pedestal without its rail."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lift_out_stanchion",
+   "post_socket*",
+   "post_locking_pin"
+  ],
+  "name": "Lift-out rail post with socket and pin",
+  "does": "Beside the cylinder covers the posts stand in sockets: pull the pins and one length of rail lifts away. The rail at the outer edge of the lower platform between two coolers is of the same kind.",
+  "without": "This length of rail could not be lifted out.",
+  "made": "Socket turned from tube and welded to its side plate, post tube reamed to slide in, both drilled together for the pin, painted yellow.",
+  "size": {
+   "how": "computed",
+   "from": "The foot of the rod with the hook at the published 12950 mm (RT-flex96C-B Marine Installation Manual, drawing 107.340.675, p. 18-7) against the height of our rail; the socket itself is assumed."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "top_rail",
+   "top_rail_*",
+   "knee_rail",
+   "knee_rail_*",
+   "rail_spigot",
+   "knee_spigot"
+  ],
+  "name": "Hand rail and knee rail",
+  "does": "Something to hold at hip height and a second bar at the knee, all round each platform.",
+  "without": "There would be nothing to hold at the edge of the platform.",
+  "made": "Welded steel tube cut to length, corners bent cold round a former, ends capped, joined by spigots that slide inside, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Heights 1090 and 600 mm scaled from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27; 42.4 and 26.9 mm are common tube sizes chosen by us."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "runner_100_*",
+   "runner_94_*"
+  ],
+  "name": "Edge and floor channel",
+  "does": "Steel channels that carry the edges of the floor panels and take the rail posts on their backs.",
+  "without": "The edges of the panels would have nothing under them.",
+  "made": "Rolled channel sawn to length, holes drilled for posts, cleats and lamps, painted before fitting.",
+  "size": {
+   "how": "assumed",
+   "from": "100 x 50 x 7 mm is our section, not checked against a load rule."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "runner_cleat",
+   "lap_plate_*",
+   "lap_angle_*",
+   "lap_bolt*",
+   "runner_cleat_h*",
+   "runner_bolt*",
+   "nut_m*"
+  ],
+  "name": "Angle cleat with bolts and nuts",
+  "does": "Ties the ends of the floor channels: on a bracket or beam by bolts through its flange, some with an angle cleat; elsewhere by a plate under the flanges or an angle between the webs.",
+  "without": "The channels would only lie on the brackets.",
+  "made": "Pieces sawn from rolled angle and plate and drilled; bolts and nuts are bought, zinc coated.",
+  "size": {
+   "how": "assumed",
+   "from": "M12 is ours, chosen to suit the channel."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "gallery_bracket*"
+  ],
+  "name": "Platform bracket",
+  "does": "A welded arm bolted to the engine that carries a strip of platform, its people, its pipes and its cable trays.",
+  "without": "This strip of platform would have no arm under it.",
+  "made": "Web, flanges and wall plate flame cut, welded, straightened, the wall plate milled flat and drilled, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Lengths follow from the maker's platform edges (RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27); section and M20 bolts are ours and not checked by a stress sum. The maker's beam plans (RTA96C Marine Installation Manual, fig. H48, p. H-52) show arms at each frame but no section."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "wall_bolt_*",
+   "strut_foot_bolt*"
+  ],
+  "name": "Bracket bolt",
+  "does": "Holds bracket or strut to the engine by a thread in the engine's own metal.",
+  "without": "The bracket would have nothing to hold it on the engine.",
+  "made": "Forged head, rolled thread, heat treated, zinc coated; tightened with a torque spanner.",
+  "size": {
+   "how": "assumed",
+   "from": "M20 for brackets and M16 for strut feet are our choice; a load sum for the platforms would settle them."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "strut_[0-9]*",
+   "strut_foot",
+   "strut_foot_h*",
+   "strut_head*",
+   "strut_bolt*",
+   "brace_header_*",
+   "header_bolt*",
+   "runway_bolt*"
+  ],
+  "name": "Diagonal strut with its feet",
+  "does": "Takes the weight at the outer end of a long arm back down to the crankcase wall.",
+  "without": "The wall bolts of the arm would have to carry its load alone.",
+  "made": "Channel sawn to length, end plates welded in and bored, foot plates welded and drilled; joined by one bolt at each end.",
+  "size": {
+   "how": "assumed",
+   "from": "Foot and head of the long struts follow the sheet within its error, X 2090, Z 795 and X 4600, Z 3480; the maker draws such diagonals too (RT-flex96C-B Marine Installation Manual, p. 18-7) without a size."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "post_60_*",
+   "post_90_*",
+   "post_bolt",
+   "post_bolt_beam",
+   "post_header",
+   "post_header_h*",
+   "post_foot_bolt*",
+   "landing_post",
+   "landing_post_h*",
+   "landing_post_bolt*",
+   "top_post_*",
+   "inner_post_[0-9]*",
+   "inner_post_bolt",
+   "cap_m12_34",
+   "beam_bolt*"
+  ],
+  "name": "Platform post",
+  "does": "Carries platform beams down to the floor plates or to the beam of the platform below.",
+  "without": "This end of the platform would have no post under it.",
+  "made": "Square tube sawn square, foot and head plates welded on with small ribs, foot drilled, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "60, 90 and 120 mm tubes are ours and were not checked for buckling; that sum would settle them. The posts on the cylinder block stand 276 mm and their heads 153 mm from the axis of the tie rod beside them, so that cap and jack of its nut pass. By hand, with an assumed load of 4 kN on a square metre of the lid, the arm of such a head is bent with about 80 N/mm2 and a foot bolt pulled with about 4 kN; no rule for the load was at hand."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "end_beam_*",
+   "end_cross_beam_*",
+   "landing_beam_*",
+   "lid_joist_[12]",
+   "lid_joist_[12]_h*",
+   "hung_beam*",
+   "rider_beam*",
+   "outrigger*",
+   "pedestal_beam*",
+   "bay_beam*"
+  ],
+  "name": "Platform cross beam",
+  "does": "Runs under the floor channels and brings their load to posts, brackets or the end wall of the engine.",
+  "without": "These channels would have no beam to lie on.",
+  "made": "Plates welded to an I section, or rolled section sawn to length; ends plated and drilled, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Depths of 98 to 160 mm are chosen by us to fit between floor and pipes."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "runner_268*"
+  ],
+  "name": "Edge girder of the lower platform",
+  "does": "A deep channel along the outer edge: the floor beams lie in it, the long struts from the bedplate and the posts carry it, and the rail stands on its back.",
+  "without": "The outer ends of the floor beams would have nothing to lie in.",
+  "made": "Rolled or pressed channel cut to length between two supports, holes drilled, painted.",
+  "size": {
+   "how": "computed",
+   "from": "Depth 268 mm fits between floor and the underside of 3490 scaled from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27; its strength is not proven by a stress sum."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "girder_bolt*"
+  ],
+  "name": "Girder bolt",
+  "does": "Ties the lower flange of a floor beam to the lower flange of the edge girder.",
+  "without": "Floor beam and edge girder would not be joined.",
+  "made": "Bought bolt M16 with nut, zinc coated; holes drilled through both flanges together.",
+  "size": {
+   "how": "assumed",
+   "from": "M16, two to a beam, is our choice."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "insert_runway*",
+   "runway_carrier*",
+   "runway_splice*",
+   "splice_bolt*"
+  ],
+  "name": "Runway for the cooler inserts",
+  "does": "Two beams cross the bay between two charge-air coolers. The insert of a cooler, 4550 kg, is drawn into the bay, hung from trolleys on both beams and run out over the side of the engine.",
+  "without": "The insert would have no beams to hang from in this bay.",
+  "made": "Rolled beam sawn to length, bolted under two carriers that pass through the platform brackets with end plates and through bolts.",
+  "size": {
+   "how": "published",
+   "from": "Number, places along the engine, height 423 mm and end 5889 mm from the middle scaled from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27; flange width, the carriers and their posts are ours, and the way of the insert is our reading of the sheet."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hinge_girder*",
+   "swing_hanger",
+   "swing_lug",
+   "swing_pin",
+   "lifting_eye_bolt_*"
+  ],
+  "name": "Hinge of the working pedestal",
+  "does": "The outer piece of the pedestal hangs by five hinges from a beam under the lower platform and swings down about its outer edge. Four eye bolts let two chain hoists take it off its pins and lay it on the floor plates.",
+  "without": "The outer piece of the pedestal could not swing down.",
+  "made": "Beam sawn from rolled section, eye plates flame cut, welded, bored together, pins turned.",
+  "size": {
+   "how": "computed",
+   "from": "Axis X 4440, Z 2835 and radius 1285 mm from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27, which draws the swing; beam, eyes and pins are ours. Hung down it stands in the way of the lying connecting rod of two cylinders, so it has to come off for those; 506 kg on our solids; that way is not tested."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "latch_bar",
+   "latch_guide"
+  ],
+  "name": "Latch of the working pedestal",
+  "does": "A round bar under the inner edge of the swinging piece keeps it level; drawn back by its grip, it lets that piece down. A hoist takes the weight first.",
+  "without": "The outer piece would hang straight down from its hinges.",
+  "made": "Bar turned and chamfered, guide milled from flat bar, bored and welded under the fixed piece.",
+  "size": {
+   "how": "assumed",
+   "from": "28 mm bars, four of them, are ours; the maker's way of holding the piece up is not on the sheet."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pedestal_arm",
+   "arm_bolt"
+  ],
+  "name": "Arm of the inner pedestal",
+  "does": "Holds one end of the fixed inner piece of the pedestal to the supply unit's bracket.",
+  "without": "This end of the inner piece would have no hold.",
+  "made": "Plates welded to an I section, end plate milled and drilled.",
+  "size": {
+   "how": "assumed",
+   "from": "Place and size are ours, found from the room beside the bracket."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "level_steps*"
+  ],
+  "name": "Steps between two levels",
+  "does": "Two treads where the lower platform of the fuel side meets the higher one of the exhaust side.",
+  "without": "There would be a step of nearly 40 cm between the two platforms.",
+  "made": "Side plates cut to the shape of the steps, chequer plate welded on, four feet drilled and bolted through the grating, painted.",
+  "size": {
+   "how": "computed",
+   "from": "390 mm between the printed heights 3840 and 4230 (RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27), 358 mm from there to the podium at the free end."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stair_*"
+  ],
+  "name": "Stair",
+  "does": "Flights at 60 degrees from the floor plates to the lower platform, on to the upper one and up to the lid of the rail unit, with treads of the same grating and rails on both sides.",
+  "without": "There would be no stairs from the floor plates to the platforms.",
+  "made": "Side channels cut and welded, treads assembled from bars and end plates, bolted between them; rails bent from tube.",
+  "size": {
+   "how": "assumed",
+   "from": "Places, 60 degrees and width from the RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27; the rise of about 230 mm and the place of the lowest flight are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "ladder_stringer_*",
+   "ladder_rung",
+   "ladder_bolt"
+  ],
+  "name": "Ladder to the working pedestal",
+  "does": "A short ladder down from the lower platform to the pedestal before the supply unit.",
+  "without": "There would be no ladder from the lower platform to the pedestal.",
+  "made": "Flat bars drilled for the rungs, rungs of round bar welded in, head plates bolted to the edge channel, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Height 1000 mm between two printed levels, 3840 and 2840 (RT-flex96C-B Marine Installation Manual, part 2, outline of this engine with 14 cylinders, p. 18-27); rungs at 300 mm are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "deck_bolt_*"
+  ],
+  "name": "Through bolt with plate for the grating",
+  "does": "Goes down between two bars to a square plate below, and so holds feet of ladders, stairs and grab rails to the floor.",
+  "without": "The foot would only stand on the bars.",
+  "made": "Bolt bought; the plate sawn from flat bar and drilled, zinc coated.",
+  "size": {
+   "how": "assumed",
+   "from": "M12 and M16 and the 60 mm plate are ours, chosen to span two bars."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "deck_rim_*",
+   "cable_opening_rim"
+  ],
+  "name": "Collar round an opening",
+  "does": "A standing rim where a pipe, a cable bunch or the white hydraulic pipe comes up through the floor.",
+  "without": "The hole in the floor would have no rim.",
+  "made": "Ring rolled from strip or cut from tube, welded to its flat flange, fitted before the pipe, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Diameters follow the pipes that pass; the height of about 60 mm is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "service_ladder",
+   "service_ladder_h*",
+   "service_ladder_arm",
+   "service_ladder_arm_h*",
+   "service_ladder_arm_bolt*"
+  ],
+  "name": "Service ladder",
+  "does": "Stands on the floor plates in front of a crankcase door, leant against the crankcase wall above it, and is carried on to the next one.",
+  "without": "There would be no ladder before the crankcase doors.",
+  "made": "Two flat bars drilled in one setting, nine round rungs pushed through and welded, feet cut flat to the floor, hot-dip galvanised.",
+  "size": {
+   "how": "published",
+   "from": "Height 2516 mm from the removal drawing 107.340.675, RT-flex96C-B Marine Installation Manual, 18.1.5, p. 18-7; width and slope of 15 degrees are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "step_arm",
+   "step_arm_h*",
+   "step_bearer_*",
+   "step_clamp_bolt*"
+  ],
+  "name": "Footboard behind the covers",
+  "does": "A narrow walk along the exhaust side of the cylinder covers, clamped to the brackets that hold the cooling-water main.",
+  "without": "There would be nothing to walk on along this side of the covers.",
+  "made": "Flat bars drilled in pairs, clamped by through bolts, small channels laid across and the grating on top.",
+  "size": {
+   "how": "assumed",
+   "from": "The 340 mm width is all the room there is in our engine; not taken from a drawing."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_housing*",
+   "lamp_tube",
+   "lamp_end_cap",
+   "lamp_guard",
+   "lamp_gland"
+  ],
+  "name": "Tube lamp with wire guard",
+  "does": "Lights the walkway and the engine doors beside it; a wire basket goes round the glass.",
+  "without": "This part of the walkway would have no lamp.",
+  "made": "Housing folded from sheet, end caps moulded, guard welded from wire and zinc coated.",
+  "size": {
+   "how": "assumed",
+   "from": "1.25 m long like a common two-tube fitting; places are ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_channel_*",
+   "lamp_bolt*",
+   "lamp_mast_screw*",
+   "lamp_hanger_bolt",
+   "lamp_drop_rod_*",
+   "lamp_mast",
+   "lamp_mast_*",
+   "lamp_mast_h*",
+   "mast_cable_tie"
+  ],
+  "name": "Lamp carrier and mast",
+  "does": "Short channels hold a lamp beside the edge beam; over the turbochargers a bent mast holds it higher.",
+  "without": "The lamps would have nothing to be fixed to.",
+  "made": "Strip folded to a channel and punched; the mast is bent tube with a welded side plate, drilled and painted.",
+  "size": {
+   "how": "assumed",
+   "from": "Reach and height are ours, chosen to stay out of the way of stairs and brackets."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_conduit_*",
+   "conduit_saddle",
+   "conduit_saddle_h*",
+   "conduit_tee*",
+   "lamp_lead_*"
+  ],
+  "name": "Lighting conduit",
+  "does": "Steel tube along the edge channel that brings the supply to every lamp, with a box and a short cable at each.",
+  "without": "The cables of the lamps would lie bare.",
+  "made": "Tube cut and deburred, boxes cast and drilled, saddles pressed; cable drawn in and its insulation measured.",
+  "size": {
+   "how": "assumed",
+   "from": "25 mm tube is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "extinguisher_*"
+  ],
+  "name": "Powder extinguisher with bracket",
+  "does": "Nine kilograms of powder on a bracket, for burning oil.",
+  "without": "There would be no extinguisher here.",
+  "made": "Body deep drawn and welded, filled and sealed; bracket and clamp moulded.",
+  "size": {
+   "how": "assumed",
+   "from": "Common 9 kg size; number and places are ours, the ship's fire plan would settle them."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "warning_sign_*",
+   "sign_*",
+   "deck_plate",
+   "deck_stencil_*"
+  ],
+  "name": "Signs and deck numbers",
+  "does": "Say what is hot, where the head is in danger, what hangs there and which platform one stands on.",
+  "without": "The platforms would carry no signs and no numbers.",
+  "made": "Sheet cut and corners rounded, enamelled or painted, lettered through a stencil, hung from the rail by two bands.",
+  "size": {
+   "how": "assumed",
+   "from": "Texts, sizes and places are ours; none is copied from a ship."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tool_board",
+   "tool_board_*",
+   "spanner_*"
+  ],
+  "name": "Spanner board",
+  "does": "Ten spanners on ten pegs beside the work: an empty peg shows that one is missing.",
+  "without": "A missing spanner would leave no empty peg.",
+  "made": "Board cut from sheet and drilled; spanners drop forged, the jaws milled to size, hardened and tempered.",
+  "size": {
+   "how": "assumed",
+   "from": "Sizes 27 to 65 mm are a choice of ours; the maker lists tool panels of its own (RTA96C Marine Installation Manual, figs. J46 on)."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tool_chest*",
+   "chest_*"
+  ],
+  "name": "Tool chest",
+  "does": "Holds gaskets, rags and small tools on the platform.",
+  "without": "Gaskets, rags and small tools would have no chest.",
+  "made": "Sheet steel folded and welded, lid hinged, hasp and handles riveted on, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "1.1 m long, our choice to pass a stair."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "pump_*",
+   "cart_wheel",
+   "gauge_*",
+   "data_plate_*",
+   "rivet_*"
+  ],
+  "name": "Hand cart with the hydraulic pump",
+  "does": "Pumps oil to very high pressure for the jacks that stretch the studs.",
+  "without": "The jacks would have no pump beside them.",
+  "made": "Tank welded of stainless sheet, pump block bored and honed, wheels bought.",
+  "size": {
+   "how": "assumed",
+   "from": "Size and shape are ours; the maker lists jacks and pumps among its tools but we found no drawing with dimensions."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "stud_tensioner*",
+   "tensioner_handle"
+  ],
+  "name": "Stud jack",
+  "does": "Screws on to a cover stud and pulls it longer with oil pressure while the nut is turned down.",
+  "without": "The cover stud would have no jack to stretch it.",
+  "made": "Ring and piston turned from forged steel, ground and honed, seals fitted.",
+  "size": {
+   "how": "assumed",
+   "from": "Outside diameter from the room round our 105 mm studs; the maker's tool has not been seen with sizes."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_drum_*",
+   "drum_bung_*",
+   "spill_tray"
+  ],
+  "name": "Oil drums in a spill tray",
+  "does": "Two 200 litre drums of oil for topping up, standing in a tray.",
+  "without": "There would be no oil for topping up here, and no tray under it.",
+  "made": "Drum body rolled and seam welded, ends folded on, bungs screwed in; the tray is folded sheet, welded and galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "Usual size of a 200 litre drum; that they stand here is our idea."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bracing_engine_seat",
+   "bracing_hull_seat",
+   "hex_m24_*"
+  ],
+  "name": "Supports of the lateral stay",
+  "does": "One is bolted to the scavenge receiver, one hangs on the ship's structure; the stay runs between them.",
+  "without": "The stay would have nothing to be fixed to at its two ends.",
+  "made": "Plates flame cut and welded, eyes bored in line, seats machined flat, painted.",
+  "size": {
+   "how": "assumed",
+   "from": "The arrangement is the maker's (RT-flex96C-B Marine Installation Manual, 18.7 Engine stays, fig. 1, p. 18-130); every size is ours."
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bracing_pin",
+   "bracing_pin_ring",
+   "bracing_*_girder",
+   "bracing_shim",
+   "bracing_clamp_*",
+   "bracing_disc_spring"
+  ],
+  "name": "Friction stay",
+  "does": "Steel girders pressed together over friction shims by two bolts with disc springs, between the engine and the ship.",
+  "without": "The top of the engine would have no stay to the ship here.",
+  "made": "Girders cut from plate, slotted and bored, shims cut from sheet, pins turned and ground, bolts tensioned with a hydraulic jack and the springs measured.",
+  "size": {
+   "how": "assumed",
+   "from": "Two clamping bolts, disc springs, shims and hinge pins as the maker describes (RT-flex96C-B Marine Installation Manual, 18.7, p. 18-130); lengths and thicknesses are ours."
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Marine Installation Manual part 1, section 5.3.1, pdf p. 56: the stays reduce \"transmitted vibration and lateral rocking\""
+ }
+]

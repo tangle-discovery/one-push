@@ -1,0 +1,17 @@
+{
+ "_doc": "Made by analysis/cycle/air.py. kg of air a second at full load. Nothing here was measured.",
+ "model": 153.2,
+ "recount_as_it_stands": 130.9,
+ "recount_with_our_gas_temperature": 143.8,
+ "recount_with_our_losses": 141.7,
+ "recount_with_all_our_inputs": 154.9,
+ "gas_before_turbine_C": {
+  "ours": 426.3,
+  "specimen_sheet": 460.0
+ },
+ "lost_to_water_oil_room_percent_of_fuel": {
+  "ours": 10.6,
+  "printed_most_for_sizing_coolers": 13.5
+ },
+ "printed_tropical_design_air": 171.1
+}

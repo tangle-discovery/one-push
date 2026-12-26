@@ -1,0 +1,1420 @@
+{
+ "_doc": "One cylinder of fourteen without its moving gear (piston, rod, crosshead, connecting rod). Made by analysis/edge2/make_result.mjs; read result.md first. Cylinder numbers are those of our files, 1 at the free end; the firing angles fit equally well read backwards, so the maker may call cylinder n 15 - n. Shaft line and stress limit are assumed; every bridge number is a range over 300 imagined ships.",
+ "model_commit": "5d048a2",
+ "single_amplitudes": true,
+ "speed_rpm": 98.3,
+ "power": {
+  "whole at 102": {
+   "rpm": 102,
+   "MW": 80.08,
+   "fuel_g_per_stroke": 163.37,
+   "pmax_bar": 145.68,
+   "scav_bar": 3.6288,
+   "exhaust_K": 678.77,
+   "after_cylinder_K": 686.93,
+   "bsfc": 174.79,
+   "lambda": 2.2502,
+   "limited": false,
+   "converged": true
+  },
+  "whole at 98.3": {
+   "rpm": 98.29,
+   "MW": 71.652,
+   "fuel_g_per_stroke": 149.87,
+   "pmax_bar": 145.34,
+   "scav_bar": 3.3168,
+   "exhaust_K": 650.28,
+   "after_cylinder_K": 658.3,
+   "bsfc": 172.69,
+   "lambda": 2.2371,
+   "limited": false,
+   "converged": true
+  },
+  "thirteen, rated fuel share": {
+   "rpm": 98.29,
+   "MW": 71.652,
+   "fuel_g_per_stroke": 163.94,
+   "pmax_bar": 141.92,
+   "scav_bar": 3.4063,
+   "exhaust_K": 666.85,
+   "after_cylinder_K": 674.88,
+   "bsfc": 175.41,
+   "lambda": 2.0534,
+   "limited": false,
+   "converged": true
+  },
+  "thirteen held at 102": {
+   "rpm": 102,
+   "MW": 80.077,
+   "fuel_g_per_stroke": 180.09,
+   "pmax_bar": 141.15,
+   "scav_bar": 3.7576,
+   "exhaust_K": 700.37,
+   "after_cylinder_K": 708.39,
+   "bsfc": 178.93,
+   "lambda": 2.069,
+   "limited": false,
+   "converged": true
+  },
+  "twelve, rated fuel share": {
+   "rpm": 94.434,
+   "MW": 63.545,
+   "fuel_g_per_stroke": 165.13,
+   "pmax_bar": 138.28,
+   "scav_bar": 3.1607,
+   "exhaust_K": 661.29,
+   "after_cylinder_K": 669.33,
+   "bsfc": 176.69,
+   "lambda": 1.8459,
+   "limited": false,
+   "converged": true
+  },
+  "twelve at 89": {
+   "rpm": 89,
+   "MW": 53.195,
+   "fuel_g_per_stroke": 145.68,
+   "pmax_bar": 138.02,
+   "scav_bar": 2.6793,
+   "exhaust_K": 638.5,
+   "after_cylinder_K": 646.56,
+   "bsfc": 175.49,
+   "lambda": 1.7689,
+   "limited": false,
+   "converged": true
+  },
+  "thirteen at 90": {
+   "rpm": 90,
+   "MW": 55.009,
+   "fuel_g_per_stroke": 135.79,
+   "pmax_bar": 140.93,
+   "scav_bar": 2.6993,
+   "exhaust_K": 625.4,
+   "after_cylinder_K": 633.45,
+   "bsfc": 173.29,
+   "lambda": 1.9648,
+   "limited": false,
+   "converged": true
+  },
+  "whole at 90": {
+   "rpm": 90,
+   "MW": 55.009,
+   "fuel_g_per_stroke": 125.18,
+   "pmax_bar": 140.16,
+   "scav_bar": 2.6683,
+   "exhaust_K": 612.69,
+   "after_cylinder_K": 620.74,
+   "bsfc": 172.04,
+   "lambda": 2.151,
+   "limited": false,
+   "converged": true
+  }
+ },
+ "cylinders": {
+  "1": {
+   "free_force_MN": 2.81,
+   "sideways_force_MN": 0.4,
+   "twice_per_turn_force_MN": 1.1,
+   "first_order_moment_MNm": 31.8,
+   "shaft_stress_MPa": 31.6,
+   "shaft_over_limit": 0.925,
+   "shaft_over_limit_at_102": 1.23,
+   "shaft_limit_reached_rpm": 99.6,
+   "shaft_limit_reached_rpm_range": [86.2, 98.2, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.6, 15, 38],
+   "shaft_with_uneven_fuel": 0.5863,
+   "partner": {
+    "cylinder": 12,
+    "free_force_MN": 0.036,
+    "twice_per_turn_force_MN": 2.01,
+    "first_order_moment_MNm": 50,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.23,
+    "worst_shaft_40_to_93_rpm": 0.53,
+    "bridge_same_speed": {
+     "ratio": [0.32, 1, 2.2],
+     "calmer_in": 0.48
+    },
+    "bridge_as_felt": {
+     "ratio": [0.5, 1.2, 2.4],
+     "calmer_in": 0.34
+    }
+   }
+  },
+  "2": {
+   "free_force_MN": 2.79,
+   "sideways_force_MN": 0.43,
+   "twice_per_turn_force_MN": 1.08,
+   "first_order_moment_MNm": 27.1,
+   "shaft_stress_MPa": 30.7,
+   "shaft_over_limit": 0.9,
+   "shaft_over_limit_at_102": 1.12,
+   "shaft_limit_reached_rpm": 100,
+   "shaft_limit_reached_rpm_range": [87.3, 98.5, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.4, 15, 37],
+   "shaft_with_uneven_fuel": 0.5616,
+   "partner": {
+    "cylinder": 13,
+    "free_force_MN": 0.092,
+    "twice_per_turn_force_MN": 1.99,
+    "first_order_moment_MNm": 50.1,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.17,
+    "worst_shaft_40_to_93_rpm": 0.25,
+    "bridge_same_speed": {
+     "ratio": [0.33, 1, 2.3],
+     "calmer_in": 0.46
+    },
+    "bridge_as_felt": {
+     "ratio": [0.5, 1.3, 2.6],
+     "calmer_in": 0.32
+    }
+   }
+  },
+  "3": {
+   "free_force_MN": 2.79,
+   "sideways_force_MN": 0.43,
+   "twice_per_turn_force_MN": 1.07,
+   "first_order_moment_MNm": 22.5,
+   "shaft_stress_MPa": 30.9,
+   "shaft_over_limit": 0.905,
+   "shaft_over_limit_at_102": 1.22,
+   "shaft_limit_reached_rpm": 99.6,
+   "shaft_limit_reached_rpm_range": [87.4, 98.3, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.2, 14, 36],
+   "shaft_with_uneven_fuel": 0.5988,
+   "partner": {
+    "cylinder": 14,
+    "free_force_MN": 0.053,
+    "twice_per_turn_force_MN": 1.98,
+    "first_order_moment_MNm": 50.1,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.14,
+    "worst_shaft_40_to_93_rpm": 0.21,
+    "bridge_same_speed": {
+     "ratio": [0.33, 1.1, 2.5],
+     "calmer_in": 0.45
+    },
+    "bridge_as_felt": {
+     "ratio": [0.5, 1.3, 2.8],
+     "calmer_in": 0.32
+    }
+   }
+  },
+  "4": {
+   "free_force_MN": 2.79,
+   "sideways_force_MN": 0.42,
+   "twice_per_turn_force_MN": 1.06,
+   "first_order_moment_MNm": 17.7,
+   "shaft_stress_MPa": 33,
+   "shaft_over_limit": 0.967,
+   "shaft_over_limit_at_102": 1.21,
+   "shaft_limit_reached_rpm": 98.6,
+   "shaft_limit_reached_rpm_range": [86.2, 97.4, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.1, 14, 36],
+   "shaft_with_uneven_fuel": 0.6499,
+   "partner": {
+    "cylinder": 10,
+    "free_force_MN": 0.036,
+    "twice_per_turn_force_MN": 1.98,
+    "first_order_moment_MNm": 28.4,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.15,
+    "worst_shaft_40_to_93_rpm": 0.39,
+    "bridge_same_speed": {
+     "ratio": [0.3, 0.97, 2],
+     "calmer_in": 0.51
+    },
+    "bridge_as_felt": {
+     "ratio": [0.49, 1.3, 2.3],
+     "calmer_in": 0.33
+    }
+   }
+  },
+  "5": {
+   "free_force_MN": 2.79,
+   "sideways_force_MN": 0.42,
+   "twice_per_turn_force_MN": 1.06,
+   "first_order_moment_MNm": 13,
+   "shaft_stress_MPa": 29.9,
+   "shaft_over_limit": 0.875,
+   "shaft_over_limit_at_102": 1.03,
+   "shaft_limit_reached_rpm": 101,
+   "shaft_limit_reached_rpm_range": [86.6, 99.8, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [4.6, 13, 34],
+   "shaft_with_uneven_fuel": 0.5482,
+   "partner": {
+    "cylinder": 9,
+    "free_force_MN": 0.044,
+    "twice_per_turn_force_MN": 1.97,
+    "first_order_moment_MNm": 19.7,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.12,
+    "worst_shaft_40_to_93_rpm": 0.29,
+    "bridge_same_speed": {
+     "ratio": [0.28, 0.96, 1.8],
+     "calmer_in": 0.53
+    },
+    "bridge_as_felt": {
+     "ratio": [0.48, 1.3, 2.1],
+     "calmer_in": 0.33
+    }
+   }
+  },
+  "6": {
+   "free_force_MN": 2.81,
+   "sideways_force_MN": 0.41,
+   "twice_per_turn_force_MN": 1.09,
+   "first_order_moment_MNm": 8.3,
+   "shaft_stress_MPa": 33.3,
+   "shaft_over_limit": 0.974,
+   "shaft_over_limit_at_102": 1.12,
+   "shaft_limit_reached_rpm": 98.7,
+   "shaft_limit_reached_rpm_range": [86.7, 97.7, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [4.5, 13, 35],
+   "shaft_with_uneven_fuel": 0.6711,
+   "partner": {
+    "cylinder": 11,
+    "free_force_MN": 0.078,
+    "twice_per_turn_force_MN": 2,
+    "first_order_moment_MNm": 24,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.11,
+    "worst_shaft_40_to_93_rpm": 0.12,
+    "bridge_same_speed": {
+     "ratio": [0.28, 1, 2],
+     "calmer_in": 0.5
+    },
+    "bridge_as_felt": {
+     "ratio": [0.48, 1.4, 2.3],
+     "calmer_in": 0.29
+    }
+   }
+  },
+  "7": {
+   "free_force_MN": 2.81,
+   "sideways_force_MN": 0.41,
+   "twice_per_turn_force_MN": 1.08,
+   "first_order_moment_MNm": 3.58,
+   "shaft_stress_MPa": 34.2,
+   "shaft_over_limit": 1,
+   "shaft_over_limit_at_102": 1.1,
+   "shaft_limit_reached_rpm": 98.5,
+   "shaft_limit_reached_rpm_range": [86.9, 97.4, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [4.7, 13, 33],
+   "shaft_with_uneven_fuel": 0.6592,
+   "partner": {
+    "cylinder": 8,
+    "free_force_MN": 0.035,
+    "twice_per_turn_force_MN": 1.99,
+    "first_order_moment_MNm": 6.65,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.11,
+    "worst_shaft_40_to_93_rpm": 0.17,
+    "bridge_same_speed": {
+     "ratio": [0.26, 0.94, 1.7],
+     "calmer_in": 0.52
+    },
+    "bridge_as_felt": {
+     "ratio": [0.47, 1.5, 2],
+     "calmer_in": 0.31
+    }
+   }
+  },
+  "8": {
+   "free_force_MN": 2.78,
+   "sideways_force_MN": 0.43,
+   "twice_per_turn_force_MN": 1.08,
+   "first_order_moment_MNm": 3.58,
+   "shaft_stress_MPa": 30,
+   "shaft_over_limit": 0.88,
+   "shaft_over_limit_at_102": 1.01,
+   "shaft_limit_reached_rpm": 102,
+   "shaft_limit_reached_rpm_range": [87.3, 99, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.1, 13, 32],
+   "shaft_with_uneven_fuel": 0.548,
+   "partner": {
+    "cylinder": 7,
+    "free_force_MN": 0.035,
+    "twice_per_turn_force_MN": 1.99,
+    "first_order_moment_MNm": 6.65,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.11,
+    "worst_shaft_40_to_93_rpm": 0.17,
+    "bridge_same_speed": {
+     "ratio": [0.27, 0.93, 1.7],
+     "calmer_in": 0.54
+    },
+    "bridge_as_felt": {
+     "ratio": [0.48, 1.5, 2],
+     "calmer_in": 0.31
+    }
+   }
+  },
+  "9": {
+   "free_force_MN": 2.8,
+   "sideways_force_MN": 0.41,
+   "twice_per_turn_force_MN": 1.06,
+   "first_order_moment_MNm": 8.35,
+   "shaft_stress_MPa": 33,
+   "shaft_over_limit": 0.968,
+   "shaft_over_limit_at_102": 1.09,
+   "shaft_limit_reached_rpm": 98.9,
+   "shaft_limit_reached_rpm_range": [86.2, 97.3, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.2, 13, 33],
+   "shaft_with_uneven_fuel": 0.6479,
+   "partner": {
+    "cylinder": 5,
+    "free_force_MN": 0.044,
+    "twice_per_turn_force_MN": 1.97,
+    "first_order_moment_MNm": 19.7,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.12,
+    "worst_shaft_40_to_93_rpm": 0.29,
+    "bridge_same_speed": {
+     "ratio": [0.29, 1, 1.9],
+     "calmer_in": 0.49
+    },
+    "bridge_as_felt": {
+     "ratio": [0.49, 1.4, 2.3],
+     "calmer_in": 0.31
+    }
+   }
+  },
+  "10": {
+   "free_force_MN": 2.8,
+   "sideways_force_MN": 0.42,
+   "twice_per_turn_force_MN": 1.06,
+   "first_order_moment_MNm": 13,
+   "shaft_stress_MPa": 31.2,
+   "shaft_over_limit": 0.914,
+   "shaft_over_limit_at_102": 1.05,
+   "shaft_limit_reached_rpm": 101,
+   "shaft_limit_reached_rpm_range": [87.3, 99.1, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5, 13, 34],
+   "shaft_with_uneven_fuel": 0.5807,
+   "partner": {
+    "cylinder": 4,
+    "free_force_MN": 0.036,
+    "twice_per_turn_force_MN": 1.98,
+    "first_order_moment_MNm": 28.4,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.15,
+    "worst_shaft_40_to_93_rpm": 0.39,
+    "bridge_same_speed": {
+     "ratio": [0.3, 1.1, 2.1],
+     "calmer_in": 0.48
+    },
+    "bridge_as_felt": {
+     "ratio": [0.5, 1.4, 2.4],
+     "calmer_in": 0.31
+    }
+   }
+  },
+  "11": {
+   "free_force_MN": 2.79,
+   "sideways_force_MN": 0.43,
+   "twice_per_turn_force_MN": 1.09,
+   "first_order_moment_MNm": 17.7,
+   "shaft_stress_MPa": 30.7,
+   "shaft_over_limit": 0.898,
+   "shaft_over_limit_at_102": 1,
+   "shaft_limit_reached_rpm": 101,
+   "shaft_limit_reached_rpm_range": [88.3, 98.4, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [4.9, 13, 36],
+   "shaft_with_uneven_fuel": 0.5712,
+   "partner": {
+    "cylinder": 6,
+    "free_force_MN": 0.078,
+    "twice_per_turn_force_MN": 2,
+    "first_order_moment_MNm": 24,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.11,
+    "worst_shaft_40_to_93_rpm": 0.12,
+    "bridge_same_speed": {
+     "ratio": [0.27, 1.1, 2],
+     "calmer_in": 0.48
+    },
+    "bridge_as_felt": {
+     "ratio": [0.48, 1.4, 2.3],
+     "calmer_in": 0.31
+    }
+   }
+  },
+  "12": {
+   "free_force_MN": 2.78,
+   "sideways_force_MN": 0.43,
+   "twice_per_turn_force_MN": 1.1,
+   "first_order_moment_MNm": 22.4,
+   "shaft_stress_MPa": 30.1,
+   "shaft_over_limit": 0.881,
+   "shaft_over_limit_at_102": 1.17,
+   "shaft_limit_reached_rpm": 99.6,
+   "shaft_limit_reached_rpm_range": [87.4, 98.1, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [4.6, 13, 36],
+   "shaft_with_uneven_fuel": 0.5534,
+   "partner": {
+    "cylinder": 1,
+    "free_force_MN": 0.036,
+    "twice_per_turn_force_MN": 2.01,
+    "first_order_moment_MNm": 50,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.23,
+    "worst_shaft_40_to_93_rpm": 0.53,
+    "bridge_same_speed": {
+     "ratio": [0.33, 1.1, 2.8],
+     "calmer_in": 0.44
+    },
+    "bridge_as_felt": {
+     "ratio": [0.5, 1.4, 2.8],
+     "calmer_in": 0.32
+    }
+   }
+  },
+  "13": {
+   "free_force_MN": 2.8,
+   "sideways_force_MN": 0.41,
+   "twice_per_turn_force_MN": 1.08,
+   "first_order_moment_MNm": 27.1,
+   "shaft_stress_MPa": 30.1,
+   "shaft_over_limit": 0.883,
+   "shaft_over_limit_at_102": 1.27,
+   "shaft_limit_reached_rpm": 99.7,
+   "shaft_limit_reached_rpm_range": [87.9, 98.3, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5, 14, 37],
+   "shaft_with_uneven_fuel": 0.5516,
+   "partner": {
+    "cylinder": 2,
+    "free_force_MN": 0.092,
+    "twice_per_turn_force_MN": 1.99,
+    "first_order_moment_MNm": 50.1,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.17,
+    "worst_shaft_40_to_93_rpm": 0.25,
+    "bridge_same_speed": {
+     "ratio": [0.31, 1.1, 2.6],
+     "calmer_in": 0.45
+    },
+    "bridge_as_felt": {
+     "ratio": [0.52, 1.3, 2.8],
+     "calmer_in": 0.33
+    }
+   }
+  },
+  "14": {
+   "free_force_MN": 2.81,
+   "sideways_force_MN": 0.41,
+   "twice_per_turn_force_MN": 1.07,
+   "first_order_moment_MNm": 31.9,
+   "shaft_stress_MPa": 29.7,
+   "shaft_over_limit": 0.869,
+   "shaft_over_limit_at_102": 1.17,
+   "shaft_limit_reached_rpm": 100,
+   "shaft_limit_reached_rpm_range": [88.1, 98.9, null],
+   "best_speed_rpm": 98.3,
+   "bridge_mm_s": [5.1, 14, 39],
+   "shaft_with_uneven_fuel": 0.529,
+   "partner": {
+    "cylinder": 3,
+    "free_force_MN": 0.053,
+    "twice_per_turn_force_MN": 1.98,
+    "first_order_moment_MNm": 50.1,
+    "speed_rpm": 94.4,
+    "maker_allows_rpm": [89, 91],
+    "shaft_over_limit": 0.14,
+    "worst_shaft_40_to_93_rpm": 0.21,
+    "bridge_same_speed": {
+     "ratio": [0.32, 1.1, 2.6],
+     "calmer_in": 0.45
+    },
+    "bridge_as_felt": {
+     "ratio": [0.43, 1.3, 2.8],
+     "calmer_in": 0.33
+    }
+   }
+  }
+ },
+ "remedies_at_98_rpm": {
+  "1": {
+   "piston and rod only taken out": {
+    "bridge": {
+     "ratio": [0.27, 0.29, 0.34],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.27, 0.3, 0.33],
+     "calmer_in": 1
+    }
+   },
+   "same, 5.5 t bolted to the crosshead": {
+    "bridge": {
+     "ratio": [0.018, 0.053, 0.19],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.02, 0.068, 0.23],
+     "calmer_in": 1
+    }
+   },
+   "6 t on the empty crankpin": {
+    "bridge": {
+     "ratio": [0.72, 0.8, 0.95],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.73, 0.89, 1],
+     "calmer_in": 0.99
+    }
+   },
+   "12 t on the empty crankpin": {
+    "bridge": {
+     "ratio": [0.45, 0.64, 0.91],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.46, 0.82, 0.99],
+     "calmer_in": 0.99
+    }
+   }
+  },
+  "8": {
+   "piston and rod only taken out": {
+    "bridge": {
+     "ratio": [0.26, 0.28, 0.37],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.26, 0.3, 0.35],
+     "calmer_in": 1
+    }
+   },
+   "same, 5.5 t bolted to the crosshead": {
+    "bridge": {
+     "ratio": [0.02, 0.062, 0.25],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.024, 0.084, 0.29],
+     "calmer_in": 1
+    }
+   },
+   "6 t on the empty crankpin": {
+    "bridge": {
+     "ratio": [0.72, 0.8, 0.95],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.73, 0.88, 0.99],
+     "calmer_in": 0.98
+    }
+   },
+   "12 t on the empty crankpin": {
+    "bridge": {
+     "ratio": [0.45, 0.62, 0.91],
+     "calmer_in": 1
+    },
+    "bridge_as_felt": {
+     "ratio": [0.47, 0.78, 0.99],
+     "calmer_in": 0.99
+    }
+   }
+  }
+ },
+ "piston_only_MN": {
+  "F1v": 0.7186792868710413,
+  "F1h": 0.014466153662345693,
+  "F2v": 0.33757592930122077,
+  "M1v": 0.9062944804615439,
+  "M1h": 0.04190437752664469,
+  "M2v": 0.42139595744880715,
+  "H1": 1.5609073796575126,
+  "H2": 0.9900641416652382,
+  "H3": 0.7708470556466196
+ },
+ "ballast_MN": {
+  "F1v": 0.014181025563006907,
+  "F1h": 0.014466153662345693,
+  "F2v": 0.019754625661324455,
+  "M1v": 0.04104672226384997,
+  "M1h": 0.04190437752664469,
+  "M2v": 0.010254633819834122,
+  "H1": 1.4081468143455793,
+  "H2": 1.4330828617755678,
+  "H3": 1.081386701687145
+ },
+ "weight_on_pin_102": {
+  "0 t": [3, 0.46],
+  "3 t": [2.57, 0.038],
+  "6 t": [2.14, 0.39],
+  "12 t": [1.29, 1.2],
+  "21 t": [0.00716, 2.5]
+ },
+ "uneven_fuel": {
+  "98.3 rpm, +/-10 %": {
+   "before": [0.8685, 1.0025],
+   "after": [0.529, 0.6711]
+  },
+  "102 rpm, +/-10 %": {
+   "before": [1.0035, 1.2689],
+   "after": [0.6151, 0.8639]
+  },
+  "98.3 rpm, +/-5 %": {
+   "before": [0.8685, 1.0025],
+   "after": [0.6963, 0.8309]
+  },
+  "96 rpm, +/-10 %, none above rated": {
+   "before": [0.748, 0.8353],
+   "after": [0.5604, 0.6449]
+  }
+ },
+ "uneven_fuel_example_cylinder_8": {
+  "1": -0.1,
+  "2": 0.1,
+  "3": 0.1,
+  "4": 0.1,
+  "5": 0.1,
+  "6": -0.1,
+  "7": -0.1,
+  "9": -0.1,
+  "10": -0.01,
+  "11": 0.1,
+  "12": 0.1,
+  "13": -0.09,
+  "14": -0.1
+ },
+ "speed_change": {
+  "1": {
+   "quietest_over_98": [0.14, 0.42, 1],
+   "worst_over_quietest": 4.6
+  },
+  "8": {
+   "quietest_over_98": [0.13, 0.41, 1],
+   "worst_over_quietest": 5.2
+  },
+  "7-8": {
+   "quietest_over_98": [0.11, 0.36, 1],
+   "worst_over_quietest": 5
+  }
+ },
+ "whole_bridge_mm_s_98": [0.17, 0.29, 0.6],
+ "gap_over_whole_bridge_98": 47,
+ "within_one_ship_98": {
+  "bridge": {
+   "quantiles": [0.1, 0.5, 0.9, 1],
+   "worst_over_calmest": [1.1, 1.8, 5.7, 12],
+   "chosen_over_calmest": {
+    "1": [1, 1.3, 4.2, 11],
+    "2": [1, 1.2, 3.8, 10],
+    "3": [1, 1.2, 3.5, 9.5],
+    "4": [1, 1.2, 3.1, 8.5],
+    "5": [1, 1.2, 2.8, 7.6],
+    "6": [1, 1.2, 2.6, 6.7],
+    "7": [1, 1.2, 2.5, 5.7],
+    "8": [1, 1.2, 2.5, 5.5],
+    "9": [1, 1.2, 2.7, 6.5],
+    "10": [1, 1.2, 2.6, 7.5],
+    "11": [1, 1.2, 3, 8.7],
+    "12": [1, 1.2, 3.4, 9.8],
+    "13": [1, 1.1, 3.8, 11],
+    "14": [1, 1.1, 4.2, 12]
+   },
+   "worst_is_an_end_cylinder": 0.997,
+   "calmest_is_an_end_cylinder": 0.503,
+   "piston_and_rod_only_over_all_gear": [0.26, 0.29, 0.36, 0.77]
+  },
+  "as_felt": {
+   "quantiles": [0.1, 0.5, 0.9, 1],
+   "worst_over_calmest": [1.1, 1.7, 5.1, 14],
+   "chosen_over_calmest": {
+    "1": [1, 1.3, 4, 14],
+    "2": [1, 1.2, 3.5, 13],
+    "3": [1, 1.2, 3.3, 12],
+    "4": [1, 1.2, 3, 10],
+    "5": [1, 1.2, 2.7, 9.5],
+    "6": [1, 1.2, 2.6, 8.7],
+    "7": [1, 1.2, 2.3, 7.7],
+    "8": [1, 1.2, 2.3, 6.1],
+    "9": [1, 1.2, 2.5, 6.1],
+    "10": [1, 1.2, 2.7, 7.1],
+    "11": [1, 1.2, 2.8, 8.1],
+    "12": [1, 1.2, 3, 9.1],
+    "13": [1, 1.2, 3.3, 10],
+    "14": [1, 1.2, 3.7, 11]
+   },
+   "worst_is_an_end_cylinder": 0.987,
+   "calmest_is_an_end_cylinder": 0.447,
+   "piston_and_rod_only_over_all_gear": [0.27, 0.29, 0.34, 0.85]
+  }
+ },
+ "calmest_single_by_ship_98": {
+  "1": 49,
+  "2": 29,
+  "3": 9,
+  "4": 12,
+  "5": 31,
+  "6": 3,
+  "7": 8,
+  "8": 17,
+  "9": 11,
+  "10": 7,
+  "11": 9,
+  "12": 11,
+  "13": 2,
+  "14": 102
+ },
+ "best_partner_by_bridge_90": {
+  "1": [
+   [8, 0.92],
+   [3, 0.93]
+  ],
+  "2": [
+   [6, 0.91],
+   [5, 0.97]
+  ],
+  "3": [
+   [9, 0.92],
+   [7, 0.93]
+  ],
+  "4": [
+   [5, 0.89],
+   [6, 0.94]
+  ],
+  "5": [
+   [4, 0.93],
+   [7, 0.94]
+  ],
+  "6": [
+   [8, 0.98],
+   [4, 0.98]
+  ],
+  "7": [
+   [8, 0.94],
+   [5, 0.97]
+  ],
+  "8": [
+   [7, 0.93],
+   [9, 0.95]
+  ],
+  "9": [
+   [10, 0.93],
+   [8, 0.95]
+  ],
+  "10": [
+   [9, 0.95],
+   [11, 0.96]
+  ],
+  "11": [
+   [10, 0.95],
+   [7, 1]
+  ],
+  "12": [
+   [13, 1],
+   [14, 1]
+  ],
+  "13": [
+   [9, 0.96],
+   [12, 0.97]
+  ],
+  "14": [
+   [12, 0.95],
+   [10, 0.98]
+  ]
+ },
+ "best_partner_as_felt_90": {
+  "1": [
+   [5, 0.99],
+   [4, 0.99]
+  ],
+  "2": [
+   [5, 0.99],
+   [3, 1]
+  ],
+  "3": [
+   [4, 1],
+   [6, 1]
+  ],
+  "4": [
+   [3, 1],
+   [8, 1.1]
+  ],
+  "5": [
+   [2, 1.1],
+   [7, 1.1]
+  ],
+  "6": [
+   [8, 0.99],
+   [9, 1.1]
+  ],
+  "7": [
+   [11, 1.1],
+   [10, 1.1]
+  ],
+  "8": [
+   [6, 1],
+   [9, 1.1]
+  ],
+  "9": [
+   [13, 1.1],
+   [6, 1.1]
+  ],
+  "10": [
+   [12, 1],
+   [7, 1.1]
+  ],
+  "11": [
+   [7, 1],
+   [14, 1.1]
+  ],
+  "12": [
+   [10, 0.98],
+   [9, 1]
+  ],
+  "13": [
+   [14, 0.96],
+   [9, 0.99]
+  ],
+  "14": [
+   [13, 0.92],
+   [11, 0.96]
+  ]
+ },
+ "best_partner_for_shaft": {
+  "1": [
+   [8, 0.48],
+   [11, 0.48]
+  ],
+  "2": [
+   [13, 0.25],
+   [6, 0.31]
+  ],
+  "3": [
+   [14, 0.21],
+   [7, 0.32]
+  ],
+  "4": [
+   [13, 0.38],
+   [10, 0.39]
+  ],
+  "5": [
+   [9, 0.29],
+   [14, 0.33]
+  ],
+  "6": [
+   [11, 0.12],
+   [2, 0.31]
+  ],
+  "7": [
+   [8, 0.17],
+   [3, 0.32]
+  ],
+  "8": [
+   [7, 0.17],
+   [14, 0.26]
+  ],
+  "9": [
+   [5, 0.29],
+   [3, 0.33]
+  ],
+  "10": [
+   [2, 0.32],
+   [4, 0.39]
+  ],
+  "11": [
+   [6, 0.12],
+   [13, 0.24]
+  ],
+  "12": [
+   [6, 0.44],
+   [7, 0.46]
+  ],
+  "13": [
+   [11, 0.24],
+   [2, 0.25]
+  ],
+  "14": [
+   [3, 0.21],
+   [8, 0.26]
+  ]
+ },
+ "pair_7_8_against_8": {
+  "bridge": {
+   "ratio": [0.27, 0.93, 1.7],
+   "calmer_in": 0.54
+  },
+  "as_felt": {
+   "ratio": [0.48, 1.5, 2],
+   "calmer_in": 0.31
+  },
+  "hull": {
+   "ratio": [0.2, 0.91, 1.7],
+   "calmer_in": 0.56
+  },
+  "gallery": {
+   "ratio": [0.54, 0.87, 1.2],
+   "calmer_in": 0.74
+  },
+  "other_100_ships": {
+   "ratio": [0.26, 0.79, 1.6],
+   "calmer_in": 0.59
+  },
+  "other_100_ships_as_felt": {
+   "ratio": [0.47, 1.3, 1.9],
+   "calmer_in": 0.37
+  },
+  "all_speeds_calmer_in": {
+   "60": [0.67, 0.42],
+   "70": [0.65, 0.39],
+   "78": [0.54, 0.26],
+   "82": [0.56, 0.31],
+   "86": [0.52, 0.31],
+   "90": [0.54, 0.31],
+   "94": [0.54, 0.29],
+   "98": [0.53, 0.28]
+  },
+  "ninth_decile_mm_s": {
+   "one": 36.2,
+   "two": 22.2
+  },
+  "own_speed_90_against_98": {
+   "ratio": [0.18, 0.64, 2],
+   "calmer_in": 0.71
+  },
+  "calmer_by_third_of": {
+   "hull_f_v2": [0.54, 0.44, 0.63],
+   "hull_f_v_exponent": [0.54, 0.54, 0.53],
+   "hull_zeta0": [0.51, 0.54, 0.56],
+   "engine_x_frac": [0.64, 0.5, 0.47],
+   "deckhouse_x_frac": [0.61, 0.52, 0.48],
+   "deckhouse_h": [0.61, 0.55, 0.45]
+  }
+ },
+ "other_pairs_calmer_in": {
+  "1-12": [
+   [0.48, 0.34],
+   [0.44, 0.32]
+  ],
+  "2-13": [
+   [0.46, 0.32],
+   [0.45, 0.33]
+  ],
+  "3-14": [
+   [0.45, 0.32],
+   [0.45, 0.33]
+  ],
+  "4-10": [
+   [0.51, 0.33],
+   [0.48, 0.31]
+  ],
+  "5-9": [
+   [0.53, 0.33],
+   [0.49, 0.31]
+  ],
+  "6-11": [
+   [0.5, 0.29],
+   [0.48, 0.31]
+  ]
+ },
+ "ship_model_changed": {
+  "as in the model": {
+   "7-8 against 8 (plain, as felt)": [
+    {
+     "ratio": [0.28, 0.94, 1.65],
+     "calmer_in": 0.535
+    },
+    {
+     "ratio": [0.5, 1.47, 1.98],
+     "calmer_in": 0.27
+    }
+   ],
+   "1-12 against 1": [
+    {
+     "ratio": [0.31, 1, 2.16],
+     "calmer_in": 0.495
+    },
+    {
+     "ratio": [0.49, 1.24, 2.43],
+     "calmer_in": 0.305
+    }
+   ],
+   "piston only against all gear": [
+    {
+     "ratio": [0.26, 0.29, 0.4],
+     "calmer_in": 1
+    },
+    {
+     "ratio": [0.26, 0.3, 0.39],
+     "calmer_in": 1
+    }
+   ],
+   "cylinder 1 against 8": [
+    {
+     "ratio": [0.72, 1.11, 2.63],
+     "calmer_in": 0.375
+    },
+    {
+     "ratio": [0.73, 1.09, 2.57],
+     "calmer_in": 0.365
+    }
+   ]
+  },
+  "same damping ratio for every hull mode": {
+   "7-8 against 8 (plain, as felt)": [
+    {
+     "ratio": [0.29, 1.03, 1.76],
+     "calmer_in": 0.48
+    },
+    {
+     "ratio": [0.54, 1.52, 2],
+     "calmer_in": 0.25
+    }
+   ],
+   "1-12 against 1": [
+    {
+     "ratio": [0.32, 1.05, 2.33],
+     "calmer_in": 0.465
+    },
+    {
+     "ratio": [0.5, 1.31, 2.69],
+     "calmer_in": 0.285
+    }
+   ],
+   "piston only against all gear": [
+    {
+     "ratio": [0.26, 0.3, 0.46],
+     "calmer_in": 1
+    },
+    {
+     "ratio": [0.26, 0.31, 0.63],
+     "calmer_in": 1
+    }
+   ],
+   "cylinder 1 against 8": [
+    {
+     "ratio": [0.73, 1.1, 2.81],
+     "calmer_in": 0.375
+    },
+    {
+     "ratio": [0.65, 1.11, 2.74],
+     "calmer_in": 0.335
+    }
+   ]
+  },
+  "damping rising with the square of frequency": {
+   "7-8 against 8 (plain, as felt)": [
+    {
+     "ratio": [0.25, 0.8, 1.61],
+     "calmer_in": 0.62
+    },
+    {
+     "ratio": [0.45, 1.3, 1.96],
+     "calmer_in": 0.355
+    }
+   ],
+   "1-12 against 1": [
+    {
+     "ratio": [0.28, 0.95, 2.08],
+     "calmer_in": 0.55
+    },
+    {
+     "ratio": [0.47, 1.18, 2.16],
+     "calmer_in": 0.355
+    }
+   ],
+   "piston only against all gear": [
+    {
+     "ratio": [0.26, 0.28, 0.39],
+     "calmer_in": 1
+    },
+    {
+     "ratio": [0.26, 0.29, 0.34],
+     "calmer_in": 1
+    }
+   ],
+   "cylinder 1 against 8": [
+    {
+     "ratio": [0.74, 1.12, 2.53],
+     "calmer_in": 0.365
+    },
+    {
+     "ratio": [0.74, 1.11, 2.39],
+     "calmer_in": 0.33
+    }
+   ]
+  },
+  "only the first five hull bending modes": {
+   "7-8 against 8 (plain, as felt)": [
+    {
+     "ratio": [0.06, 0.34, 1.4],
+     "calmer_in": 0.805
+    },
+    {
+     "ratio": [0.08, 0.54, 1.84],
+     "calmer_in": 0.685
+    }
+   ],
+   "1-12 against 1": [
+    {
+     "ratio": [0.18, 0.81, 1.98],
+     "calmer_in": 0.59
+    },
+    {
+     "ratio": [0.2, 0.97, 2.02],
+     "calmer_in": 0.515
+    }
+   ],
+   "piston only against all gear": [
+    {
+     "ratio": [0.26, 0.28, 0.43],
+     "calmer_in": 1
+    },
+    {
+     "ratio": [0.26, 0.26, 0.45],
+     "calmer_in": 1
+    }
+   ],
+   "cylinder 1 against 8": [
+    {
+     "ratio": [0.63, 1.14, 2.57],
+     "calmer_in": 0.355
+    },
+    {
+     "ratio": [0.6, 1.16, 2.38],
+     "calmer_in": 0.34
+    }
+   ]
+  },
+  "bridge moves with the hull, no height": {
+   "7-8 against 8 (plain, as felt)": [
+    {
+     "ratio": [0.14, 0.82, 1.77],
+     "calmer_in": 0.57
+    },
+    {
+     "ratio": [0.24, 1.22, 1.88],
+     "calmer_in": 0.395
+    }
+   ],
+   "1-12 against 1": [
+    {
+     "ratio": [0.25, 0.98, 2.23],
+     "calmer_in": 0.515
+    },
+    {
+     "ratio": [0.34, 1.11, 2.34],
+     "calmer_in": 0.425
+    }
+   ],
+   "piston only against all gear": [
+    {
+     "ratio": [0.26, 0.27, 0.31],
+     "calmer_in": 1
+    },
+    {
+     "ratio": [0.26, 0.29, 0.32],
+     "calmer_in": 1
+    }
+   ],
+   "cylinder 1 against 8": [
+    {
+     "ratio": [0.66, 1.1, 2.69],
+     "calmer_in": 0.375
+    },
+    {
+     "ratio": [0.68, 1.09, 2.65],
+     "calmer_in": 0.405
+    }
+   ]
+  }
+ },
+ "three_gaps": {
+  "1-2-5": {
+   "bridge": {
+    "ratio": [0.24, 0.41, 1.2],
+    "calmer_in": 0.86
+   },
+   "as_felt": {
+    "ratio": [0.27, 0.52, 1.5],
+    "calmer_in": 0.83
+   }
+  },
+  "1-3-4": {
+   "bridge": {
+    "ratio": [0.25, 0.36, 0.96],
+    "calmer_in": 0.9
+   },
+   "as_felt": {
+    "ratio": [0.26, 0.44, 1.1],
+    "calmer_in": 0.86
+   }
+  },
+  "10-12-14": {
+   "bridge": {
+    "ratio": [0.23, 0.43, 1.1],
+    "calmer_in": 0.88
+   },
+   "as_felt": {
+    "ratio": [0.29, 0.55, 1.3],
+    "calmer_in": 0.83
+   }
+  },
+  "6-8-9": {
+   "bridge": {
+    "ratio": [0.27, 0.42, 0.85],
+    "calmer_in": 0.92
+   },
+   "as_felt": {
+    "ratio": [0.3, 0.48, 0.92],
+    "calmer_in": 0.93
+   }
+  }
+ },
+ "shaft_lines": {
+  "n": 40,
+  "own_frequency_cpm": [105.3, 190.9],
+  "limit_reached_over_own_frequency": [0.645, 0.719, 0.796],
+  "shaft_sets_speed_in": 0.53,
+  "slower_than_94_4_in": 0.28,
+  "slower_than_89_in": 0.15,
+  "pairs_worst_to_94": {
+   "1-12": 0.65,
+   "6-11": 0.24,
+   "7-8": 0.27
+  }
+ },
+ "band": {
+  "speeds": [48, 60, 72, 84, 90, 92, 94, 96, 98, 100, 102],
+  "whole": [
+   [0.0299, 0.042, 0.0651],
+   [0.039, 0.049, 0.0561],
+   [0.0359, 0.0415, 0.0531],
+   [0.0833, 0.137, 0.219],
+   [0.084, 0.105, 0.16],
+   [0.0819, 0.0965, 0.159],
+   [0.08, 0.0965, 0.128],
+   [0.0808, 0.103, 0.153],
+   [0.0867, 0.13, 0.188],
+   [0.105, 0.153, 0.184],
+   [0.103, 0.137, 0.172]
+  ],
+  "one_gap": [
+   [0.0943, 0.116, 0.14],
+   [0.129, 0.166, 0.2],
+   [0.171, 0.233, 0.331],
+   [0.317, 0.486, 0.797],
+   [0.409, 0.679, 1.19],
+   [0.445, 0.736, 1.34],
+   [0.464, 0.779, 1.41],
+   [0.491, 0.839, 1.44],
+   [0.53, 0.983, 1.53],
+   [0.595, 1.11, 1.68],
+   [0.643, 1.18, 1.68]
+  ],
+  "two_gaps_7_8": [
+   [0.069, 0.088, 0.109],
+   [0.0797, 0.096, 0.122],
+   [0.0649, 0.0805, 0.111],
+   [0.12, 0.138, 0.22],
+   [0.104, 0.121, 0.153],
+   [0.0979, 0.113, 0.18],
+   [0.102, 0.112, 0.158],
+   [0.106, 0.124, 0.184],
+   [0.124, 0.161, 0.214],
+   [0.145, 0.177, 0.214],
+   [0.118, 0.157, 0.192]
+  ],
+  "our_shaft_cylinder_1": [
+   [40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108],
+   [0.114, 0.115, 0.113, 0.107, 0.115, 0.119, 0.124, 0.14, 0.203, 0.157, 0.156, 0.167, 0.173, 0.171, 0.214, 0.207, 0.229, 0.257, 0.318, 0.334, 0.34, 0.4, 0.48, 0.595, 0.757, 0.692, 0.707, 0.746, 0.797, 0.906, 1.03, 1.23, 1.28, 1.32, 1.37]
+  ],
+  "our_shaft_cylinder_8": [
+   [40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108],
+   [0.0952, 0.0952, 0.0979, 0.105, 0.0998, 0.107, 0.126, 0.199, 0.145, 0.133, 0.152, 0.142, 0.163, 0.183, 0.187, 0.187, 0.209, 0.226, 0.25, 0.281, 0.312, 0.372, 0.468, 0.487, 0.493, 0.537, 0.61, 0.673, 0.748, 0.858, 0.948, 1.01, 1.09, 1.16, 1.23]
+  ]
+ },
+ "crank_stress": {
+  "1": {
+   "rpm": [92, 98],
+   "crank_MPa": [39.714, 45.446],
+   "shaft_MPa": [24.101, 30.924],
+   "bearing_max_MN": 4.5912
+  },
+  "7": {
+   "rpm": [92, 98],
+   "crank_MPa": [34.579, 42.059],
+   "shaft_MPa": [22.538, 33.502],
+   "bearing_max_MN": 4.5912
+  },
+  "8": {
+   "rpm": [92, 98],
+   "crank_MPa": [24.066, 33.72],
+   "shaft_MPa": [20.806, 29.305],
+   "bearing_max_MN": 4.5912
+  },
+  "whole": {
+   "rpm": [92, 98],
+   "crank_MPa": [21.118, 29.471],
+   "shaft_MPa": [2.9209, 6.2178],
+   "bearing_max_MN": 4.6341
+  },
+  "7-8": {
+   "rpm": [92, 98],
+   "crank_MPa": [20.764, 25.387],
+   "shaft_MPa": [3.1579, 5.6952],
+   "bearing_max_MN": 4.5107
+  },
+  "1-12": {
+   "rpm": [92, 98],
+   "crank_MPa": [52.778, 38.236],
+   "shaft_MPa": [10.62, 6.566],
+   "bearing_max_MN": 4.5107
+  },
+  "6-11": {
+   "rpm": [92, 98],
+   "crank_MPa": [22.678, 26.999],
+   "shaft_MPa": [3.2087, 5.1324],
+   "bearing_max_MN": 4.5107
+  }
+ },
+ "headline": {
+  "best_speed_rpm": 98.29,
+  "power_MW": 71.652,
+  "free_force_MN": 2.784,
+  "moment_8_MNm": 3.5809,
+  "moment_1_MNm": 31.779,
+  "shaft_8": 0.87917,
+  "shaft_1": 0.92475,
+  "shaft_1_at_102": 1.2258,
+  "pair_force_MN": 0.037415,
+  "pair_twice_MN": 2.1606,
+  "one_twice_MN": 1.0833,
+  "pair_shaft": 0.1777,
+  "piston_only_force_MN": 0.71868,
+  "bridge_calmer_40_ships": 0.525,
+  "bridgeW_calmer_40_ships": 0.35
+ }
+}

@@ -1,0 +1,14 @@
+# Source: Wartsila RT-flex96C and RTA96C Technology Review, 01.2007, p.10 (vector curves read from the PDF; estimated reading error 0.1 g/kWh and 0.003 FSN)
+# Values are relative to the R1 100% load figure of 171 g/kWh (p.23; LHV 42.7 MJ/kg, ISO conditions, tolerance +5%). Load along the propeller curve.
+load_pct,bsfc_rta_g_kWh,bsfc_flex_basic_g_kWh,bsfc_flex_delta_g_kWh
+50,168.89,167.49,165.99
+55,167.69,166.57,164.62
+60,166.60,165.78,163.49
+65,165.85,165.37,163.07
+70,165.29,165.15,162.99
+75,165.18,165.18,163.39
+80,165.39,165.39,164.19
+85,165.90,165.90,165.19
+90,166.80,166.80,166.80
+95,168.20,168.20,169.71
+100,171.00,171.00,174.01

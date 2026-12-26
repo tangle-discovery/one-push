@@ -1,0 +1,271 @@
+[
+ {
+  "kinds": [
+   "charger_runway*",
+   "silencer_*",
+   "elbow_runway*",
+   "hoist_*",
+   "chain_hoist*",
+   "load_chain"
+  ],
+  "name": "Hoist beam over a turbocharger",
+  "does": "A beam athwart hung from the roof over the place where the cartridge hangs once it is drawn out. A chain hoist of 6.3 t runs on it from the middle of the cartridge out past the platform and sets the piece down on the flat beside her. A second beam takes the silencer, a shorter one behind the uptake the gas elbow and the inlet casing. The gas outlet casing has none of its own: it would hang between two hoists.",
+  "without": "The travelling crane does not come here: its hook ends about 2200 mm from the middle of the engine, because the uptakes stand in the way of its bridge.",
+  "made": "Rolled beam sawn, end plates welded and drilled, bolted to the hanger of the crane rail and to a hanger from the roof beam; hoist and trolley are bought.",
+  "size": {
+   "how": "computed",
+   "from": "our own design, on no sheet. Hook at X 4030, the centre of the cartridge on our solids. Load: no mass of a single piece is printed, only the whole charger, 10520 kg (TPL85B14, part 1 of the manual, p. 2-3, table 2.2, read by the owner of the turbocharger). The cartridge is 3084 kg on our solids with the densities of this model, 4264 kg if everything drawn past the hook were solid steel; both are estimates, and our whole charger is 1381 kg lighter than the printed one. A hoist of 6.3 t covers either, not the whole charger"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crane_*",
+   "crab",
+   "hook_block"
+  ],
+  "name": "Travelling crane",
+  "does": "Lifts covers, exhaust valves, pistons and liners out over the cylinders and carries them along the engine; its highest hook is 13000 mm above the shaft.",
+  "without": "There would be no crane over the cylinders to lift pistons, liners and covers.",
+  "made": "Girders welded as boxes, wheels forged and turned, rails levelled on hangers from the roof beams.",
+  "size": {
+   "how": "published",
+   "from": "hook 12950 mm for the piston, 12634 for the liner, 12575 for the cover, load 11.5 t at least: RT-flex96C-B Marine Installation Manual, 18.1.4 and 18.1.5, drawing 107.340.675, p. 18-7. The hook does not reach the turbochargers, whose middle lies at X 4020; sections are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "uptake_*"
+  ],
+  "name": "Uptake with its supports",
+  "does": "Leads the exhaust gas of one turbocharger up through the roof; a bellows takes the growth of the hot pipe, two hung beams carry the spring supports.",
+  "without": "The gas would have no pipe from the turbocharger up through the roof.",
+  "made": "Plate rolled and welded, flanges turned and drilled, bellows pressed from thin sheet, lagged with wool under sheet metal.",
+  "size": {
+   "how": "computed",
+   "from": "flange 1098/931 mm with 28 holes from the turbocharger in this model; way, supports and roof collar are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "roof*",
+   "stanchion_*",
+   "flat_*",
+   "grating_*",
+   "ledge_*",
+   "bridge_*",
+   "bulb_flat_*",
+   "web_frame_*",
+   "wall_plate_*",
+   "wall_seam_*",
+   "wall_collar_*",
+   "end_plate_*",
+   "end_stiff_*"
+  ],
+  "name": "Steel of the room",
+  "does": "Bulkheads, roof, flats and columns as a ship has them round her engine.",
+  "without": "There would be no walls, roof and flats round the engine.",
+  "made": "Plates cut and welded with stiffeners behind them, primed and painted; gratings pressed and galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "no drawing of the ship was found: size and spacing are ours after common practice"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "floor_plate*",
+   "floor_bearer_*",
+   "floor_post",
+   "floor_collar_*",
+   "ship_tank_top_*",
+   "well_ladder"
+  ],
+  "name": "Floor plates and tank top",
+  "does": "Loose plates at shaft height on a frame of channels, and two metres below them the top of the double bottom.",
+  "without": "There would be no floor at shaft height round the engine.",
+  "made": "Plate cut round everything that comes up through it, laid loose on welded channels with posts.",
+  "size": {
+   "how": "published",
+   "from": "top at shaft height from the outline of this engine, RT-flex96C-B Marine Installation Manual, part 2, p. 18-27; the frame under it is ours"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "stringer_*",
+   "tread_*",
+   "stair_*",
+   "rail_*",
+   "toe_*"
+  ],
+  "name": "Stairs and rails of the flats",
+  "does": "Way up from the floor to the two flats, with a hand rail and a strip that keeps things from rolling off.",
+  "without": "There would be no stairs between floor and flats.",
+  "made": "Flat bars and tubes sawn, welded and painted, treads galvanised.",
+  "size": {
+   "how": "assumed",
+   "from": "usual ship practice, sizes ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_*",
+   "wall_main_*",
+   "end_main_*",
+   "end_bend_*",
+   "branch_pipe_*",
+   "clad_band_*",
+   "flange_*",
+   "gasket_*",
+   "blank_*",
+   "clamp_*",
+   "trapeze_*",
+   "hang_rod_*",
+   "tank_*",
+   "gauge_*",
+   "thermo_*",
+   "valve_body_*",
+   "valve_bonnet_*",
+   "valve_spindle_*",
+   "handwheel_*",
+   "chest_*"
+  ],
+  "name": "Pipes, tanks and valves of the ship",
+  "does": "Fuel, oil, water and air for this and other machines pass through the room on hangers, with valves where somebody can reach them.",
+  "without": "The pipes of the engine would end at her edge, with nothing beyond.",
+  "made": "Tube cut, flanged, bolted with gaskets and pressed with water; valve bodies cast and bored.",
+  "size": {
+   "how": "assumed",
+   "from": "systems and sizes are ours, not read from a ship"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "floor_main_*",
+   "pump_*",
+   "motor_*",
+   "phe_*",
+   "pur_*",
+   "air_bottle_*",
+   "bottle_*"
+  ],
+  "name": "Pumps, coolers, purifiers and air bottles",
+  "does": "Auxiliaries of the engine room: they circulate and cool the water and oil, clean the fuel and store starting air.",
+  "without": "The pipes of the room would have no pumps, coolers and bottles on them.",
+  "made": "Bought machines: cast casings bored and turned, plates pressed, bottles rolled.",
+  "size": {
+   "how": "assumed",
+   "from": "common sizes, not matched to the capacity tables of this engine"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tray_*",
+   "carrier_*",
+   "duct_*",
+   "cab_*",
+   "meter_*",
+   "jbox_*",
+   "wbox_*",
+   "box_rail"
+  ],
+  "name": "Cables, air ducts and switchboards",
+  "does": "Bring current to the pumps and fresh air to turbochargers and people.",
+  "without": "The motors would have no cables and the room no air ducts.",
+  "made": "Sheet steel folded, bolted and hung on rods; cabinets bought and wired.",
+  "size": {
+   "how": "assumed",
+   "from": "ours, no plan of a ship was used"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "lamp_*",
+   "flood_*",
+   "well_glass_*"
+  ],
+  "name": "Lamps of the room",
+  "does": "Tube lamps under the flats, floodlights over the engine, round lamps on the bulkheads.",
+  "without": "The room would have no lamps.",
+  "made": "Housings folded or cast, glass and lamps bought, hung on rods.",
+  "size": {
+   "how": "assumed",
+   "from": "places chosen by us, clear of the crane"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fire_*"
+  ],
+  "name": "Fire bottles for the engine",
+  "does": "Ten bottles of carbon dioxide with one pipe to the undersides of the pistons.",
+  "without": "There would be no bottles for the pipe to the undersides of the pistons.",
+  "made": "Bottles forged, pipe bent and flanged, and all of it mounted on the rack.",
+  "size": {
+   "how": "published",
+   "from": "ten bottles of 45 kg for fourteen cylinders and the place of the connection: RT-flex96C-B Marine Installation Manual, part 2, p. 18-172 and part 1, p. 16-40; the way of the pipe is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "door_*",
+   "bench_*",
+   "vice",
+   "spanner_*",
+   "tool_*",
+   "sign_*",
+   "data_plate_*",
+   "rivet_*",
+   "drum_*",
+   "ext_*",
+   "extinguisher*",
+   "spare_*",
+   "pallet",
+   "valve_rack_*",
+   "hex_*",
+   "nut_*"
+  ],
+  "name": "Doors, benches, spares and fastenings",
+  "does": "What people use here: doors, a bench with a vice, spare exhaust valves, drums, signs, and the bolts that hold it all.",
+  "without": "The room would have no doors, no bench and no spares.",
+  "made": "Bought or made in the workshop on board: sheet steel, forged tools, bolts from stock.",
+  "size": {
+   "how": "assumed",
+   "from": "a choice of ours; the spare valve follows the valve of this model"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

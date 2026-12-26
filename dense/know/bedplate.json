@@ -1,0 +1,952 @@
+[
+ {
+  "kinds": [
+   "bearing_girder",
+   "bearing_girder_h[0-9]",
+   "bearing_girder_gear_bay_*",
+   "bearing_girder_thrust"
+  ],
+  "name": "bearing girder",
+  "does": "Cast steel cross wall of the bedplate. It holds the lower half of a main bearing and passes the firing force from the shaft into the tie rods on both sides.",
+  "without": "The lower half of the main bearing would have no wall to sit in, and washer and nut of the tie rod nothing to pull on.",
+  "made": "Cast in steel, annealed, shot-blasted and tested for cracks; the welding edges are machined, it is welded into the walls, the whole bedplate is stress-relieved, and the bearing bore is then line-bored with the caps on.",
+  "size": {
+   "how": "measured",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1, Fig. B1, read off the scaled section; the shape inside is assumed to fit it. The recess at its foot takes the end of the support for lifting the shaft: 1430 long on p. J-10 of the same manual, laid from girder to girder as in the WinGD X92DF Maintenance Manual, Fig 6-8; how big the recess is, is ours. The halves weigh 111 and 126 t with oil pan, floor and gratings, 106 and 119 without; printed are 107.5 and 123.5 (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-3), and what is counted there is not said"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cross_girder_plate",
+   "cross_girder_plate_gear_bay",
+   "lightening_hole_collar_*",
+   "cross_girder_rib",
+   "cross_girder_rib_low"
+  ],
+  "name": "cross girder plates",
+  "does": "Two upright plates carry the cast bearing piece out to the side walls. Collars go round the edges of their holes, ribs stand on the plate.",
+  "without": "The cast bearing piece would have nothing to join it to the side walls.",
+  "made": "Flame-cut from steel plate, edges ground, collars rolled from flat bar, fitted in a jig and fillet-welded from both sides; welds checked by magnetic powder.",
+  "size": {
+   "how": "assumed",
+   "from": "drawn to fit the published width of 4480; a workshop drawing of the girder would settle plate and holes"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "girder_top_pad",
+   "top_joint_pad_*"
+  ],
+  "name": "machined joint strips",
+  "does": "Raised strips on the top of the bedplate, planed in one setting. The feet of the columns stand on them.",
+  "without": "The columns would have no machined strips to stand on.",
+  "made": "Thick flat bar welded on, stress-relieved with the bedplate, then the whole top is milled flat in one pass and checked with a level and feeler gauges.",
+  "size": {
+   "how": "measured",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1, Fig. B1: top of the bedplate 424 above the shaft axis"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "girder_bottom_flange",
+   "foot_flange_*",
+   "foot_shelf_*",
+   "foot_gusset"
+  ],
+  "name": "foot of the bedplate",
+  "does": "The wide lower edge of the bedplate. It rests on the resin chocks, and the holding-down bolts go through it; gussets stand between it and the wall.",
+  "without": "The bolts would have no foot to clamp.",
+  "made": "Heavy plate cut to outline, bolt holes drilled through a template, gussets welded on both sides, underside milled after stress relief.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 23: seating face 1800 below the shaft axis, bedplate 4480 wide; foot 50 thick, scaled from section D-D of the maker's seating drawing, Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-113; its other thicknesses are assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tie_nut_seat"
+  ],
+  "name": "seat of the lower tie-rod nut",
+  "does": "A thick ring under the girder on which washer and nut of the tie rod pull.",
+  "without": "The nut of the tie rod would press on the bare girder.",
+  "made": "Turned from forged bar, welded to the girder, faced square to the tie-rod hole after stress relief.",
+  "size": {
+   "how": "assumed",
+   "from": "chosen to spread the assumed pull of 660 tonnes per rod (analysis/structure/tierod.py)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_shell_*"
+  ],
+  "name": "main bearing shells",
+  "does": "Two steel half shells form the bore in which the shaft turns. The lower one takes the firing force.",
+  "without": "The shaft would have no shells to turn in.",
+  "made": "Steel plate rolled to a half circle, tinned, lined with white metal in a spinning drum, split faces milled, bore turned to size.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-4: shell 1080 outside, 425 long; the one named driving end is 340 long. That this narrow one belongs to bearing 2, beside the thrust pads, is our reading"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "white_metal_lower*",
+   "white_metal_upper_*"
+  ],
+  "name": "white metal lining of the main bearing",
+  "does": "A soft tin alloy facing the journal. Grit can sink into it. The upper half is grooved to bring the oil in.",
+  "without": "Steel would run on steel, and grit would have no soft metal to sink into.",
+  "made": "Cast on to the tinned shell, checked for loose places by ultrasound, bored to leave the running clearance, oil groove and pockets cut and rounded by hand scraper.",
+  "size": {
+   "how": "published",
+   "from": "clearance 0.7 mm: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-21, as noted in page/app/notes/lower.json; lining thickness assumed"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Principles of Naval Engineering, 1970, pdf p. 109: fine particles \"can become embedded in the bearing metal\""
+ },
+ {
+  "kinds": [
+   "main_bearing_cap",
+   "main_bearing_cap_2"
+  ],
+  "name": "main bearing cap",
+  "does": "Closes the bearing from above and holds the upper shell.",
+  "without": "The bearing would be open at the top, and nothing would lie over the upper shell.",
+  "made": "Cast steel, machined on the joint and the bore together with the girder, stud holes bored, stamped with its bearing number because it fits no other place.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-4: 1350 x 925 x 405 and 1001 kg, at the driving end 320 long and 927 kg; which bearing that is, the page does not say: that it is the one beside the thrust collar (Y 23590) is our reading. The form follows the picture there; heights of shoulder and foot are ours, and the solids weigh 1020 and 934 kg"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "main_stud",
+   "main_stud_nut"
+  ],
+  "name": "main bearing studs with nuts",
+  "does": "Four long studs per bearing press the cap down. They are stretched by a hydraulic jack that needs only the free thread above the nut.",
+  "without": "Nothing would hold the cap down. The maker calls these studs elastic: they are stretched, like springs.",
+  "made": "Alloy steel bar, hardened and tempered, shank turned slimmer than the thread, thread rolled, crack-tested; the nut is spun down while the jack holds the stretch.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-4: M64 by 771 and round nut 130 x 95, four to a cap, waist as in the picture. Where they stand is ours: 150 apart, because the double jack 94114 (p. J-7) is 296 long; 605 from the middle, so that the nuts stay inside the published width. That the narrow bearing beside the thrust collar has the same four at the same spacing is assumed: the lists give one stud for all bearings and no drawing of that one was found"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Technology Review p. 14 calls them \"elastic holding down studs\""
+ },
+ {
+  "kinds": [
+   "shell_keeper",
+   "cap_side_liner",
+   "cap_side_liner_2",
+   "cap_vent_plug"
+  ],
+  "name": "keepers, side liners and vent of the cap",
+  "does": "The keeper holds the shell in its place, liners fill the side play of the cap, the plug closes a hole for letting air out.",
+  "without": "Shell and cap would lack their keeper, side liners and vent plug.",
+  "made": "Milled from bright steel bar, liners ground to the gap that is measured when the cap goes in, screws locked.",
+  "size": {
+   "how": "assumed",
+   "from": "no figure found; the spare-parts plate of the main bearing would show them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "cap_eyebolt"
+  ],
+  "name": "eyebolts of the bearing cap",
+  "does": "Two eyes on the slopes of the cap, inside of the nuts, take the shackles of the chain hoist.",
+  "without": "The cap would have no eyes for the shackles.",
+  "made": "Drop-forged eye, thread cut, proof-loaded; screwed into tapped bosses clear of the hydraulic jacks.",
+  "size": {
+   "how": "assumed",
+   "from": "M24 chosen for half of the published 1001 kg each with a wide margin"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_drip_ring_*",
+   "drip_ring_screw"
+  ],
+  "name": "oil guard rings of the main bearing",
+  "does": "Split rings beside the shells, between the bearing and the crank webs.",
+  "without": "There would be no rings between the shells and the crank webs.",
+  "made": "Rolled from sheet, split, flanges drilled as a pair, screwed to the girder.",
+  "size": {
+   "how": "assumed",
+   "from": "our drawing; a sectional view of the bearing would settle whether she has them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_oil_pipe",
+   "bearing_oil_elbow",
+   "oil_distributor",
+   "oil_inlet_flange",
+   "wall_seal_collar",
+   "wall_blank_cover",
+   "oil_pipe_collar"
+  ],
+  "name": "oil supply of a main bearing",
+  "does": "Brings oil from the main outside through both walls to a block on the girder, and from there into the upper shell.",
+  "without": "This bearing would have no oil pipe.",
+  "made": "Seamless steel tube bent cold, flanges welded on, pickled, flushed and capped; the collars are welded into the walls after the pipe is lined up.",
+  "size": {
+   "how": "assumed",
+   "from": "bore chosen for the published total of 1157 cubic metres an hour (part 1, p. 7-2) shared over the bearings; routing is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "how long a film lasts without supply: not tested"
+ },
+ {
+  "kinds": [
+   "bearing_temp_probe",
+   "bearing_temp_head",
+   "bearing_probe_cable*",
+   "cable_saddle",
+   "cable_gland"
+  ],
+  "name": "temperature probe of the main bearing",
+  "does": "A resistance thermometer feels the oil that leaves the bearing. Its cable runs in saddles through the wall to a head outside.",
+  "without": "This bearing would have no thermometer in the oil that leaves it.",
+  "made": "Bought as a sealed stainless probe, calibrated in a bath, pushed into its drilled pocket; the cable is clipped and led through a gland.",
+  "size": {
+   "how": "assumed",
+   "from": "limits are published (alarm 65, slow-down 70 degrees, Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-10); the size of the probe is a common one"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bearing_number_[0-9]*",
+   "bearing_number_tag",
+   "bearing_number_outside_*",
+   "bearing_plate_outside"
+  ],
+  "name": "number plates of the bearings",
+  "does": "Say which bearing this is, inside the crankcase and outside at the pipe.",
+  "without": "The bearings would carry no number, inside or outside.",
+  "made": "Engraved brass and laminate plates, riveted on or screwed to the oil collar.",
+  "size": {
+   "how": "assumed",
+   "from": "our own plates; numbering follows the maker: 1 in the thrust block, 17 at the free end"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outer_wall_rib*",
+   "crankcase_wall_rib",
+   "girder_c_rib",
+   "wall_stringer_*"
+  ],
+  "name": "ribs and stringers of the side walls",
+  "does": "Ribs and long bars welded on the side walls between the girders.",
+  "without": "The long walls would be bare plate from one girder to the next.",
+  "made": "Flat bar cut to length, corners notched to pass the main seams, fillet-welded on both edges.",
+  "size": {
+   "how": "assumed",
+   "from": "spacing drawn after the outer look in photographs; plate thickness is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "inner_wall_*",
+   "outer_wall_[0-9]*",
+   "wall_hole_ring",
+   "hand_hole_ring",
+   "wall_slot_ring",
+   "cable_hole_ring"
+  ],
+  "name": "side walls of the bedplate",
+  "does": "Two long walls on each side tie all girders into one box and shut the oil in. Rings strengthen every hole that pipes and hands go through.",
+  "without": "The girders would have no long walls to join them, and the oil pan no sides.",
+  "made": "Steel plate cut by torch, holes included, rings welded in, sections welded together on a level bed, tested for leaks with chalk and paraffin.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Wärtsilä RT-flex96C and RTA96C Technology Review, 2007, p. 23: 4480 over the outside; the distance of the inner wall and the holes are assumed"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "top_flange_*",
+   "column_wall_flange_*"
+  ],
+  "name": "top flanges of the bedplate",
+  "does": "The long upper edge on which walls and columns are bolted down oil-tight.",
+  "without": "Walls and columns would have no top edge to be bolted to.",
+  "made": "Flat plate welded to the wall tops, drilled for the column bolts from the same template as the columns, then milled.",
+  "size": {
+   "how": "measured",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. B-1, Fig. B1; bolt pitch assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "column_bolt",
+   "column_bolt_washer",
+   "column_nut"
+  ],
+  "name": "bolts between column and bedplate",
+  "does": "Hold the columns on the bedplate, beside the tie rods.",
+  "without": "Only the tie rods would hold the columns down.",
+  "made": "Rolled from tempered bar, threads rolled, washers hardened, tightened by torque in a fixed order.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary size for a flange of this thickness; a bolt list would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "bedplate_lifting_lug"
+  ],
+  "name": "lifting lugs of the bedplate",
+  "does": "Thick eyes by which a section of the bedplate hangs from the crane.",
+  "without": "The sections of the bedplate would lack these eyes for a hook.",
+  "made": "Cut from heavy plate, bored, welded with full penetration and load-tested.",
+  "size": {
+   "how": "assumed",
+   "from": "thickness chosen for a half bedplate on eight lugs; her lifting plan would settle it"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "fillet_weld_*",
+   "*_weld"
+  ],
+  "name": "weld seams of the bedplate",
+  "does": "Join plates, castings and ribs into one box; they are drawn with the ripple a welder leaves.",
+  "without": "Nothing would join plates, castings and ribs to each other.",
+  "made": "Laid in several passes with preheat on the thick parts, slag chipped between passes, toes ground where the stress is high, then the whole piece is annealed at about 600 degrees.",
+  "size": {
+   "how": "assumed",
+   "from": "leg lengths by the usual share of plate thickness; no welding plan seen"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hold_down_bolt",
+   "hold_down_nut",
+   "hold_down_bush*",
+   "hold_down_socket*",
+   "hold_down_lower_nut"
+  ],
+  "name": "holding-down bolts",
+  "does": "Long bolts that clamp the bedplate through the resin on to the ship. The tall bush makes them long and springy, so the clamping lasts.",
+  "without": "Nothing but its weight and the stoppers would hold the engine to the ship.",
+  "made": "Tempered steel bar, turned, both ends threaded; pulled by a hydraulic jack and then the nut is run down.",
+  "size": {
+   "how": "published",
+   "from": "pull 650 kN and pitch: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-57 to 18-60. 130 bolts M64 x 696 with a waist of 51, every place, and all parts after their own sheets: drawing 107.402.978, p. 18-111 to 18-113, and p. 18-43 to 18-50, 18-80 to 18-83"
+  },
+  "ours": false,
+  "why_kind": "tested in the model",
+  "why_ref": "validation/whys/notes.json \"long_bolts\": a longer bolt loses less pull when something settles"
+ },
+ {
+  "kinds": [
+   "thrust_sleeve",
+   "sleeve_joint_disc",
+   "sleeve_resin"
+  ],
+  "name": "thrust sleeves",
+  "does": "Twenty-six bolts at the driving end stand in stout sleeves, fitted in the foot and cast in resin in the tank top. Through them the push of the propeller goes from the engine into the ship.",
+  "without": "The push of the propeller would go into the ship only through friction under the foot.",
+  "made": "Turned from alloy steel, ground to fit the hole that is bored through the foot; a soft disc below keeps the resin in while it is poured.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-81, 18-84 and 18-111 to 18-113: 170/120 x 223, 16.4 kg, 13 a side"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 2, pp. 18-57 to 18-60: the sleeves at the driving end take the thrust"
+ },
+ {
+  "kinds": [
+   "resin_chock_*"
+  ],
+  "name": "resin chocks",
+  "does": "Resin poured into the gap between the foot of the aligned engine and the tank top.",
+  "without": "The gap between the foot of the engine and the tank top would be empty.",
+  "made": "Two-part epoxy poured into the gap when the engine is aligned, and left to cure before the jack tightens the studs.",
+  "size": {
+   "how": "published",
+   "from": "cast after alignment, 25 to 60 thick with the standard studs, 50 to 85 with an alternative design; outline of every chock and 23795 length on a side: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-112. 45 is the value chosen here"
+  },
+  "ours": false,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "side_stopper_*",
+   "stopper_key_*"
+  ],
+  "name": "side stoppers",
+  "does": "Sixteen horseshoe plates beside the foot, one at every second bearing, take the sideways push of the guides. A long tapered key closes the gap.",
+  "without": "The foot would have no stops at its sides.",
+  "made": "Flame-cut from thick plate, welded to the tank top when the resin has set; the key is driven in and tacked.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-85 to 18-88 and 18-112: foot 500 x 550, key 550 x 35 with a taper of 1:100, eight a side at the places printed for 14 cylinders"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "tank_top_plate_*"
+  ],
+  "name": "tank top under the engine",
+  "does": "A strip of the ship's double bottom: the floor everything stands on.",
+  "without": "There would be nothing for the chocks, bolts and stoppers to hold on to.",
+  "made": "Shipyard plate, welded into the double bottom with girders below it, ground clean under each chock.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-111: 70 thick, from 1450 beside the middle outwards; drawn here only as far as the stoppers reach"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crankcase_rung"
+  ],
+  "name": "rungs in the crankcase",
+  "does": "Steps by which a person climbs down to the bearings during an overhaul.",
+  "without": "There would be no steps down to the bearings.",
+  "made": "Round bar bent hot, ends welded to the wall, tilted so that oil runs off.",
+  "size": {
+   "how": "assumed",
+   "from": "size of an ordinary ship's ladder rung"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "crankcase_floor_plate_*",
+   "pan_cross_rib",
+   "pan_rib_flange",
+   "pan_floor_bar",
+   "crankcase_grating",
+   "grating_bearer",
+   "grating_clip"
+  ],
+  "name": "floor and gratings of the crankcase",
+  "does": "Plates and gratings above the oil pan give a footing and catch dropped tools.",
+  "without": "There would be no footing over the oil pan.",
+  "made": "Plate drilled for its screws, ribs welded beneath, gratings welded from flat bar and twisted rod and held by clips that a spanner loosens.",
+  "size": {
+   "how": "assumed",
+   "from": "our own arrangement inside the published outline"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "oil_pan_*",
+   "pan_joint_flange",
+   "pan_joint_gasket",
+   "pan_gasket_*",
+   "pan_nut",
+   "pan_end_*"
+  ],
+  "name": "oil pan",
+  "does": "A trough under the shaft gathers the oil of all bearings and leads it to the drains.",
+  "without": "Over a thousand cubic metres an hour would run into the ship's bilge.",
+  "made": "Pressed and welded from thin plate in lengths that one bay can take, flanges drilled together, gaskets of oil-proof fibre.",
+  "size": {
+   "how": "assumed",
+   "from": "oil flow is published (Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 7-2); the pan and its steps are our drawing"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Installation Manual part 1, p. 7-2: 1157 cubic metres of oil an hour at full power"
+ },
+ {
+  "kinds": [
+   "drain_nozzle",
+   "drain_strainer",
+   "pan_drain_flange"
+  ],
+  "name": "oil drains with strainers",
+  "does": "Four wide openings let the oil run down to the tank in the double bottom; a coarse grid holds back rags and split pins.",
+  "without": "The pan would have no openings to the tank and no grid over them.",
+  "made": "Tube and flange welded into the pan, basket rolled from punched stainless sheet, lifted out for cleaning.",
+  "size": {
+   "how": "published",
+   "from": "four drains of 600 bore at cylinders 1, 5, 8 and 11, 300 beside the middle, flange 780 with 24 M20 on 670: list of pipe connections of the maker, numbers in dense/maker.json; the strainer is ours"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drain_cock_*"
+  ],
+  "name": "drain cocks of the pan",
+  "does": "Small cocks at low points show whether water has collected beneath the oil.",
+  "without": "The low points of the pan would have no cocks.",
+  "made": "Brass bodies cast and turned, plug ground in with paste, lever fitted square to the bore so that its position shows.",
+  "size": {
+   "how": "assumed",
+   "from": "ordinary half-inch class cock"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "section_joint_flange",
+   "fitted_bolt",
+   "fitted_bolt_nut",
+   "fitted_bolt_split_pin"
+  ],
+  "name": "joint between bedplate sections",
+  "does": "The bedplate comes in sections; thick flanges with fitted bolts join them.",
+  "without": "The sections of the bedplate would have no flanges and bolts to join them.",
+  "made": "Flanges milled as a pair, holes reamed with the sections aligned by laser, bolts ground to a light push fit, nuts pinned.",
+  "size": {
+   "how": "assumed",
+   "from": "that large engines ship in sections is common; place and bolt size are ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "free_end_wall*",
+   "girder_end_plate*",
+   "turning_gear_seat_plate",
+   "data_plate_200x120"
+  ],
+  "name": "end walls of the bedplate",
+  "does": "Close the long box girders at both ends. The plate at the free end carries the lower half of the round casing over the damper.",
+  "without": "The box girders would be open at both ends, and the round casing at the free end would have nothing to be bolted to.",
+  "made": "Plate flame-cut, opening turned out, welded in, bolt circle drilled from the casing.",
+  "size": {
+   "how": "published",
+   "from": "length of 25850 from Y -1200 to 24650: Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-112; the bolt circle follows the flange of 2000 radius scaled from p. 18-27, bolt size and thickness are ours"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "hand_hole_cover",
+   "hand_hole_gasket",
+   "hand_hole_frame"
+  ],
+  "name": "hand hole covers in the outer wall",
+  "does": "Close the openings through which an arm and a lamp reach between the two walls.",
+  "without": "The openings in the outer wall would have no lids.",
+  "made": "Pressed plate with a rubber-cork seal, screwed to a frame that is welded round the opening and tapped.",
+  "size": {
+   "how": "assumed",
+   "from": "an opening big enough for an arm; ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_housing_lower",
+   "thrust_side_*",
+   "thrust_base_plate"
+  ],
+  "name": "thrust block with main bearing 1",
+  "does": "A box welded into the aft end. It holds main bearing 1, which carries the shaft in front of the flywheel, and the wall on which the aft thrust pads lean.",
+  "without": "The aft thrust pads would have no wall to lean on, and main bearing 1 no seat.",
+  "made": "Cast steel, cored, annealed; trough, pad wall and bearing bored in one setting with the bedplate, then welded in between heavy plates.",
+  "size": {
+   "how": "published",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-21, table 4.1: bearing 1 stands 870 before the coupling face and 615 behind the collar; the shape of the block is assumed"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_pad",
+   "thrust_pad_probe_*",
+   "thrust_pad_white_metal"
+  ],
+  "name": "thrust pads",
+  "does": "Seven tilting blocks on each side of the collar. Each tips a little and drags a wedge of oil under itself, and on that the ship is pushed.",
+  "without": "A flat ring would have to run on a flat film of oil, which forms less easily and carries less.",
+  "made": "Forged steel blocks, back machined with a tipping edge, face lined with white metal and scraped flat; turned out round the collar one after the other.",
+  "size": {
+   "how": "published",
+   "from": "params/engine.json, from the Sulzer RTA96C Marine Installation Manual (camshaft sister of this engine), p. K-5: seven a side, 570 by 410 by 120, 161 kg each; radii 590 and 1000 are chosen so that the pads push 342 below the shaft, the figure of Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 21-21"
+  },
+  "ours": false,
+  "why_kind": "source opened",
+  "why_ref": "Principles of Naval Engineering, 1970, pdf p. 101: a wedge-shaped film \"is more readily formed and maintained than a flat film\""
+ },
+ {
+  "kinds": [
+   "pad_stopper*"
+  ],
+  "name": "stoppers of the pads",
+  "does": "A block at each end of the row of pads.",
+  "without": "The row of pads would have no stop at its ends.",
+  "made": "Forged block, milled to fit between pad and wall, two screws sunk in its face.",
+  "size": {
+   "how": "assumed",
+   "from": "sized to the pads; the drawing of the thrust bearing would settle them"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_hood_*",
+   "hood_eyebolt",
+   "hood_nut",
+   "hood_joint_nut",
+   "hood_boss",
+   "thrust_shaft_seal",
+   "data_plate_220x110"
+  ],
+  "name": "hood of the thrust block",
+  "does": "An oil-tight lid over the collar and main bearing 1. A square neck on each half ends in a door through which pads and collar can be looked at. It is split on top.",
+  "without": "The thrust collar and main bearing 1 would turn without a lid over them.",
+  "made": "Pressed and welded from plate, joint face and door seats milled, split seal rings of bronze fitted to the shaft.",
+  "size": {
+   "how": "assumed",
+   "from": "place and height of the two doors scaled from Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 18-27 and from part 1, p. 16-139; the hood itself is shaped round collar and bearing cap by us"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_oil_ring",
+   "thrust_oil_nozzle",
+   "oil_ring_saddle",
+   "thrust_oil_pipe_*",
+   "thrust_flange_*",
+   "wall_collar_*"
+  ],
+  "name": "oil supply of the thrust bearing",
+  "does": "A ring pipe with flat nozzles sprays fresh oil between the pads. It leaves hot through holes in the floor of the trough and falls into the oil pan.",
+  "without": "The thrust bearing would have no ring pipe and no nozzles.",
+  "made": "Tube bent on a former, nozzle seats drilled and tapped, brass nozzles screwed in, tried with water before fitting.",
+  "size": {
+   "how": "assumed",
+   "from": "nozzle count and pipe sizes are ours; pad temperature limits 75, 80 and 90 degrees are published (Wärtsilä RT-flex96C-B Marine Installation Manual, part 2, p. 17-11)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thermo_*"
+  ],
+  "name": "thermometer of the thrust bearing",
+  "does": "A glass thermometer in a pocket shows the oil temperature to someone standing beside it.",
+  "without": "There would be no glass thermometer at the thrust bearing.",
+  "made": "Brass case milled, glass filled and sealed, pocket turned from bar and screwed in, so that the glass comes out with oil in the housing.",
+  "size": {
+   "how": "assumed",
+   "from": "an ordinary engine-room pattern"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "thrust_deck_plate_*",
+   "deck_skirt_*",
+   "deck_hatch*"
+  ],
+  "name": "deck beside the thrust bearing",
+  "does": "Plates that close the bedplate beside the thrust housing and make a floor to stand on; a hatch leads to the space below.",
+  "without": "The bedplate would be open beside the thrust housing.",
+  "made": "Chequered plate cut round the housing, skirt folded and welded, screw holes drilled on the spot.",
+  "size": {
+   "how": "assumed",
+   "from": "fills the gap between housing and walls; ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turning_pinion",
+   "pinion_shift_hub",
+   "pinion_shaft",
+   "pinion_key"
+  ],
+  "name": "turning pinion",
+  "does": "A small wheel that can turn the whole engine slowly round by motor. It is drawn as in a running engine, pushed aft clear of the teeth of the flywheel.",
+  "without": "The turning gear would have no wheel to put into the teeth of the flywheel.",
+  "made": "Forged alloy steel, teeth hobbed and hardened, bore sliding on a keyed shaft, a groove turned in its hub for the shift block.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 16-139 and 16-140, scaled, numbers in dense/maker.json: axis 2267 beside and 355 below the shaft, tips 315, pitch radius 295. 33 teeth of module 18 (pitch radius 297) for the 222 of the flywheel; the numbers of teeth are ours, the play of 1.4 between them is assumed (slow open drive, 1 to 2 usual; no printed figure found)"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "engaging_lever",
+   "lever_grip",
+   "lever_post",
+   "lever_retaining_ring",
+   "shift_block"
+  ],
+  "name": "shifting gear of the pinion",
+  "does": "A hand lever moves a block in the groove of the hub 250 along and so brings the pinion into or out of the flywheel.",
+  "without": "The pinion could not be drawn out of mesh before a start.",
+  "made": "Lever cut from flat bar, slotted for the pin, hung on a post; block of bronze milled to the groove.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 16-139 and 16-140, scaled, numbers in dense/maker.json: lever 1.4 m long with its pivot at Y 25420, Z 405; post, block and slot are ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "interlock and shifting gear: Marine Installation Manual p. G-5"
+ },
+ {
+  "kinds": [
+   "interlock_switch"
+  ],
+  "name": "interlock of the turning gear",
+  "does": "A switch at the post of the hand lever tells the control system whether the pinion is out.",
+  "without": "The control system would not be told whether the pinion is out.",
+  "made": "Bought switch in a sealed case, screwed to the post, set with the lever at both ends of its way, tested by trying to start.",
+  "size": {
+   "how": "assumed",
+   "from": "that turning gear blocks starting air is published (Motorship, October 1926, p. 780); this switch is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turning_gear_case"
+  ],
+  "name": "gearbox of the turning gear",
+  "does": "Several stages of gears in one line slow the motor down and multiply its pull.",
+  "without": "Motor and pinion would have no gears between them.",
+  "made": "Cast iron case bored in one line, gears ground, joints sealed with paste, run in on a test stand.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 16-139 and 16-140, scaled, numbers in dense/maker.json: radius 376 in line with the pinion, Y 24430 to 25130, three bolts a side through the base plate; what is inside is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turning_motor",
+   "motor_fan_cowl",
+   "motor_terminal_box",
+   "motor_pedestal",
+   "data_plate_100x50"
+  ],
+  "name": "motor of the turning gear",
+  "does": "A motor lying along the engine above the gearbox drives it; its stand rests on the base plate and on the gearbox.",
+  "without": "The gearbox of the turning gear would have no motor.",
+  "made": "Bought motor: stacked and wound stator, cast body, rotor balanced, varnished for sea air; stand welded and milled.",
+  "size": {
+   "how": "published",
+   "from": "22 kW for fourteen cylinders: Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 2-7; axis, radius 195 and length scaled from p. 16-139 and 16-140; the stand is ours"
+  },
+  "ours": false,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "drive_belt",
+   "motor_pulley",
+   "gear_pulley",
+   "belt_guard",
+   "motor_brake"
+  ],
+  "name": "belt and brake of the turning gear",
+  "does": "A toothed belt under a guard carries the turning of the motor down to the gearbox; a brake on the end of the motor shaft holds the engine where it was turned to.",
+  "without": "Motor and gearbox lie one above the other, and nothing would join them.",
+  "made": "Bought belt, pulleys hobbed and pressed on, guard folded from sheet and painted yellow.",
+  "size": {
+   "how": "assumed",
+   "from": "the sheets show a guard between the two shafts and not what is in it; belt and brake are our reading"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "outer_bearing",
+   "outer_bearing_bush"
+  ],
+  "name": "outer bearing of the pinion shaft",
+  "does": "Holds the far end of the shaft on which the pinion slides.",
+  "without": "The shaft of the pinion would be held at one end only.",
+  "made": "Cast block, milled below, bored in line with the gearbox, bush of bronze pressed in.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 16-139 and 16-140, scaled, numbers in dense/maker.json: Y 25825 to 25985, Z -740 to -145; the bush is ours"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "turning_gear_bracket",
+   "bracket_nut",
+   "gear_case_nut"
+  ],
+  "name": "bracket of the turning gear",
+  "does": "A welded arm that hangs on the end of the bedplate, with free air below. Motor, gearbox, pinion and bearing sit on it.",
+  "without": "Motor, gearbox and pinion would have nothing to stand on.",
+  "made": "Plates flame-cut and welded, top and seat milled in one setting, aligned to the flywheel, then bolted up.",
+  "size": {
+   "how": "measured",
+   "from": "Wärtsilä RT-flex96C-B Marine Installation Manual, part 1, p. 16-139 and 16-140, scaled, numbers in dense/maker.json: base plate Y 24405 to 26015, Z -785 to -740, webs 40 thick, underside in a line from Y 24650 at the foot to Z -985 at the tip. The 15 bolts M48 are ours, worked out for 613 kN at the teeth: 22 kW (part 1, p. 2-7) ; assumed are 0.12 turns of the shaft a minute and an efficiency of 0.7 behind the gears"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ },
+ {
+  "kinds": [
+   "slip_ring_half",
+   "brush_holder",
+   "carbon_brush",
+   "brush_spring_arm",
+   "brush_arm",
+   "brush_stay",
+   "earthing_cable"
+  ],
+  "name": "earthing of the shaft",
+  "does": "A silver-faced ring round the shaft and spring-loaded brushes lead stray current to the hull.",
+  "without": "The current would go through the oil film of the bearings. That pits them.",
+  "made": "Ring rolled in two halves, silver band rolled in, clamped on the shaft and turned true; brushes pressed from silver graphite.",
+  "size": {
+   "how": "assumed",
+   "from": "ring, silver track and brushes are published practice (Sulzer RTA96C Marine Installation Manual, p. H-91); sizes ours"
+  },
+  "ours": true,
+  "why_kind": "source opened",
+  "why_ref": "Wärtsilä Encyclopedia of Ship Technology, pdf p. 557: currents through the oil film pit the bearings"
+ },
+ {
+  "kinds": [
+   "shaft_voltage_meter",
+   "meter_dial"
+  ],
+  "name": "shaft voltage meter",
+  "does": "Shows the voltage between shaft and hull.",
+  "without": "There would be no reading of the voltage between shaft and hull.",
+  "made": "Bought panel instrument. Its wires to a brush are not drawn.",
+  "size": {
+   "how": "assumed",
+   "from": "reading limit 100 mV is published (Sulzer RTA96C Marine Installation Manual, p. H-91); the case is an ordinary one"
+  },
+  "ours": true,
+  "why_kind": "seen in our solids",
+  "why_ref": "held against our solids by an outside reader, who judged one row in twelve: validation/whys/lot_outside.md"
+ },
+ {
+  "kinds": [
+   "hex_m*",
+   "cap_m*",
+   "nut_m*",
+   "rivet_5",
+   "flange_114_220",
+   "gasket_114_220"
+  ],
+  "name": "screws, nuts and small flanges of the bedplate",
+  "does": "Hold covers, clips, pipes and guards in place so that they can be taken off again.",
+  "without": "Covers, clips, pipes and guards of the bedplate would have nothing to hold them.",
+  "made": "Bought to standard: cold-headed, thread rolled, zinc plated or blackened; inside the crankcase each is locked.",
+  "size": {
+   "how": "assumed",
+   "from": "metric sizes chosen by the thickness they clamp"
+  },
+  "ours": true,
+  "why_kind": "plain mechanics, read and judged, not tried",
+  "why_ref": "read only by the one who wrote it: no run, no source, not held against the solids"
+ }
+]

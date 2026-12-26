@@ -1,0 +1,28 @@
+Diesel Progress, New York, March 1936, p.38. https://archive.org/details/sim_diesel-progress_1936-03_2
+Page number and words checked against the page image; copied from it.
+
+The fifth Lux tank on the right serves a double emergency duty -- smothering a fire on board or starting the Diesel when the air is lost. It is piped to the main air starting tank and thence to the Diesel below.
+
+[...] No data or previous experience was available on such service but experiments proved it to be practical and a fairly simple method of gas control was developed and installed.
+
+[...] main air tank had an inside measurement of approximately 28 by 88 inches. The safety valve was set at 250 pounds and the necessary minimum air pressure for starting the main engine was 100 pounds per square inch.
+
+---
+
+The same, p.39, checked against the page image.
+
+In practice, the system worked in a highly satisfactory manner. An initial tank pressure of 175 pounds was obtained from 50 pounds of carbon dioxide. The engines were started approximately ten times and there still remained about 125 pounds, when tests were completed.
+
+---
+
+Motorship, New York, September 1919, p.40. https://archive.org/details/motorship_1919-09
+Checked against the page image.
+
+The pressure in a carbonic acid tank is usually about 750 lbs. per sq. in. and when the pressure has dropped to about 300 lbs. close the valve and slowly pour hot water on rags laying around the top of the carbonic acid tank. When the pressure has returned to about 750 lbs. open the valve to the air tank again. Repeat this until all the acid is evaporated or until the required pressure in the tank is obtained. After the engine is started immediately fill all tanks with air and drain out the rest of the carbonic acid.
+
+---
+
+The Engineer, London, 4 May 1928, p.497, on power stations. https://archive.org/details/sim_engineer_1928-05-04_145_3773
+Checked against the page image.
+
+For cases of emergency cylinders of carbonic acid (CO2) could be held in readiness.

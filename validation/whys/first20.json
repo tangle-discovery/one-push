@@ -1,0 +1,457 @@
+{
+ "lid": {
+  "what": "largest gas force on one cover; what one cylinder leaves over when the pull on the cover and the push on the main bearings are added; what all fourteen leave",
+  "gas_MN": 10.3,
+  "one_cylinder_left_swing_MN": 3.98,
+  "one_cylinder_left_without_moving_iron_MN": 1.43e-10,
+  "fourteen_left_MN": 0.11,
+  "couple_MNm": 1.4
+ },
+ "crosshead": {
+  "what": "load on the crosshead pin where the swing stops, and speed of the swing where the load is greatest",
+  "stops": [
+   {
+    "deg": 90,
+    "load_t": 202
+   },
+   {
+    "deg": 270,
+    "load_t": 127
+   }
+  ],
+  "greatest_load_t": 810,
+  "at_deg": 12,
+  "swing_speed_there_share_of_greatest": 0.982,
+  "surface_speed_there_m_s": 2.03,
+  "surface_speed_crankpin_m_s": 5.29,
+  "largest_t": {
+   "crosshead": 810,
+   "crankpin": 683,
+   "main_bearing": 476
+  }
+ },
+ "cooler": {
+  "what": "air at 35 degrees, and air left as hot as the compressor gives it; pressure, fuel and timing the same",
+  "with_cooler": {
+   "air_C": 38.2,
+   "air_kept_kg": 5.007,
+   "air_over_needed": 2.1,
+   "crown_C": 323,
+   "cover_C": 281,
+   "valve_C": 466,
+   "exhaust_C": 434,
+   "bsfc": 171.8,
+   "pmax_bar": 146.1
+  },
+  "without": {
+   "air_C": 186,
+   "air_kept_kg": 3.453,
+   "air_over_needed": 1.44,
+   "crown_C": 411,
+   "cover_C": 345,
+   "valve_C": 617,
+   "exhaust_C": 657,
+   "bsfc": 189.6,
+   "pmax_bar": 133.7
+  },
+  "density_ratio": 1.47,
+  "kept_ratio": 1.45
+ },
+ "missing_speed": {
+  "what": "one cylinder without fuel",
+  "fuel_held": {
+   "rpm": 98.17,
+   "pmax_bar": 147.9,
+   "fuel_g": 160.6
+  },
+  "governor_holds_speed": {
+   "rpm": 102,
+   "pmax_bar": 148.3,
+   "fuel_g": 176.4,
+   "fuel_more_pct": 9.86
+  },
+  "healthy": {
+   "rpm": 102,
+   "pmax_bar": 146.2,
+   "fuel_g": 160.6
+  }
+ },
+ "missing_twist": {
+  "what": "vibratory twist in the ship's shaft, in times of what it is with all fourteen firing, for each cylinder that may be missing",
+  "rpm": 98.17,
+  "all_MPa": 5.81,
+  "rows": [
+   {
+    "gap": 1,
+    "opposite": 12,
+    "one_gap": 3.68,
+    "with_opposite": 1.7,
+    "with_nearest": 6.15,
+    "gear_out": 5.39
+   },
+   {
+    "gap": 2,
+    "opposite": 13,
+    "one_gap": 3.1,
+    "with_opposite": 1.27,
+    "with_nearest": 5.87,
+    "gear_out": 5.25
+   },
+   {
+    "gap": 3,
+    "opposite": 14,
+    "one_gap": 3.4,
+    "with_opposite": 1.47,
+    "with_nearest": 6.25,
+    "gear_out": 5.33
+   },
+   {
+    "gap": 4,
+    "opposite": 10,
+    "one_gap": 3.68,
+    "with_opposite": 1.84,
+    "with_nearest": 5.57,
+    "gear_out": 5.72
+   },
+   {
+    "gap": 5,
+    "opposite": 9,
+    "one_gap": 3.15,
+    "with_opposite": 1.49,
+    "with_nearest": 5.7,
+    "gear_out": 5.12
+   },
+   {
+    "gap": 6,
+    "opposite": 11,
+    "one_gap": 3.85,
+    "with_opposite": 1.65,
+    "with_nearest": 6.87,
+    "gear_out": 5.77
+   },
+   {
+    "gap": 7,
+    "opposite": 8,
+    "one_gap": 3.83,
+    "with_opposite": 1.67,
+    "with_nearest": 5.86,
+    "gear_out": 5.84
+   },
+   {
+    "gap": 8,
+    "opposite": 7,
+    "one_gap": 3.33,
+    "with_opposite": 1.67,
+    "with_nearest": 6.25,
+    "gear_out": 5.14
+   },
+   {
+    "gap": 9,
+    "opposite": 5,
+    "one_gap": 3.39,
+    "with_opposite": 1.49,
+    "with_nearest": 5.78,
+    "gear_out": 5.63
+   },
+   {
+    "gap": 10,
+    "opposite": 4,
+    "one_gap": 3.07,
+    "with_opposite": 1.84,
+    "with_nearest": 5.59,
+    "gear_out": 5.3
+   },
+   {
+    "gap": 11,
+    "opposite": 6,
+    "one_gap": 3.39,
+    "with_opposite": 1.65,
+    "with_nearest": 5.87,
+    "gear_out": 5.28
+   },
+   {
+    "gap": 12,
+    "opposite": 1,
+    "one_gap": 3.38,
+    "with_opposite": 1.7,
+    "with_nearest": 6.05,
+    "gear_out": 5.16
+   },
+   {
+    "gap": 13,
+    "opposite": 2,
+    "one_gap": 3.88,
+    "with_opposite": 1.27,
+    "with_nearest": 6.87,
+    "gear_out": 5.25
+   },
+   {
+    "gap": 14,
+    "opposite": 3,
+    "one_gap": 3.19,
+    "with_opposite": 1.47,
+    "with_nearest": 5.86,
+    "gear_out": 5.04
+   }
+  ],
+  "orders_all": [
+   [
+    6,
+    2.98
+   ],
+   [
+    11,
+    1.89
+   ],
+   [
+    1,
+    0.874
+   ]
+  ],
+  "orders_one_gap": [
+   [
+    1,
+    16.2
+   ],
+   [
+    6,
+    3.46
+   ],
+   [
+    11,
+    2.7
+   ]
+  ],
+  "first_own_speed_per_min": 139.3,
+  "one_gap_with_a_shaft_1_6_times_as_thick": 1.26,
+  "one_gap_at_45_rpm": 1.32
+ },
+ "starve": {
+  "what": "fuel per kilowatt hour at part load, and at a quarter load with one cause after another taken away",
+  "by_load": [
+   {
+    "load": 0.15,
+    "bsfc": 178.6,
+    "burnt_per_kWh_on_the_piston": 159.2,
+    "friction_share_pct": 10.9,
+    "air_over_needed": 2.64,
+    "pmax_over_pcomp": 2.07,
+    "pmax_bar": 89.8,
+    "pscav_bar": 1.11
+   },
+   {
+    "load": 0.2,
+    "bsfc": 175.7,
+    "burnt_per_kWh_on_the_piston": 159,
+    "friction_share_pct": 9.52,
+    "air_over_needed": 2.3,
+    "pmax_over_pcomp": 2.11,
+    "pmax_bar": 96.3,
+    "pscav_bar": 1.16
+   },
+   {
+    "load": 0.25,
+    "bsfc": 174.1,
+    "burnt_per_kWh_on_the_piston": 159.1,
+    "friction_share_pct": 8.58,
+    "air_over_needed": 2.1,
+    "pmax_over_pcomp": 2.11,
+    "pmax_bar": 102,
+    "pscav_bar": 1.23
+   },
+   {
+    "load": 0.3,
+    "bsfc": 173,
+    "burnt_per_kWh_on_the_piston": 159.3,
+    "friction_share_pct": 7.9,
+    "air_over_needed": 1.97,
+    "pmax_over_pcomp": 2.09,
+    "pmax_bar": 107,
+    "pscav_bar": 1.31
+   },
+   {
+    "load": 0.5,
+    "bsfc": 170,
+    "burnt_per_kWh_on_the_piston": 159.3,
+    "friction_share_pct": 6.31,
+    "air_over_needed": 1.86,
+    "pmax_over_pcomp": 1.85,
+    "pmax_bar": 124,
+    "pscav_bar": 1.8
+   },
+   {
+    "load": 0.7,
+    "bsfc": 167.7,
+    "burnt_per_kWh_on_the_piston": 158.5,
+    "friction_share_pct": 5.51,
+    "air_over_needed": 2.01,
+    "pmax_over_pcomp": 1.58,
+    "pmax_bar": 141,
+    "pscav_bar": 2.55
+   },
+   {
+    "load": 1,
+    "bsfc": 171.8,
+    "burnt_per_kWh_on_the_piston": 163.9,
+    "friction_share_pct": 4.58,
+    "air_over_needed": 2.1,
+    "pmax_over_pcomp": 1.2,
+    "pmax_bar": 146,
+    "pscav_bar": 3.65
+   }
+  ],
+  "more_air": [
+   {
+    "times_the_air_pressure": 1.3,
+    "bsfc": 171.3,
+    "burnt_per_kWh_on_the_piston": 155.8,
+    "friction_share_pct": 9.05,
+    "air_over_needed": 2.79,
+    "pmax_over_pcomp": 1.86,
+    "pmax_bar": 116,
+    "pscav_bar": 1.6
+   },
+   {
+    "times_the_air_pressure": 1.6,
+    "bsfc": 170.1,
+    "burnt_per_kWh_on_the_piston": 154,
+    "friction_share_pct": 9.48,
+    "air_over_needed": 3.46,
+    "pmax_over_pcomp": 1.7,
+    "pmax_bar": 130,
+    "pscav_bar": 1.97
+   },
+   {
+    "times_the_air_pressure": 2,
+    "bsfc": 169.8,
+    "burnt_per_kWh_on_the_piston": 152.7,
+    "friction_share_pct": 10,
+    "air_over_needed": 4.35,
+    "pmax_over_pcomp": 1.54,
+    "pmax_bar": 148,
+    "pscav_bar": 2.46
+   }
+  ],
+  "turbocharger_ten_pct_better_each_side": {
+   "bsfc": 173.2,
+   "burnt_per_kWh_on_the_piston": 158.3,
+   "friction_share_pct": 8.66,
+   "air_over_needed": 2.22,
+   "pmax_over_pcomp": 2.07,
+   "pmax_bar": 104,
+   "pscav_bar": 1.32
+  },
+  "friction_the_same_share_as_at_full_load": {
+   "bsfc": 166.4,
+   "burnt_per_kWh_on_the_piston": 158.8,
+   "friction_share_pct": 4.55,
+   "air_over_needed": 2.17,
+   "pmax_over_pcomp": 2.09,
+   "pmax_bar": 99.6,
+   "pscav_bar": 1.21
+  },
+  "no_friction_quarter": {
+   "bsfc": 158.5,
+   "burnt_per_kWh_on_the_piston": 158.5,
+   "friction_share_pct": 0,
+   "air_over_needed": 2.26,
+   "pmax_over_pcomp": 2.07,
+   "pmax_bar": 97.6,
+   "pscav_bar": 1.19
+  },
+  "no_friction_full": {
+   "bsfc": 162.8,
+   "burnt_per_kWh_on_the_piston": 162.8,
+   "friction_share_pct": 0,
+   "air_over_needed": 2.13,
+   "pmax_over_pcomp": 1.22,
+   "pmax_bar": 142,
+   "pscav_bar": 3.5
+  }
+ },
+ "ignition": {
+  "what": "temperature of the squeezed air when the fuel comes, and how long the fuel waits",
+  "injection_deg": 1.62,
+  "burning_starts_deg": 2,
+  "air_C": 609,
+  "after_the_cooler_C": 38.2
+ },
+ "run_down": {
+  "what": "energy in the moving parts at 102 a minute; work of the weight of one gear over a whole turn; seconds to a fiftieth of the speed, with the turning parts as they are and with a tenth of them",
+  "energy_MJ": 83.2,
+  "share_of_propeller": 0.576,
+  "weight_work_over_a_turn_J": -1.52e-11,
+  "weight_work_within_a_turn_kJ": 440,
+  "seconds": 12,
+  "seconds_with_a_tenth_of_the_inertia": 1.19,
+  "seconds_without_a_propeller_in_water": 42.4
+ },
+ "coat": {
+  "what": "the hot shell bare: heat lost by radiation (0.8) and to moving air (8 W/m2K, both taken by us), and what the turbocharger loses by it",
+  "shell_m2": 150,
+  "W_per_m2": 13400,
+  "heat_MW": 2.01,
+  "gas_flow_kg_s": 156,
+  "gas_cooler_by_K": 11.7,
+  "with_coat": {
+   "gas_before_turbine_C": 426,
+   "air_bar": 3.65,
+   "bsfc": 171.79,
+   "exhaust_C": 434.1,
+   "rpm": 102
+  },
+  "bare": {
+   "gas_before_turbine_C": 420,
+   "air_bar": 3.59,
+   "bsfc": 172.1,
+   "exhaust_C": 440.1,
+   "rpm": 102
+  },
+  "fifty_K_lost_instead": {
+   "gas_before_turbine_C": 404,
+   "air_bar": 3.398,
+   "bsfc": 173.22,
+   "exhaust_C": 461.9,
+   "rpm": 102
+  }
+ },
+ "page_twist": {
+  "what": "times the twist of all fourteen at 102 a minute, cylinder 1 to 14 missing",
+  "rpm": 98.15,
+  "fuel_off_gear_in": [
+   5.92,
+   5,
+   5.46,
+   5.92,
+   5.07,
+   6.2,
+   6.17,
+   5.37,
+   5.47,
+   4.95,
+   5.46,
+   5.44,
+   6.24,
+   5.14
+  ],
+  "gear_taken_out_as_the_page_reckons": [
+   8.67,
+   8.45,
+   8.58,
+   9.21,
+   8.25,
+   9.29,
+   9.4,
+   8.27,
+   9.07,
+   8.54,
+   8.5,
+   8.3,
+   8.45,
+   8.12
+  ],
+  "six_and_eleven_fuel_off": 2.02,
+  "six_and_eleven_gear_out": 1.15,
+  "rpm_with_two_out": 94.11
+ }
+}

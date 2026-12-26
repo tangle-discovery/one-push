@@ -1,0 +1,20 @@
+Motorship, New York, May 1917, p.22, a chief engineer's own account of his motor ships. https://archive.org/details/motorship_1917-05
+Page number checked against the page image. The image reads "two 1/2-inch studs".
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+To engineers who have not had motor experience the following may give them some idea of the pressure on the main bearings of a two cycle engine. The journals of the shaft had small flats cut on it, the length of these flats being shorter than the length of the bearing itself, to prevent the oil from escaping at the ends of the bearings. In the bottom of the bearing itself a recess was made to collect the oil, the idea being to form a bath, so that the shaft would always have oil at the under side. To this bath a connection was made by a spigot flange and a small pipe, with a cock attached so that the oil and sediment could be drained off at intervals and so prevent any accumulation of foreign matter. The flats on the shaft were for carrying round the oil so that there would not be any doubt of the bearing getting oil. After the engine had been running for a while, the bearings began to give trouble, and it was found that the joints at the spigot had blown out, allowing the oil to escape from the bottom of the bearing. These spigot flanges were very strong and were secured by two %-inch 4tuds. These were rejointed again, and the engine had not run long when the heating of the bearings again took place, the joints having blown out again. This was due to the flats on the shaft which was really acting as a pump, the pressure of the oil being so great, that the joints would not hold against the pressure at the bottom of the bearing.
+
+---
+
+Bearings: design, friction, lubrication, bearing metals. Machinery's Reference Series No. 11, New York, 1912, p.25. https://archive.org/details/bearingsdesignfr00cardrich
+Page number checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+In carrying out the experiments, as the result of an accidental discovery, an attempt was made to measure the pressure at different points of the bearing. A hole had been drilled through the cap and brass for an ordinary lubricator, when, on restarting the machine, oil was found to rise through the hole, flowing over the top of the cap. The hole was then stopped with a wooden plug, but this was gradually forced out on account of the great pressure to which the oil was subjected, and which on screwing a pressure gage into the hole was found to exceed 200 pounds per square inch, although the mean load on the journal was only 100 pounds per square inch.
+
+---
+
+The same page.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The groove, in fact, was found to be a most effective method of collecting and removing the film of oil.

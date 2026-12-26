@@ -1,0 +1,6 @@
+cylinder 10
+565 pieces; crosshead axis = z 0
+rod tube, crosshead pin, arm, first hinge, inner pipe | from [0, 0, 600] to [-466, 240, 670] | REACHED | crankcase not reached
+inner pipe, elbow, outer pipe | from [-440, 240, 959] to [-590, 315, 1045] | REACHED | crankcase not reached
+outer pipe, wall hinge, feed pipe | from [-1145, 315, 653] to [-1212, 540, 741] | REACHED | crankcase not reached
+faults 0

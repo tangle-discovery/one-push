@@ -1,0 +1,1 @@
+{"name":"one-stroke-page","private":true,"type":"module","scripts":{"build":"bash app/pack.sh"},"dependencies":{"esbuild":"^0.25.0","meshoptimizer":"^1.3.0"},"devDependencies":{"playwright-core":"^1.66.1"}}

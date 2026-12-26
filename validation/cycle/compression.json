@@ -1,0 +1,171 @@
+{
+ "made_by": "analysis/cycle/compression.mjs",
+ "kind": "computed",
+ "published": {
+  "bar_compression": 119.3,
+  "bar_scavenge_gauge": 2.5179,
+  "rpm": 101,
+  "pcomp_over_pscav": 33.91
+ },
+ "pairs": [
+  {
+   "ratio": 14,
+   "exh_close_deg": 222,
+   "sheet_ratio_error_pct": [
+    7.1,
+    1.6,
+    -1.8,
+    -4.9,
+    -6.7,
+    -6.5
+   ],
+   "bsfc_100": 174.7,
+   "bsfc_50": 175.2,
+   "air_kg_per_kWh": 6.36
+  },
+  {
+   "ratio": 15,
+   "exh_close_deg": 224.2,
+   "sheet_ratio_error_pct": [
+    14.9,
+    8.4,
+    4.6,
+    1.2,
+    -0.6,
+    0
+   ],
+   "bsfc_100": 174.5,
+   "bsfc_50": 173.7,
+   "air_kg_per_kWh": 6.41
+  },
+  {
+   "ratio": 16,
+   "exh_close_deg": 234.5,
+   "sheet_ratio_error_pct": [
+    16.1,
+    8.6,
+    4.2,
+    0.4,
+    -1.2,
+    0
+   ],
+   "bsfc_100": 173.4,
+   "bsfc_50": 172,
+   "air_kg_per_kWh": 6.52
+  },
+  {
+   "ratio": 17,
+   "exh_close_deg": 246.6,
+   "sheet_ratio_error_pct": [
+    16.4,
+    8.6,
+    4,
+    0.2,
+    -1.4,
+    0
+   ],
+   "bsfc_100": 172.6,
+   "bsfc_50": 171,
+   "air_kg_per_kWh": 6.56
+  },
+  {
+   "ratio": 17.4,
+   "exh_close_deg": 251.2,
+   "sheet_ratio_error_pct": [
+    16.2,
+    8.5,
+    4,
+    0.2,
+    -1.4,
+    0
+   ],
+   "bsfc_100": 172.4,
+   "bsfc_50": 170.7,
+   "air_kg_per_kWh": 6.58
+  },
+  {
+   "ratio": 18.37,
+   "exh_close_deg": 259.8,
+   "sheet_ratio_error_pct": [
+    13.6,
+    6.9,
+    2.9,
+    -0.5,
+    -1.8,
+    0
+   ],
+   "bsfc_100": 172,
+   "bsfc_50": 170,
+   "air_kg_per_kWh": 6.63
+  },
+  {
+   "ratio": 19,
+   "exh_close_deg": 264,
+   "sheet_ratio_error_pct": [
+    12.5,
+    6.1,
+    2.3,
+    -0.9,
+    -2,
+    0
+   ],
+   "bsfc_100": 171.9,
+   "bsfc_50": 169.6,
+   "air_kg_per_kWh": 6.65
+  },
+  {
+   "ratio": 20,
+   "exh_close_deg": 269.5,
+   "sheet_ratio_error_pct": [
+    12.2,
+    5.7,
+    1.9,
+    -1.2,
+    -2.1,
+    0
+   ],
+   "bsfc_100": 171.9,
+   "bsfc_50": 169.2,
+   "air_kg_per_kWh": 6.68
+  },
+  {
+   "ratio": 22,
+   "exh_close_deg": 278.3,
+   "sheet_ratio_error_pct": [
+    11.5,
+    5.2,
+    1.5,
+    -1.5,
+    -2.3,
+    0
+   ],
+   "bsfc_100": 172.5,
+   "bsfc_50": 169,
+   "air_kg_per_kWh": 6.76
+  },
+  {
+   "ratio": 25.6,
+   "exh_close_deg": 288.8,
+   "sheet_ratio_error_pct": [
+    8.3,
+    3,
+    0,
+    -2.5,
+    -2.9,
+    0
+   ],
+   "bsfc_100": 175,
+   "bsfc_50": 169.8,
+   "air_kg_per_kWh": 6.98
+  }
+ ],
+ "degrees_of_closing_per_unit_of_ratio": 8.7,
+ "closing_at_the_models_ratio_if": {
+  "plotted_bar_is_gauge": 259,
+  "reading_1_bar_low": 260.7,
+  "reading_1_bar_high": 259,
+  "no_wall_heat_scatter_plus_30_pct": 260.6,
+  "wall_heat_minus_30_pct": 259.1
+ },
+ "air_published_kg_per_kWh": 7.38
+}

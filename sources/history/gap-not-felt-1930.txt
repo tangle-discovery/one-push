@@ -1,0 +1,12 @@
+The Engineer, London, 25 April 1930, p.469, "Causes and Prevention of Vibration in Motor Ships", abstract of a paper by a Sulzer engineer to the Institution of Naval Architects, 10 April 1930. https://archive.org/details/sim_engineer_1930-04-25_149_3876
+Page number and words checked against the page image.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+The third case refers to a passenger liner [...] with two large two-cycle engines. On one voyage the running gear of one cylinder—connecting-rod, crosshead and piston—had to be put out of action. This gave a free force of 20 tons of the Ist order, but in spite of that, no vibration could be felt in the hull of the ship, which can be explained from the fact that the normal speed of the engine was far removed from the natural period of vibration of the ship.
+
+---
+
+The same page, the rule he draws, and a small case.
+Machine-read text of the scan, line-end hyphens closed, otherwise untouched.
+
+Also, small forces may make themselves unpleasantly felt when their frequency coincides with the natural period of vibration of the ship. On the other hand, large forces have no appreciable effect, if there is 4 CYLINDER MOTOR 2102.P.M (2 Node Vibrations ) | \ Normal! Speed 8th ORDER 6 CYLINDER MOTOR Normal Speed 86R.P.M ( 2 Node Vibrations ) 300 8. P.M 8 CYLINDER MOTOR Normal Speed 300R.P.M ( 2 Node Vibrations } BEGINING OF 4th ORDER no synchronism. The following examples will explain this. A yacht propelled by two four-cylinder, two-cycle engines, each developing 800 B.H.P. at 150 r.p.m., was absolutely free from vibration when proceeding at full speed. In harbour, however, when a small single-cylinder auxiliary compressor was in service, running at a high speed, the glasses in the saloon jingled.

@@ -1,0 +1,335 @@
+{
+ "solids": {
+  "shaft": "2026-12-24 20:09:45 36d706a389e4",
+  "fuel": "2026-12-24 20:28:00 c1463c3d0e10",
+  "bedplate": "2026-12-24 20:05:35 45ccb4824d2d"
+ },
+ "made": "2026-12-24 20:30 UTC",
+ "pairs": [
+  {
+   "name": "crankshaft wheel and intermediate wheel",
+   "teeth": [
+    183,
+    99
+   ],
+   "module": 20.0,
+   "axes": 2820.0,
+   "face": 380.0,
+   "tips": [
+    1849.4,
+    1009.4
+   ],
+   "depth_shared": 38.8,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.47,
+    0.48
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.38,
+    0.61,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 005"
+   ],
+   "between_flanks": [
+    0.44,
+    0.45
+   ],
+   "wrong": []
+  },
+  {
+   "name": "intermediate wheel and wheel of the supply unit",
+   "teeth": [
+    99,
+    69
+   ],
+   "module": 20.0,
+   "axes": 1680.0,
+   "face": 380.0,
+   "tips": [
+    1009.4,
+    709.4
+   ],
+   "depth_shared": 38.8,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.36,
+    0.37
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.28,
+    0.47,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 006"
+   ],
+   "between_flanks": [
+    0.34,
+    0.35
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 1",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 2",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 3",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 4",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 5",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "servo wheel and pinion of servo pump 6",
+   "teeth": [
+    98,
+    26
+   ],
+   "module": 10.0,
+   "axes": 620.0,
+   "face": 70.0,
+   "tips": [
+    499.5,
+    139.5
+   ],
+   "depth_shared": 19.0,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    0.23,
+    0.24
+   ],
+   "off_middle": [
+    -0.0,
+    0.0
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "limit": [
+    0.16,
+    0.3,
+    "printed for a younger engine with the same train: WinGD X92DF Maintenance Manual, table 3-11, p. 77, usual when new, key 004"
+   ],
+   "between_flanks": [
+    0.22,
+    0.23
+   ],
+   "wrong": []
+  },
+  {
+   "name": "flywheel and turning pinion, pushed in",
+   "teeth": [
+    222,
+    33
+   ],
+   "module": 17.997,
+   "axes": 2294.63,
+   "face": 210.0,
+   "tips": [
+    2016.0,
+    315.0
+   ],
+   "depth_shared": 36.3,
+   "overlap_mm2": 0.0,
+   "backlash": [
+    1.17,
+    1.18
+   ],
+   "off_middle": [
+    -0.01,
+    0.01
+   ],
+   "stuck": 0,
+   "positions": 144,
+   "withdrawn_gap": 50.0,
+   "limit": [
+    1.0,
+    2.0,
+    "assumed, a slow open drive; no printed figure found"
+   ],
+   "between_flanks": [
+    1.1,
+    1.11
+   ],
+   "wrong": []
+  }
+ ]
+}
